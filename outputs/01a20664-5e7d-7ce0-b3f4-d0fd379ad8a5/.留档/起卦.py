@@ -1,15 +1,17 @@
-"""按北京时间起课，保存每日样本与指定加测场次的赛前原件。运行 --help 查看用法。"""
+"""按实际北京时间封存六爻，回看每日实测和指定加测的赛前原件。"""
 
 import argparse
 import json
 import math
 import secrets
 import sqlite3
-from datetime import date, datetime, timedelta, timezone
+from datetime import date, datetime, time, timedelta, timezone
 from pathlib import Path
 
 
 BEIJING = timezone(timedelta(hours=8))
+FIRST_SLOT = "10:20"
+SECOND_SLOT = "14:20"
 LEDGER = Path(__file__).with_name("赛前原件.sqlite3")
 STEMS = "甲乙丙丁戊己庚辛壬癸"
 BRANCHES = "子丑寅卯辰巳午未申酉戌亥"
@@ -75,6 +77,19 @@ def liuyao(coins):
             "世": own, "应": other, "判定": pick}
 
 
+def draw_time(scheduled_slot=None):
+    moment = datetime.now(BEIJING)
+    local_time = moment.time()
+    if scheduled_slot == FIRST_SLOT and local_time >= time(11):
+        raise ValueError("已过首场起卦时段，跳过今日首场，已有原件仍可回看。")
+    if time(11) <= local_time < time(13):
+        raise ValueError("北京时间午时（11:00 至 13:00 前）禁止起卦，已有原件仍可回看。")
+    if scheduled_slot and local_time < time.fromisoformat(scheduled_slot):
+        raise ValueError(f"当前北京时间 {moment:%H:%M:%S}，请等到 {scheduled_slot} 再开始定时起卦。")
+    return moment
+
+
+# 保留旧版排课和计分函数，供复核已封存的大六壬记录。
 def four_lessons(moment, general):
     # 香港天文台《2026年11月月历》载 2026-11-23 为辛丑日。实验按民用日换日。
     distance = (moment.date() - date(2026, 11, 23)).days
@@ -152,25 +167,21 @@ def lock(args):
                 # 同场先作为加测锁定时，每日样本引用同一份原件，保留已有的加测快照。
                 database.execute("INSERT INTO draws VALUES (?, ?)", (issue, json.dumps(previous, ensure_ascii=False)))
             return previous
-        now = datetime.now(BEIJING)
-        if now.date().isoformat() != issue or now >= kickoff:
-            raise ValueError("只可封存北京当日竞彩赛程中尚未开球的比赛。")
-        chart = four_lessons(now, args.general)
-        if (chart["日柱"], chart["干上神"]) != (args.pillar, args.upper):
-            raise ValueError("所查课例与实际占时不符，请重新试排。")
-        if len(args.transmissions) != 3 or any(x not in BRANCHES for x in args.transmissions):
-            raise ValueError("三传须为三个地支。")
         if bool(args.odds) != bool(args.odds_source):
             raise ValueError("赔率与其来源须一起填写。")
         if args.odds and any(not math.isfinite(x) or x <= 1 for x in args.odds):
             raise ValueError("请检查胜、平、负三项十进制平均欧赔。")
+        slot = getattr(args, "scheduled_slot", None)
+        now = draw_time(slot)
+        if now.date().isoformat() != issue or now >= kickoff:
+            raise ValueError("只可封存北京当日竞彩赛程中尚未开球的比赛。")
         coins = [[2 + secrets.randbits(1) for _ in range(3)] for _ in range(6)]
         record = {"场次": fixture, "封存": now.isoformat(timespec="seconds"),
-                  "联赛": args.league, "六爻": liuyao(coins), "大六壬": liuren(chart, args.transmissions),
-                  "赛程出处": args.fixture_source, "课例出处": args.chart_source,
+                  "联赛": args.league, "六爻": liuyao(coins), "赛程出处": args.fixture_source,
                   "赔率": args.odds, "赔率出处": args.odds_source}
         if args.supplemental:
-            record.update({"类别": "应邀加测", "玩法": "不让球胜平负"})
+            category = "每日次场" if slot == SECOND_SLOT else "应邀加测"
+            record.update({"类别": category, "玩法": "不让球胜平负"})
             database.execute("CREATE TABLE IF NOT EXISTS supplemental_draws "
                              "(issue TEXT NOT NULL, match_num TEXT NOT NULL, record TEXT NOT NULL, "
                              "price_snapshot TEXT, PRIMARY KEY(issue, match_num))")
@@ -184,24 +195,19 @@ def lock(args):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="action", required=True)
-    preview = commands.add_parser("试排", help="输入当前月将，查日柱、干上神与四课")
-    preview.add_argument("general", choices=list(BRANCHES))
-    save = commands.add_parser("封存", help="用核准的课例在开球前一次封存两种预测")
-    for name in ("issue", "number", "league", "home", "away", "kickoff"):
-        save.add_argument(name)
-    save.add_argument("general", choices=list(BRANCHES))
-    for name in ("pillar", "upper", "transmissions", "chart_source", "fixture_source"):
+    save = commands.add_parser("封存", help="开球前摇一次六爻并封存，已有原件则直接返回")
+    for name in ("issue", "number", "league", "home", "away", "kickoff", "fixture_source"):
         save.add_argument(name)
     save.add_argument("--odds", type=float, nargs=3, metavar=("主胜", "平局", "客胜"))
     save.add_argument("--odds-source")
-    save.add_argument("--supplemental", action="store_true", help="按日期和编号封存加测场次")
+    save.add_argument("--supplemental", action="store_true", help="按日期和编号封存次场或加测")
+    save.add_argument("--scheduled-slot", choices=(FIRST_SLOT, SECOND_SLOT),
+                      help="北京时间首场 10:20 至 11:00 前，次场从 14:20 开始。午时禁止起卦，按实际系统时间封存")
     read = commands.add_parser("回看", help="读取指定竞彩日期的赛前原件")
     read.add_argument("issue")
     read.add_argument("number", nargs="?", help="指定编号可同时查每日和加测原件")
     args = parser.parse_args()
-    if args.action == "试排":
-        result = four_lessons(datetime.now(BEIJING), args.general)
-    elif args.action == "回看":
+    if args.action == "回看":
         with sqlite3.connect(LEDGER.as_uri() + "?mode=ro", uri=True) as database:
             result = find_record(database, args.issue, args.number)
     else:
