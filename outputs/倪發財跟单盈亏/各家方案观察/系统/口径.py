@@ -295,6 +295,52 @@ def wilson(k, n, z=1.645):
     return max(0.0, mid - half), min(1.0, mid + half)
 
 
+# ---------- 每家每天：收没收到 ----------
+# 一个系列从我们第一次收到它的单那天起开始跟踪，之后每个销售日都有一个状态。
+# 只有"赛前收到"的单进实测。没收到的那天，等它后来的战绩图来补：
+#   图上这天有方案            → 漏收（它自报的中/挂只用来对比，不进实测、不进结论）
+#   图上这天写休息，或前后都有记录唯独没这天 → 没出方案
+#   还没有后来的战绩图         → 待确认
+# 末栏写数字 N 的一行代表连挂 N 期，前面那 N-1 期不单列，所以紧挨着它前面的空白天也算"漏收·挂"。
+
+DAY_STATUS = ["赛前收到", "赛后收到", "漏收", "没出方案", "待确认"]
+
+
+def _days_between(a, b):
+    import datetime as _dt
+    return (_dt.date.fromisoformat(b) - _dt.date.fromisoformat(a)).days
+
+
+def day_status(day, pre, late, rows):
+    """一个系列某个销售日的状态。
+
+    pre / late：这天我们收到的赛前单、赛后单；rows：这个系列全部自报行（已判过 verdict、n），按日期排好。
+    返回 (状态, 它自报的判定或 None, 说明)。
+    """
+    if pre:
+        return "赛前收到", None, ""
+    if late:
+        return "赛后收到", None, "收到时已经开赛，只展示，不进实测"
+    same = [r for r in rows if r["play_date"] == day]
+    plans = [r for r in same if r["kind"] == "方案"]
+    if plans:
+        vs = [r["verdict"] for r in plans]
+        v = "命中" if "命中" in vs else "未中" if "未中" in vs else vs[0]
+        txt = "；".join(f"{r['plan'] or ''}「{r['result_printed'] or ''}」" for r in plans)
+        return "漏收", v, f"它后来的战绩图上这天：{txt}"
+    if same:
+        return "没出方案", None, "它后来的战绩图上这天写的是休息"
+    later = [r for r in rows if r["play_date"] > day]
+    if later:
+        nxt = later[0]
+        if nxt["kind"] == "方案" and nxt["verdict"] == "未中" and (nxt["n"] or 1) > 1 \
+                and _days_between(day, nxt["play_date"]) <= nxt["n"] - 1:
+            return "漏收", "未中", f"{nxt['play_date']} 那行写「{nxt['result_printed']}」= 连挂 {nxt['n']} 期，这天在里面"
+        if any(r["play_date"] < day for r in rows):
+            return "没出方案", None, "它后来的战绩图前后都有记录，唯独没有这一天"
+    return "待确认", None, "还没收到它之后的战绩图"
+
+
 # ---------- 结论：值不值得跟 ----------
 
 CONCLUSIONS = ["可跟", "观察中", "样本不足", "不跟", "存疑", "没收到单"]

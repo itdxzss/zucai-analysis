@@ -95,6 +95,27 @@ def raw_current():
     return out
 
 
+def raw_coverage():
+    """逐家：从第一次收到单起的跟踪天数、来了几天、赛前几天，以及按系列×天赛前收到几份。只看收单原件。"""
+    days, got = set(), defaultdict(lambda: defaultdict(set))   # 来源 -> 系列 -> {(日期, 是否赛前)}
+    for path in sorted((ROOT / "收单记录").glob("????-??-??.json")):
+        doc = json.loads(path.read_text())
+        ko = {m["number"]: m.get("kickoff") for m in doc.get("matches", [])}
+        for p in doc.get("plans", []):
+            days.add(path.stem)
+            pre = elig_of(p.get("received"), [ko.get(l["number"]) for l in p["legs"]]) == "赛前"
+            got[p["group"]][p["series"]].add((path.stem, pre))
+    out = {}
+    for src, ser in got.items():
+        start = min(d for v in ser.values() for d, _ in v)
+        tracked = [d for d in sorted(days) if d >= start]
+        came = {d for v in ser.values() for d, _ in v}
+        pre = {d for v in ser.values() for d, ok in v if ok}
+        out[src] = {"tracked_days": len(tracked), "came_days": len(came), "pre_days": len(pre),
+                    "pre_got": sum(len({d for d, ok in v if ok}) for v in ser.values())}
+    return out
+
+
 def main():
     con = connect()
     unit = 取数.unit_of(con)
@@ -147,6 +168,12 @@ def main():
             else:
                 cmp("篮球", "赛前收单", sum(p["elig"]=="赛前" for p in stored),
                     sum(p["received"]<p["first_kickoff"] for p in src))
+    cov, rc = 取数.coverage(con), raw_coverage()
+    for name in sorted(set(cov) | set(rc)):
+        a, b = cov.get(name, {}), rc.get(name, {})
+        for k in ("tracked_days", "came_days", "pre_days", "pre_got"):
+            cmp(name, "覆盖·" + k, a.get(k), b.get(k))
+
     total = 取数.evaluate(取数.history_rows(con), unit)
     print(f"共比对 {checked} 项，不一致 {bad} 项。")
     if bad:

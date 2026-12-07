@@ -14,7 +14,7 @@ ROOT = SYS.parent
 sys.path.insert(0, str(SYS))
 
 from 口径 import (evaluate, verdict_of, mark_rule, recent_rate, recent_odds, period_seq, refresh_marks,   # noqa: E402
-                  wilson, conclude, CONCLUSIONS)
+                  wilson, conclude, CONCLUSIONS, day_status)
 
 RULE_FILES = [ROOT / "维护" / "重点观察条件.json", ROOT / "维护" / "跟单结论条件.json"]
 DEFAULT_RULES = {"minHit": 0.7, "minOdds": 3, "minDecided": 30, "minCoverage": 0.9,
@@ -253,6 +253,91 @@ def xc_counts(rows):
 
 # ---------- 页面数据 ----------
 
+# ---------- 每家每天：收没收到、覆盖率、几天没来 ----------
+
+def coverage(con, plans=None):
+    """逐家逐天的收单状态。按系列跟踪：一个系列从第一次收到它的单那天起，每个销售日都要有个说法。
+
+    返回 {来源: {...}}，每家含 days（逐天）、series（逐系列逐天）和汇总数。
+    """
+    days = sorted(day_list(con))
+    plans = live_plans(con) if plans is None else plans
+    got = defaultdict(lambda: {"pre": [], "late": []})
+    start, src_of = {}, {}
+    for p in plans:
+        got[(p["series"], p["sale_date"])]["pre" if p["elig"] == "赛前" else "late"].append(p)
+        start[p["series"]] = min(start.get(p["series"], p["sale_date"]), p["sale_date"])
+        src_of[p["series"]] = p["source"]
+    hist = defaultdict(list)
+    for r in history_rows(con):
+        if r["series"] in start:
+            r["verdict"], r["n"] = verdict_of(r)
+            hist[r["series"]].append(r)
+    out = {}
+    for se in sorted(start):
+        o = out.setdefault(src_of[se], {"source": src_of[se], "series": {}, "start": start[se]})
+        o["start"] = min(o["start"], start[se])
+        for d in days:
+            if d < start[se]:
+                continue
+            g = got.get((se, d), {"pre": [], "late": []})
+            st, v, note = day_status(d, g["pre"], g["late"], hist[se])
+            o["series"].setdefault(se, {})[d] = {"status": st, "self": v, "note": note,
+                                                 "verdicts": [p["verdict"] for p in g["pre"]]}
+    last = days[-1] if days else None
+    for o in out.values():
+        cells = {}
+        for d in days:
+            if d < o["start"]:
+                continue
+            ss = {se: v[d] for se, v in o["series"].items() if d in v}
+            sts = [x["status"] for x in ss.values()]
+            top = next(k for k in ("赛前收到", "赛后收到", "漏收", "待确认", "没出方案") if k in sts) if sts else "待确认"
+            cells[d] = {"status": top,
+                        "came": any(k in sts for k in ("赛前收到", "赛后收到")),
+                        "self": [x["self"] for x in ss.values() if x["status"] == "漏收"],
+                        "short": [se for se, x in ss.items() if x["status"] in ("漏收", "待确认")]
+                        if any(k in sts for k in ("赛前收到", "赛后收到")) else [],
+                        "notes": {se: x["note"] for se, x in ss.items() if x["note"]}}
+        o["days"] = cells
+        tracked = list(cells)
+        came = [d for d in tracked if cells[d]["came"]]
+        o["tracked_days"], o["came_days"] = len(tracked), len(came)
+        o["pre_days"] = sum(any(v.get(d, {}).get("status") == "赛前收到" for v in o["series"].values()) for d in tracked)
+        o["absent_days"] = len(tracked) - len(came)
+        o["last_came"] = came[-1] if came else None
+        streak = 0
+        for d in reversed(tracked):
+            if cells[d]["came"]:
+                break
+            streak += 1
+        o["absent_streak"] = streak
+        # 覆盖率：按"系列 × 天"算，没出方案的不算；待确认先当没收到
+        sd = [x for v in o["series"].values() for x in v.values()]
+        o["owed"] = sum(x["status"] != "没出方案" for x in sd)
+        o["pre_got"] = sum(x["status"] == "赛前收到" for x in sd)
+        o["coverage"] = o["pre_got"] / o["owed"] if o["owed"] else None
+        o["n_missed"] = sum(x["status"] == "漏收" for x in sd)
+        o["n_pending"] = sum(x["status"] == "待确认" for x in sd)
+        o["n_late"] = sum(x["status"] == "赛后收到" for x in sd)
+        o["n_rest"] = sum(x["status"] == "没出方案" for x in sd)
+        mh = sum(x["status"] == "漏收" and x["self"] == "命中" for x in sd)
+        mm = sum(x["status"] == "漏收" and x["self"] == "未中" for x in sd)
+        o["missed_self"] = {"hits": mh, "decided": mh + mm, "hit_rate": mh / (mh + mm) if mh + mm else None}
+        o["as_of"] = last
+    return out
+
+
+def selective_flag(cov, live):
+    """没收到的日子它自报的成绩，比我们收到的日子实测的成绩好很多：可能是挑着发。只提示，不进结论。"""
+    m = (cov or {}).get("missed_self") or {}
+    if (m.get("decided") or 0) >= 3 and (live.get("decided") or 0) >= 3 \
+            and m["hit_rate"] - live["hit_rate"] >= 0.25:
+        return (f"没收到的 {m['decided']} 天它自报中 {m['hit_rate']:.0%}，"
+                f"收到的日子实测只中 {live['hit_rate']:.0%}")
+    return None
+
+
 def overview(con):
     unit, R = unit_of(con), rules()
     plans = live_plans(con)
@@ -262,14 +347,17 @@ def overview(con):
         by_src_plans[p["source"]].append(p)
     for x in xc:
         by_src_xc[x["source"]].append(x)
+    cov = coverage(con, plans)
     srcs = []
     for name in sources(con):
         h = hist_metrics(history_rows(con, source=name), unit, R)
         lv = live_stats(by_src_plans[name], unit)
         x = xc_counts(by_src_xc[name])
         concl, reason = conclude(lv, x["bad"], h["win_odds_lo"] or h["avg_odds_lo"], R)
+        c = {k: v for k, v in cov.get(name, {}).items() if k not in ("days", "series")}
         srcs.append({"source": name, "series": series_of(con, name), "hist": h, "live": lv,
-                     "xc": x, "conclusion": concl, "reason": reason})
+                     "xc": x, "conclusion": concl, "reason": reason, "cov": c or None,
+                     "flag": selective_flag(c, lv)})
     order = {c: i for i, c in enumerate(CONCLUSIONS)}
     srcs.sort(key=lambda s: (order[s["conclusion"]], -(s["live"]["decided"] or 0),
                              -(s["hist"]["decided"] or 0)))
@@ -308,11 +396,29 @@ def day_view(con, sale_date):
         rows.append(s)
     rows.sort(key=lambda s: (-s["plans"], s["source"]))
     got = set(by)
+    cov = coverage(con)
+    absent, new = [], []
+    for name, c in cov.items():
+        cell = c["days"].get(sale_date)
+        if c["start"] == sale_date:
+            new.append(name)
+        if cell and not cell["came"]:
+            k = 0                                  # 截至这天连续几天没来
+            for d in sorted((x for x in c["days"] if x <= sale_date), reverse=True):
+                if c["days"][d]["came"]:
+                    break
+                k += 1
+            absent.append({"source": name, "streak": k, "status": cell["status"], "self": cell["self"],
+                           "last_came": max((d for d in c["days"] if d < sale_date and c["days"][d]["came"]), default=None)})
+    absent.sort(key=lambda a: (-a["streak"], a["source"]))
     basketball_count = con.execute("SELECT COUNT(*) FROM basketball_records WHERE kind='当日收单' AND play_date=?",
                                    (sale_date,)).fetchone()[0]
     return {"sale_date": sale_date, "matches": matches, "plans": plans, "sources": rows,
             "basketball_count": basketball_count,
             "missing": [n for n in sources(con) if n not in got],
+            "absent": absent, "new": sorted(new),
+            "short": {n: cov[n]["days"][sale_date]["short"] for n in got
+                      if n in cov and cov[n]["days"].get(sale_date, {}).get("short")},
             "total": live_stats(plans, unit)}
 
 
@@ -326,9 +432,13 @@ def calendar(con):
         c[p["elig"]] += 1
         if p["elig"] == "赛前":
             c[p["verdict"]] += 1
+    cov = coverage(con)
     out = []
     for name in sources(con):
-        out.append({"source": name, "cells": {d: dict(cells[name].get(d, {})) for d in days}})
+        c = cov.get(name, {})
+        out.append({"source": name,
+                    "cells": {d: {**dict(cells[name].get(d, {})), **(c.get("days", {}).get(d) or {"status": "未跟踪"})}
+                              for d in days}})
     return {"days": days, "rows": out}
 
 
@@ -380,7 +490,9 @@ def source_detail(con, name):
                           "AND period_summaries IS NOT NULL ORDER BY sale_date,seq", (name,)):
         for period in json.loads(ar["period_summaries"]):
             periods[(ar["series_name"], period["period"])] = dict(period, series=ar["series_name"])
+    cv = coverage(con, plans).get(name)
     return {"source": name, "hist": h, "curve": curve, "strip": strip, "series": series_stat,
+            "cov": cv, "flag": selective_flag(cv, lv),
             "period_summaries": list(periods.values()),
             "live": lv, "plans": plans[::-1], "xc": xc[::-1], "xc_counts": x,
             "conclusion": concl, "reason": reason, "hist_rows": hist_table}

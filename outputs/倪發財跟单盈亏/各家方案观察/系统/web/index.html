@@ -102,6 +102,11 @@
   .c-wait{background:#fff;color:var(--muted);box-shadow:inset 0 0 0 1.5px #c9c1b3}
   .c-late{background:#d9d3c8;color:#5d564b}
   .none{color:#cfc8bb}
+  .c-gap{background:transparent;color:var(--muted);border:1.5px dashed #b9b1a3;line-height:14px}
+  .c-gap.hit{color:var(--good);border-color:var(--good)} .c-gap.miss{color:var(--crit);border-color:var(--crit)}
+  .c-rest{background:var(--neutralbg);color:var(--muted)}
+  .c-ask{background:transparent;color:#b9b1a3;border:1.5px dotted #cfc8bb;line-height:14px}
+  .short{font-size:10.5px;color:var(--warn);padding-left:3px;align-self:center}
   .tooltip{position:fixed;pointer-events:none;background:#1c1a17;color:#fff;font-size:12px;
            padding:7px 10px;border-radius:6px;opacity:0;transition:opacity .1s;z-index:9;
            white-space:pre;line-height:1.5;max-width:340px}
@@ -394,6 +399,42 @@ function oddsBox(d){
   <p class="note" style="margin-top:8px">紫底是自报（存疑）。实测单数少的时候，均赔和命中率都只是开头几单的样子。</p></div>`;
 }
 
+
+// ---------- 收单覆盖 ----------
+function covCols(c){
+  if (!c) return '<td class="r sep mut">—</td><td class="r mut">—</td><td class="r mut">—</td>';
+  const t = `从 ${c.start} 开始跟，${c.tracked_days} 天里来了 ${c.came_days} 天（赛前 ${c.pre_days} 天）\n按系列算：该收 ${c.owed} 份，赛前收到 ${c.pre_got} 份；漏收 ${c.n_missed}、待确认 ${c.n_pending}、赛后才到 ${c.n_late}、没出方案 ${c.n_rest}`;
+  return `<td class="r sep" data-tip="${esc(t)}">${c.came_days} / ${c.tracked_days}</td>
+    <td class="r ${c.absent_streak ? 'down' : 'mut'}">${c.absent_streak ? c.absent_streak + ' 天' : '0'}</td>
+    <td class="r ${c.coverage != null && c.coverage < 0.7 ? 'down' : ''}" data-tip="${esc(t)}">${pct(c.coverage)}</td>`;
+}
+
+
+function covBox(d){
+  const c = d.cov, L = d.live;
+  if (!c) return '';
+  const days = Object.keys(c.days);
+  const V = {'命中':['c-hit','中'],'仅防守':['c-cover','防'],'未中':['c-miss','挂']};
+  const mark = x => {
+    if (!x) return '<span class="none">·</span>';
+    if (x.status === '赛前收到') return `<span class="cells">${x.verdicts.map(v => `<span class="cell ${(V[v]||['c-wait'])[0]}">${(V[v]||['','待'])[1]}</span>`).join('')}</span>`;
+    if (x.status === '赛后收到') return `<span class="cells" data-tip="${esc(x.note)}"><span class="cell c-late">迟</span></span>`;
+    if (x.status === '漏收') return `<span class="cells" data-tip="${esc('漏收：' + x.note)}"><span class="cell c-gap ${x.self==='命中'?'hit':x.self==='未中'?'miss':''}">${x.self==='命中'?'中':x.self==='未中'?'挂':'漏'}</span></span>`;
+    if (x.status === '没出方案') return `<span class="cells" data-tip="${esc(x.note)}"><span class="cell c-rest">休</span></span>`;
+    return `<span class="cells" data-tip="${esc(x.note)}"><span class="cell c-ask">?</span></span>`;
+  };
+  const m = c.missed_self;
+  return `<div class="box"><h2>收单覆盖</h2>
+  <p class="note">从 <b>${esc(c.start)}</b> 开始跟，${c.tracked_days} 天里来了 ${c.came_days} 天${c.absent_streak ? `，<span class="down">已经连续 ${c.absent_streak} 天没来</span>（最后一次 ${esc(c.last_came||'—')}）` : ''}。
+  覆盖率 <b>${pct(c.coverage)}</b>：按系列算该收 ${c.owed} 份，赛前收到 ${c.pre_got} 份；漏收 ${c.n_missed}、待确认 ${c.n_pending}、赛后才到 ${c.n_late}、没出方案 ${c.n_rest}。</p>
+  <div class="wrap"><table class="cal" style="width:auto"><thead><tr><th style="text-align:left">系列</th>${days.map(x => `<th>${md(x)}</th>`).join('')}</tr></thead><tbody>
+  ${Object.entries(c.series).map(([se, v]) => `<tr><td>${esc(se)}</td>${days.map(x => `<td>${mark(v[x])}</td>`).join('')}</tr>`).join('')}
+  </tbody></table></div>
+  <p class="note" style="margin-top:10px">收到的日子（实测）：${L.decided ? `中 ${L.hits} / ${L.decided}，${pct(L.hit_rate)}` : '还没有已判的'}；
+  没收到、它事后自报的日子：${m.decided ? `中 ${m.hits} / ${m.decided}，${pct(m.hit_rate)}` : '还没有'}。
+  ${d.flag ? `<span class="pill p-warn">挑着发?</span> ${esc(d.flag)}。` : '两边差太多（没收到的日子明显更好），就要小心它或转发的人在挑着发。'}</p></div>`;
+}
+
 // ============ 页面 ============
 let OV = null;
 
@@ -416,23 +457,23 @@ function pageAll(){
   h += `<div class="box"><h2>自报 vs 实测：命中率</h2>
     <p class="note">每行一家，只画赛前单已判 2 单以上的。蓝点是它战绩图上的命中率，橙点是我们实测的；橙色淡条是实测的 90% 区间，单数少时会很宽，别只看中间那个点。点一行进单家。</p>
     ${dumbbell(d.sources)}</div>`;
-  h += `<div class="box"><h2>逐家明细</h2><p class="note">点表头排序，点一行进单家。"均赔" = 中了的那些单（期）图示金额 ÷ 投入的平均，含本金；"保本需" = 1 ÷ 均赔，命中率低于它就是亏的。</p>
+  h += `<div class="box"><h2>逐家明细</h2><p class="note">点表头排序，点一行进单家。"覆盖率" = 它出了方案的日子里我们赛前拿到的比例，鼠标停上去看明细。"均赔" = 中了的那些单（期）图示金额 ÷ 投入的平均，含本金；"保本需" = 1 ÷ 均赔，命中率低于它就是亏的。</p>
   <div class="wrap"><table id="t-all"><thead>
-    <tr><th></th><th></th><th class="grp sep" colspan="6">实测 · 我们赛前收到的单</th><th class="grp sep" colspan="2">对账</th><th class="grp sep" colspan="6">自报 · 战绩图（存疑）</th></tr>
+    <tr><th></th><th></th><th class="grp sep" colspan="8">实测 · 我们赛前收到的单</th><th class="grp sep" colspan="2">对账</th><th class="grp sep" colspan="6">自报 · 战绩图（存疑）</th></tr>
     <tr><th class="sort" data-k="name">来源</th><th class="sort" data-k="conc">结论</th>
-      <th class="r sort sep" data-k="days">天数</th><th class="r sort" data-k="ln">已判</th><th class="r sort" data-k="lr">命中率</th><th class="r">90% 区间</th><th class="r sort" data-k="lo">均赔</th><th class="r sort" data-k="lnet">模拟净额</th>
+      <th class="r sort sep" data-k="days">来了 / 跟踪</th><th class="r sort" data-k="abs">连续没来</th><th class="r sort" data-k="cov">覆盖率</th><th class="r sort" data-k="ln">已判</th><th class="r sort" data-k="lr">命中率</th><th class="r">90% 区间</th><th class="r sort" data-k="lo">均赔</th><th class="r sort" data-k="lnet">模拟净额</th>
       <th class="r sort sep" data-k="xbad">对不上</th><th class="r sort" data-k="xok">一致</th>
       <th class="r sort sep" data-k="hn">期数</th><th class="r sort" data-k="hr">命中率</th><th class="r sort" data-k="hrr">近 ${d.rules.recentK} 期</th>
       <th class="r sort" data-k="ho">均赔</th><th class="r">保本需</th><th class="r sort" data-k="hnet">净额</th></tr></thead><tbody></tbody></table></div></div>`;
   $('#view').innerHTML = h;
   const order = ['可跟','观察中','样本不足','不跟','存疑','没收到单'];
   sortable('t-all', d.sources, {
-    name: s => s.source, conc: s => -order.indexOf(s.conclusion), days: s => s.live.days, ln: s => s.live.decided,
+    name: s => s.source, conc: s => -order.indexOf(s.conclusion), days: s => s.cov?.came_days ?? -1, abs: s => s.cov?.absent_streak ?? -1, cov: s => s.cov?.coverage ?? -1, ln: s => s.live.decided,
     lr: s => s.live.hit_rate, lnet: s => s.live.net, xbad: s => s.xc.bad, xok: s => s.xc.ok,
     hn: s => s.hist.decided, hr: s => s.hist.hit_rate, hrr: s => s.hist.recent_rate, ho: s => s.hist.win_odds_lo, lo: s => s.live.win_odds ?? s.live.avg_odds, hnet: s => s.hist.net_lo,
   }, s => { const l = s.live, H = s.hist; return `<tr class="click" onclick="go('one','${esc(s.source)}')">
-    <td>${esc(s.source)}</td><td>${pill(s.conclusion, CONC[s.conclusion], s.reason)}</td>
-    <td class="r sep">${l.days || '<span class="mut">0</span>'}</td><td class="r">${l.decided}</td><td class="r">${l.decided ? pct(l.hit_rate) : '—'}</td>
+    <td>${esc(s.source)}${s.flag ? ` <span class="pill p-warn" data-tip="${esc(s.flag + '。可能是挑着发，只提示，不进结论')}">挑着发?</span>` : ''}</td><td>${pill(s.conclusion, CONC[s.conclusion], s.reason)}</td>
+    ${covCols(s.cov)}<td class="r">${l.decided}</td><td class="r">${l.decided ? pct(l.hit_rate) : '—'}</td>
     <td class="r mut">${band(l.lo, l.hi)}</td><td class="r">${odds(l.win_odds ?? l.avg_odds)}</td><td class="r ${cls(l.net)}">${money(l.net)}</td>
     <td class="r sep ${s.xc.bad?'down':''}">${s.xc.bad || '<span class="mut">0</span>'}</td><td class="r">${s.xc.ok || '<span class="mut">0</span>'}</td>
     <td class="r sep">${H.decided}</td><td class="r">${pct(H.hit_rate)}</td>
@@ -455,18 +496,24 @@ async function pageDay(date){
     <select onchange="go('day',this.value)">${days.map(x => `<option ${x===date?'selected':''}>${x}</option>`).join('')}</select>
     <button ${i <= 0 ? 'disabled' : ''} onclick="go('day','${days[i-1]}')">后一天 →</button></div>
   <div class="cards">
-    <div class="card"><div class="k">收到</div><div class="v">${T.plans} <span class="mut" style="font-size:14px">单</span></div><div class="s">${d.sources.length} 家 · 没收到 ${d.missing.length} 家</div></div>
+    <div class="card"><div class="k">收到</div><div class="v">${T.plans} <span class="mut" style="font-size:14px">单</span></div><div class="s">${d.sources.length} 家（新来 ${d.new.length}）· 之前来过这天没来 ${d.absent.length}</div></div>
     <div class="card"><div class="k">赛前 / 迟到</div><div class="v">${T.pre} <span class="mut" style="font-size:14px">/ ${T.late}</span></div><div class="s">时间待证 ${T.unknown}</div></div>
     <div class="card"><div class="k">赛前单结果</div><div class="v"><span class="up">${T.hits}</span> <span class="mut" style="font-size:14px">中</span> <span class="down">${T.miss}</span> <span class="mut" style="font-size:14px">挂</span></div><div class="s">仅防守 ${T.cover} · 待开奖 ${T.pending}</div></div>
     <div class="card"><div class="k">赛果</div><div class="v">${nFin || nOff}<span class="mut" style="font-size:14px"> / ${d.matches.length} 场</span></div><div class="s">逐玩法正式开奖 ${nOff} 场，其余按完场比分</div></div>
   </div>
+  ${(d.new.length || d.absent.length || Object.keys(d.short).length) ? `<div class="box"><h2>谁来了、谁没来</h2>
+  ${d.new.length ? `<p style="margin:0 0 6px"><b>第一次来（${d.new.length}）</b>：${d.new.map(esc).join('、')}。从这天起开始跟，它图上这天之前的战绩都是自报。</p>` : ''}
+  ${Object.keys(d.short).length ? `<p style="margin:0 0 6px"><b>只来了部分系列</b>：${Object.entries(d.short).map(([k, v]) => `${esc(k)} 缺 ${v.map(esc).join('、')}`).join('；')}</p>` : ''}
+  ${d.absent.length ? `<p style="margin:0"><b>之前来过、这天没来（${d.absent.length}）</b>：${d.absent.map(a =>
+      `<span data-tip="${esc(`最后一次来：${a.last_came||'—'}\n这天状态：${a.status}${a.self.length?'（它事后说'+a.self.join('/')+'）':''}`)}">${esc(a.source)}${a.streak>1?`<span class="down">（连续 ${a.streak} 天）</span>`:''}${a.status==='漏收'?'<span class="mut">·漏收</span>':a.status==='没出方案'?'<span class="mut">·休</span>':''}</span>`).join('、')}。
+    它们的这天会在下一张战绩图来时补上：有方案就记"漏收"，只对比、不进实测；赛后才补发的单按收到时间自动标"赛后"。</p>` : ''}</div>` : ''}
   <div class="box"><h2>各家这一天</h2><p class="note">命中率只算赛前单。</p><div class="wrap"><table><thead><tr>
     <th>来源</th><th class="r">单数</th><th class="r">赛前</th><th class="r">迟到</th><th class="r">中</th><th class="r">仅防守</th><th class="r">挂</th><th class="r">待开奖</th><th class="r">命中率</th></tr></thead><tbody>
     ${d.sources.map(s => `<tr class="click" onclick="go('one','${esc(s.source)}')"><td>${esc(s.source)}</td><td class="r">${s.plans}</td><td class="r">${s.pre}</td>
       <td class="r ${s.late?'down':'mut'}">${s.late}</td><td class="r up">${s.hits}</td><td class="r">${s.cover}</td><td class="r down">${s.miss}</td>
       <td class="r mut">${s.pending}</td><td class="r">${s.decided ? rate(s.hits, s.decided) : '—'}</td></tr>`).join('')}
   </tbody></table></div>
-  ${d.missing.length ? `<p class="note" style="margin:12px 0 0">这一天没收到：${d.missing.map(esc).join('、')}</p>` : ''}</div>
+</div>
   <div class="box"><h2>逐单明细</h2><p class="note">串关每一腿都中才算中；主选没中、只有"防"的选项中了，单列为"仅防守"。</p><div class="wrap"><table><thead><tr>
     <th>来源 / 系列</th><th>收到</th><th>首场开球</th><th>时效</th><th>原文</th><th>各腿</th><th class="r">图示金额</th><th>判定</th><th>依据</th></tr></thead><tbody>
     ${d.plans.map(p => `<tr><td>${esc(p.source)}<div class="mut" style="font-size:11.5px">${esc(p.series)}</div></td>
@@ -489,27 +536,41 @@ async function pageLive(){
   const rows = cal.rows.filter(r => by[r.source]).sort((a, b) =>
     (by[b.source].live.plans - by[a.source].live.plans) || a.source.localeCompare(b.source, 'zh'));
   const cell = c => {
-    if (!c || !c.n) return '<span class="none">·</span>';
+    if (!c || c.status === '未跟踪') return '<span class="none" data-tip="还没开始跟：这天之前没收到过它的单">·</span>';
+    if (!c.n){
+      const note = Object.entries(c.notes || {}).map(([k, v]) => `${k}：${v}`).join('\n');
+      if (c.status === '漏收'){
+        const v = (c.self || []).includes('命中') ? 'hit' : (c.self || []).includes('未中') ? 'miss' : '';
+        return `<span class="cells" data-tip="${esc('漏收：赛前没收到，它后来的战绩图说这天' + (v==='hit'?'中了':v==='miss'?'挂了':'有方案') + '（只对比，不进实测）\n' + note)}"><span class="cell c-gap ${v}">${v==='hit'?'中':v==='miss'?'挂':'漏'}</span></span>`;
+      }
+      if (c.status === '没出方案') return `<span class="cells" data-tip="${esc('它这天没出方案\n' + note)}"><span class="cell c-rest">休</span></span>`;
+      return `<span class="cells" data-tip="${esc('没收到，等它下一张战绩图确认这天有没有方案')}"><span class="cell c-ask">?</span></span>`;
+    }
     const out = [];
     const add = (n, k, t) => { for (let i = 0; i < (n||0); i++) out.push(`<span class="cell ${k}">${t}</span>`); };
     add(c['命中'], 'c-hit', '中'); add(c['仅防守'], 'c-cover', '防'); add(c['未中'], 'c-miss', '挂');
     add((c['待开奖']||0) + (c['待核对']||0) + (c['无效']||0), 'c-wait', '待'); add(c['迟到'], 'c-late', '迟'); add(c['时间待证'], 'c-late', '?');
-    const show = out.slice(0, 6).join('') + (out.length > 6 ? `<span class="mut" style="font-size:11px;padding-left:2px">+${out.length-6}</span>` : '');
-    const t = `收到 ${c.n} 单：赛前 ${c['赛前']||0}（中 ${c['命中']||0} · 防 ${c['仅防守']||0} · 挂 ${c['未中']||0}）· 迟到 ${c['迟到']||0}`;
+    const show = out.slice(0, 6).join('') + (out.length > 6 ? `<span class="mut" style="font-size:11px;padding-left:2px">+${out.length-6}</span>` : '')
+      + ((c.short || []).length ? `<span class="short">缺${c.short.length}</span>` : '');
+    const t = `收到 ${c.n} 单：赛前 ${c['赛前']||0}（中 ${c['命中']||0} · 防 ${c['仅防守']||0} · 挂 ${c['未中']||0}）· 迟到 ${c['迟到']||0}`
+      + ((c.short || []).length ? `\n这天没收到的系列：${c.short.join('、')}` : '');
     return `<span class="cells" data-tip="${esc(t)}">${show}</span>`;
   };
   let h = `<h1>实测累计</h1>
-  <p class="lead">从 ${esc(cal.days[0]||'—')} 开始，我们赛前收到的每一单都在这里累计。能收到几家就记几家，没收到的那天留空；收得少的家，结论自然是"样本不足"。</p>
+  <p class="lead">从 ${esc(cal.days[0]||'—')} 开始，我们赛前收到的每一单都在这里累计。每家从第一次收到它的单那天起开始跟，之后每天都有个说法：
+  收到了就是中/挂；没收到先打"?"，等它后来的战绩图补上这天——图上有方案就是"漏收"（虚线框，它说中就写中、说挂就写挂，只对比、不进实测），没有就是"休"。</p>
   <div class="box"><h2>收单日历</h2>
     <div class="legend"><span><span class="cell c-hit">中</span>赛前单 · 中</span><span><span class="cell c-cover">防</span>仅防守中</span>
-      <span><span class="cell c-miss">挂</span>挂</span><span><span class="cell c-wait">待</span>还没开奖</span><span><span class="cell c-late">迟</span>迟到，不计</span><span><span class="none">·</span> 没收到</span></div>
-    <div class="wrap"><table class="cal"><thead><tr><th style="text-align:left">来源</th>${cal.days.map(x => `<th>${md(x)}</th>`).join('')}<th class="r sep">赛前已判</th><th class="r">实测</th><th class="r">自报</th><th class="r">差</th></tr></thead><tbody>
+      <span><span class="cell c-miss">挂</span>挂</span><span><span class="cell c-wait">待</span>还没开奖</span><span><span class="cell c-late">迟</span>迟到，不计</span><span><span class="cell c-gap hit">中</span><span class="cell c-gap miss" style="margin-left:2px">挂</span>漏收：它事后说中/挂</span>
+      <span><span class="cell c-ask">?</span>没收到，待确认</span><span><span class="cell c-rest">休</span>它没出方案</span><span><span class="short" style="padding:0">缺1</span> 有系列没收到</span><span><span class="none">·</span> 还没开始跟</span></div>
+    <div class="wrap"><table class="cal"><thead><tr><th style="text-align:left">来源</th>${cal.days.map(x => `<th>${md(x)}</th>`).join('')}<th class="r sep">来了 / 跟踪</th><th class="r">连续没来</th><th class="r">覆盖率</th><th class="r sep">赛前已判</th><th class="r">实测</th><th class="r">自报</th><th class="r">差</th></tr></thead><tbody>
     ${rows.map(r => { const s = by[r.source], l = s.live, diff = l.decided && s.hist.hit_rate != null ? l.hit_rate - s.hist.hit_rate : null;
       return `<tr class="click" onclick="go('one','${esc(r.source)}')"><td>${esc(r.source)}</td>${cal.days.map(x => `<td>${cell(r.cells[x])}</td>`).join('')}
-      <td class="r sep">${l.decided}</td><td class="r">${l.decided ? pct(l.hit_rate) : '—'}</td><td class="r mut">${pct(s.hist.hit_rate)}</td>
+      ${covCols(s.cov)}<td class="r sep">${l.decided}</td><td class="r">${l.decided ? pct(l.hit_rate) : '—'}</td><td class="r mut">${pct(s.hist.hit_rate)}</td>
       <td class="r ${diff==null?'':diff<0?'down':'up'}">${diff==null?'—':(diff>0?'+':'')+Math.round(diff*100)}</td></tr>`; }).join('')}
     </tbody></table></div>
-    <p class="note" style="margin:10px 0 0">"差" = 实测命中率 − 自报命中率（百分点）。单数少时差多少都说明不了问题，看"谁值得跟"页的区间。</p></div>`;
+    <p class="note" style="margin:10px 0 0">"差" = 实测命中率 − 自报命中率（百分点）。单数少时差多少都说明不了问题，看"谁值得跟"页的区间。<br>
+    "覆盖率" = 它出了方案的日子里，我们赛前就拿到的比例（按系列算，"休"的不算，"?"先当没拿到）。覆盖率低，说明我们只看到它一部分的单，实测成绩可能被挑过。</p></div>`;
   $('#view').innerHTML = h;
 }
 
@@ -591,7 +652,7 @@ async function pageOne(name){
   let h = `<h1>${esc(d.source)} ${pill(d.conclusion, CONC[d.conclusion])}</h1>
   <p class="lead">${esc(d.reason)}。系列：${d.series.map(s => esc(s.series)).join('、')}</p>
   <div class="cards c7">
-    <div class="card"><div class="k">实测 · 赛前已判</div><div class="v">${L.decided}</div><div class="s">收到 ${L.days} 天 ${L.plans} 单，迟到 ${L.late}</div></div>
+    <div class="card"><div class="k">实测 · 赛前已判</div><div class="v">${L.decided}</div><div class="s">收到 ${L.days} 天 ${L.plans} 单，迟到 ${L.late}${d.cov ? ` · 覆盖 ${pct(d.cov.coverage)}` : ''}${d.cov?.absent_streak ? ` · <span class="down">连续 ${d.cov.absent_streak} 天没来</span>` : ''}</div></div>
     <div class="card"><div class="k">实测命中率</div><div class="v">${L.decided ? pct1(L.hit_rate) : '—'}</div><div class="s">90% 区间 ${band(L.lo, L.hi)}</div></div>
     <div class="card"><div class="k">实测均赔</div><div class="v">${odds(L.win_odds ?? L.avg_odds)}</div><div class="s">${L.win_odds ? '中的单 · 报价均赔 ' + odds(L.avg_odds) : L.avg_odds ? '还没中过，这是报价均赔' : '没有图示金额'}</div></div>
     <div class="card"><div class="k">实测模拟净额</div><div class="v ${cls(L.net)}">${money(L.net)}</div><div class="s">${L.funded} 单有图示金额可算</div></div>
@@ -600,6 +661,7 @@ async function pageOne(name){
     <div class="card" style="background:var(--doubtbg)"><div class="k">自报均赔（存疑）</div><div class="v">${odds(H.win_odds_lo)}</div><div class="s">${H.win_odds_lo ? `保本需 ${pct(1/H.win_odds_lo)} · 每投 1 元回 ${odds(H.ret_per_unit)}` : '图上没有投入和金额'}</div></div>
   </div>
   ${oddsBox(d)}
+  ${covBox(d)}
   <div class="box"><h2>实测 · 我们收到的单</h2><p class="note">按收到先后倒序。迟到单只展示，不进命中率。</p>
   ${d.plans.length ? `<div class="wrap"><table><thead><tr><th>销售日</th><th>系列</th><th>收到 / 首场</th><th>时效</th><th>原文</th><th>各腿</th><th class="r">图示金额</th><th>判定</th></tr></thead><tbody>
     ${d.plans.map(p => `<tr><td>${md(p.sale_date)}</td><td class="mut">${esc(p.series)}</td><td class="mut">${esc((p.received||'').slice(11,16))} / ${esc((p.first_kickoff||'').slice(11,16))}</td>
@@ -652,6 +714,17 @@ async function pageRules(){
   <div class="box"><h2>两类数据</h2><p><b>实测</b>：我们收到的当日方案，记下微信里的收到时间；收到时间早于该单第一场开球的叫<b>赛前单</b>，只有赛前单进实测。
   按体彩官方结果判：逐玩法正式开奖优先；正式开奖还没出、但完场比分已经核过的，按常规时间半场、全场比分和主队让球推算。串关每腿都中才算中；主选没中只有"防"中了，单列"仅防守"，进分母不进分子。</p>
   <p><b>自报</b>：各家战绩图上的往期，照原文转录。没有赛前证据，一律存疑，只作参考，不参与结论。</p></div>
+  <div class="box"><h2>每家每天：收没收到</h2>
+  <p>每个系列从我们<b>第一次收到它的单</b>那天开始跟，之后每个销售日都有一个状态：</p><ul>
+    <li><b>赛前收到</b>：收到时间早于第一场开球，进实测。</li>
+    <li><b>赛后收到</b>：收到时已经开赛（比如第二天才补发），只展示，不进实测。</li>
+    <li><b>待确认</b>：没收到，还没有它之后的战绩图。</li>
+    <li><b>漏收</b>：后来的战绩图上这天有方案。它说的中/挂只拿来对比，不进实测、不进结论。末栏写数字 N 的一行代表连挂 N 期，紧挨着它前面的空白天也算漏收·挂。</li>
+    <li><b>没出方案</b>：后来的战绩图上这天写休息，或者前后都有记录唯独没有这天。</li></ul>
+  <p><b>覆盖率</b> = 它出了方案的日子里，我们赛前就拿到的比例（按系列×天算；没出方案的不算；待确认先当没拿到）。
+  举例：某家跟了 10 天，其中 2 天休息，剩下 8 天里我们赛前拿到 4 天，覆盖率就是 50%。这时它的实测只代表它一半的单，另一半我们没看到。</p>
+  <p><b>挑着发?</b>：没收到的日子它自报的命中率，比收到的日子实测高 25 个点以上（两边都至少 3 单），就标出来。只提示，不进结论。</p>
+  <p class="mut">"连续没来"= 到最近一个销售日为止，连着几天一单都没收到。</p></div>
   <div class="box"><h2>结论怎么下</h2><ul>
     <li><b>存疑</b>：它后来的战绩图跟我们赛前收到的单有对不上的（报中实挂、方案对不上、漏报挂单、金额改了）。</li>
     <li><b>样本不足</b>：赛前单已判不到 ${R.minLive} 单。</li>
