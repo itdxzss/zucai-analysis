@@ -47,6 +47,7 @@
   h1{margin:0 0 4px;font-size:20px;font-weight:600}
   .lead{margin:0 0 18px;color:var(--muted);font-size:13px;max-width:900px}
   .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:18px}
+  .cards.c7{grid-template-columns:repeat(auto-fit,minmax(138px,1fr))}
   .card{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:11px 14px}
   .card .k{font-size:12px;color:var(--muted)}
   .card .v{font-size:22px;font-weight:600;margin-top:2px;font-variant-numeric:tabular-nums}
@@ -352,6 +353,46 @@ function legsHtml(p){
   }).join('')}</div>`;
 }
 
+
+// ---------- 单家：命中率 × 赔率 ----------
+function beBar(rate, be){
+  if (rate == null) return '<span class="mut">—</span>';
+  const W = 120, x = Math.max(3, Math.round(rate * W)), t = be != null ? Math.round(Math.min(1, be) * W) : null;
+  const col = be == null ? 'var(--neutral)' : rate >= be ? 'var(--good)' : 'var(--crit)';
+  return `<svg width="${W}" height="14" viewBox="0 0 ${W} 14" style="vertical-align:middle" data-tip="${esc(`命中率 ${pct1(rate)}${be != null ? ` · 保本需 ${pct1(be)}（竖线）` : ' · 没有赔率，算不出保本线'}`)}">
+    <rect x="0" y="4" width="${W}" height="6" rx="3" fill="var(--line2)"/><rect x="0" y="4" width="${x}" height="6" rx="3" fill="${col}"/>
+    ${t != null ? `<line x1="${t}" x2="${t}" y1="0" y2="14" stroke="var(--ink)" stroke-width="2"/>` : ''}</svg>`;
+}
+function oddsBox(d){
+  const L = d.live, H = d.hist, K = OV.rules.recentK;
+  const liveWins = d.plans.filter(p => p.elig === '赛前' && p.verdict === '命中' && p.odds).map(p => p.odds).sort((a, b) => a - b);
+  const mid = a => a.length ? (a.length % 2 ? a[(a.length - 1) / 2] : (a[a.length / 2 - 1] + a[a.length / 2]) / 2) : null;
+  const rows = [
+    {label: '实测 · 赛前单', doubt: false, n: L.decided, unit: '单', rate: L.decided ? L.hit_rate : null, win: L.win_odds,
+     min: liveWins[0], med: mid(liveWins), max: liveWins.at(-1), quote: L.avg_odds, ret: L.ret_per_unit, net: L.net},
+    {label: '自报 · 全部', doubt: true, n: H.decided, unit: '期', rate: H.hit_rate, win: H.win_odds_lo,
+     min: H.win_odds_min, med: H.win_odds_med, max: H.win_odds_max, quote: H.avg_odds_lo, ret: H.ret_per_unit, net: H.net_lo},
+    {label: `自报 · 近 ${K} 期`, doubt: true, n: H.recent_n, unit: '期', rate: H.recent_rate, win: H.recent_odds,
+     ret: H.recent_rate != null && H.recent_odds ? H.recent_rate * H.recent_odds : null},
+    ...(d.series.length > 1 ? d.series.map(s => ({label: s.series, doubt: true, sub: true, n: s.decided, unit: '期', rate: s.hit_rate, win: s.win_odds_lo,
+     min: s.win_odds_min, med: s.win_odds_med, max: s.win_odds_max, quote: s.avg_odds_lo, ret: s.ret_per_unit, net: s.net_lo})) : []),
+  ];
+  const be = r => r.win ? 1 / r.win : r.quote ? 1 / r.quote : null;
+  return `<div class="box"><h2>命中率 × 赔率</h2>
+  <p class="note">均赔：中了的那些单（期），图示金额 ÷ 投入，含本金。保本需 = 1 ÷ 均赔，命中率要高过它才赚（条形里的竖线）。
+  每投 1 元回 = 命中率 × 均赔，大于 1 赚、小于 1 亏，跟按图示金额模拟的结果一致。报价均赔把挂了的方案也算进去；要是它明显高过均赔，说明中的多是低赔的那几单。</p>
+  <div class="wrap"><table><thead><tr><th></th><th class="r">已判</th><th class="r">命中率</th><th>命中率 vs 保本线</th><th class="r">均赔</th>
+    <th class="r">最低 / 中位 / 最高</th><th class="r">报价均赔</th><th class="r">保本需</th><th class="r">每投 1 元回</th><th class="r">模拟净额</th></tr></thead><tbody>
+  ${rows.map(r => `<tr${r.doubt ? ' style="background:var(--doubtbg)"' : ''}><td${r.sub ? ' style="padding-left:22px"' : ''}>${esc(r.label)}${r.sub ? ' <span class="mut">系列</span>' : ''}</td>
+    <td class="r">${r.n ?? 0} <span class="mut">${r.unit}</span></td><td class="r">${pct1(r.rate)}</td><td>${beBar(r.rate, be(r))}</td>
+    <td class="r"><b>${odds(r.win)}</b></td>
+    <td class="r mut">${r.min != null ? `${odds(r.min)} / ${odds(r.med)} / ${odds(r.max)}` : '—'}</td>
+    <td class="r mut">${odds(r.quote)}</td><td class="r">${be(r) != null ? pct1(be(r)) : '—'}</td>
+    <td class="r ${r.ret != null ? cls(r.ret - 1) : ''}">${odds(r.ret)}</td><td class="r ${cls(r.net)}">${r.net != null ? money(r.net) : '—'}</td></tr>`).join('')}
+  </tbody></table></div>
+  <p class="note" style="margin-top:8px">紫底是自报（存疑）。实测单数少的时候，均赔和命中率都只是开头几单的样子。</p></div>`;
+}
+
 // ============ 页面 ============
 let OV = null;
 
@@ -374,11 +415,11 @@ function pageAll(){
   h += `<div class="box"><h2>自报 vs 实测：命中率</h2>
     <p class="note">每行一家，只画赛前单已判 2 单以上的。蓝点是它战绩图上的命中率，橙点是我们实测的；橙色淡条是实测的 90% 区间，单数少时会很宽，别只看中间那个点。点一行进单家。</p>
     ${dumbbell(d.sources)}</div>`;
-  h += `<div class="box"><h2>逐家明细</h2><p class="note">点表头排序，点一行进单家。"保本需" = 1 ÷ 平均赔率，命中率低于它就是亏的。</p>
+  h += `<div class="box"><h2>逐家明细</h2><p class="note">点表头排序，点一行进单家。"均赔" = 中了的那些单（期）图示金额 ÷ 投入的平均，含本金；"保本需" = 1 ÷ 均赔，命中率低于它就是亏的。</p>
   <div class="wrap"><table id="t-all"><thead>
-    <tr><th></th><th></th><th class="grp sep" colspan="5">实测 · 我们赛前收到的单</th><th class="grp sep" colspan="2">对账</th><th class="grp sep" colspan="6">自报 · 战绩图（存疑）</th></tr>
+    <tr><th></th><th></th><th class="grp sep" colspan="6">实测 · 我们赛前收到的单</th><th class="grp sep" colspan="2">对账</th><th class="grp sep" colspan="6">自报 · 战绩图（存疑）</th></tr>
     <tr><th class="sort" data-k="name">来源</th><th class="sort" data-k="conc">结论</th>
-      <th class="r sort sep" data-k="days">天数</th><th class="r sort" data-k="ln">已判</th><th class="r sort" data-k="lr">命中率</th><th class="r">90% 区间</th><th class="r sort" data-k="lnet">模拟净额</th>
+      <th class="r sort sep" data-k="days">天数</th><th class="r sort" data-k="ln">已判</th><th class="r sort" data-k="lr">命中率</th><th class="r">90% 区间</th><th class="r sort" data-k="lo">均赔</th><th class="r sort" data-k="lnet">模拟净额</th>
       <th class="r sort sep" data-k="xbad">对不上</th><th class="r sort" data-k="xok">一致</th>
       <th class="r sort sep" data-k="hn">期数</th><th class="r sort" data-k="hr">命中率</th><th class="r sort" data-k="hrr">近 ${d.rules.recentK} 期</th>
       <th class="r sort" data-k="ho">均赔</th><th class="r">保本需</th><th class="r sort" data-k="hnet">净额</th></tr></thead><tbody></tbody></table></div></div>`;
@@ -387,15 +428,15 @@ function pageAll(){
   sortable('t-all', d.sources, {
     name: s => s.source, conc: s => -order.indexOf(s.conclusion), days: s => s.live.days, ln: s => s.live.decided,
     lr: s => s.live.hit_rate, lnet: s => s.live.net, xbad: s => s.xc.bad, xok: s => s.xc.ok,
-    hn: s => s.hist.decided, hr: s => s.hist.hit_rate, hrr: s => s.hist.recent_rate, ho: s => s.hist.avg_odds_lo, hnet: s => s.hist.net_lo,
+    hn: s => s.hist.decided, hr: s => s.hist.hit_rate, hrr: s => s.hist.recent_rate, ho: s => s.hist.win_odds_lo, lo: s => s.live.win_odds ?? s.live.avg_odds, hnet: s => s.hist.net_lo,
   }, s => { const l = s.live, H = s.hist; return `<tr class="click" onclick="go('one','${esc(s.source)}')">
     <td>${esc(s.source)}</td><td>${pill(s.conclusion, CONC[s.conclusion], s.reason)}</td>
     <td class="r sep">${l.days || '<span class="mut">0</span>'}</td><td class="r">${l.decided}</td><td class="r">${l.decided ? pct(l.hit_rate) : '—'}</td>
-    <td class="r mut">${band(l.lo, l.hi)}</td><td class="r ${cls(l.net)}">${money(l.net)}</td>
+    <td class="r mut">${band(l.lo, l.hi)}</td><td class="r">${odds(l.win_odds ?? l.avg_odds)}</td><td class="r ${cls(l.net)}">${money(l.net)}</td>
     <td class="r sep ${s.xc.bad?'down':''}">${s.xc.bad || '<span class="mut">0</span>'}</td><td class="r">${s.xc.ok || '<span class="mut">0</span>'}</td>
     <td class="r sep">${H.decided}</td><td class="r">${pct(H.hit_rate)}</td>
     <td class="r ${H.recent_rate!=null && H.hit_rate!=null && H.recent_rate < H.hit_rate - 0.1 ? 'down' : ''}">${pct(H.recent_rate)}</td>
-    <td class="r">${odds(H.avg_odds_lo)}</td><td class="r mut">${H.avg_odds_lo ? pct(1/H.avg_odds_lo) : '—'}</td>
+    <td class="r">${odds(H.win_odds_lo)}</td><td class="r mut">${H.win_odds_lo ? pct(1/H.win_odds_lo) : '—'}</td>
     <td class="r ${cls(H.net_lo)}">${money(H.net_lo)}</td></tr>`; });
 }
 
@@ -522,12 +563,12 @@ function pageHist(){
   </div>
   <div class="grid2"><div class="box"><h2>命中率 × 赔率</h2>
     <p class="note">每个圈一家，圈越大期数越多；绿色按图示金额算是赚的，红色是亏的。黄线是保本线，圈在线下方，命中率再高也亏。点圈进单家。</p>${scatter(src)}</div>
-    <div class="box"><h2>自报分类</h2><p class="note">分类沿用原来的门限：命中率 ≥ ${pct(d.rules.minHit)}、均赔 ≥ ${d.rules.minOdds}、至少 ${d.rules.minDecided} 期、计资覆盖 ≥ ${pct(d.rules.minCoverage)}。这只是"它自己说得好不好"，不是结论。</p>
+    <div class="box"><h2>自报分类</h2><p class="note">分类沿用原来的门限：命中率 ≥ ${pct(d.rules.minHit)}、报价均赔 ≥ ${d.rules.minOdds}、至少 ${d.rules.minDecided} 期、计资覆盖 ≥ ${pct(d.rules.minCoverage)}。这只是"它自己说得好不好"，不是结论。</p>
     <div class="chips">${Object.entries(src.reduce((a, s) => (a[s.category] = (a[s.category]||0) + 1, a), {})).map(([k, v]) => pill(`${k} ${v}`, k==='重点观察'?'p-good':'p-neutral')).join('')}</div>
     <p class="note" style="margin-top:14px">近 ${d.rules.recentK} 期比全部低 10 个点以上的（表里标红）：${src.filter(s => s.recent_rate!=null && s.hit_rate!=null && s.recent_rate < s.hit_rate - .1).map(s => esc(s.source)).join('、') || '没有'}。</p></div></div>
   <div class="box"><h2>全部来源</h2><div class="wrap"><table id="t-hist"><thead><tr>
     <th class="sort" data-k="name">来源</th><th class="sort" data-k="cat">分类</th><th class="r sort" data-k="n">期数</th><th class="r sort" data-k="hr">命中率</th>
-    <th class="r sort" data-k="rr">近 ${d.rules.recentK} 期</th><th class="r sort" data-k="o">均赔</th><th class="r">保本需</th><th class="r sort" data-k="net">净额</th>
+    <th class="r sort" data-k="rr">近 ${d.rules.recentK} 期</th><th class="r sort" data-k="o">报价均赔</th><th class="r">保本需</th><th class="r sort" data-k="net">净额</th>
     <th class="r sort" data-k="roi">回报率</th><th class="r sort" data-k="cov">计资覆盖</th><th>起止</th><th>系列</th></tr></thead><tbody></tbody></table></div></div>`;
   $('#view').innerHTML = h;
   sortable('t-hist', [...src].sort((a, b) => (b.net_lo ?? -1e9) - (a.net_lo ?? -1e9)), {
@@ -548,13 +589,16 @@ async function pageOne(name){
   const H = d.hist, L = d.live, X = d.xc_counts;
   let h = `<h1>${esc(d.source)} ${pill(d.conclusion, CONC[d.conclusion])}</h1>
   <p class="lead">${esc(d.reason)}。系列：${d.series.map(s => esc(s.series)).join('、')}</p>
-  <div class="cards">
+  <div class="cards c7">
     <div class="card"><div class="k">实测 · 赛前已判</div><div class="v">${L.decided}</div><div class="s">收到 ${L.days} 天 ${L.plans} 单，迟到 ${L.late}</div></div>
     <div class="card"><div class="k">实测命中率</div><div class="v">${L.decided ? pct1(L.hit_rate) : '—'}</div><div class="s">90% 区间 ${band(L.lo, L.hi)}</div></div>
+    <div class="card"><div class="k">实测均赔</div><div class="v">${odds(L.win_odds ?? L.avg_odds)}</div><div class="s">${L.win_odds ? '中的单 · 报价均赔 ' + odds(L.avg_odds) : L.avg_odds ? '还没中过，这是报价均赔' : '没有图示金额'}</div></div>
     <div class="card"><div class="k">实测模拟净额</div><div class="v ${cls(L.net)}">${money(L.net)}</div><div class="s">${L.funded} 单有图示金额可算</div></div>
     <div class="card"><div class="k">自报对实测</div><div class="v ${X.bad?'down':''}">${X.bad} <span class="mut" style="font-size:14px">对不上</span></div><div class="s">一致 ${X.ok} · 待对 ${X.wait}</div></div>
-    <div class="card" style="background:var(--doubtbg)"><div class="k">自报（存疑）</div><div class="v">${pct1(H.hit_rate)}</div><div class="s">${H.decided} 期 · 近 ${OV.rules.recentK} 期 ${pct(H.recent_rate)} · 均赔 ${odds(H.avg_odds_lo)}</div></div>
+    <div class="card" style="background:var(--doubtbg)"><div class="k">自报命中率（存疑）</div><div class="v">${pct1(H.hit_rate)}</div><div class="s">${H.decided} 期 · 近 ${OV.rules.recentK} 期 ${pct(H.recent_rate)}</div></div>
+    <div class="card" style="background:var(--doubtbg)"><div class="k">自报均赔（存疑）</div><div class="v">${odds(H.win_odds_lo)}</div><div class="s">${H.win_odds_lo ? `保本需 ${pct(1/H.win_odds_lo)} · 每投 1 元回 ${odds(H.ret_per_unit)}` : '图上没有投入和金额'}</div></div>
   </div>
+  ${oddsBox(d)}
   <div class="box"><h2>实测 · 我们收到的单</h2><p class="note">按收到先后倒序。迟到单只展示，不进命中率。</p>
   ${d.plans.length ? `<div class="wrap"><table><thead><tr><th>销售日</th><th>系列</th><th>收到 / 首场</th><th>时效</th><th>原文</th><th>各腿</th><th class="r">图示金额</th><th>判定</th></tr></thead><tbody>
     ${d.plans.map(p => `<tr><td>${md(p.sale_date)}</td><td class="mut">${esc(p.series)}</td><td class="mut">${esc((p.received||'').slice(11,16))} / ${esc((p.first_kickoff||'').slice(11,16))}</td>
@@ -567,10 +611,6 @@ async function pageOne(name){
   <div class="callout doubt" style="margin-top:6px">下面是它战绩图上的自报记录，存疑，只作参考。</div>
   <div class="grid2"><div class="box"><h2>自报资金曲线</h2><p class="note">每期固定 ${Math.round(OV.unit)} 元，按图示金额折算。冲高之后一路回吐的要小心。</p>${equity(d.curve)}</div>
     <div class="box"><h2>自报连中连挂</h2><p class="note">一长串红就是连挂。</p>${strip(d.strip)}</div></div>`;
-  if (d.series.length > 1) h += `<div class="box"><h2>系列对比（自报）</h2><div class="wrap"><table><thead><tr><th>系列</th><th class="r">期数</th><th class="r">命中率</th><th class="r">近 ${OV.rules.recentK} 期</th><th class="r">均赔</th><th class="r">净额</th><th>分类</th></tr></thead><tbody>
-    ${d.series.map(s => `<tr><td>${esc(s.series)}</td><td class="r">${s.decided}</td><td class="r">${pct1(s.hit_rate)}</td><td class="r">${pct(s.recent_rate)}</td>
-      <td class="r">${odds(s.avg_odds_lo)}</td><td class="r ${cls(s.net_lo)}">${money(s.net_lo)}</td><td>${pill(s.category, s.category==='重点观察'?'p-good':'p-neutral')}</td></tr>`).join('')}
-    </tbody></table></div></div>`;
   h += `<div class="box"><h2>自报原文（照录）</h2><p class="note">末栏怎么读成中/挂，见"读作"和"规则"两列。新的在上。</p><div class="wrap" style="max-height:520px;overflow:auto"><table><thead><tr>
     <th>日期</th><th>系列</th><th>方案</th><th class="r">投入</th><th class="r">金额</th><th>末栏</th><th>读作</th><th>规则</th></tr></thead><tbody>
     ${d.hist_rows.map(r => `<tr><td>${md(r.date)}</td><td class="mut">${esc(r.series)}</td><td class="clip" data-tip="${esc(r.plan)}">${esc(r.plan)}</td>
@@ -611,10 +651,10 @@ async function pageRules(){
   <div class="box"><h2>结论怎么下</h2><ul>
     <li><b>存疑</b>：它后来的战绩图跟我们赛前收到的单有对不上的（报中实挂、方案对不上、漏报挂单、金额改了）。</li>
     <li><b>样本不足</b>：赛前单已判不到 ${R.minLive} 单。</li>
-    <li><b>不跟</b>：按图示金额模拟是亏的，或命中率低于保本线（1 ÷ 平均赔率）。</li>
+    <li><b>不跟</b>：按图示金额模拟是亏的，或命中率低于保本线（1 ÷ 均赔）。</li>
     <li><b>可跟</b>：命中率 90% 区间的<b>下限</b>也高于保本线。</li>
     <li><b>观察中</b>：在保本线以上，但区间下限还没过线；或者它不报赔率，算不出保本线。</li></ul>
-    <p class="mut">门限在 维护/跟单结论条件.json，改了刷新页面即生效。平均赔率优先用实测图示金额，没有就用自报的。</p></div>
+    <p class="mut">门限在 维护/跟单结论条件.json，改了刷新页面即生效。均赔 = 中了的那些单图示金额 ÷ 投入的平均（含本金），命中率 × 均赔 = 每投 1 元回多少；优先用实测，实测还没中过就用实测全部报价的平均，再没有就用自报的。</p></div>
   <div class="box"><h2>自报末栏怎么读</h2><div class="wrap"><table><thead><tr><th>规则</th><th class="r">行数</th><th>出现过的写法</th></tr></thead><tbody>
     ${Object.entries(r.marks).map(([k, v]) => `<tr><td>${esc(NAMES[k]||k)}</td><td class="r">${v.reduce((a, x) => a + x[1], 0)}</td>
       <td class="mut" style="font-size:12px">${v.slice(0, 24).map(([m, n]) => `${esc(m)}<span style="opacity:.6">×${n}</span>`).join('　')}</td></tr>`).join('')}

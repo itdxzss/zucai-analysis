@@ -148,6 +148,8 @@ def evaluate(recs, unit):
     sim = [r for r in recs if r["take"]]
     quotes = [r["odds"] for r in recs if r["odds"]]
     avg = [sum(q[k] for q in quotes) / len(quotes) if quotes else None for k in (0, 1)]
+    # 中的那些期的赔率：命中率 × 它 = 每投 1 元回多少（与按图示金额模拟一致），保本线 = 1 ÷ 它
+    won = sorted(r["odds"][0] for r in recs if r["verdict"] == "命中" and r["odds"])
     count = sum(r["take"] for r in sim)
     cost = sum(r["cost"] for r in sim) if sim else None
     ret = [sum(r["returns"][k] for r in sim) if sim else None for k in (0, 1)]
@@ -177,6 +179,12 @@ def evaluate(recs, unit):
         "pending": pending,
         "unfunded": decided - count,
         "quotes": len(quotes),
+        "win_odds_lo": num(sum(won) / len(won)) if won else None,
+        "win_quotes": len(won),
+        "win_odds_min": num(won[0]) if won else None,
+        "win_odds_med": num(_median(won)) if won else None,
+        "win_odds_max": num(won[-1]) if won else None,
+        "ret_per_unit": num(ret[0] / cost) if sim and cost else None,
         "roi_lo": num(net[0] / cost) if sim else None,
         "row_net_lo": num(cents(ret[0]) - unit * len(sim)) if sim else None,
         "rows": sum(r["kind"] == "方案" for r in recs),
@@ -185,6 +193,11 @@ def evaluate(recs, unit):
         "first_date": min(dates) if dates else None,
         "last_date": max(dates) if dates else None,
     }
+
+
+def _median(xs):
+    n = len(xs)
+    return xs[n // 2] if n % 2 else (xs[n // 2 - 1] + xs[n // 2]) / 2
 
 
 def period_seq(recs):
@@ -204,6 +217,13 @@ def recent_rate(recs, k=30):
     if not seq:
         return None, 0
     return sum(v == "命中" for v in seq) / len(seq), len(seq)
+
+
+def recent_odds(recs, k=30):
+    """最近 k 期（摊开后）里，中的那些期的平均赔率（含本金）。"""
+    seq = [(r, v) for r, v in period_seq(recs) if v != "保本"][-k:]
+    q = [float(r["odds"][0]) for r, v in seq if v == "命中" and r.get("odds")]
+    return sum(q) / len(q) if q else None
 
 
 # ---------- 实测：按官方赛果判逐腿与整单 ----------
@@ -297,7 +317,8 @@ def conclude(live, xc_bad, hist_odds, rules):
         return "没收到单", "还没有收到过它的赛前单"
     if n < rules["minLive"]:
         return "样本不足", f"赛前单已判 {n} 单，满 {rules['minLive']} 单再下结论"
-    odds = live.get("avg_odds") or hist_odds
+    # 保本线 = 1 ÷ 中的那些单的平均赔率（命中率 × 它 = 每投 1 元回多少）；还没中过就用全部报价的平均
+    odds = live.get("win_odds") or live.get("avg_odds") or hist_odds
     if not odds:
         return "观察中", "没有报价，算不出保本线，只能看命中率"
     be = 1 / odds

@@ -13,7 +13,7 @@ SYS = Path(__file__).resolve().parent
 ROOT = SYS.parent
 sys.path.insert(0, str(SYS))
 
-from 口径 import (evaluate, verdict_of, mark_rule, recent_rate, period_seq,   # noqa: E402
+from 口径 import (evaluate, verdict_of, mark_rule, recent_rate, recent_odds, period_seq,   # noqa: E402
                   wilson, conclude, CONCLUSIONS)
 
 RULE_FILES = [ROOT / "维护" / "重点观察条件.json", ROOT / "维护" / "跟单结论条件.json"]
@@ -92,6 +92,7 @@ def classify(m, r):
 def hist_metrics(rows, unit, r):
     m = evaluate(rows, unit)
     m["recent_rate"], m["recent_n"] = recent_rate(rows, r["recentK"])
+    m["recent_odds"] = recent_odds(rows, r["recentK"])
     m["category"] = classify(m, r)
     m["coverage"] = (m["computable"] / m["decided"]) if m["decided"] else None
     return m
@@ -162,6 +163,10 @@ def live_stats(plans, unit):
         "funded": len(funded), "stake": stake if funded else None,
         "ret": ret if funded else None, "net": ret - stake if funded else None,
         "avg_odds": sum(quotes) / len(quotes) if quotes else None,
+        "win_odds": (sum(p["odds"] for p in funded if p["verdict"] == "命中") /
+                     sum(p["verdict"] == "命中" for p in funded))
+                    if any(p["verdict"] == "命中" for p in funded) else None,
+        "ret_per_unit": ret / stake if funded else None,
         "days": len(days), "first": days[0] if days else None, "last": days[-1] if days else None,
     }
 
@@ -251,7 +256,7 @@ def overview(con):
         h = hist_metrics(history_rows(con, source=name), unit, R)
         lv = live_stats(by_src_plans[name], unit)
         x = xc_counts(by_src_xc[name])
-        concl, reason = conclude(lv, x["bad"], h["avg_odds_lo"], R)
+        concl, reason = conclude(lv, x["bad"], h["win_odds_lo"] or h["avg_odds_lo"], R)
         srcs.append({"source": name, "series": series_of(con, name), "hist": h, "live": lv,
                      "xc": x, "conclusion": concl, "reason": reason})
     order = {c: i for i, c in enumerate(CONCLUSIONS)}
@@ -349,7 +354,7 @@ def source_detail(con, name):
     lv = live_stats(plans, unit)
     xc = crosscheck(con, source=name)
     x = xc_counts(xc)
-    concl, reason = conclude(lv, x["bad"], h["avg_odds_lo"], R)
+    concl, reason = conclude(lv, x["bad"], h["win_odds_lo"] or h["avg_odds_lo"], R)
     hist_table = [{"date": r["play_date"], "series": r["series"], "plan": r["plan"],
                    "stake": r["stake"], "amount": r["amount"], "mark": r["result_printed"],
                    "verdict": r.get("verdict"), "n": r.get("n"), "rule": mark_rule(r),
