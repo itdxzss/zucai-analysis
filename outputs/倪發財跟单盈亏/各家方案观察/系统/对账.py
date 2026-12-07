@@ -127,6 +127,26 @@ def main():
         cmp(name, "当期单数", lv["plans"], c["plans"])
         cmp(name, "赛前单数", lv["pre"], c["pre"])
 
+    basketball_files = [json.loads(f.read_text()) for f in sorted((ROOT / "篮球记录").glob("????-??-??.json"))]
+    raw_b = [p for doc in basketball_files for p in doc["rows"]]
+    db_b = 取数.route(con, "/api/basketball")
+    if raw_b or db_b:
+        db_ids = {p["id"] for p in db_b}
+        cmp("篮球", "编号差异", len(db_ids ^ {p["id"] for p in raw_b}), 0)
+        cmp("篮球", "误入足球", con.execute("SELECT COUNT(*) FROM basketball_records b INNER JOIN plans p ON b.id=p.id").fetchone()[0], 0)
+        for k in ("历史自报","当日收单"):
+            src = [p for p in raw_b if p["kind"] == k]
+            stored = [p for p in db_b if p["kind"] == k]
+            cmp("篮球", k, len(stored), len(src))
+            if k == "历史自报":
+                cmp("篮球", "图报命中期", sum(p["self_reported"]=="命中" for p in stored),
+                    sum(p["result_printed"] in doc["history_win_marks"][p["series"]] for doc in basketball_files
+                        for p in doc["rows"] if p["kind"]==k))
+                cmp("篮球", "图报连挂期", sum(p["periods"] for p in stored if p["self_reported"]=="未中"),
+                    sum(int(p["result_printed"]) for p in src if str(p["result_printed"]).isdigit()))
+            else:
+                cmp("篮球", "赛前收单", sum(p["elig"]=="赛前" for p in stored),
+                    sum(p["received"]<p["first_kickoff"] for p in src))
     total = 取数.evaluate(取数.history_rows(con), unit)
     print(f"共比对 {checked} 项，不一致 {bad} 项。")
     if bad:

@@ -129,6 +129,7 @@
   <nav id="nav">
     <a href="#all" data-p="all">谁值得跟<span class="c" id="n-all"></span></a>
     <a href="#day" data-p="day">每日收单<span class="c" id="n-day"></span></a>
+    <a href="#basketball" data-p="basketball">篮球记录</a>
     <a href="#live" data-p="live">实测累计<span class="c" id="n-live"></span></a>
     <a href="#check" data-p="check">自报对实测<span class="c" id="n-check"></span></a>
     <a href="#hist" data-p="hist">自报历史<span class="c">存疑</span></a>
@@ -449,7 +450,7 @@ async function pageDay(date){
   const T = d.total, i = days.indexOf(date);
   const nOff = d.matches.filter(m => m.state === '已开奖').length, nFin = d.matches.filter(m => m.ft).length;
   let h = `<h1>每日收单</h1>
-  <p class="lead">这一天收到哪几家、几单；每单是赛前还是迟到（收到时间晚于第一场开球就是迟到，不算进实测）；按官方赛果判了没有。</p>
+  <p class="lead">足球方案按首次收图时间登记，开赛后收到的另列。${d.basketball_count ? '当天另有 <a href="#basketball">篮球 '+d.basketball_count+' 单</a>，两项合计 '+(T.plans+d.basketball_count)+' 单。' : ''}</p>
   <div class="row"><button ${i >= days.length-1 ? 'disabled' : ''} onclick="go('day','${days[i+1]}')">← 前一天</button>
     <select onchange="go('day',this.value)">${days.map(x => `<option ${x===date?'selected':''}>${x}</option>`).join('')}</select>
     <button ${i <= 0 ? 'disabled' : ''} onclick="go('day','${days[i-1]}')">后一天 →</button></div>
@@ -618,6 +619,9 @@ async function pageOne(name){
       <td>${r.kind!=='方案' ? '<span class="mut">休息</span>' : pill(r.verdict + (r.verdict==='未中' && r.n>1 ? ' ×' + r.n : ''), r.verdict==='命中'?'p-good':r.verdict==='未中'?'p-crit':'p-neutral', r.basis)}</td>
       <td class="mut" style="font-size:11.5px">${esc(r.rule)}</td></tr>`).join('')}
     </tbody></table></div></div>`;
+  if(d.period_summaries?.length){
+    h += `<div class="box"><h2>发布方年、月汇总</h2><p class="note">这些期间没有逐单明细和报价，单列展示，不计入逐单命中率或模拟盈亏。</p><div class="wrap"><table><thead><tr><th>期间</th><th>系列</th><th>出单</th><th>命中</th><th>未中</th><th>单月最长连中</th><th>单月最长连挂</th></tr></thead><tbody>${d.period_summaries.map(p=>`<tr><td>${esc(p.period)}</td><td>${esc(p.series)}</td><td>${esc(p.issued)}</td><td>${esc(p.hits)}</td><td>${esc(p.misses)}</td><td>${esc(p.monthly_longest_hit)}</td><td>${esc(p.monthly_longest_miss)}</td></tr>`).join('')}</tbody></table></div></div>`;
+  }
   $('#view').innerHTML = h;
   bindEquity(d.curve);
 }
@@ -670,6 +674,20 @@ async function pageRules(){
 }
 
 // ============ 导航 ============
+async function pageBasketball(){
+  const records=await api('/api/basketball');
+  const live=records.filter(r=>r.kind==='当日收单'), hist=records.filter(r=>r.kind==='历史自报');
+  const field=v=>'<td>'+esc(v)+'</td>';
+  const table=(hdr,rows)=>'<div class="wrap"><table><thead><tr>'+hdr.map(x=>'<th>'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(field).join('')+'</tr>').join('')+'</tbody></table></div>';
+  const ns=new Set(records.map(r=>r.series)).size;
+  const wins=hist.filter(r=>r.self_reported==='命中').length, misses=hist.filter(r=>r.self_reported==='未中').reduce((n,r)=>n+r.periods,0);
+  const teams=r=>r.matches.map(m=>m.number+' '+m.away+'（客） / '+m.home+'（主） '+m.kickoff).join('；');
+  const lines=r=>r.legs.map((l,i)=>l.number+' '+(l.selection.startsWith('让')?'主队让分 '+r.matches[i].official_spread:'大小分 '+r.matches[i].official_total)).join('，');
+  $('#view').innerHTML='<h1>篮球记录</h1><p class="lead">共 '+ns+' 个篮球系列。篮球两场组合记一单，独立于足球汇总。开赛前保存图上的分值，赛程回执另列。</p>'+
+   '<div class="box"><h2>当日收单 · '+live.length+' 单</h2>'+table(['日期','系列','图上方案','收图时间','对阵和开赛时间（北京时间）','图示投入 / 金额','图上末栏','时效','独立赛果','查赛程时的分值'],live.map(r=>[r.date,r.series,r.raw,r.received,teams(r),r.stake+' / '+r.amount,r.result_printed,r.elig,r.verdict,lines(r)]))+'</div>'+
+   '<div class="box"><h2>往期自报 · '+hist.length+' 条图上记录</h2><p class="note">按末栏数字展开，共 '+wins+' 期自报命中、'+misses+' 期自报未中。无当时收图凭据。</p>'+
+   table(['日期','系列','图上方案','图示投入','图示金额','图上末栏','自报判定','代表期数'],hist.map(r=>[r.date,r.series,r.raw,r.stake,r.amount,r.result_printed,r.self_reported,r.periods]))+'</div>';
+}
 function go(p, arg){ location.hash = arg ? `${p}=${encodeURIComponent(arg)}` : p; }
 function route(){
   const raw = decodeURIComponent(location.hash.slice(1)) || 'all';
@@ -678,7 +696,7 @@ function route(){
   document.querySelectorAll('#srclist li').forEach(li => li.classList.toggle('on', p === 'one' && li.dataset.src === arg));
   window.scrollTo(0, 0);
   const f = {all: pageAll, day: () => pageDay(arg), live: pageLive, check: pageCheck, hist: pageHist,
-             one: () => pageOne(arg), watch: pageWatch, rules: pageRules}[p] || pageAll;
+             one: () => pageOne(arg), watch: pageWatch, rules: pageRules, basketball: pageBasketball}[p] || pageAll;
   Promise.resolve(f()).catch(e => $('#view').innerHTML = `<div class="err">出错了：${esc(e.message)}</div>`);
 }
 

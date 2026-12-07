@@ -14,12 +14,9 @@ from openpyxl.utils import range_boundaries
 
 root = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[1]
 file = Path(sys.argv[2]) if len(sys.argv) > 2 else root / "各家历史方案参考.xlsx"
-win_mark = dict(粉萝="粉萝", 风拾铃="风拾铃", 钢索球="钢索", 刺梨足球="刺梨", 惊鸿="惊鸿", 柠檬="柠檬", 东方明珠="东方明珠", 皇冠进球="皇冠",
-                人工智能="人工智能", 五彩石="五彩石", 玉指环="玉指环", 特殊指数足球="指数", 高速公路足球="ETC", 利柏足球="利柏",
-                水花儿足球="水花儿", 宝利足球="宝利", 金桔足球="金桔", 胡子哥足球="胡子哥扫盘", 千分楼="中")
-win_mark["龙吟3.0"] = "龙吟"
-win_mark.update({"双平喜报足球":"喜报","菊花足球":"菊花足球","皇室体育足球":"皇室"})
-win_mark.update({'阿水文':'中','阿民财':'吃肉','斗梦楼':'收米','年货足球':'红火','百财门':'财','断刀糖':'断刀糖','天冒火':'天冒火','四六货':'中','三目桥':'中','八足哥':'中','斗星堂':'斗星堂','上山龙':'上山龙','红心城':'红心','好财运':'好财运','彩红':'彩红'})
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "系统"))
+from 口径 import verdict_of
+overrides = {x["id"]: x for x in json.loads((root/"维护"/"末栏补判.json").read_text())["rows"]}
 cents = lambda x: x.quantize(D(".01"), rounding=ROUND_HALF_UP)
 
 def test(actual, wanted, name):
@@ -43,23 +40,20 @@ def odds(r):
     return (lo, hi) if 1 <= lo <= hi else None
 
 def judge(r):
-    mark = str(r["result_printed"])
-    if r["kind"] != "方案": return "休息", 0
-    if r.get("sweep_grade") in ("命中","未中"): return r["sweep_grade"], 1
-    if mark == win_mark.get(r["series"], win_mark.get(r["group"])): return "命中", 1
-    if mark == "人工保本": return "保本", 1
-    if mark == "否": return "未中", 1
-    m = re.fullmatch(r"(?:否)?([1-9][0-9]*)", mark)
-    return ("未中", int(m[1])) if m else ("待判", 0)
+    ov = overrides.get(r["id"], {})
+    return verdict_of({**r, "source": r["group"], "override_verdict": ov.get("verdict"), "override_n": ov.get("n")})
 
 rows = []
 seen = {}
+periods_by_source = defaultdict(dict)
 for path in sorted((root/"历史资料").glob("*_往期转录.json")):
     d = json.loads(path.read_text())
     pics = {s["id"]: s for s in d["sources"]}
     for s in pics.values():
         pic = root / s["path"]
         assert hashlib.sha256(pic.read_bytes()).hexdigest() == s["sha256"]
+        for p in s.get("period_summaries", []):
+            periods_by_source[s["group"]][(s["series"], p["period"])] = p
         if s.get("duplicate_file"):
             assert pic.read_bytes() == (root/s["duplicate_file"]).read_bytes()
     for r in d["rows"]:
@@ -80,7 +74,9 @@ for r in rows:
 with zipfile.ZipFile(file) as z: assert z.testzip() is None
 wd, wf = load_workbook(file, data_only=True), load_workbook(file, data_only=False)
 panels=any(r.get("sweep_grade") for r in rows)
-assert wd.sheetnames == ["历史汇总","命中率榜","模拟盈亏榜","历史索引",*by_source,"原图与说明"]+(["扫盘分项"] if panels else [])
+hoops=[r for f in sorted((root/'篮球记录').glob('????-??-??.json'))
+       for r in json.loads(f.read_text())['rows'] if r['kind']=='历史自报']
+assert wd.sheetnames == ["历史汇总","命中率榜","模拟盈亏榜","历史索引",*by_source,"原图与说明"]+(["扫盘分项"] if panels else [])+(["篮球历史"] if hoops else [])
 for sh in wf:
     assert len(sh.tables) == 1
     tb = next(iter(sh.tables.values()))
@@ -92,6 +88,16 @@ for sh in wd:
 summary = wd["历史汇总"]
 unit = D(str(summary["B4"].value))
 assert unit > 0
+if hoops:
+    sh=wd['篮球历史']; stored={r[-1]:r for r in sh.iter_rows(min_row=8,max_col=14,values_only=True)}
+    assert set(stored)=={p['id'] for p in hoops}
+    for p in hoops:
+        row=stored[p['id']]
+        assert (row[0].date().isoformat(),row[1:8])==(p['date'],(p['series'],p['raw'],p['stake'],p['amount'],p['result_printed'],p['self_reported'],p['periods']))
+        cost=unit*p['periods'];ret=cents(unit*D(str(p['amount']))/D(str(p['stake']))) if p['self_reported']=='命中' else 0
+        for j,v in enumerate([cost,ret,ret-cost],8):test(row[j],v,p['id'])
+    n=sum(p['periods'] for p in hoops);w=sum(p['self_reported']=='命中' for p in hoops)
+    for addr,v in [('B4',len(hoops)),('D4',n),('F4',w),('H4',w/n if n else None),('J4',sum(r[10] for r in stored.values()))]:test(sh[addr].value,v,'篮球历史 '+addr)
 for group,recs in by_series.items():
     priced = any(r["_odds"] for r in recs)
     for r in recs:
@@ -128,6 +134,11 @@ for g,recs in by_source.items():
     sh,fs=wd[g],wf[g]
     tb = next(iter(fs.tables.values()))
     _, head, width, end = range_boundaries(tb.ref)
+    if g in periods_by_source:
+        for i, ((series, period), p) in enumerate(periods_by_source[g].items(), end+4):
+            expected_row = [period, series, p["issued"], p["hits"], p["misses"],
+                            p["monthly_longest_hit"], p["monthly_longest_miss"], p["result_printed"]]
+            assert [sh.cell(i,j).value for j in range(1,9)] == expected_row, (g, period)
     has_sy=any(r.get('cumulative_printed') is not None for r in recs)
     assert width==(28 if has_sy else 27) and fs.sheet_view.pane is not None
     if has_sy: assert sh.cell(head,28).value=='图示累计 SY（元）'

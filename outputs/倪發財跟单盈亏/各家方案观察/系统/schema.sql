@@ -31,6 +31,7 @@ CREATE TABLE IF NOT EXISTS image_archives (
   sha256       TEXT,
   duplicate_of TEXT,
   note         TEXT,
+  period_summaries TEXT,
   PRIMARY KEY (sale_date, seq)
 );
 
@@ -139,6 +140,32 @@ CREATE TABLE IF NOT EXISTS legs (
   cover_json TEXT,
   cover_text TEXT,
   PRIMARY KEY (plan_id, seq)
+);
+
+-- 新图对已收旧单的回报，只供对账，不计为新的历史期或新的赛前单。
+CREATE TABLE IF NOT EXISTS comparison_reports (
+  id TEXT PRIMARY KEY,
+  plan_id TEXT NOT NULL REFERENCES plans(id),
+  report_date TEXT NOT NULL,
+  image_seq TEXT NOT NULL,
+  plan TEXT NOT NULL,
+  stake REAL,
+  amount TEXT,
+  result_printed TEXT,
+  sweep_grade TEXT,
+  FOREIGN KEY(report_date, image_seq) REFERENCES images(sale_date, seq)
+);
+
+-- 篮球独立统计，引用同一份收到时间和原图索引。
+CREATE TABLE IF NOT EXISTS basketball_records (
+  id TEXT PRIMARY KEY,
+  kind TEXT NOT NULL CHECK(kind IN ('历史自报','当日收单')),
+  play_date TEXT NOT NULL,
+  series TEXT NOT NULL,
+  report_date TEXT NOT NULL,
+  image_seq TEXT NOT NULL,
+  record TEXT NOT NULL,
+  FOREIGN KEY(report_date,image_seq) REFERENCES images(sale_date,seq)
 );
 
 -- 当期整单判定（由程序按官方赛果计算，可随时重算）

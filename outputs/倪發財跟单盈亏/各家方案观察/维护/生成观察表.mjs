@@ -163,7 +163,7 @@ const sumStart=8,sumEnd=sumStart+groups.size-1,total=sumEnd+1;
 const latest= pictures.map(x=>x.received).filter(Boolean).sort().at(-1)||inputs[0].slice(0,10);
 const unitLabel=histTop?.unit==null?'':Number(histTop.unit).toLocaleString('zh-CN',{maximumFractionDigits:2});
 init(s,summaryCols,sumEnd+5);tab(s,C.teal);title(s,23,'倪發財转发方案  /  各家观察','',histReview?4:23);
-fo(s,'A2',quoted('最近收图 '+latest+'　·　累计 ')+'&B'+total+'&" 个系列、"&C'+total+'&'+quoted(' 条方案　·　赛前观察自 '+inputs.at(-1).slice(0,10)+' 开始。'));
+fo(s,'A2',quoted('最近收图 '+latest+'　·　足球累计 ')+'&B'+total+'&" 个系列、"&C'+total+'&'+quoted(' 条方案　·　赛前观察自 '+inputs.at(-1).slice(0,10)+' 开始。篮球见「篮球收单」。'));
 const band=(r,a,b,txt,color,ink)=>{const z=merge(s,r,a,b,txt);z.format.fill=color;z.format.font.color=ink;z.format.font.bold=true;return z;};
 const cashFmt='+#,##0.00;[Red]-#,##0.00;0.00',cashText='+#,##0.00;-#,##0.00;0.00';
 const rangeText=(lo,hi,style)=>'IF(COUNT('+lo+','+hi+')<2,"—",IF(TEXT('+lo+','+quoted(style)+')=TEXT('+hi+','+quoted(style)+'),TEXT('+lo+','+quoted(style)+'),TEXT('+lo+','+quoted(style)+')&" 至 "&TEXT('+hi+','+quoted(style)+')))';
@@ -240,6 +240,10 @@ if(histReview){
  const {buildHistoricalReview}=await import(pathToFileURL(path.join(root,'维护','四六货历史核对.mjs')).href);
  const g='四六货', family=gSheets.has(g)?{sh:gSheets.get(g),last:4+groups.get(g).length}:null;
  historicalTab=buildHistoricalReview({data:historyReviewData,sh:histReview,home:s,family,T:{col,cv,fo,fmt,ref,quoted,merge,init,title,hd,body,tab,C,dt,row}});
+}
+const {basketballTab}=await import(pathToFileURL(path.join(root,'维护','生成篮球分表.mjs')).href);
+if(await basketballTab(wb,root,false)){
+ merge(s,total+4,7,13,null);fo(s,'G'+(total+4),'HYPERLINK("#\'篮球收单\'!A1","查看篮球收单与赛程")');s.getRange('G'+(total+4)).format.font.color=C.blue;
 }
 wb.recalculate();sweep.verify?.();historicalTab?.verify();
 if(watch&&process.env.WATCH_TEST==='1'){

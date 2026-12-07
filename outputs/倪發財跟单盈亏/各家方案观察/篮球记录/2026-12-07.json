@@ -1,0 +1,420 @@
+{
+  "batch": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "sport": "篮球",
+  "history_win_marks": {"水花儿篮球3.0":["水花儿"]},
+  "scope": "图上截至昨日的各行单列为发布方自报；当日组合按一单入册，独立完场前不结算。",
+  "image_path": "每日原图/2026-12-07/43-水花儿篮球3.0.jpg",
+  "image_sha256": "9fca8fe7a83ddf3be8777023a4f3a66aa89abb5df0ac084e962167d17db6bf28",
+  "schedule": {
+    "url": "https://webapi.sporttery.cn/gateway/uniform/basketball/getMatchCalculatorV1.qry?channel=c&clientCode=3001&poolCode=mnl,hdc,hilo,wnm",
+    "checked": "2026-12-07 20:38",
+    "path": "赛程回执/2026-12-07/体彩在售竞篮赛程.json",
+    "sha256": "7d7144fab8f4adfac0c9e3541bd0d1f7c2f242eab9766fc21548f723c458815e"
+  },
+  "matches": [
+    {
+      "number": "302",
+      "mid": 2043328,
+      "league": "美职篮",
+      "away": "热火",
+      "home": "步行者",
+      "kickoff": "2026-12-08 08:00",
+      "official_spread": "-2.5",
+      "official_total": "+236.5"
+    },
+    {
+      "number": "304",
+      "mid": 2043330,
+      "league": "美职篮",
+      "away": "勇士",
+      "home": "鹈鹕",
+      "kickoff": "2026-12-08 09:00",
+      "official_spread": "+3.5",
+      "official_total": "+229.5"
+    }
+  ],
+  "rows": [
+    {
+      "id": "篮-2026-11-11-43-01",
+      "kind": "历史自报",
+      "date": "2026-11-11",
+      "group": "水花儿篮球",
+      "series": "水花儿篮球3.0",
+      "image_id": "43",
+      "raw": "308大229.5 312小223.5",
+      "legs": [
+        {
+          "number": "308",
+          "selection": "大",
+          "line": 229.5
+        },
+        {
+          "number": "312",
+          "selection": "小",
+          "line": 223.5
+        }
+      ],
+      "stake": 1000,
+      "amount": 2960,
+      "result_printed": "水花儿",
+      "image_row": 1,
+      "self_reported": "命中",
+      "periods": 1
+    },
+    {
+      "id": "篮-2026-11-18-43-01",
+      "kind": "历史自报",
+      "date": "2026-11-18",
+      "group": "水花儿篮球",
+      "series": "水花儿篮球3.0",
+      "image_id": "43",
+      "raw": "304小222.5 312让负+1.5",
+      "legs": [
+        {
+          "number": "304",
+          "selection": "小",
+          "line": 222.5
+        },
+        {
+          "number": "312",
+          "selection": "让负",
+          "line": 1.5
+        }
+      ],
+      "stake": 1000,
+      "amount": 2720,
+      "result_printed": "7",
+      "image_row": 2,
+      "self_reported": "未中",
+      "periods": 7
+    },
+    {
+      "id": "篮-2026-11-19-43-01",
+      "kind": "历史自报",
+      "date": "2026-11-19",
+      "group": "水花儿篮球",
+      "series": "水花儿篮球3.0",
+      "image_id": "43",
+      "raw": "306小225.5 308让负+1.5",
+      "legs": [
+        {
+          "number": "306",
+          "selection": "小",
+          "line": 225.5
+        },
+        {
+          "number": "308",
+          "selection": "让负",
+          "line": 1.5
+        }
+      ],
+      "stake": 1000,
+      "amount": 3040,
+      "result_printed": "水花儿",
+      "image_row": 3,
+      "self_reported": "命中",
+      "periods": 1
+    },
+    {
+      "id": "篮-2026-11-20-43-01",
+      "kind": "历史自报",
+      "date": "2026-11-20",
+      "group": "水花儿篮球",
+      "series": "水花儿篮球3.0",
+      "image_id": "43",
+      "raw": "308让胜-7.5 312大229.5",
+      "legs": [
+        {
+          "number": "308",
+          "selection": "让胜",
+          "line": -7.5
+        },
+        {
+          "number": "312",
+          "selection": "大",
+          "line": 229.5
+        }
+      ],
+      "stake": 1000,
+      "amount": 2800,
+      "result_printed": "1",
+      "image_row": 4,
+      "self_reported": "未中",
+      "periods": 1
+    },
+    {
+      "id": "篮-2026-11-21-43-01",
+      "kind": "历史自报",
+      "date": "2026-11-21",
+      "group": "水花儿篮球",
+      "series": "水花儿篮球3.0",
+      "image_id": "43",
+      "raw": "311让负-5.5 314小227.5",
+      "legs": [
+        {
+          "number": "311",
+          "selection": "让负",
+          "line": -5.5
+        },
+        {
+          "number": "314",
+          "selection": "小",
+          "line": 227.5
+        }
+      ],
+      "stake": 1000,
+      "amount": 3030,
+      "result_printed": "水花儿",
+      "image_row": 5,
+      "self_reported": "命中",
+      "periods": 1
+    },
+    {
+      "id": "篮-2026-11-22-43-01",
+      "kind": "历史自报",
+      "date": "2026-11-22",
+      "group": "水花儿篮球",
+      "series": "水花儿篮球3.0",
+      "image_id": "43",
+      "raw": "312小225.5 315大224.5",
+      "legs": [
+        {
+          "number": "312",
+          "selection": "小",
+          "line": 225.5
+        },
+        {
+          "number": "315",
+          "selection": "大",
+          "line": 224.5
+        }
+      ],
+      "stake": 1000,
+      "amount": 3030,
+      "result_printed": "水花儿",
+      "image_row": 6,
+      "self_reported": "命中",
+      "periods": 1
+    },
+    {
+      "id": "篮-2026-11-23-43-01",
+      "kind": "历史自报",
+      "date": "2026-11-23",
+      "group": "水花儿篮球",
+      "series": "水花儿篮球3.0",
+      "image_id": "43",
+      "raw": "302小231.5 304大223.5",
+      "legs": [
+        {
+          "number": "302",
+          "selection": "小",
+          "line": 231.5
+        },
+        {
+          "number": "304",
+          "selection": "大",
+          "line": 223.5
+        }
+      ],
+      "stake": 1000,
+      "amount": 2950,
+      "result_printed": "1",
+      "image_row": 7,
+      "self_reported": "未中",
+      "periods": 1
+    },
+    {
+      "id": "篮-2026-11-24-43-01",
+      "kind": "历史自报",
+      "date": "2026-11-24",
+      "group": "水花儿篮球",
+      "series": "水花儿篮球3.0",
+      "image_id": "43",
+      "raw": "307大217.5 308小231.5",
+      "legs": [
+        {
+          "number": "307",
+          "selection": "大",
+          "line": 217.5
+        },
+        {
+          "number": "308",
+          "selection": "小",
+          "line": 231.5
+        }
+      ],
+      "stake": 1000,
+      "amount": 2820,
+      "result_printed": "水花儿",
+      "image_row": 8,
+      "self_reported": "命中",
+      "periods": 1
+    },
+    {
+      "id": "篮-2026-11-27-43-01",
+      "kind": "历史自报",
+      "date": "2026-11-27",
+      "group": "水花儿篮球",
+      "series": "水花儿篮球3.0",
+      "image_id": "43",
+      "raw": "310小224.5 320大231.5",
+      "legs": [
+        {
+          "number": "310",
+          "selection": "小",
+          "line": 224.5
+        },
+        {
+          "number": "320",
+          "selection": "大",
+          "line": 231.5
+        }
+      ],
+      "stake": 1000,
+      "amount": 2890,
+      "result_printed": "3",
+      "image_row": 9,
+      "self_reported": "未中",
+      "periods": 3
+    },
+    {
+      "id": "篮-2026-11-28-43-01",
+      "kind": "历史自报",
+      "date": "2026-11-28",
+      "group": "水花儿篮球",
+      "series": "水花儿篮球3.0",
+      "image_id": "43",
+      "raw": "303让负-1.5 304大227.5",
+      "legs": [
+        {
+          "number": "303",
+          "selection": "让负",
+          "line": -1.5
+        },
+        {
+          "number": "304",
+          "selection": "大",
+          "line": 227.5
+        }
+      ],
+      "stake": 1000,
+      "amount": 2980,
+      "result_printed": "水花儿",
+      "image_row": 10,
+      "self_reported": "命中",
+      "periods": 1
+    },
+    {
+      "id": "篮-2026-12-01-43-01",
+      "kind": "历史自报",
+      "date": "2026-12-01",
+      "group": "水花儿篮球",
+      "series": "水花儿篮球3.0",
+      "image_id": "43",
+      "raw": "301大237.5 305小220.5",
+      "legs": [
+        {
+          "number": "301",
+          "selection": "大",
+          "line": 237.5
+        },
+        {
+          "number": "305",
+          "selection": "小",
+          "line": 220.5
+        }
+      ],
+      "stake": 1000,
+      "amount": 2820,
+      "result_printed": "3",
+      "image_row": 11,
+      "self_reported": "未中",
+      "periods": 3
+    },
+    {
+      "id": "篮-2026-12-02-43-01",
+      "kind": "历史自报",
+      "date": "2026-12-02",
+      "group": "水花儿篮球",
+      "series": "水花儿篮球3.0",
+      "image_id": "43",
+      "raw": "308让负-5.5 310大225.5",
+      "legs": [
+        {
+          "number": "308",
+          "selection": "让负",
+          "line": -5.5
+        },
+        {
+          "number": "310",
+          "selection": "大",
+          "line": 225.5
+        }
+      ],
+      "stake": 1000,
+      "amount": 2820,
+      "result_printed": "水花儿",
+      "image_row": 12,
+      "self_reported": "命中",
+      "periods": 1
+    },
+    {
+      "id": "篮-2026-12-06-43-01",
+      "kind": "历史自报",
+      "date": "2026-12-06",
+      "group": "水花儿篮球",
+      "series": "水花儿篮球3.0",
+      "image_id": "43",
+      "raw": "313让负-10.5 319大228.5",
+      "legs": [
+        {
+          "number": "313",
+          "selection": "让负",
+          "line": -10.5
+        },
+        {
+          "number": "319",
+          "selection": "大",
+          "line": 228.5
+        }
+      ],
+      "stake": 1000,
+      "amount": 2980,
+      "result_printed": "4",
+      "image_row": 13,
+      "self_reported": "未中",
+      "periods": 4
+    },
+    {
+      "id": "2026-12-07-43-篮",
+      "kind": "当日收单",
+      "date": "2026-12-07",
+      "group": "水花儿篮球",
+      "series": "水花儿篮球3.0",
+      "image_id": "43",
+      "raw": "302让胜-1.5 304大228.5",
+      "legs": [
+        {
+          "number": "302",
+          "selection": "让胜",
+          "line": -1.5
+        },
+        {
+          "number": "304",
+          "selection": "大",
+          "line": 228.5
+        }
+      ],
+      "stake": 1000,
+      "amount": 2930,
+      "result_printed": "要收",
+      "received": "2026-12-07 20:33",
+      "received_evidence": "本聊天17张图的消息时间为北京时间2026-12-07 20:33:12，未见更早的转发时间。",
+      "image_row": 14,
+      "first_kickoff": "2026-12-08 08:00",
+      "elig": "赛前",
+      "verdict": "待开奖"
+    }
+  ]
+}

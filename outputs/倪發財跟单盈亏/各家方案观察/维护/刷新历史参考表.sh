@@ -1,8 +1,8 @@
 #!/bin/bash
 set -euo pipefail
 here="$(cd "$(dirname "$0")" && pwd)"
-runtime="$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies"
-work="$(mktemp -d "$TMPDIR/ni-history.XXXXXXXX")"
+runtime="${CODEX_WORKSPACE_DEPENDENCIES:-$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies}"
+work="$(mktemp -d "${TMPDIR:-/tmp}/ni-history.XXXXXXXX")"
 trap 'rm -rf "$work"' EXIT
 ln -s "$runtime/node/node_modules" "$work/node_modules"
 cp "$here/生成历史参考表.mjs" "$work/build.mjs"

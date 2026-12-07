@@ -6,36 +6,31 @@
 - 自报历史：各家战绩图上的往期记录。没有赛前证据，一律当"存疑"，只作参考。
 - 实测：我们赛前收到的单，按体彩官方赛果判定。真假只能靠这部分验证。
 """
+import json
 import math
 import re
 from decimal import Decimal as D, ROUND_HALF_UP
+from pathlib import Path
 
 # ---------- 自报历史：原图末栏怎么读 ----------
 
-# 各家原图末栏的"中"字。带 .0 的是系列名，缺 .0 的按来源名兜底。
-WIN_MARK = dict(
-    粉萝="粉萝", 风拾铃="风拾铃", 钢索球="钢索", 刺梨足球="刺梨", 惊鸿="惊鸿",
-    柠檬="柠檬", 东方明珠="东方明珠", 皇冠进球="皇冠", 人工智能="人工智能",
-    五彩石="五彩石", 玉指环="玉指环", 特殊指数足球="指数", 高速公路足球="ETC",
-    利柏足球="利柏", 水花儿足球="水花儿", 宝利足球="宝利", 金桔足球="金桔",
-    胡子哥足球="胡子哥扫盘", 千分楼="中",
-)
-WIN_MARK["龙吟3.0"] = "龙吟"
-WIN_MARK.update({
-    "双平喜报足球": "喜报", "菊花足球": "菊花足球", "皇室体育足球": "皇室",
-    "阿水文": "中", "阿民财": "吃肉", "斗梦楼": "收米", "年货足球": "红火",
-    "百财门": "财", "断刀糖": "断刀糖", "天冒火": "天冒火", "四六货": "中",
-    "三目桥": "中", "八足哥": "中", "斗星堂": "斗星堂", "上山龙": "上山龙",
-    "红心城": "红心", "好财运": "好财运", "彩红": "彩红",
-})
+# 标记与 Excel 共用。本机常驻看板在每次请求开始时检查，新增来源无需重启服务。
+MARKS_FILE = Path(__file__).resolve().parents[1] / "维护" / "历史末栏标记.json"
+_marks_version = None
+WIN_MARK, WIN_ALIAS, MISS_WORDS = {}, {}, {}
 
-# 原图上的笔误，用户确认按"中"算（12-07）：粉萝有三行写成"菠萝"。
-WIN_ALIAS = {"粉萝": ("菠萝",)}
 
-# 不带数字、但表示没中的写法。12-07 按官方比分核过能查到的 15 条：爆冷 12 条、
-# 双爆冷、周期、大黑各 1 条，全部至少错一场，都是挂。记录见 赛果复核/末栏特殊写法核对-20261207.md。
-# "止黑""期数""重启"查不到、意思也不确定，留待判。
-MISS_WORDS = {"否": 1, "爆冷": 1, "双爆冷": 1, "周期": 1, "大黑": 1}
+def refresh_marks():
+    global _marks_version, WIN_MARK, WIN_ALIAS, MISS_WORDS
+    stat = MARKS_FILE.stat()
+    version = (stat.st_ino, stat.st_mtime_ns, stat.st_size)
+    if version != _marks_version:
+        marks = json.loads(MARKS_FILE.read_text(encoding="utf-8"))
+        WIN_MARK, WIN_ALIAS, MISS_WORDS = marks["wins"], marks["aliases"], marks["misses"]
+        _marks_version = version
+
+
+refresh_marks()
 
 # 用户口径（12-07）：末栏出现数字的，数字是几，就是连续几期没中（"否2""周6"同理）。
 DIGITS = re.compile(r"[1-9][0-9]*")
@@ -99,7 +94,7 @@ def mark_rule(row):
     if mark == "人工保本":
         return "保本"
     if mark in MISS_WORDS:
-        return "没中字样"
+        return "数字=连挂期数" if MISS_WORDS[mark] > 1 else "没中字样"
     if DIGITS.search(mark):
         return "数字=连挂期数"
     return "待判"

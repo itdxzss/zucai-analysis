@@ -13,7 +13,7 @@ SYS = Path(__file__).resolve().parent
 ROOT = SYS.parent
 sys.path.insert(0, str(SYS))
 
-from 口径 import (evaluate, verdict_of, mark_rule, recent_rate, recent_odds, period_seq,   # noqa: E402
+from 口径 import (evaluate, verdict_of, mark_rule, recent_rate, recent_odds, period_seq, refresh_marks,   # noqa: E402
                   wilson, conclude, CONCLUSIONS)
 
 RULE_FILES = [ROOT / "维护" / "重点观察条件.json", ROOT / "维护" / "跟单结论条件.json"]
@@ -186,9 +186,20 @@ def crosscheck(con, source=None):
         if r["kind"] == "方案":
             r["verdict"], r["n"] = verdict_of(r)
             hist[r["series"]].append(r)
+    direct = {}
+    for ref in con.execute("""
+        SELECT r.id, r.plan_id, r.plan, r.amount, r.result_printed, r.sweep_grade, p.sale_date AS play_date,
+               s.name AS series, src.name AS source
+        FROM comparison_reports r JOIN plans p ON p.id=r.plan_id JOIN series s ON s.id=p.series_id
+        JOIN sources src ON src.id=s.source_id WHERE (? IS NULL OR src.name=?)
+        ORDER BY r.report_date, r.image_seq, r.id""", (source, source)):
+        r = dict(ref)
+        r["kind"] = "方案"
+        r["verdict"], r["n"] = verdict_of(r)
+        direct[r["plan_id"]] = r
     out = []
     for p in plans:
-        H = hist.get(p["series"], [])
+        H = [direct[p["id"]]] if p["id"] in direct else hist.get(p["series"], [])
         nums = {leg["match_number"] for leg in p["legs"]}
         ours = p["verdict"]
         row = {"plan_id": p["id"], "source": p["source"], "series": p["series"],
@@ -297,7 +308,10 @@ def day_view(con, sale_date):
         rows.append(s)
     rows.sort(key=lambda s: (-s["plans"], s["source"]))
     got = set(by)
+    basketball_count = con.execute("SELECT COUNT(*) FROM basketball_records WHERE kind='当日收单' AND play_date=?",
+                                   (sale_date,)).fetchone()[0]
     return {"sale_date": sale_date, "matches": matches, "plans": plans, "sources": rows,
+            "basketball_count": basketball_count,
             "missing": [n for n in sources(con) if n not in got],
             "total": live_stats(plans, unit)}
 
@@ -360,7 +374,14 @@ def source_detail(con, name):
                    "verdict": r.get("verdict"), "n": r.get("n"), "rule": mark_rule(r),
                    "kind": r["kind"], "basis": r.get("override_basis")}
                   for r in rows][::-1]
+    # 按来源、系列及期间去重，保留最近一张自报汇总，与逐单指标分开。
+    periods = {}
+    for ar in con.execute("SELECT series_name,period_summaries FROM image_archives WHERE source_name=? "
+                          "AND period_summaries IS NOT NULL ORDER BY sale_date,seq", (name,)):
+        for period in json.loads(ar["period_summaries"]):
+            periods[(ar["series_name"], period["period"])] = dict(period, series=ar["series_name"])
     return {"source": name, "hist": h, "curve": curve, "strip": strip, "series": series_stat,
+            "period_summaries": list(periods.values()),
             "live": lv, "plans": plans[::-1], "xc": xc[::-1], "xc_counts": x,
             "conclusion": concl, "reason": reason, "hist_rows": hist_table}
 
@@ -402,9 +423,13 @@ def rules_view(con):
 # ---------- 路由：服务和快照共用 ----------
 
 def route(con, path, q=None):
+    refresh_marks()
     q = q or {}
     if path == "/api/overview":
         return overview(con)
+    if path == "/api/basketball":
+        return [json.loads(r[0]) for r in con.execute(
+            "SELECT record FROM basketball_records ORDER BY play_date DESC,series,id")]
     if path == "/api/days":
         return day_list(con)
     if path == "/api/day":
@@ -426,7 +451,7 @@ def route(con, path, q=None):
 def bundle(con):
     """快照用：把页面可能请求的每一个地址都先算好。"""
     out = {}
-    for p in ("/api/overview", "/api/days", "/api/calendar", "/api/check", "/api/watch", "/api/rules"):
+    for p in ("/api/overview", "/api/days", "/api/calendar", "/api/check", "/api/watch", "/api/rules", "/api/basketball"):
         out[p] = route(con, p)
     for d in out["/api/days"]:
         out[f"/api/day?date={d}"] = route(con, "/api/day", {"date": d})

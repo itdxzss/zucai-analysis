@@ -13,8 +13,9 @@ const status=(options,res,valid)=>!options.length?'':!res?'待开奖':valid==='�
 export const sweepKey=(g,d,n)=>[g,d,n].join('|');
 export async function buildSweepTab(wb,root,mode,ctx={}){
  const dir=path.join(root,'扫盘记录'),files=(await fs.readdir(dir).catch(e=>{if(e.code==='ENOENT')return [];throw e;})).filter(x=>x.endsWith('.json')).sort();
- const rset=new Map();
+ const rset=new Map(),later=new Map();
  for(const f of files){const pack=JSON.parse(await fs.readFile(path.join(dir,f),'utf8'));
+  for(const r of pack.comparison_rows||[])later.set(sweepKey(r.group,r.date,r.number),r);
   for(const r of pack.rows){if((r.date<pack.batch)!==(mode==='history'))continue;
    const key=sweepKey(r.group,r.date,r.number);
    if(rset.has(key)){const prev=rset.get(key);if(JSON.stringify(prev.options)!==JSON.stringify(r.options))throw Error('同场扫盘存在不同版本 '+key);continue;}
@@ -73,7 +74,9 @@ export async function buildSweepTab(wb,root,mode,ctx={}){
    const [a,b]=ft.split(':').map(Number);res.HAD=a>b?'胜':a<b?'负':'平';
   }
   map.set(key,r);
-  const raw=[p.group,daynum(p.date),p.printed_number,p.match,token,show(p.options.primary),null,show(p.options.backup)||null,null,show(p.options.goals)||null,null,show(p.options.halves)||null,null,show(p.options.scores)||null,null,null,p.stars.join('、')||null,ft||null,p.half_score_printed||null,p.line,null,p.source_id,p.result_printed??null,p.stars_visibility||(!hist?'与赛程表共用官方回执。':p.group==='指导员初盘'?'图中有些行只列胜负。官方全场比分另列。':null),
+  const report=hist?null:later.get(key);
+  const memo=report?'后续复盘图 '+report.source_id+'。原图圈中 '+(Object.entries(report.grades_printed).filter(([,v])=>v===true).map(([k])=>desc[k]).join('、')||'无')+'。':null;
+  const raw=[p.group,daynum(p.date),p.printed_number,p.match,token,show(p.options.primary),null,show(p.options.backup)||null,null,show(p.options.goals)||null,null,show(p.options.halves)||null,null,show(p.options.scores)||null,null,null,p.stars.join('、')||null,ft||null,report?.half_score_printed||p.half_score_printed||null,p.line,null,p.source_id,report?.result_printed??p.result_printed??null,memo||p.stars_visibility||(!hist?'与赛程表共用官方回执。':p.group==='指导员初盘'?'图中有些行只列胜负。官方全场比分另列。':null),
    source?.state||'待开奖',res?.HAD||null,res?.HHAD||null,res?.TTG??null,res?.HAFU||null,res?.CRS||null,...['主推','总进球','半全场','比分'].map(x=>p.stars.includes(x)?1:null)];
   matrix(r,1,[raw]);
   const os=p.options;

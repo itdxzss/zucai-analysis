@@ -34,6 +34,8 @@ for(const g of families.keys())tabs.set(g,wb.worksheets.add(g));
 const archive=wb.worksheets.add('原图与说明');
 const {buildSweepTab,sweepKey}=await import(pathToFileURL(path.join(root,'维护','生成扫盘分项.mjs')).href);
 const sweep=await buildSweepTab(wb,root,'history');
+const {basketballTab}=await import(pathToFileURL(path.join(root,'维护','生成篮球分表.mjs')).href);
+const hoops=await basketballTab(wb,root,true);
 const C={navy:'#233B4B',ink:'#263D48',sand:'#F3EDE2',copper:'#775A32',faint:'#F4F7F7',light:'#E6F0EE',green:'#245D57',warn:'#FFF0C5',warnText:'#705319',muted:'#566D73',blue:'#175C82',white:'#FFFFFF'};
 const dnum=x=>Date.parse(x+'T00:00:00Z')/86400000+25569;
 const dtfmt='yyyy-mm-dd',numfmt='#,##0';
@@ -48,9 +50,16 @@ function link(s,a,target,label){fx(s,a,'HYPERLINK('+quote(target)+','+quote(labe
 function tStyle(sh,rg,id){const t=sh.tables.add(rg,true,id);t.style='TableStyleLight1';t.showFilterButton=true;}
 const heads=['原表日期','系列','同日序','方案转录','图示投入','图示金额 / SP','图示比分','原图末栏','记录类别','转录情况','原表方式','原图 · 日期行','对照原图','备注','自报判定','未中期数','已判期数','图奖下限','图奖上限','图赔率低','图赔率高','可算期数','模拟投入','模拟返还低','模拟返还高','模拟净额低','模拟净额高'];
 const mh=['来源','自报命中率','平均赔率下限','模拟净盈亏下限（元）','模拟净盈亏上限','模拟投入','返还下限','可算期数','已判期数','命中期','未中期','保本期','待判行','未计资期','报价行','平均赔率上限','返还上限','净回报率下限','逐行命中率','逐行净盈亏下限','方案行','未中行','计资行'];
-const knownWins=new Map(Object.entries({'粉萝':'粉萝','风拾铃':'风拾铃','钢索球':'钢索','刺梨足球':'刺梨','惊鸿':'惊鸿','柠檬':'柠檬','东方明珠':'东方明珠','皇冠进球':'皇冠','人工智能':'人工智能','五彩石':'五彩石','玉指环':'玉指环','特殊指数足球':'指数','高速公路足球':'ETC','龙吟3.0':'龙吟','利柏足球':'利柏','水花儿足球':'水花儿','宝利足球':'宝利','金桔足球':'金桔','胡子哥足球':'胡子哥扫盘','千分楼':'中','阿水文':'中','阿民财':'吃肉','斗梦楼':'收米','年货足球':'红火','百财门':'财','断刀糖':'断刀糖','天冒火':'天冒火','四六货':'中','三目桥':'中','八足哥':'中','斗星堂':'斗星堂','上山龙':'上山龙','红心城':'红心','好财运':'好财运','彩红':'彩红'}));
-for(const [g,label] of [['双平喜报足球','喜报'],['菊花足球','菊花足球'],['皇室体育足球','皇室']])knownWins.set(g,label);
-const hitLabel=(g,s)=>knownWins.get(s)||knownWins.get(g)||'';
+const {wins,aliases,misses}=JSON.parse(await fs.readFile(path.join(root,'维护','历史末栏标记.json'),'utf8'));
+const overrides=new Map(JSON.parse(await fs.readFile(path.join(root,'维护','末栏补判.json'),'utf8')).rows.map(r=>[r.id,r]));
+const hitLabel=(g,s)=>wins[s]||wins[g]||'';
+const digitOf=mark=>Number(String(mark).match(/[1-9][0-9]*/)?.[0]||0);
+// 普通数字及“否N”随 Excel 单元格重算。带其他文字的实际写法也按其中的数字展开。
+const wordLoss=new Map(Object.entries(misses));
+for(const rec of all){
+ const mark=String(rec.result_printed??'').trim();
+ if(rec.kind==='方案'&&!rec.sweep_grade&&!/^(?:否)?[1-9][0-9]*$/.test(mark)&&digitOf(mark)&&!wordLoss.has(mark))wordLoss.set(mark,digitOf(mark));
+}
 const cs=shref(summary.name)+'$B$4',unitOk='AND(ISNUMBER('+cs+'),'+cs+'>0)';
 const moneyFmt='#,##0.00;[Red]-#,##0.00;0.00',netFmt='+#,##0.00;[Red]-#,##0.00;0.00',pctFmt='0.00%',oddsFmt='0.00"倍"';
 const info=new Map(),familyInfo=new Map();
@@ -86,13 +95,20 @@ function detailFormula(r,g,seriesName,sr,rec){
  const normalized='SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(F'+r+',"-","–"),"—","–"),"～","–")';
  const bound=(high)=>'IF(OR('+kind+'<>"方案",F'+r+'=""),"",IF(ISNUMBER(F'+r+'),F'+r+',IFERROR(VALUE('+ (high?'MID('+normalized+',FIND("–",'+normalized+')+1,40)':'LEFT('+normalized+',FIND("–",'+normalized+')-1)')+'),IFERROR(VALUE(F'+r+'),""))))';
  const isNumberMark='AND('+lossNumber+'>=1,EXACT('+textNum+'&"",TEXT('+lossNumber+',"0")),MOD('+lossNumber+',1)=0)';
+ const matchAny=labels=>labels.length?'OR('+labels.map(x=>last+'='+quote(x)).join(',')+')':'FALSE';
+ let missCount='IF('+isNumberMark+','+lossNumber+',0)';
+ for(const n of new Set(wordLoss.values())){
+  const labels=[...wordLoss].filter(([,v])=>v===n).map(([k])=>k);
+  missCount='IF('+matchAny(labels)+','+n+','+missCount+')';
+ }
+ const hit=matchAny([own,...(aliases[g]||[])].filter(Boolean)),ov=overrides.get(rec.id);
  const panelRow=rec.sweep_grade?sweep.rows.get(sweepKey(g,rec.date,rec.sweep_number)):null;
  if(rec.sweep_grade&&!panelRow)throw Error('缺少扫盘分项 '+rec.id);
- const verdict=panelRow?"'扫盘分项'!G"+panelRow:'IF('+kind+'<>"方案","休息",IF('+last+'="人工保本","保本",IF('+ (own?last+'='+quote(own):'FALSE')+',"命中",IF(OR('+last+'="否",'+isNumberMark+'),"未中","待判"))))';
+ const verdict='IF('+kind+'<>"方案","休息",'+(ov?quote(ov.verdict):panelRow?"'扫盘分项'!G"+panelRow:'IF('+hit+',"命中",IF('+last+'="人工保本","保本",IF('+missCount+'>0,"未中","待判")))')+')';
  const odds='IF(AND('+kind+'="方案",ISNUMBER(E'+r+'),E'+r+'>0,ISNUMBER(R'+r+'),ISNUMBER(S'+r+'),R'+r+'>=E'+r+',S'+r+'>=R'+r+'),R'+r+'/E'+r+',"")';
  const units='IF(OR($O$'+sr+'=0,Q'+r+'=0),0,IF(AND('+cat+'="命中",NOT(ISNUMBER(T'+r+'))),0,Q'+r+'))';
  const ret=(c)=>'IF(NOT(ISNUMBER(W'+r+')),"",IF('+cat+'="未中",0,IF('+cat+'="保本",W'+r+',ROUND('+cs+'*'+c+r+',2))))';
- return [verdict,panelRow?'IF('+cat+'="未中",1,0)':'IF('+cat+'="未中",IF('+last+'="否",1,'+lossNumber+'),0)','IF('+cat+'="未中",'+p+',IF(OR('+cat+'="命中",'+cat+'="保本"),1,0))',bound(false),bound(true),odds,'IF(ISNUMBER(T'+r+'),S'+r+'/E'+r+',"")',units,'IF(AND(V'+r+'>0,'+unitOk+'),ROUND(V'+r+'*'+cs+',2),"")',ret('T'),ret('U'),'IF(ISNUMBER(W'+r+'),ROUND(X'+r+'-W'+r+',2),"")','IF(ISNUMBER(W'+r+'),ROUND(Y'+r+'-W'+r+',2),"")'].map(f=>'='+f);
+ return [verdict,'IF('+cat+'="未中",'+(ov?Number(ov.n||1):panelRow?1:missCount)+',0)','IF('+cat+'="未中",'+p+',IF(OR('+cat+'="命中",'+cat+'="保本"),1,0))',bound(false),bound(true),odds,'IF(ISNUMBER(T'+r+'),S'+r+'/E'+r+',"")',units,'IF(AND(V'+r+'>0,'+unitOk+'),ROUND(V'+r+'*'+cs+',2),"")',ret('T'),ret('U'),'IF(ISNUMBER(W'+r+'),ROUND(X'+r+'-W'+r+',2),"")','IF(ISNUMBER(W'+r+'),ROUND(Y'+r+'-W'+r+',2),"")'].map(f=>'='+f);
 }
 function emphasize(sh,r){const q=sh.getRange('A'+r+':W'+r);q.format.fill=C.light;q.format.font.bold=true;q.format.font.color=C.green;q.format.rowHeight=27;sh.getRange('B'+r+':E'+r).format.font.bold=true;}
 let gi=0;
@@ -102,7 +118,10 @@ for(const [g,ss] of families){
  familyInfo.set(g,{begin,end,subLast});
  const names=[...ss.keys()];names.forEach((n,i)=>info.set(g+'\t'+n,{sr:multi?6+i:5,begin,end}));
  const hasSY=rows.some(rec=>rec.cumulative_printed!=null),lastCol=hasSY?'AB':'AA';
- init(sh,[156,158,105,270,130,113,116,101,97,91,93,120,93,341,104,108,112,103,118,125,103,95,104,118,118,126,126,...(hasSY?[154]:[])],end+1);sh.tabColor=C.green;
+ const periods=new Map();
+ for(const picture of src.filter(x=>x.group===g))
+  for(const rec of picture.period_summaries||[])periods.set(picture.series+'\t'+rec.period,{...rec,series:picture.series});
+ init(sh,[156,158,105,270,130,113,116,101,97,91,93,120,93,341,104,108,112,103,118,125,103,95,104,118,118,126,126,...(hasSY?[154]:[])],end+(periods.size?4+periods.size:1));sh.tabColor=C.green;
  title(sh,9,g+'  /  历史统计与方案',rows.some(r=>r.sweep_grade)?(g==='指导员初盘'?'主表按首选统计。次选单列。':'主表按胜平负栏统计，四种玩法各自复核。')+' 两家扫盘均无图示赔率，无法测算跟买盈亏。':'发布者自报。命中率按连挂期数展开，保本单列。模拟按统一金额等额跟买，各单赔率按含本金返还折算。');
  link(sh,'A3',"#'历史汇总'!A1",'返回各家汇总');link(sh,'B3',"#'历史索引'!A1",'查看全系列索引');cell(sh,'D3','每期模拟金额（元）');fx(sh,'E3',cs);sh.getRange('E3').setNumberFormat(moneyFmt);merge(sh,3,6,9,'在「历史汇总」的 B4 可同时调整所有来源。');
  if(rows.some(r=>r.sweep_grade)){link(sh,'J3',"#'扫盘分项'!A1",'查看扫盘分项');}
@@ -129,16 +148,24 @@ for(const [g,ss] of families){
   if(r.note||r.plan?.length>36){sh.getRange('A'+n+':AA'+n).format.rowHeight=r.note?.length>47?41:31;sh.getRange('N'+n).format.wrapText=true;sh.getRange('D'+n).format.wrapText=true;}
  }
  sh.freezePanes.freezeRows(head);
+ if(periods.size){
+  const caption=merge(sh,end+2,1,9,'发布方年、月汇总。缺少逐单明细和报价，单列展示，不计入上方逐单命中率和模拟盈亏。');
+  caption.format.fill=C.sand;caption.format.font.color=C.copper;
+  link(sh,'J3','#'+shref(sh.name)+'A'+(end+2),'查看年、月汇总');
+  header(sh,end+3,['期间','系列','出单','命中','未中','单月最长连中','单月最长连挂','图示标记']);
+  write(sh,end+4,[...periods.values()].map(p=>[p.period,p.series,p.issued,p.hits,p.misses,p.monthly_longest_hit,p.monthly_longest_miss,p.result_printed]));
+ }
 }
 const mainHead=9,mainFirst=10,mainEnd=mainFirst+families.size-1,grand=mainEnd+1;
 const {buildRanks,rankHead}=await import(pathToFileURL(path.join(root,'维护','历史排名.mjs')).href);
 const rankRule=JSON.parse(await fs.readFile(path.join(root,'维护','重点观察条件.json'),'utf8'));
 init(summary,[150,110,112,166,146,144,144,100,112,110,90,85,90,98,95,110,149,115,117,146,95,93,93,90,98,88,98,115],grand+7);summary.tabColor=C.navy;
-title(summary,8,'各家历史表现汇总',dateMin+' 至 '+dateMax+'　　'+families.size+' 家来源，'+series.size+' 个系列。多数结果为发布者自报，两家扫盘的逐场比分另与体彩开奖记录核对。');
+title(summary,8,'各家历史表现汇总',dateMin+' 至 '+dateMax+'　　足球 '+families.size+' 家来源，'+series.size+' 个系列。多数结果为发布者自报，篮球单列。');
 cell(summary,'A4','每期模拟投入（元）');cell(summary,'B4',unit);summary.getRange('B4').setNumberFormat(moneyFmt);let input=summary.getRange('B4');input.format.fill='#DDECF8';input.format.font.bold=true;input.format.font.color=C.blue;
 input.dataValidation={rule:{type:'decimal',operator:'greaterThan',formula1:0}};
 merge(summary,4,3,6,'修改蓝色金额后，所有来源和系列的模拟收支会同步重算。');link(summary,'G4',"#'历史索引'!A1",'查看 30 系列明细'.replace('30',String(series.size)));link(summary,'H4',"#'原图与说明'!A1",'统计口径');
 merge(summary,5,1,8,'数字 N 或“否N”按连续未中 N 期计算。命中率为命中期数除以命中与未中期数之和。保本和待判单列。');
+if(hoops){merge(summary,4,9,10,null);link(summary,'I4',"#'篮球历史'!A1",'查看篮球历史');}
 header(summary,6,['汇总范围',...mh.slice(1,9)]);cell(summary,'A7','全部来源');
 for(let i=2;i<=9;i++){const c=col(i);fx(summary,c+'7','IF(ISNUMBER('+c+grand+'),'+c+grand+',"")');}
 metricFormats(summary,7,7);emphasize(summary,7);
@@ -188,7 +215,7 @@ title(archive,8,'原图索引与读法','文件路径相对于本工作簿。图
 merge(archive,3,1,3,null);link(archive,'A3',"#'历史索引'!A1",'← 返回历史索引');merge(archive,3,4,8,'“日期行”从该图第一条带日期的记录开始计数。插图、表头及无日期的横幅均不占日期行号。');
 const ah=['来源','系列','原图号','本批收图日','原表金额和末栏列名','打开图片','同图情况','完整文件路径','原图附注','采用的命中标记','该图的金额或标记说明'];header(archive,5,ah);
 for(const [i,s] of src.entries()){
- const spec={'01':'另见“菠萝”，与本表名不同，暂列待判。','05':'“周6”和“周7”暂列待判。','10':'图示投入多为10,000元，模拟时按统一金额折算；完整的奖金区间保留两端。','12':'原图只有SP值，未列投入。可统计命中率，整系列暂不计盈亏。','21':'“止黑”“大黑”“周期”未明确具体期数或结算，暂列待判。','22':'“期数”暂列待判。9月23日按图为10,000元对3,200元，低于本金，不纳入均赔。其未中期仍按固定金额计亏。','23':'“周期”暂列待判。','27':'“重启”暂列待判。','30':'未见投入及奖金。只统计自报命中率，金额留空。'};
+ const spec={'01':'“菠萝”按粉萝的自报命中处理。','05':'“周6”和“周7”分别计连续未中6期、7期。','10':'图示投入多为10,000元，模拟时按统一金额折算，完整保留奖金区间。','12':'原图只有SP值，未列投入。可统计命中率，整系列暂不计盈亏。','21':'“止黑”待判，“大黑”和“周期”各计未中1期。','22':'“期数”暂列待判。9月23日按图为10,000元对3,200元，低于本金，不纳入均赔。其未中期仍按固定金额计亏。','23':'“周期”计未中1期。','27':'“重启”暂列待判。','30':'未见投入及奖金。只统计自报命中率，金额留空。'};
  const r=6+i;write(archive,r,[[s.group,s.series,s.id,dnum(s.batch),s.column_labels,null,s.duplicate_file?'图18同图，仅计一份':null,s.path,s.annotations.join(' ')||null,hitLabel(s.group,s.series)||(s.group==='指导员初盘'?'逐场核对首选':s.group==='辉辉竞足扫盘'?'逐场核对胜平负栏':null),(s.batch==='2026-12-06'?spec[s.id]:null)||(s.column_labels.includes('盈利')?'原图列名为“盈利”。本模拟统一按含本金的总返还处理。':null)]]);link(archive,'F'+r,s.path,'查看原图 ↗');if(archive.getRange('K'+r).values[0][0]){archive.getRange('K'+r).format.wrapText=true;archive.getRange('K'+r).format.rowHeight=46;}
  if(i%2)archive.getRange('A'+r+':I'+r).format.fill=C.faint;if(s.annotations.length){archive.getRange('I'+r).format.wrapText=true;archive.getRange('A'+r+':I'+r).format.rowHeight=43;}
 }
@@ -199,7 +226,7 @@ archive.getRange('D6:D'+arEnd).setNumberFormat(dtfmt);tStyle(archive,'A5:K'+arEn
  '同日有多条时照原顺序分别保留。完全重复的图片只转录一次。图号和日期行可定位到原图。',
  '部分遮挡的行保留能辨认的文字。省略号表示可见片段后的文字不全。空金额不代表零元。',
  '原图记录的投入、奖金、SP、比分及结果均为发布方口径。赛前发送时间及实际收支未经本册验证。',
- '命中按上表所列标记识别。数字 N 或“否N”算连续 N 期未中，单独“否”算未中1期。未知标记列为待判，休息不参与统计。',
+ '命中标记及别名与方案库共用。数字按连续未中期数展开，“否”“爆冷”“双爆冷”“周期”“大黑”各计未中1期。休息、待判单列。',
  '“人工保本”单列为保本，已判期数含保本。命中率只用命中与未中作分母。逐行对照把每一行未中计为1期。',
  '平均赔率为全部有效报价行的含本图示倍数算术平均。每行报价只计一次，连挂中未展示的报价不推算。区间分别计算上下限。少于1倍或缺投入、缺金额不估赔率。',
  '每期固定投入由「历史汇总」B4统一设置。图上标为“盈利、收益、预计、SP”等金额均假设为含本总返还。赢时按赔率返还，输时返还零，保本只退当期本金。',
@@ -236,10 +263,10 @@ const close=(a,b)=>typeof a==='number'&&Math.abs(a-b)<1e-6;
 for(const [group,groups] of families){
  const sh=tabs.get(group),{begin,end}=familyInfo.get(group),computed=sh.getRange('O'+begin+':Q'+end).values;
  for(const rows of groups.values())for(const rec of rows){
-  const mark=String(rec.result_printed),num=mark.match(/^(?:否)?([1-9][0-9]*)$/),loss=mark==='否'?1:num?Number(num[1]):0;
-  const judge=rec.sweep_grade??(rec.kind!=='方案'?'休息':mark==='人工保本'?'保本':mark===hitLabel(group,rec.series)?'命中':loss?'未中':'待判');
-  const check=computed[rec.excelRow-begin],n=judge==='未中'?(rec.sweep_grade?1:loss):judge==='命中'||judge==='保本'?1:0;
-  if(check[0]!==judge||!close(check[1],judge==='未中'?(rec.sweep_grade?1:loss):0)||!close(check[2],n))throw Error('逐行判定不符 '+JSON.stringify([rec.id,mark,judge,n,check]));
+  const mark=String(rec.result_printed??'').trim(),ov=overrides.get(rec.id),loss=misses[mark]||digitOf(mark);
+  const judge=rec.kind!=='方案'?'休息':ov?.verdict??rec.sweep_grade??(mark===hitLabel(group,rec.series)||(aliases[group]||[]).includes(mark)?'命中':mark==='人工保本'?'保本':loss?'未中':'待判');
+  const check=computed[rec.excelRow-begin],n=judge==='未中'?(ov?ov.n||1:rec.sweep_grade?1:loss):judge==='命中'||judge==='保本'?1:0;
+  if(check[0]!==judge||!close(check[1],judge==='未中'?n:0)||!close(check[2],n))throw Error('逐行判定不符 '+JSON.stringify([rec.id,mark,judge,n,check]));
  }
 }
 console.log((await wb.inspect({kind:'table',range:'历史汇总!A6:I7',include:'values,formulas',tableMaxRows:2,tableMaxCols:9,maxChars:650})).ndjson);

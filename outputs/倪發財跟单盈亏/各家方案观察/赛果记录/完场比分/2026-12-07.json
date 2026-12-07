@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-07",
+  "sources": {
+    "formal": {
+      "evidence": "赛果记录/完场回执/2026-12-07/体彩赛果列表-20261207-184049.json",
+      "checked": "2026-12-07 18:40",
+      "url": "https://webapi.sporttery.cn/gateway/uniform/football/getUniformMatchResultV1.qry?matchBeginDate=2026-12-07&matchEndDate=2026-12-08&leagueId=&pageSize=100&pageNo=1&isFix=0&matchPage=1&pcOrWap=1"
+    },
+    "live": {
+      "evidence": "赛果记录/完场回执/2026-12-07/体彩完场比分-20261207-184049.json",
+      "checked": "2026-12-07 18:40",
+      "url": "https://webapi.sporttery.cn/gateway/uniform/fb/getMatchLiveV1.qry?matchIds=2043293%2C2043294%2C2043295%2C2043296%2C2043297&eventTc=goals%2Cpenalty_shootout&method=live"
+    }
+  },
+  "matches": {}
+}

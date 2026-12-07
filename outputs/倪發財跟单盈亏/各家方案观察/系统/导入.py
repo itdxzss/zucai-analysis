@@ -36,7 +36,7 @@ def connect():
     return con
 
 
-TABLES = ["plan_results", "legs", "plans", "images", "match_finals", "match_results",
+TABLES = ["basketball_records", "comparison_reports", "plan_results", "legs", "plans", "images", "match_finals", "match_results",
           "matches", "history_rows", "image_archives", "series", "sources", "settings"]
 OVERRIDES = ROOT / "维护" / "末栏补判.json"
 
@@ -106,12 +106,13 @@ def load_history(con):
         for s in doc["sources"]:
             con.execute(
                 "INSERT OR IGNORE INTO image_archives"
-                "(sale_date,seq,batch,source_name,series_name,path,sha256,duplicate_of,note)"
-                " VALUES(?,?,?,?,?,?,?,?,?)",
+                "(sale_date,seq,batch,source_name,series_name,path,sha256,duplicate_of,note,period_summaries)"
+                " VALUES(?,?,?,?,?,?,?,?,?,?)",
                 (
                     path.name[:10], s["id"], batch, s["group"], s["series"],
                     s.get("path"), s.get("sha256"), s.get("duplicate_file"),
                     " / ".join(s.get("annotations") or []) or None,
+                    json.dumps(s["period_summaries"], ensure_ascii=False) if s.get("period_summaries") else None,
                 ),
             )
         for r in doc["rows"]:
@@ -197,6 +198,17 @@ def load_current(con):
                      leg.get("cover_text")),
                 )
             plans += 1
+        for r in doc.get("comparison_reports", []):
+            match = con.execute("""
+                SELECT p.sale_date, s.name, i.series_name
+                FROM plans p JOIN series s ON s.id=p.series_id
+                JOIN images i ON i.sale_date=? AND i.seq=? WHERE p.id=?
+                """, (day, r["image_id"], r["plan_id"])).fetchone()
+            if (not match or tuple(match) != (r["date"], r["series"], r["series"]) or r["date"] >= day):
+                raise ValueError(f"回顾记录的原单、日期或原图不匹配 {r['id']}")
+            con.execute("INSERT INTO comparison_reports VALUES(?,?,?,?,?,?,?,?,?)",
+                        (r["id"], r["plan_id"], day, r["image_id"], r["plan"], r.get("stake"),
+                         r.get("amount"), r.get("result_printed"), r.get("sweep_grade")))
     results = 0
     for path in sorted((ROOT / "赛果记录").glob("*.json")):
         doc = json.loads(path.read_text())
@@ -212,6 +224,48 @@ def load_current(con):
             )
             results += 1
     return plans, images, results
+
+
+def load_basketball(con):
+    import hashlib
+    counts = {"当日收单": 0, "历史自报": 0}
+    for f in sorted((ROOT / "篮球记录").glob("????-??-??.json")):
+        d = json.loads(f.read_text())
+        batch = d["batch"]
+        if batch != f.stem or d["sport"] != "篮球":
+            raise ValueError(f"篮球批次日期不符 {f.name}")
+        schedule = d["schedule"]
+        raw = (ROOT / schedule["path"]).read_bytes()
+        if hashlib.sha256(raw).hexdigest() != schedule["sha256"]:
+            raise ValueError(f"篮球赛程回执已变化 {f.name}")
+        official = {m["matchNumStr"][-3:]: m for g in json.loads(raw)["value"]["matchInfoList"]
+                    if g["businessDate"] == batch for m in g["subMatchList"]}
+        matches = {m["number"]: m for m in d["matches"]}
+        for n, m in matches.items():
+            o = official[n]
+            if (m["mid"], m["home"], m["away"], m["kickoff"], m["official_spread"], m["official_total"]) != (
+                    o["matchId"], o["homeTeamAbbName"], o["awayTeamAbbName"], o["matchDate"]+" "+o["matchTime"][:5],
+                    o["hdc"]["goalLine"], o["hilo"]["goalLine"]):
+                raise ValueError(f"篮球赛程字段与体彩回执不符 {batch} {n}")
+        for r in d["rows"]:
+            kind, day, im = r["kind"], r["date"], r["image_id"]
+            arc = con.execute("SELECT series_name,path,sha256,received FROM images WHERE sale_date=? AND seq=?",
+                              (batch, im)).fetchone()
+            if not arc or tuple(arc)[:3] != (r["series"],d["image_path"],d["image_sha256"]):
+                raise ValueError(f"篮球原图不符 {r['id']}")
+            view = {**r, "image_path": d["image_path"]}
+            if kind == "当日收单":
+                team = [matches[l["number"]] for l in r["legs"]]
+                ko = min(m["kickoff"] for m in team)
+                if day != batch or ko != r["first_kickoff"] or r["received"] != arc[3] or r["elig"] != ("赛前" if r["received"] < ko else "迟到"):
+                    raise ValueError(f"篮球收单时效不符 {r['id']}")
+                view.update(matches=team, schedule=schedule)
+            elif kind != "历史自报" or day >= batch:
+                raise ValueError(f"篮球历史日期不符 {r['id']}")
+            con.execute("INSERT INTO basketball_records VALUES(?,?,?,?,?,?,?)",
+                        (r["id"],kind,day,r["series"],batch,im,json.dumps(view,ensure_ascii=False)))
+            counts[kind] += 1
+    return counts
 
 
 SCORE = re.compile(r"\d+:\d+")
@@ -326,17 +380,20 @@ def main():
     build_schema(con)                    # --重建 已是默认，参数保留只为兼容旧习惯
     h, nf = load_history(con)
     p, i, r = load_current(con)
+    b = load_basketball(con)
     fn, fs = load_finals(con)
     con.execute("INSERT OR IGNORE INTO settings(key,value) VALUES('unit','1000')")
     s = settle_current(con)
     con.commit()
 
     print(f"往期：{h} 行（{nf} 个转录批次）")
-    print(f"当期：{p} 单，{i} 张原图，{r} 条逐玩法开奖，{fn} 场完场比分"
-          + (f"（{fs} 场没对上回执）" if fs else "") + f"，{s} 单已判")
-    print(f"来源 {con.execute('SELECT COUNT(*) FROM sources').fetchone()[0]} 家，"
+    print(f"当期足球：{p} 单，收到各项目原图 {i} 张，{r} 条逐玩法开奖，{fn} 场完场比分"
+          + (f"（{fs} 场没对上回执）" if fs else "") + f"，已更新 {s} 单的开奖状态")
+    print(f"足球来源 {con.execute('SELECT COUNT(*) FROM sources').fetchone()[0]} 家，"
           f"系列 {con.execute('SELECT COUNT(*) FROM series').fetchone()[0]} 个")
     print(f"库文件 {DB}")
+    if any(b.values()):
+        print(f"篮球分表：当日收单 {b['当日收单']} 单，历史自报 {b['历史自报']} 行。")
 
 
 if __name__ == "__main__":

@@ -31,7 +31,9 @@ def evaluate(options, result):
     if any(markets.get(k) in (None,'') for k,_ in options):return '待核对'
     return '未中'
 for day,d in days.items():
-    results=get(ROOT/'赛果记录'/(day+'.json'))['results']
+    # 首次收单时可能尚未查过当日开奖。未取回任何结果与空结果集等价。
+    results_path=ROOT/'赛果记录'/(day+'.json')
+    results=get(results_path)['results'] if results_path.exists() else {}
     images={s['id']:s for s in d['images']};assert len(images)==len(d['images'])
     for i in images.values():
         assert hashlib.sha256((ROOT/i['path']).read_bytes()).hexdigest()==i['sha256']
@@ -171,6 +173,18 @@ if cohort_files:
     for addr,val in [('A5',sum(m['tier']=='重点观察' for m in cohorts[-1]['members'])),('C5',after(recent)[0]),('E5',after(recent)[1]),('G5',after(recent)[4]),('I5',after(recent)[5]),('K5',after(recent)[6])]:check(wsh[addr].value,val,'赛前重点组 '+addr)
     print('锁定名单已复核。重点组登记 '+str(len(recent))+' 单，连同对照组共有 '+str(len(ledger))+' 单。')
 archives=list((ROOT/'扫盘记录').glob('*.json')) if (ROOT/'扫盘记录').exists() else []
+basket=[(d,r) for f in (ROOT/'篮球记录').glob('????-??-??.json') for d in [get(f)] for r in d['rows'] if r['kind']=='当日收单']
+if basket:
+    sh=ob['篮球收单']; stored={r[-1]:r for r in sh.iter_rows(min_row=8,max_col=14,values_only=True)}
+    assert set(stored)=={p['id'] for _,p in basket} and not(set(stored)&set(plans))
+    for d,p in basket:
+        r=stored[p['id']]
+        schedule=get(ROOT/d['schedule']['path'])
+        assert hashlib.sha256((ROOT/d['schedule']['path']).read_bytes()).hexdigest()==d['schedule']['sha256']
+        games={m['matchNumStr'][-3:]:m for g in schedule['value']['matchInfoList'] if g['businessDate']==p['date'] for m in g['subMatchList']}
+        first=min(games[l['number']]['matchDate']+' '+games[l['number']]['matchTime'][:5] for l in p['legs'])
+        assert (r[0].date().isoformat(),r[1:6],r[6].strftime('%Y-%m-%d %H:%M'),r[7].strftime('%Y-%m-%d %H:%M'),r[8],r[9])==(p['date'],(p['series'],p['raw'],p['stake'],p['amount'],p['result_printed']),p['received'],first,p['elig'],p['verdict'])
+    assert sh['B4'].value==len(basket) and sh['H4'].value==sum(p['verdict']=='待开奖' for _,p in basket)
 if archives:
     mode_data={True:{},False:{}}
     for f in archives:
