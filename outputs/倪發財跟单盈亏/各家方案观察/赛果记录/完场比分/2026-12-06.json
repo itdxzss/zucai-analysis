@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-06",
+  "sources": {
+    "formal": {
+      "evidence": "赛果记录/完场回执/2026-12-06/体彩赛果列表-20261207-072248.json",
+      "checked": "2026-12-07 07:22",
+      "url": "https://webapi.sporttery.cn/gateway/uniform/football/getUniformMatchResultV1.qry?matchBeginDate=2026-12-06&matchEndDate=2026-12-07&leagueId=&pageSize=30&pageNo=1&isFix=0&matchPage=1&pcOrWap=1"
+    },
+    "live": {
+      "evidence": "赛果记录/完场回执/2026-12-06/体彩完场比分-20261207-072249.json",
+      "checked": "2026-12-07 07:22",
+      "url": "https://webapi.sporttery.cn/gateway/uniform/fb/getMatchLiveV1.qry?matchIds=2043271%2C2043272%2C2043273%2C2043274%2C2043275%2C2043276%2C2043277%2C2043278%2C2043279%2C2043280%2C2043281%2C2043282%2C2043283%2C2043284%2C2043285%2C2043286%2C2043287%2C2043288%2C2043289%2C2043290%2C2043291%2C2043292&eventTc=goals%2Cpenalty_shootout&method=live"
+    }
+  },
+  "matches": {
+    "2043271": {
+      "number": "001",
+      "home": "广岛三箭",
+      "away": "神户胜利船",
+      "line": -1,
+      "ht": "0:0",
+      "ft": "0:1",
+      "source": "formal"
+    },
+    "2043272": {
+      "number": "002",
+      "home": "全北现代",
+      "away": "仁川联",
+      "line": -1,
+      "ht": "1:0",
+      "ft": "2:1",
+      "source": "formal"
+    },
+    "2043273": {
+      "number": "003",
+      "home": "悉尼FC",
+      "away": "墨尔本胜利",
+      "line": -1,
+      "ht": "0:2",
+      "ft": "2:2",
+      "source": "formal"
+    },
+    "2043274": {
+      "number": "004",
+      "home": "町田泽维亚",
+      "away": "冈山绿雉",
+      "line": -1,
+      "ht": "0:0",
+      "ft": "1:1",
+      "source": "formal"
+    },
+    "2043275": {
+      "number": "005",
+      "home": "海伦芬",
+      "away": "坎布尔",
+      "line": -1,
+      "ht": "0:0",
+      "ft": "2:1",
+      "source": "formal"
+    },
+    "2043276": {
+      "number": "006",
+      "home": "热那亚",
+      "away": "都灵",
+      "line": -1,
+      "ht": "1:1",
+      "ft": "2:2",
+      "source": "formal"
+    },
+    "2043277": {
+      "number": "007",
+      "home": "伯恩利",
+      "away": "普雷斯顿",
+      "line": -1,
+      "ht": "1:0",
+      "ft": "1:1",
+      "source": "formal"
+    },
+    "2043278": {
+      "number": "008",
+      "home": "奥萨苏纳",
+      "away": "埃尔切",
+      "line": -1,
+      "ht": "1:0",
+      "ft": "2:0",
+      "source": "live"
+    },
+    "2043279": {
+      "number": "009",
+      "home": "前进之鹰",
+      "away": "特温特",
+      "line": 1,
+      "ht": "1:0",
+      "ft": "3:2",
+      "source": "live"
+    },
+    "2043280": {
+      "number": "010",
+      "home": "埃弗顿",
+      "away": "富勒姆",
+      "line": -1,
+      "ht": "1:1",
+      "ft": "2:2",
+      "source": "live"
+    },
+    "2043281": {
+      "number": "011",
+      "home": "纽卡斯尔联",
+      "away": "桑德兰",
+      "line": -1,
+      "ht": "0:1",
+      "ft": "0:1",
+      "source": "live"
+    },
+    "2043282": {
+      "number": "012",
+      "home": "拉齐奥",
+      "away": "亚特兰大",
+      "line": -1,
+      "ht": "1:2",
+      "ft": "2:2",
+      "source": "live"
+    },
+    "2043283": {
+      "number": "013",
+      "home": "特鲁瓦",
+      "away": "里昂",
+      "line": 1,
+      "ht": "0:1",
+      "ft": "1:2",
+      "source": "live"
+    },
+    "2043284": {
+      "number": "014",
+      "home": "沙尔克04",
+      "away": "多特蒙德",
+      "line": 1,
+      "ht": "0:1",
+      "ft": "0:1",
+      "source": "live"
+    },
+    "2043285": {
+      "number": "015",
+      "home": "阿马多拉",
+      "away": "吉维森特",
+      "line": 1,
+      "ht": "1:0",
+      "ft": "1:0",
+      "source": "live"
+    },
+    "2043286": {
+      "number": "016",
+      "home": "托特纳姆热刺",
+      "away": "阿森纳",
+      "line": 1,
+      "ht": "1:0",
+      "ft": "1:1",
+      "source": "live"
+    },
+    "2043287": {
+      "number": "017",
+      "home": "埃尔沃斯堡",
+      "away": "斯图加特",
+      "line": 1,
+      "ht": "3:0",
+      "ft": "5:2",
+      "source": "live"
+    },
+    "2043288": {
+      "number": "018",
+      "home": "尤文图斯",
+      "away": "乌迪内斯",
+      "line": -1,
+      "ht": "1:0",
+      "ft": "4:0",
+      "source": "live"
+    },
+    "2043289": {
+      "number": "019",
+      "home": "格雷米奥",
+      "away": "帕尔梅拉斯",
+      "line": 1,
+      "ht": "0:2",
+      "ft": "1:2",
+      "source": "live"
+    },
+    "2043290": {
+      "number": "020",
+      "home": "AC米兰",
+      "away": "帕尔马",
+      "line": -2,
+      "ht": "0:0",
+      "ft": "1:0",
+      "source": "live"
+    },
+    "2043291": {
+      "number": "021",
+      "home": "马赛",
+      "away": "尼斯",
+      "line": -1,
+      "ht": "0:0",
+      "ft": "1:0",
+      "source": "live"
+    },
+    "2043292": {
+      "number": "022",
+      "home": "马德里竞技",
+      "away": "皇家贝蒂斯",
+      "line": -1,
+      "ht": "2:1",
+      "ft": "5:6",
+      "source": "live"
+    }
+  }
+}

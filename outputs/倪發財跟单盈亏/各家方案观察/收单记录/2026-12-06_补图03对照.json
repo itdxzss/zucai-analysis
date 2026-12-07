@@ -1,0 +1,58 @@
+{
+  "收到北京时间": "2026-12-06 21:01:46",
+  "说明": "此前两本表均无此四系列。双平喜报旧名“双平捷报足球”一并核对。皇室的两张图同属一家，按两系列登记。",
+  "图像": [
+    {
+      "batch_image": 1,
+      "id": "58",
+      "group": "双平喜报足球",
+      "series": "双平喜报足球3.0",
+      "original_id": null,
+      "original_receive": null,
+      "disposition": "新来源及系列",
+      "new_plans": 1,
+      "sha256": "2672a4a49eac968be535dc042ff9a92a037c53bf89bab6e37752d5026154b736",
+      "historical_plan_rows": 56,
+      "rest_rows": 5
+    },
+    {
+      "batch_image": 2,
+      "id": "59",
+      "group": "菊花足球",
+      "series": "菊花足球",
+      "original_id": null,
+      "original_receive": null,
+      "disposition": "新来源及系列",
+      "new_plans": 1,
+      "sha256": "df655d076a64ea82bf7ea8257b2cfe507a93fea1f326402a942864e7bf8b1362",
+      "historical_plan_rows": 80,
+      "rest_rows": 3
+    },
+    {
+      "batch_image": 3,
+      "id": "60",
+      "group": "皇室体育足球",
+      "series": "皇室体育足球·二串一",
+      "original_id": null,
+      "original_receive": null,
+      "disposition": "新来源及系列",
+      "new_plans": 1,
+      "sha256": "0b656ae663d96e71f9053a1748b75a4b138fc71d9e84e2132b9498bba5f07963",
+      "historical_plan_rows": 18,
+      "rest_rows": 0
+    },
+    {
+      "batch_image": 4,
+      "id": "61",
+      "group": "皇室体育足球",
+      "series": "皇室体育足球·总进球",
+      "original_id": null,
+      "original_receive": null,
+      "disposition": "同一新来源的第二个系列",
+      "new_plans": 1,
+      "sha256": "3d4c5769eabc5a2246ebb4e00b153497bd2fbf098ee310fb682cefeda898db52",
+      "historical_plan_rows": 19,
+      "rest_rows": 1
+    }
+  ]
+}
