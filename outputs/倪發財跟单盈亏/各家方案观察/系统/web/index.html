@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>各家方案观察</title>
+<style>
+  :root{
+    color-scheme: light;
+    --paper:#f7f5f1; --card:#fffefb; --ink:#1c1a17; --muted:#8b8378;
+    --line:#e3ded5; --up:#1f7a4d; --upbg:#e7f2ec; --down:#b23b3b; --downbg:#f8e9e7;
+    --even:#9a927f; --accent:#2f4858; --warn:#a8641a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+       font:15px/1.55 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+  a{color:var(--accent)}
+  header{padding:22px 28px 0}
+  h1{margin:0;font-size:19px;font-weight:600;letter-spacing:.02em}
+  h1 small{font-weight:400;color:var(--muted);font-size:13px;margin-left:10px;letter-spacing:0}
+  .tabs{display:flex;gap:2px;margin:18px 0 0;border-bottom:1px solid var(--line);
+        overflow-x:auto;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{padding:9px 13px;cursor:pointer;border:0;background:none;font:inherit;
+       color:var(--muted);border-bottom:2px solid transparent;margin-bottom:-1px;
+       white-space:nowrap;flex:0 0 auto}
+  .tab.on{color:var(--ink);border-bottom-color:var(--accent);font-weight:600}
+  main{padding:20px 28px 60px;max-width:1280px}
+  .panel{display:none}.panel.on{display:block}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:22px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:12px 14px}
+  .card .k{font-size:12px;color:var(--muted);letter-spacing:.03em}
+  .card .v{font-size:22px;font-weight:600;margin-top:3px;font-variant-numeric:tabular-nums}
+  .card .s{font-size:12px;color:var(--muted);margin-top:2px}
+  .up{color:var(--up)}.down{color:var(--down)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+  @media(max-width:960px){.grid2{grid-template-columns:1fr}}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:16px 18px}
+  .box h2{margin:0 0 4px;font-size:14px;font-weight:600}
+  .box p.note{margin:0 0 14px;font-size:12px;color:var(--muted);line-height:1.5}
+  svg{display:block;width:100%;height:auto;overflow:visible}
+  .axis{stroke:var(--line);stroke-width:1}
+  .tick{font-size:10.5px;fill:var(--muted)}
+  .dot{cursor:pointer;transition:opacity .15s}
+  .dot:hover{opacity:.75}
+  .bubble-label{font-size:10px;fill:var(--ink);pointer-events:none}
+  .rank{list-style:none;margin:0;padding:0;max-height:520px;overflow:auto}
+  .rank li{display:grid;grid-template-columns:20px 1fr 74px 68px;gap:8px;align-items:center;
+           padding:5px 4px;border-bottom:1px solid #f0ece5;cursor:pointer;font-size:13px}
+  .rank li:hover{background:#fbf9f5}
+  .rank .n{color:var(--muted);font-size:11px;text-align:right}
+  .rank .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .bar{height:7px;border-radius:4px;background:#eee9e0;position:relative;overflow:hidden}
+  .bar i{position:absolute;top:0;bottom:0;left:0;border-radius:4px;display:block}
+  .num{text-align:right;font-variant-numeric:tabular-nums;font-size:12px}
+  .strip{display:flex;flex-wrap:wrap;gap:3px;margin-top:6px}
+  .sq{width:13px;height:13px;border-radius:3px;cursor:default;position:relative}
+  .sq.hit{background:var(--up)}.sq.miss{background:var(--down)}.sq.even{background:var(--even)}
+  .legend{display:flex;gap:14px;font-size:11.5px;color:var(--muted);margin-top:10px;flex-wrap:wrap}
+  .legend span{display:flex;align-items:center;gap:5px}
+  .sw{width:10px;height:10px;border-radius:2px;display:inline-block}
+  table{border-collapse:collapse;width:100%;font-size:12.5px}
+  th{text-align:left;font-weight:500;color:var(--muted);font-size:11.5px;padding:6px 8px;
+     border-bottom:1px solid var(--line);white-space:nowrap}
+  td{padding:5px 8px;border-bottom:1px solid #f2eee8;font-variant-numeric:tabular-nums}
+  td.r{text-align:right}
+  .pill{display:inline-block;padding:1px 7px;border-radius:20px;font-size:11px;white-space:nowrap}
+  .pill.hit{background:var(--upbg);color:var(--up)}
+  .pill.miss{background:var(--downbg);color:var(--down)}
+  .pill.wait{background:#f0ece4;color:var(--muted)}
+  .pill.cov{background:#eef1f3;color:var(--accent)}
+  .tooltip{position:fixed;pointer-events:none;background:#1c1a17;color:#fff;font-size:12px;
+           padding:7px 10px;border-radius:6px;opacity:0;transition:opacity .1s;z-index:9;
+           white-space:pre;line-height:1.45;max-width:280px}
+  .err{background:var(--downbg);border:1px solid #e8c9c5;color:var(--down);
+       padding:12px 14px;border-radius:8px;font-size:13px}
+  select,button.ghost{font:inherit;font-size:13px;padding:5px 10px;border:1px solid var(--line);
+        border-radius:7px;background:var(--card);color:var(--ink);cursor:pointer}
+  .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+</style>
+</head>
+<body>
+<header>
+  <h1>各家方案观察 <small id="sub">倪發財转发方案</small></h1>
+  <div class="tabs">
+    <button class="tab on" data-p="all">全览 · 谁值得跟</button>
+    <button class="tab" data-p="one">单家 · 走势与连挂</button>
+    <button class="tab" data-p="day">当期 · 今天这一批</button>
+  </div>
+</header>
+<main>
+  <div class="panel on" id="p-all"><div id="all-body">正在读库…</div></div>
+  <div class="panel" id="p-one">
+    <div class="row"><select id="pick"></select><span id="one-hint" style="color:var(--muted);font-size:12px"></span></div>
+    <div id="one-body"></div>
+  </div>
+  <div class="panel" id="p-day"><div id="day-body">正在读库…</div></div>
+</main>
+<div class="tooltip" id="tip"></div>
+
+<script>
+const $ = s => document.querySelector(s);
+const tip = $('#tip');
+const SNAP = window.__SNAPSHOT__ || null;
+
+function showTip(e, text){
+  tip.textContent = text; tip.style.opacity = 1;
+  const pad = 14, w = tip.offsetWidth, h = tip.offsetHeight;
+  let x = e.clientX + pad, y = e.clientY + pad;
+  if (x + w > innerWidth - 8) x = e.clientX - w - pad;
+  if (y + h > innerHeight - 8) y = e.clientY - h - pad;
+  tip.style.left = x + 'px'; tip.style.top = y + 'px';
+}
+const hideTip = () => { tip.style.opacity = 0; };
+
+const money = v => v == null ? '—' : (v >= 0 ? '' : '−') + Math.abs(Math.round(v)).toLocaleString('zh-CN');
+const pct = v => v == null ? '—' : (v * 100).toFixed(1) + '%';
+const odds = v => v == null ? '—' : v.toFixed(2);
+const cls = v => v == null ? '' : (v > 0 ? 'up' : v < 0 ? 'down' : '');
+
+async function api(path){
+  if (SNAP){
+    if (path.startsWith('/api/overview')) return SNAP.overview;
+    if (path.startsWith('/api/source')){
+      const nm = decodeURIComponent((path.split('name=')[1] || ''));
+      return (SNAP.source_map || {})[nm] || {error:'快照里没有这一家'};
+    }
+    if (path.startsWith('/api/day')) return SNAP.day || {error:'快照不含当期'};
+    if (path.startsWith('/api/days')) return SNAP.days || [];
+  }
+  const r = await fetch(path);
+  return r.json();
+}
+
+// ---------- 全览 ----------
+function scatter(sources){
+  const W = 620, H = 400, M = {l:52, r:18, t:14, b:44};
+  const ok = sources.filter(s => s.hit_rate != null && s.avg_odds_lo != null && s.decided >= 1);
+  const xs = ok.map(s => s.avg_odds_lo), ys = ok.map(s => s.hit_rate);
+  const x0 = 1.4, x1 = Math.max(3.6, ...xs) * 1.05;
+  const y0 = 0.2, y1 = Math.min(1, Math.max(0.9, ...ys) + .05);
+  const maxNet = Math.max(...ok.map(s => Math.abs(s.net_lo || 0)), 1);
+  const X = v => M.l + (v - x0) / (x1 - x0) * (W - M.l - M.r);
+  const Y = v => H - M.b - (v - y0) / (y1 - y0) * (H - M.t - M.b);
+
+  // 保本线：命中率 × 均赔 = 1，线上方才是正的期望
+  let path = '';
+  for (let i = 0; i <= 60; i++){
+    const xv = x0 + (x1 - x0) * i / 60, yv = 1 / xv;
+    if (yv < y0 || yv > y1) continue;
+    path += (path ? 'L' : 'M') + X(xv).toFixed(1) + ' ' + Y(yv).toFixed(1);
+  }
+  let g = `<svg viewBox="0 0 ${W} ${H}" role="img">`;
+  g += `<text x="${M.l}" y="10" class="tick">命中率</text>`;
+  for (let v = y0; v <= y1 + 1e-9; v += 0.1){
+    g += `<line class="axis" x1="${M.l}" y1="${Y(v)}" x2="${W-M.r}" y2="${Y(v)}" opacity=".55"/>`;
+    g += `<text class="tick" x="${M.l-8}" y="${Y(v)+3.5}" text-anchor="end">${(v*100).toFixed(0)}%</text>`;
+  }
+  for (let v = Math.ceil(x0*2)/2; v <= x1; v += 0.5){
+    g += `<text class="tick" x="${X(v)}" y="${H-M.b+16}" text-anchor="middle">${v.toFixed(1)}</text>`;
+  }
+  g += `<text class="tick" x="${(W-M.r+M.l)/2}" y="${H-8}" text-anchor="middle">平均含本金赔率（下限）</text>`;
+  g += `<path d="${path}" fill="none" stroke="#c9a227" stroke-width="1.6" stroke-dasharray="5 4"/>`;
+  const mid = (x0 + x1) / 2;
+  g += `<text class="tick" x="${X(mid)+4}" y="${Y(1/mid)-7}" fill="#a2861f">保本线 · 线上方才赚钱</text>`;
+
+  // 只给最悬殊的几家挂名字，并做简单避让，免得一堆字压在一起
+  const placed = [], names = [];
+  const radius = s => 4 + 11 * Math.sqrt(Math.abs(s.net_lo || 0) / maxNet);
+  ok.forEach(s => {
+    const r = radius(s);
+    const col = (s.net_lo || 0) > 0 ? '#1f7a4d' : (s.net_lo || 0) < 0 ? '#b23b3b' : '#9a927f';
+    g += `<circle class="dot" cx="${X(s.avg_odds_lo)}" cy="${Y(s.hit_rate)}" r="${r}"
+            fill="${col}" fill-opacity=".52" stroke="${col}" stroke-width="1.2"
+            data-tip="${s.source}\n命中率 ${pct(s.hit_rate)} · 均赔 ${odds(s.avg_odds_lo)}\n模拟净盈亏 ${money(s.net_lo)} 元 · ${s.decided} 期\n概算保本需 ${pct(1/(s.avg_odds_lo||1))}"/>`;
+  });
+  [...ok].sort((a, b) => Math.abs(b.net_lo || 0) - Math.abs(a.net_lo || 0)).slice(0, 9).forEach(s => {
+    const cx = X(s.avg_odds_lo), cy = Y(s.hit_rate), r = radius(s);
+    const w = s.source.length * 11.5, h = 12;
+    const spots = [[cx + r + 4, cy + 4, 'start'], [cx - r - 4, cy + 4, 'end'],
+                   [cx, cy - r - 6, 'middle'], [cx, cy + r + 13, 'middle']];
+    for (const [x, y, anchor] of spots){
+      const left = anchor === 'start' ? x : anchor === 'end' ? x - w : x - w / 2;
+      const box = [left - 1, y - h + 2, left + w + 1, y + 3];
+      if (box[0] < M.l - 40 || box[2] > W - 2) continue;
+      if (placed.some(p => !(box[2] < p[0] || box[0] > p[2] || box[3] < p[1] || box[1] > p[3]))) continue;
+      placed.push(box);
+      names.push(`<text class="bubble-label" x="${x}" y="${y}" text-anchor="${anchor}">${s.source}</text>`);
+      break;
+    }
+  });
+  g += names.join('');
+  g += '</svg>';
+  return g;
+}
+
+function renderAll(d){
+  const t = d.total;
+  const src = d.sources;
+  const ranked = [...src].filter(s => s.net_lo != null).sort((a, b) => b.net_lo - a.net_lo);
+  const maxAbs = Math.max(...ranked.map(s => Math.abs(s.net_lo)), 1);
+  const profitable = ranked.filter(s => s.net_lo > 0).length;
+
+  let h = `<div class="cards">
+    <div class="card"><div class="k">来源 / 系列</div><div class="v">${src.length} / ${src.reduce((a,s)=>a+s.series.length,0)}</div><div class="s">历史已判 ${t.decided} 期</div></div>
+    <div class="card"><div class="k">合计命中率</div><div class="v">${pct(t.hit_rate)}</div><div class="s">${t.wins} 中 · ${t.misses} 挂</div></div>
+    <div class="card"><div class="k">模拟净盈亏</div><div class="v ${cls(t.net_lo)}">${money(t.net_lo)}</div><div class="s">每期 ${Math.round(d.unit)} 元等额</div></div>
+    <div class="card"><div class="k">真赚钱的家数</div><div class="v">${profitable}<span style="font-size:14px;color:var(--muted)"> / ${ranked.length}</span></div><div class="s">按模拟净盈亏下限</div></div>
+  </div>`;
+
+  h += `<div class="grid2">
+    <div class="box"><h2>命中率 × 赔率</h2>
+      <p class="note">每个圈一家。横轴是平均含本金赔率，纵轴是命中率，圈越小样本越少，颜色是赚(绿)亏(红)。<b>黄线是保本线</b>——圈落在线上方才可能真的赚钱，线下方命中率再高也是亏的。</p>
+      ${scatter(src)}</div>
+    <div class="box"><h2>模拟净盈亏排名</h2>
+      <p class="note">每期固定 ${Math.round(d.unit)} 元、按各家原图报价折算的净额。点一家看它自己的走势。</p>
+      <ul class="rank" id="rank">${ranked.map((s, i) => {
+        const w = Math.abs(s.net_lo) / maxAbs * 100;
+        return `<li data-src="${s.source}">
+          <span class="n">${i+1}</span>
+          <span class="nm" title="${s.source}">${s.source}<span style="color:var(--muted);font-size:11px"> · ${s.decided}期</span></span>
+          <span class="bar"><i style="width:${w}%;background:${s.net_lo>0?'var(--up)':'var(--down)'}"></i></span>
+          <span class="num ${cls(s.net_lo)}">${money(s.net_lo)}</span></li>`;
+      }).join('')}</ul></div>
+  </div>`;
+
+  h += `<div class="box" style="margin-top:18px"><h2>全部来源 · 细目</h2>
+    <p class="note">“分类”沿用你原来的重点观察门限：命中率 ≥ ${(d.rules.minHit*100).toFixed(0)}%、均赔 ≥ ${d.rules.minOdds}、至少 ${d.rules.minDecided} 期、计资覆盖 ≥ ${(d.rules.minCoverage*100).toFixed(0)}%。</p>
+    <table><thead><tr><th>来源</th><th>分类</th><th class="r">已判</th><th class="r">命中率</th>
+      <th class="r">保本需</th><th class="r">均赔</th><th class="r">净盈亏</th><th class="r">回报率</th>
+      <th class="r">计资覆盖</th><th>系列</th></tr></thead><tbody>
+    ${[...src].sort((a,b)=>(b.decided-a.decided)).map(s=>`<tr>
+      <td><a href="#" data-src="${s.source}">${s.source}</a></td>
+      <td><span class="pill ${s.category==='重点观察'?'hit':s.category==='未盈利'||s.category==='无可算盈亏'?'wait':'cov'}">${s.category}</span></td>
+      <td class="r">${s.decided}</td><td class="r">${pct(s.hit_rate)}</td>
+      <td class="r" style="color:var(--muted)">${s.avg_odds_lo?pct(1/s.avg_odds_lo):'—'}</td>
+      <td class="r">${odds(s.avg_odds_lo)}</td>
+      <td class="r ${cls(s.net_lo)}">${money(s.net_lo)}</td>
+      <td class="r ${cls(s.roi_lo)}">${s.roi_lo==null?'—':pct(s.roi_lo)}</td>
+      <td class="r">${pct(s.coverage)}</td>
+      <td style="color:var(--muted);font-size:11.5px">${s.series.join('、')}</td></tr>`).join('')}
+    </tbody></table></div>`;
+
+  $('#all-body').innerHTML = h;
+  $('#rank').onclick = e => { const li = e.target.closest('li'); if(li) openSource(li.dataset.src); };
+  $('#all-body').querySelectorAll('a[data-src]').forEach(a =>
+    a.onclick = ev => { ev.preventDefault(); openSource(a.dataset.src); });
+  bindTips();
+}
+
+function bindTips(){
+  document.querySelectorAll('[data-tip]').forEach(el => {
+    el.onmousemove = e => showTip(e, el.dataset.tip);
+    el.onmouseleave = hideTip;
+  });
+}
+
+// ---------- 单家 ----------
+function equity(curve){
+  const W = 620, H = 250, M = {l:56, r:14, t:12, b:26};
+  if (!curve.length) return '<p class="note">这家还没有可计资的记录。</p>';
+  const lo = Math.min(0, ...curve.map(p => p.cum)), hi = Math.max(0, ...curve.map(p => p.cum));
+  const pad = (hi - lo) * .08 || 1;
+  const y0 = lo - pad, y1 = hi + pad;
+  const X = i => M.l + (i - 1) / Math.max(1, curve.length - 1) * (W - M.l - M.r);
+  const Y = v => H - M.b - (v - y0) / (y1 - y0) * (H - M.t - M.b);
+  let line = '', area = '';
+  curve.forEach((p, i) => {
+    const cmd = (i ? 'L' : 'M') + X(p.i).toFixed(1) + ' ' + Y(p.cum).toFixed(1);
+    line += cmd; area += cmd;
+  });
+  area += `L${X(curve.length)} ${Y(0).toFixed(1)}L${X(1)} ${Y(0).toFixed(1)}Z`;
+  let g = `<svg viewBox="0 0 ${W} ${H}">`;
+  for (let k = 0; k <= 4; k++){
+    const v = y0 + (y1 - y0) * k / 4;
+    g += `<line class="axis" x1="${M.l}" y1="${Y(v)}" x2="${W-M.r}" y2="${Y(v)}" opacity=".5"/>`;
+    g += `<text class="tick" x="${M.l-8}" y="${Y(v)+3.5}" text-anchor="end">${money(v)}</text>`;
+  }
+  g += `<line x1="${M.l}" y1="${Y(0)}" x2="${W-M.r}" y2="${Y(0)}" stroke="#8b8378" stroke-width="1"/>`;
+  g += `<path d="${area}" fill="${curve.at(-1).cum>=0?'#1f7a4d':'#b23b3b'}" fill-opacity=".10"/>`;
+  g += `<path d="${line}" fill="none" stroke="${curve.at(-1).cum>=0?'#1f7a4d':'#b23b3b'}" stroke-width="1.8"/>`;
+  const peaks = curve.filter(p => p.cum > 0);
+  if (peaks.length){
+    const peak = Math.max(...curve.map(p => p.cum));
+    const after = curve.slice(curve.findIndex(p => p.cum === peak));
+    const dd = Math.min(...after.map(p => p.cum));
+    g += `<text class="tick" x="${W-M.r}" y="${M.t+4}" text-anchor="end">最高 ${money(peak)} · 之后最深回撤 ${money(dd-peak)}</text>`;
+  }
+  g += `<text class="tick" x="${M.l}" y="${H-6}">${curve[0].date} → ${curve.at(-1).date}，共 ${curve.length} 期</text>`;
+  g += '</svg>';
+  return g;
+}
+
+function strip(curve){
+  const tail = curve.slice(-90);
+  return `<div class="strip">${tail.map(p =>
+    `<span class="sq ${p.kind==='命中'?'hit':p.kind==='未中'?'miss':'even'}"
+      data-tip="${p.date} ${p.series}\n${p.raw||''}\n${p.kind}${p.odds?' · 赔 '+odds(p.odds):''} · 净 ${money(p.net)}"></span>`
+  ).join('')}</div>
+  <div class="legend"><span><i class="sw" style="background:var(--up)"></i>中</span>
+  <span><i class="sw" style="background:var(--down)"></i>挂</span>
+  <span><i class="sw" style="background:var(--even)"></i>保本</span>
+  <span>左旧右新，最近 90 期。原图写“否N”的按连挂 N 期摊开。</span></div>`;
+}
+
+function renderOne(d){
+  if (d.error){ $('#one-body').innerHTML = `<div class="err">${d.error}</div>`; return; }
+  const m = d.metrics;
+  const need = m.avg_odds_lo ? 1 / m.avg_odds_lo : null;
+  let h = `<div class="cards">
+    <div class="card"><div class="k">已判期数</div><div class="v">${m.decided}</div><div class="s">${m.wins} 中 / ${m.misses} 挂 / ${m.even} 保本</div></div>
+    <div class="card"><div class="k">命中率</div><div class="v">${pct(m.hit_rate)}</div><div class="s">保本需 ${pct(need)}</div></div>
+    <div class="card"><div class="k">平均含本赔率</div><div class="v">${odds(m.avg_odds_lo)}</div><div class="s">${m.quotes} 条报价</div></div>
+    <div class="card"><div class="k">模拟净盈亏</div><div class="v ${cls(m.net_lo)}">${money(m.net_lo)}</div><div class="s">投入 ${money(m.stake)}</div></div>
+    <div class="card"><div class="k">分类</div><div class="v" style="font-size:16px;padding-top:5px">${m.category}</div><div class="s">计资覆盖 ${pct(m.coverage)}</div></div>
+  </div>`;
+
+  h += `<div class="grid2">
+    <div class="box"><h2>资金曲线</h2>
+      <p class="note">每期固定投入，累计净额。看的是“一路走上来”还是“冲高之后回吐”。</p>
+      ${equity(d.curve)}</div>
+    <div class="box"><h2>连中连挂</h2>
+      <p class="note">一行到底比翻表快：哪里一长串红，就是连挂；哪里一长串绿，就是连中。</p>
+      ${strip(d.curve)}</div>
+  </div>`;
+
+  if (d.series.length > 1){
+    h += `<div class="box" style="margin-top:18px"><h2>同一家的系列对比</h2>
+      <p class="note">同一家不同产品分开算，别被合并的数字带偏。</p>
+      <table><thead><tr><th>系列</th><th class="r">已判</th><th class="r">命中率</th>
+        <th class="r">均赔</th><th class="r">净盈亏</th><th class="r">回报率</th><th>分类</th></tr></thead><tbody>
+      ${d.series.map(s=>`<tr><td>${s.series}</td><td class="r">${s.decided}</td>
+        <td class="r">${pct(s.hit_rate)}</td><td class="r">${odds(s.avg_odds_lo)}</td>
+        <td class="r ${cls(s.net_lo)}">${money(s.net_lo)}</td>
+        <td class="r ${cls(s.roi_lo)}">${s.roi_lo==null?'—':pct(s.roi_lo)}</td>
+        <td><span class="pill ${s.category==='重点观察'?'hit':'wait'}">${s.category}</span></td></tr>`).join('')}
+      </tbody></table></div>`;
+  }
+
+  h += `<div class="box" style="margin-top:18px"><h2>最近 40 期</h2>
+    <p class="note">原样照录，便于跟原图对照。</p>
+    <table><thead><tr><th>日期</th><th>系列</th><th>方案</th><th class="r">赔率</th>
+      <th class="r">净额</th><th class="r">累计</th><th>结果</th></tr></thead><tbody>
+    ${[...d.curve].slice(-40).reverse().map(p=>`<tr>
+      <td>${p.date}</td><td style="color:var(--muted)">${p.series}</td>
+      <td style="max-width:260px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${p.raw||''}</td>
+      <td class="r">${odds(p.odds)}</td>
+      <td class="r ${cls(p.net)}">${money(p.net)}</td>
+      <td class="r ${cls(p.cum)}">${money(p.cum)}</td>
+      <td><span class="pill ${p.kind==='命中'?'hit':p.kind==='未中'?'miss':'wait'}">${p.kind}</span></td></tr>`).join('')}
+    </tbody></table></div>`;
+  $('#one-body').innerHTML = h;
+  bindTips();
+}
+
+let OVERVIEW = null;
+async function openSource(name){
+  document.querySelectorAll('.tab').forEach(t => t.classList.toggle('on', t.dataset.p === 'one'));
+  document.querySelectorAll('.panel').forEach(p => p.classList.toggle('on', p.id === 'p-one'));
+  $('#pick').value = name;
+  const d = await api('/api/source?name=' + encodeURIComponent(name));
+  renderOne(d);
+}
+
+// ---------- 当期 ----------
+function renderDay(d){
+  if (d.error){ $('#day-body').innerHTML = `<div class="err">${d.error}</div>`; return; }
+  const byV = {};
+  d.plans.forEach(p => { const v = p.verdict || '待开奖'; byV[v] = (byV[v]||0)+1; });
+  const done = (byV['命中']||0)+(byV['仅防守']||0)+(byV['未中']||0);
+  let h = `<div class="cards">
+    <div class="card"><div class="k">销售日</div><div class="v" style="font-size:17px;padding-top:6px">${d.sale_date}</div><div class="s">${d.matches.length} 场 · ${d.sources.length} 家</div></div>
+    <div class="card"><div class="k">已判整单</div><div class="v">${done}</div><div class="s">共 ${d.plans.length} 单</div></div>
+    <div class="card"><div class="k">主选中</div><div class="v up">${byV['命中']||0}</div><div class="s">仅防守 ${byV['仅防守']||0}</div></div>
+    <div class="card"><div class="k">未中</div><div class="v down">${byV['未中']||0}</div><div class="s">待开奖 ${byV['待开奖']||0}</div></div>
+  </div>`;
+  h += `<div class="box"><h2>这一批各家成绩</h2>
+    <p class="note">同一天里谁中谁挂，单看这一列就够。</p>
+    <table><thead><tr><th>来源</th><th class="r">单数</th><th class="r">中</th><th class="r">仅防守</th>
+      <th class="r">未中</th><th class="r">待开奖</th><th class="r">命中率</th></tr></thead><tbody>
+    ${d.sources.map(s=>`<tr><td>${s.source}</td><td class="r">${s.n}</td>
+      <td class="r up">${s['命中']||0}</td><td class="r">${s['仅防守']||0}</td>
+      <td class="r down">${s['未中']||0}</td><td class="r" style="color:var(--muted)">${s['待开奖']||0}</td>
+      <td class="r">${s.hit_rate==null?'—':pct(s.hit_rate)}</td></tr>`).join('')}
+    </tbody></table></div>`;
+  h += `<div class="box" style="margin-top:18px"><h2>逐单明细</h2>
+    <p class="note">一腿不中整单即挂。串关规则：每场均中才算主选中。</p>
+    <table><thead><tr><th>编号</th><th>来源 / 系列</th><th>原文</th><th>全部腿</th>
+      <th class="r">图注金额</th><th>判定</th></tr></thead><tbody>
+    ${d.plans.map(p=>`<tr>
+      <td style="color:var(--muted);font-size:11px">${p.id}</td>
+      <td>${p.source}<span style="color:var(--muted)"> / ${p.series}</span></td>
+      <td style="max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${p.raw||''}</td>
+      <td style="color:var(--muted);font-size:11.5px">${p.legs.map(l=>l.match_number+' '+l.selection).join(' · ')}</td>
+      <td class="r">${p.shown_amount==null?'—':Math.round(p.shown_amount)}</td>
+      <td><span class="pill ${p.verdict==='命中'?'hit':p.verdict==='未中'?'miss':'wait'}">${p.verdict||'待开奖'}</span></td></tr>`).join('')}
+    </tbody></table></div>`;
+  $('#day-body').innerHTML = h;
+}
+
+// ---------- 启动 ----------
+function switchTab(name){
+  document.querySelectorAll('.tab').forEach(x => x.classList.toggle('on', x.dataset.p === name));
+  document.querySelectorAll('.panel').forEach(p => p.classList.toggle('on', p.id === 'p-' + name));
+}
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => switchTab(t.dataset.p));
+$('#pick').onchange = e => openSource(e.target.value);
+
+(async () => {
+  try{
+    const d = await api('/api/overview');
+    if (d.error) throw new Error(d.error);
+    OVERVIEW = d;
+    $('#sub').textContent = `${d.sources.length} 家 · ${d.sources.reduce((a,s)=>a+s.series.length,0)} 个系列 · 每期模拟 ${Math.round(d.unit)} 元`;
+    $('#pick').innerHTML = [...d.sources].sort((a,b)=>a.source.localeCompare(b.source,'zh'))
+      .map(s => `<option>${s.source}</option>`).join('');
+    renderAll(d);
+    const day = await api('/api/day');
+    if (!day.error) renderDay(day); else $('#day-body').innerHTML = `<div class="err">${day.error}</div>`;
+    // 支持 #one=来源 或 #day 直接进到某一页，方便收藏和分享
+    const start = (SNAP && SNAP.start) || decodeURIComponent(location.hash.slice(1));
+    if (start.startsWith('one=')) openSource(start.slice(4));
+    else if (start === 'day') switchTab('day');
+  } catch(e){
+    $('#all-body').innerHTML = `<div class="err">读库失败：${e.message}</div>`;
+  }
+})();
+</script>
+</body>
+</html>

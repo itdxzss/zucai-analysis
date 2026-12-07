@@ -7,3 +7,10 @@
 !/outputs/01a20664-5e7d-7ce0-b3f4-d0fd379ad8a5/足彩六爻与大六壬实测.xlsx
 !/outputs/01a20664-5e7d-7ce0-b3f4-d0fd379ad8a5/.留档/起卦.py
 !/outputs/01a20664-5e7d-7ce0-b3f4-d0fd379ad8a5/.留档/赛前原件.sqlite3
+# 各家方案观察：只跟踪方案库的源码。库文件（方案.db）随时可由三处原件重建，
+# 方案看板.html 是快照.py 的导出物，两者都不入库。
+!/outputs/倪發財跟单盈亏/各家方案观察/系统/
+!/outputs/倪發財跟单盈亏/各家方案观察/系统/**/*.py
+!/outputs/倪發財跟单盈亏/各家方案观察/系统/**/*.sql
+!/outputs/倪發財跟单盈亏/各家方案观察/系统/**/*.md
+!/outputs/倪發財跟单盈亏/各家方案观察/系统/web/index.html

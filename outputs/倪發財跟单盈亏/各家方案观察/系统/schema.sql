@@ -1,0 +1,134 @@
+-- 各家方案观察 · 方案库
+-- 原件：历史资料/*_往期转录.json、收单记录/*.json、赛果记录/*.json
+-- Excel 由本库导出，不再是原件。
+
+PRAGMA foreign_keys = ON;
+
+CREATE TABLE IF NOT EXISTS settings (
+  key   TEXT PRIMARY KEY,
+  value TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS sources (
+  id   INTEGER PRIMARY KEY,
+  name TEXT NOT NULL UNIQUE
+);
+
+CREATE TABLE IF NOT EXISTS series (
+  id        INTEGER PRIMARY KEY,
+  source_id INTEGER NOT NULL REFERENCES sources(id),
+  name      TEXT NOT NULL UNIQUE
+);
+
+-- 往期原图（历史资料的 sources 段）
+CREATE TABLE IF NOT EXISTS image_archives (
+  sale_date    TEXT NOT NULL,
+  seq          TEXT NOT NULL,
+  batch        TEXT,
+  source_name  TEXT,
+  series_name  TEXT,
+  path         TEXT,
+  sha256       TEXT,
+  duplicate_of TEXT,
+  note         TEXT,
+  PRIMARY KEY (sale_date, seq)
+);
+
+-- 往期逐行转录（历史资料的 rows 段）
+CREATE TABLE IF NOT EXISTS history_rows (
+  id             TEXT PRIMARY KEY,
+  batch          TEXT NOT NULL,
+  series_id      INTEGER NOT NULL REFERENCES series(id),
+  play_date      TEXT NOT NULL,
+  day_index      INTEGER,
+  image_row      INTEGER,
+  plan           TEXT,
+  method         TEXT,
+  stake          REAL,
+  amount         TEXT,
+  score          TEXT,
+  result_printed TEXT,
+  kind           TEXT,
+  quality        TEXT,
+  note           TEXT,
+  sweep_grade    TEXT
+);
+CREATE INDEX IF NOT EXISTS ix_history_series ON history_rows(series_id, play_date);
+
+-- 当期赛程
+CREATE TABLE IF NOT EXISTS matches (
+  mid       INTEGER PRIMARY KEY,
+  sale_date TEXT NOT NULL,
+  number    TEXT NOT NULL,
+  league    TEXT,
+  home      TEXT,
+  away      TEXT,
+  kickoff   TEXT,
+  line      REAL,
+  url       TEXT,
+  schedule_url TEXT
+);
+CREATE INDEX IF NOT EXISTS ix_matches_day ON matches(sale_date, number);
+
+-- 官方开奖回执
+CREATE TABLE IF NOT EXISTS match_results (
+  mid      INTEGER PRIMARY KEY REFERENCES matches(mid),
+  state    TEXT,
+  ft       TEXT,
+  ht       TEXT,
+  had      TEXT,
+  hhad     TEXT,
+  ttg      TEXT,
+  hafu     TEXT,
+  crs      TEXT,
+  checked  TEXT,
+  evidence TEXT
+);
+
+-- 当期收单原图
+CREATE TABLE IF NOT EXISTS images (
+  sale_date    TEXT NOT NULL,
+  seq          TEXT NOT NULL,
+  source_name  TEXT,
+  series_name  TEXT,
+  path         TEXT,
+  received     TEXT,
+  sha256       TEXT,
+  duplicate_of TEXT,
+  PRIMARY KEY (sale_date, seq)
+);
+
+-- 当期方案（整单）
+CREATE TABLE IF NOT EXISTS plans (
+  id           TEXT PRIMARY KEY,
+  sale_date    TEXT NOT NULL,
+  series_id    INTEGER NOT NULL REFERENCES series(id),
+  received     TEXT,
+  evidence     TEXT,
+  raw          TEXT,
+  shown_stake  REAL,
+  shown_amount REAL,
+  printed      TEXT,
+  note         TEXT,
+  image_ids    TEXT
+);
+
+CREATE TABLE IF NOT EXISTS legs (
+  plan_id    TEXT NOT NULL REFERENCES plans(id) ON DELETE CASCADE,
+  seq        INTEGER NOT NULL,
+  match_number TEXT NOT NULL,
+  selection  TEXT,
+  main_json  TEXT,
+  cover_json TEXT,
+  cover_text TEXT,
+  PRIMARY KEY (plan_id, seq)
+);
+
+-- 当期整单判定（由程序按官方赛果计算，可随时重算）
+CREATE TABLE IF NOT EXISTS plan_results (
+  plan_id     TEXT PRIMARY KEY REFERENCES plans(id) ON DELETE CASCADE,
+  verdict     TEXT NOT NULL,
+  leg_verdicts TEXT,
+  basis       TEXT,
+  computed_at TEXT
+);
