@@ -21,25 +21,10 @@ OUT = ROOT / "方案看板.html"
 
 def main():
     con = connect()
-    days = 取数.day_list(con)
-    ov = 取数.overview(con)
-    # 把每一家的明细一起装进去，这份单文件才能点进任何一家看走势。
-    # recent 与 curve 尾部重复，这里不带，省一半体积。
-    per = {}
-    for s in ov["sources"]:
-        d = 取数.source_detail(con, s["source"])
-        if d:
-            d.pop("recent", None)
-            per[s["source"]] = d
-    snap = {
-        "overview": ov,
-        "days": days,
-        "day": 取数.day_view(con, days[0]) if days else {"error": "库里还没有当期收单"},
-        "source_map": per,
-    }
+    snap = 取数.bundle(con)          # 页面会请求的每个地址都先算好，跟本地服务是同一份数据
     con.close()
     html = (SYS / "web" / "index.html").read_text()
-    blob = json.dumps(snap, ensure_ascii=False, default=str)
+    blob = json.dumps(snap, ensure_ascii=False, default=str).replace("</", "<\\/")
     html = html.replace("<script>", f"<script>window.__SNAPSHOT__ = {blob};</script>\n<script>", 1)
     OUT.write_text(html)
     print(f"已生成 {OUT}（{OUT.stat().st_size/1024:.0f} KB）")

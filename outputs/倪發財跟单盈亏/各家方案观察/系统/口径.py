@@ -1,13 +1,18 @@
-"""判定口径。
+"""判定口径。所有"怎么算"的规则都在这里，页面和对账都从这里取。
 
-历史部分逐字移植自 维护/复核历史汇总.py 的 odds()、judge()、expected()，
-当期部分移植自 维护/生成观察表.mjs 的 judgeOne() 与整单判定优先级。
 改这里的规则等于改口径，改完必须跑一次 对账.py。
+
+两类数据，分开看：
+- 自报历史：各家战绩图上的往期记录。没有赛前证据，一律当"存疑"，只作参考。
+- 实测：我们赛前收到的单，按体彩官方赛果判定。真假只能靠这部分验证。
 """
+import math
 import re
 from decimal import Decimal as D, ROUND_HALF_UP
 
-# 各家原图末栏的“中”字。带 .0 的是系列名，缺 .0 的按来源名兜底。
+# ---------- 自报历史：原图末栏怎么读 ----------
+
+# 各家原图末栏的"中"字。带 .0 的是系列名，缺 .0 的按来源名兜底。
 WIN_MARK = dict(
     粉萝="粉萝", 风拾铃="风拾铃", 钢索球="钢索", 刺梨足球="刺梨", 惊鸿="惊鸿",
     柠檬="柠檬", 东方明珠="东方明珠", 皇冠进球="皇冠", 人工智能="人工智能",
@@ -24,8 +29,17 @@ WIN_MARK.update({
     "红心城": "红心", "好财运": "好财运", "彩红": "彩红",
 })
 
+# 原图上的笔误，用户确认按"中"算（12-07）：粉萝有三行写成"菠萝"。
+WIN_ALIAS = {"粉萝": ("菠萝",)}
+
+# 不带数字、但表示没中的写法。12-07 按官方比分核过能查到的 15 条：爆冷 12 条、
+# 双爆冷、周期、大黑各 1 条，全部至少错一场，都是挂。记录见 赛果复核/末栏特殊写法核对-20261207.md。
+# "止黑""期数""重启"查不到、意思也不确定，留待判。
+MISS_WORDS = {"否": 1, "爆冷": 1, "双爆冷": 1, "周期": 1, "大黑": 1}
+
+# 用户口径（12-07）：末栏出现数字的，数字是几，就是连续几期没中（"否2""周6"同理）。
+DIGITS = re.compile(r"[1-9][0-9]*")
 AMOUNT_RANGE = re.compile(r"([0-9]+(?:\.[0-9]+)?)(?:[–—～-]([0-9]+(?:\.[0-9]+)?))?")
-MISS_MARK = re.compile(r"(?:否)?([1-9][0-9]*)")
 
 
 def cents(x):
@@ -33,7 +47,7 @@ def cents(x):
 
 
 def odds_of(row):
-    """含本金赔率区间。只有“方案”行且投入、金额都在时才可折算。"""
+    """含本金赔率区间。只有"方案"行且投入、金额都在时才可折算。"""
     stake, amount = row.get("stake"), row.get("amount")
     if row.get("kind") != "方案" or not stake or amount is None:
         return None
@@ -45,20 +59,50 @@ def odds_of(row):
 
 
 def verdict_of(row):
-    """回读原图末栏得到 (判定, 连续未中期数)。"""
-    mark = str(row.get("result_printed") or "")
+    """回读原图末栏，得到 (判定, 期数)。判定：命中 / 未中 / 保本 / 待判 / 休息。"""
     if row.get("kind") != "方案":
         return "休息", 0
+    if row.get("override_verdict"):
+        v = row["override_verdict"]
+        return v, int(row.get("override_n") or (1 if v != "待判" else 0))
     if row.get("sweep_grade") in ("命中", "未中"):
         return row["sweep_grade"], 1
-    if mark == WIN_MARK.get(row.get("series"), WIN_MARK.get(row.get("source"))):
+    mark = str(row.get("result_printed") or "").strip()
+    source = row.get("source")
+    if mark == WIN_MARK.get(row.get("series"), WIN_MARK.get(source)) \
+            or mark in WIN_ALIAS.get(source, ()):
         return "命中", 1
     if mark == "人工保本":
         return "保本", 1
-    if mark == "否":
-        return "未中", 1
-    m = MISS_MARK.fullmatch(mark)
-    return ("未中", int(m[1])) if m else ("待判", 0)
+    if mark in MISS_WORDS:
+        return "未中", MISS_WORDS[mark]
+    m = DIGITS.search(mark)
+    if m:
+        return "未中", int(m[0])
+    return "待判", 0
+
+
+def mark_rule(row):
+    """给"口径说明"页用：这一行末栏是按哪条规则读的。"""
+    if row.get("kind") != "方案":
+        return "休息行"
+    if row.get("override_verdict"):
+        return "补判"
+    if row.get("sweep_grade") in ("命中", "未中"):
+        return "扫盘复盘"
+    mark = str(row.get("result_printed") or "").strip()
+    source = row.get("source")
+    if mark == WIN_MARK.get(row.get("series"), WIN_MARK.get(source)):
+        return "本家中字"
+    if mark in WIN_ALIAS.get(source, ()):
+        return "笔误按中"
+    if mark == "人工保本":
+        return "保本"
+    if mark in MISS_WORDS:
+        return "没中字样"
+    if DIGITS.search(mark):
+        return "数字=连挂期数"
+    return "待判"
 
 
 def _assign_take(r, priced, unit):
@@ -78,19 +122,21 @@ def _assign_take(r, priced, unit):
 
 
 def evaluate(recs, unit):
-    """按一家（或一系列）的全部行算统计量。返回 dict，字段与 Excel 各列同名。"""
+    """按一家（或一系列）的全部自报行算统计量。"""
     unit = D(str(unit))
     for r in recs:
         r["verdict"], r["n"] = verdict_of(r)
         r["odds"] = odds_of(r)
 
-    # 原表口径：有没有报价按“系列”判断，不是按来源。整系列一条报价都没有，
+    # 有没有报价按"系列"判断，不是按来源。整系列一条报价都没有，
     # 该系列一律不计资——否则会拿别家的赔率去推这个系列。
     by_series = {}
     for r in recs:
         by_series.setdefault(r.get("series"), []).append(r)
+    any_priced = False
     for group in by_series.values():
         priced = any(r["odds"] for r in group)
+        any_priced = any_priced or priced
         for r in group:
             _assign_take(r, priced, unit)
 
@@ -111,6 +157,7 @@ def evaluate(recs, unit):
         return float(x) if isinstance(x, D) else x
 
     decided = wins + miss + even
+    dates = [r["play_date"] for r in recs if r.get("kind") == "方案" and r.get("play_date")]
     return {
         "hit_rate": num(wins / (wins + miss) if wins + miss else None),
         "row_hit_rate": num(wins / (wins + miss_rows) if wins + miss_rows else None),
@@ -134,11 +181,55 @@ def evaluate(recs, unit):
         "row_net_lo": num(cents(ret[0]) - unit * len(sim)) if sim else None,
         "rows": sum(r["kind"] == "方案" for r in recs),
         "funded_rows": len(sim),
-        "priced": priced,
+        "priced": any_priced,
+        "first_date": min(dates) if dates else None,
+        "last_date": max(dates) if dates else None,
     }
 
 
-# ---------- 当期：按官方赛果判逐腿与整单 ----------
+def period_seq(recs):
+    """evaluate() 之后调用。把逐行记录摊成逐期：未中写 N 的摊成 N 期。按日期排好序传进来。"""
+    out = []
+    for r in recs:
+        if r["verdict"] in ("命中", "保本"):
+            out.append((r, r["verdict"]))
+        elif r["verdict"] == "未中":
+            out.extend((r, "未中") for _ in range(r["n"]))
+    return out
+
+
+def recent_rate(recs, k=30):
+    """最近 k 期（摊开后）的命中率，保本不进分母。"""
+    seq = [v for _, v in period_seq(recs) if v != "保本"][-k:]
+    if not seq:
+        return None, 0
+    return sum(v == "命中" for v in seq) / len(seq), len(seq)
+
+
+# ---------- 实测：按官方赛果判逐腿与整单 ----------
+
+WDL = lambda x, y: "胜" if x > y else "平" if x == y else "负"   # noqa: E731
+CRS_LISTED = {
+    "胜": {"1:0", "2:0", "2:1", "3:0", "3:1", "3:2", "4:0", "4:1", "4:2", "5:0", "5:1", "5:2"},
+    "平": {"0:0", "1:1", "2:2", "3:3"},
+    "负": {"0:1", "0:2", "1:2", "0:3", "1:3", "2:3", "0:4", "1:4", "2:4", "0:5", "1:5", "2:5"},
+}
+
+
+def markets_from_score(ht, ft, line):
+    """常规时间半场、全场比分和主队让球数 → 各玩法结果。正式开奖出来以前用。"""
+    h, a = map(int, ft.split(":"))
+    hh, ha = map(int, ht.split(":"))
+    had = WDL(h, a)
+    crs = f"{h}:{a}"
+    if crs not in CRS_LISTED[had]:
+        crs = had + "其他"
+    out = {"HAD": had, "TTG": str(h + a) if h + a < 7 else "7+",
+           "HAFU": WDL(hh, ha) + had, "CRS": crs}
+    if line is not None:
+        out["HHAD"] = WDL(h + float(line), a)
+    return out
+
 
 def judge_leg(leg, markets, state):
     if state == "无效":
@@ -169,3 +260,51 @@ def judge_plan(leg_verdicts):
         if v in leg_verdicts:
             return v
     return "命中"
+
+
+def elig_of(received, kickoffs):
+    """赛前 / 迟到 / 时间待证。收到时间早于各腿里最早的开球，才算赛前单。"""
+    if not received or not kickoffs or any(not k for k in kickoffs):
+        return "时间待证"
+    return "赛前" if str(received)[:16] < min(str(k)[:16] for k in kickoffs) else "迟到"
+
+
+def wilson(k, n, z=1.645):
+    """命中率的 90% 区间（Wilson）。样本少时区间很宽，别只看中间那个数。"""
+    if not n:
+        return None, None
+    p = k / n
+    den = 1 + z * z / n
+    mid = (p + z * z / (2 * n)) / den
+    half = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / den
+    return max(0.0, mid - half), min(1.0, mid + half)
+
+
+# ---------- 结论：值不值得跟 ----------
+
+CONCLUSIONS = ["可跟", "观察中", "样本不足", "不跟", "存疑", "没收到单"]
+
+
+def conclude(live, xc_bad, hist_odds, rules):
+    """只用实测和对账下结论。自报历史不参与，只在页面上并排给参考。
+
+    返回 (结论, 理由)。
+    """
+    n = live.get("decided") or 0
+    if xc_bad:
+        return "存疑", f"战绩图与我们赛前收到的单有 {xc_bad} 处对不上"
+    if not live.get("plans"):
+        return "没收到单", "还没有收到过它的赛前单"
+    if n < rules["minLive"]:
+        return "样本不足", f"赛前单已判 {n} 单，满 {rules['minLive']} 单再下结论"
+    odds = live.get("avg_odds") or hist_odds
+    if not odds:
+        return "观察中", "没有报价，算不出保本线，只能看命中率"
+    be = 1 / odds
+    if live.get("net") is not None and live["net"] <= 0:
+        return "不跟", f"实测按图示金额模拟是亏的（{live['net']:,.0f} 元）"
+    if live["hit_rate"] < be:
+        return "不跟", f"实测命中率 {live['hit_rate']:.0%} 低于保本需要的 {be:.0%}"
+    if live["lo"] >= be:
+        return "可跟", f"实测命中率区间下限 {live['lo']:.0%} 也高于保本线 {be:.0%}"
+    return "观察中", f"实测在保本线 {be:.0%} 以上，但区间下限 {live['lo']:.0%} 还没过线"

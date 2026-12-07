@@ -1,107 +1,142 @@
-"""对账：把库里算出来的数字，跟《各家历史方案参考.xlsx》已经核对过的数字逐个比。
+"""对账：不经过数据库，直接从原件另算一遍，跟库里的数字逐家比。
 
     python3 -B 系统/对账.py
 
-全部一致才算建库成功。任何一格对不上，先别信页面。
+查的是"导入和汇总有没有出错"：去重、按系列判断有没有报价、展开连挂期数、
+计资金额、赛前/迟到、当期单数。末栏怎么读（verdict_of）和赔率怎么折（odds_of）
+是口径本身，两边共用 口径.py，不在这里重复定义。
+
+全部一致才算可信。任何一家对不上，先别信页面。
 """
+import json
 import math
 import sys
+from collections import defaultdict
+from decimal import Decimal as D
 from pathlib import Path
-
-from openpyxl import load_workbook
 
 SYS = Path(__file__).resolve().parent
 ROOT = SYS.parent
 sys.path.insert(0, str(SYS))
 
-from 导入 import connect                                   # noqa: E402
-from 口径 import evaluate                                   # noqa: E402
-
-# Excel 表头 → evaluate() 的字段
-COLS = {
-    2: "hit_rate", 3: "avg_odds_lo", 4: "net_lo", 5: "net_hi", 6: "stake",
-    7: "return_lo", 8: "computable", 9: "decided", 10: "wins", 11: "misses",
-    12: "even", 13: "pending", 14: "unfunded", 15: "quotes", 16: "avg_odds_hi",
-    17: "return_hi", 18: "roi_lo", 19: "row_hit_rate", 20: "row_net_lo",
-    21: "rows", 22: "miss_rows",
-}
-SUMMARY_ONLY = {"历史汇总", "命中率榜", "模拟盈亏榜", "历史索引", "原图与说明", "扫盘分项"}
+from 导入 import connect                     # noqa: E402
+from 口径 import verdict_of, odds_of, elig_of  # noqa: E402
+import 取数                                  # noqa: E402
 
 
-def same(a, b):
-    if b is None or b == "":
-        return a is None or a == ""
-    if isinstance(b, (int, float)):
-        return isinstance(a, (int, float)) and math.isclose(a, float(b), rel_tol=1e-9, abs_tol=1e-6)
-    return a == b
+def raw_history():
+    over = {}
+    f = ROOT / "维护" / "末栏补判.json"
+    if f.exists():
+        over = {x["id"]: x for x in json.loads(f.read_text()).get("rows", [])}
+    seen, rows = set(), []
+    for path in sorted((ROOT / "历史资料").glob("*_往期转录.json")):
+        for r in json.loads(path.read_text())["rows"]:
+            k = (r["group"], r["series"], r["date"], r["day_index"], r["plan"] or "", r["kind"])
+            if k in seen:
+                continue
+            seen.add(k)
+            o = over.get(r["id"], {})
+            rows.append({"source": r["group"], "series": r["series"], "kind": r["kind"],
+                         "result_printed": r.get("result_printed"), "sweep_grade": r.get("sweep_grade"),
+                         "stake": r.get("stake_printed"), "amount": r.get("amount_printed"),
+                         "override_verdict": o.get("verdict"), "override_n": o.get("n")})
+    return rows
 
 
-def load_rows(con, where="", args=()):
-    sql = ("SELECT h.*, s.name AS series, src.name AS source FROM history_rows h "
-           "JOIN series s ON s.id=h.series_id JOIN sources src ON src.id=s.source_id "
-           + where + " ORDER BY h.play_date, h.day_index, h.id")
-    return [dict(r) for r in con.execute(sql, args)]
+def recount(rows, unit):
+    """逐家：中、挂（期）、保本、待判、可计资投入、净额下限。"""
+    unit = D(str(unit))
+    priced = defaultdict(bool)
+    for r in rows:
+        r["v"], r["n"] = verdict_of(r)
+        r["q"] = odds_of(r)
+        if r["q"]:
+            priced[r["series"]] = True
+    out = defaultdict(lambda: {"wins": 0, "misses": 0, "even": 0, "pending": 0,
+                               "stake": D(0), "ret": D(0), "funded": 0})
+    for r in rows:
+        o = out[r["source"]]
+        if r["v"] == "命中":
+            o["wins"] += 1
+        elif r["v"] == "未中":
+            o["misses"] += r["n"]
+        elif r["v"] == "保本":
+            o["even"] += 1
+        elif r["v"] == "待判":
+            o["pending"] += 1
+        if not priced[r["series"]]:
+            continue
+        if r["v"] == "未中":
+            o["stake"] += unit * r["n"]
+            o["funded"] += 1
+        elif r["v"] == "保本":
+            o["stake"] += unit
+            o["ret"] += unit
+            o["funded"] += 1
+        elif r["v"] == "命中" and r["q"]:
+            o["stake"] += unit
+            o["ret"] += (unit * r["q"][0]).quantize(D("0.01"))
+            o["funded"] += 1
+    return out
 
 
-def prep(rows, unit):
-    return evaluate(rows, unit)
+def raw_current():
+    """逐家：当期单数、赛前单数。"""
+    out = defaultdict(lambda: {"plans": 0, "pre": 0})
+    for path in sorted((ROOT / "收单记录").glob("????-??-??.json")):
+        doc = json.loads(path.read_text())
+        ko = {m["number"]: m.get("kickoff") for m in doc.get("matches", [])}
+        for p in doc.get("plans", []):
+            o = out[p["group"]]
+            o["plans"] += 1
+            if elig_of(p.get("received"), [ko.get(l["number"]) for l in p["legs"]]) == "赛前":
+                o["pre"] += 1
+    return out
 
 
 def main():
     con = connect()
-    wb = load_workbook(ROOT / "各家历史方案参考.xlsx", data_only=True)
-    unit = wb["历史汇总"]["B4"].value
-    assert unit and unit > 0, "历史汇总 B4 的每期模拟金额读不到"
-    print(f"每期模拟金额 {unit} 元，口径以《各家历史方案参考.xlsx》为准\n")
-
+    unit = 取数.unit_of(con)
+    want = recount(raw_history(), unit)
+    cur = raw_current()
     checked = bad = 0
-    per_source = {}
 
-    for name in wb.sheetnames:
-        if name in SUMMARY_ONLY:
-            continue
-        ws = wb[name]
-        rows = load_rows(con, "WHERE src.name=?", (name,))
-        got = prep(rows, unit)
-        per_source[name] = got
-        for col, key in COLS.items():
-            want, actual = ws.cell(5, col).value, got[key]
-            checked += 1
-            if not same(actual, want):
-                bad += 1
-                print(f"  ✗ {name}!{ws.cell(5,col).coordinate} {key}: 库 {actual!r} ≠ 表 {want!r}")
-        # 多系列的来源，第 6 行起逐个系列
-        own = {x[0] for x in con.execute(
-            "SELECT s.name FROM series s JOIN sources src ON src.id=s.source_id "
-            "WHERE src.name=?", (name,))}
-        r = 6
-        while ws.cell(r, 1).value in own:
-            sname = ws.cell(r, 1).value
-            sub = prep(load_rows(con, "WHERE s.name=?", (sname,)), unit)
-            for col, key in COLS.items():
-                want, actual = ws.cell(r, col).value, sub[key]
-                checked += 1
-                if not same(actual, want):
-                    bad += 1
-                    print(f"  ✗ {name}/{sname}!{ws.cell(r,col).coordinate} {key}: 库 {actual!r} ≠ 表 {want!r}")
-            r += 1
-
-    # 首页合计
-    total = prep(load_rows(con), unit)
-    sh = wb["历史汇总"]
-    for col in range(2, 9):
-        want, actual = sh.cell(7, col).value, total[COLS[col]]
+    def cmp(where, key, a, b):
+        nonlocal checked, bad
         checked += 1
-        if not same(actual, want):
+        ok = (a is None and b is None) or (a is not None and b is not None and math.isclose(float(a), float(b), abs_tol=0.5))
+        if not ok:
             bad += 1
-            print(f"  ✗ 历史汇总!{sh.cell(7,col).coordinate} {COLS[col]}: 库 {actual!r} ≠ 表 {want!r}")
+            print(f"  ✗ {where} {key}：库 {a!r} ≠ 原件重算 {b!r}")
 
-    print(f"\n共比对 {checked} 格，不一致 {bad} 格。")
+    names = set(取数.sources(con)) | set(want) | set(cur)
+    for name in sorted(names):
+        m = 取数.evaluate(取数.history_rows(con, source=name), unit)
+        w = want.get(name)
+        if w:
+            for k in ("wins", "misses", "even", "pending"):
+                cmp(name, k, m[k], w[k])
+            cmp(name, "stake", m["stake"], w["stake"] if w["funded"] else None)
+            cmp(name, "net_lo", m["net_lo"], (w["ret"] - w["stake"]) if w["funded"] else None)
+        elif m["rows"]:
+            bad += 1
+            print(f"  ✗ {name}：库里有往期，原件里没有")
+        lv = 取数.live_stats(取数.live_plans(con, source=name), unit)
+        c = cur.get(name, {"plans": 0, "pre": 0})
+        cmp(name, "当期单数", lv["plans"], c["plans"])
+        cmp(name, "赛前单数", lv["pre"], c["pre"])
+
+    total = 取数.evaluate(取数.history_rows(con), unit)
+    print(f"共比对 {checked} 项，不一致 {bad} 项。")
     if bad:
         raise SystemExit("对账未通过")
-    print("对账通过：库与 Excel 完全一致。")
-    print(f"合计：{total['decided']} 期已判，命中率 "
-          f"{(total['hit_rate'] or 0)*100:.2f}%，模拟净盈亏下限 {total['net_lo']:,.0f} 元。")
+    lt = 取数.live_stats(取数.live_plans(con), unit)
+    print("对账通过：库与原件重算一致。")
+    print(f"自报：{total['decided']} 期已判，命中率 {(total['hit_rate'] or 0)*100:.2f}%，"
+          f"按图示金额模拟净额 {total['net_lo']:,.0f} 元（存疑，只作参考）；待判 {total['pending']} 行。")
+    print(f"实测：{lt['plans']} 单，赛前 {lt['pre']} 单，已判 {lt['decided']} 单，"
+          f"中 {lt['hits']}，仅防守 {lt['cover']}，挂 {lt['miss']}。")
 
 
 if __name__ == "__main__":

@@ -1,15 +1,17 @@
-"""建库 / 重建库。
+"""建库。每次都从原件整库重建，几秒钟的事，不会留下原件里已经删掉的旧数据。
 
-    python3 -B 系统/导入.py            # 建库（已存在则原地更新）
-    python3 -B 系统/导入.py --重建     # 删库重来
+    python3 -B 系统/导入.py
 
 只读原件，不写原件。原件永远是：
-    历史资料/*_往期转录.json
-    收单记录/*.json
-    赛果记录/*.json
+    历史资料/*_往期转录.json        各家战绩图上的往期（自报）
+    收单记录/YYYY-MM-DD.json        我们收到的当日方案（实测）
+    赛果记录/YYYY-MM-DD.json        体彩逐玩法开奖
+    赛果记录/完场比分/*.json        体彩完场比分（逐玩法开奖出来前先用）
+    维护/末栏补判.json              末栏写法不能直接判定时的补判
 """
 import json
 import os
+import re
 import sqlite3
 import sys
 from pathlib import Path
@@ -34,14 +36,17 @@ def connect():
     return con
 
 
-TABLES = ["plan_results", "legs", "plans", "images", "match_results", "matches",
-          "history_rows", "image_archives", "series", "sources", "settings"]
+TABLES = ["plan_results", "legs", "plans", "images", "match_finals", "match_results",
+          "matches", "history_rows", "image_archives", "series", "sources", "settings"]
+OVERRIDES = ROOT / "维护" / "末栏补判.json"
 
 
-def build_schema(con, rebuild=False):
-    if rebuild:                      # 挂载盘不允许删文件，用 DROP 代替删库
-        for t in TABLES:
-            con.execute(f"DROP TABLE IF EXISTS {t}")
+def build_schema(con):
+    # 挂载盘不允许删文件，用 DROP 代替删库
+    con.execute("PRAGMA foreign_keys = OFF")
+    for t in TABLES:
+        con.execute(f"DROP TABLE IF EXISTS {t}")
+    con.execute("PRAGMA foreign_keys = ON")
     con.executescript((SYS / "schema.sql").read_text())
 
 
@@ -74,10 +79,24 @@ def series_id(con, source, name, cache={}):
 
 # ---------- 往期 ----------
 
+def load_overrides():
+    if not OVERRIDES.exists():
+        return {}
+    doc = json.loads(OVERRIDES.read_text())
+    out = {}
+    for x in doc.get("rows", []):
+        if x.get("verdict") not in ("命中", "未中", "保本", "待判"):
+            raise SystemExit(f"末栏补判.json 里 {x.get('id')} 的 verdict 只能是 命中/未中/保本/待判")
+        out[x["id"]] = x
+    return out
+
+
 def load_history(con):
     files = sorted((ROOT / "历史资料").glob("*_往期转录.json"))
     if not files:
         raise SystemExit("找不到 历史资料/*_往期转录.json")
+    overrides = load_overrides()
+    used = set()
     seen = {}
     added = 0
     for path in files:
@@ -102,11 +121,15 @@ def load_history(con):
                 continue
             seen[key] = batch
             sid = series_id(con, r["group"], r["series"])
+            ov = overrides.get(r["id"]) or {}
+            if ov:
+                used.add(r["id"])
             con.execute(
                 "INSERT OR REPLACE INTO history_rows"
                 "(id,batch,series_id,play_date,day_index,image_row,plan,method,stake,"
-                " amount,score,result_printed,kind,quality,note,sweep_grade)"
-                " VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                " amount,score,result_printed,kind,quality,note,sweep_grade,"
+                " override_verdict,override_n,override_basis)"
+                " VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                 (
                     r["id"], batch, sid, r["date"], r.get("day_index"),
                     r.get("image_row"), r.get("plan"), r.get("method"),
@@ -114,9 +137,13 @@ def load_history(con):
                     r.get("score_printed"), r.get("result_printed"),
                     r.get("kind"), r.get("quality"), r.get("note"),
                     r.get("sweep_grade"),
+                    ov.get("verdict"), ov.get("n"), ov.get("basis"),
                 ),
             )
             added += 1
+    missing = set(overrides) - used
+    if missing:
+        print(f"注意：末栏补判.json 里有 {len(missing)} 条找不到对应的往期行：{sorted(missing)[:5]}")
     return added, len(files)
 
 
@@ -187,51 +214,126 @@ def load_current(con):
     return plans, images, results
 
 
+SCORE = re.compile(r"\d+:\d+")
+
+
+def _finals_receipts(doc):
+    """读完场比分清单引用的两份体彩回执，按比赛 ID 建索引。"""
+    out = {}
+    for kind, src in (doc.get("sources") or {}).items():
+        path = (ROOT / src["evidence"]).resolve()
+        if not str(path).startswith(str((ROOT / "赛果记录").resolve())):
+            raise SystemExit(f"完场比分回执位置不对：{src['evidence']}")
+        res = json.loads(path.read_text())
+        if res.get("success") is not True:
+            raise SystemExit(f"完场比分回执不是成功返回：{src['evidence']}")
+        rows = res["value"]["matchResult"] if kind == "formal" else res["value"]
+        out[kind] = {str(r["matchId"]): r for r in rows}
+    return out
+
+
+def load_finals(con):
+    """完场比分只收能跟体彩回执逐项对上的：场号、主客队、比赛结束、半全场比分。"""
+    n = skipped = 0
+    for path in sorted((ROOT / "赛果记录" / "完场比分").glob("????-??-??.json")):
+        doc = json.loads(path.read_text())
+        if doc.get("date") != path.stem:
+            raise SystemExit(f"{path.name} 里的销售日对不上文件名")
+        rec = _finals_receipts(doc)
+        for mid, v in (doc.get("matches") or {}).items():
+            m = con.execute("SELECT * FROM matches WHERE mid=?", (int(mid),)).fetchone()
+            r = (rec.get(v.get("source")) or {}).get(mid)
+            ok = bool(m and r and m["sale_date"] == doc["date"] and m["number"] == v["number"]
+                      and m["home"] == v["home"] and m["away"] == v["away"]
+                      and SCORE.fullmatch(v.get("ht") or "") and SCORE.fullmatch(v.get("ft") or "")
+                      and r.get("sectionsNo1") == v["ht"] and r.get("sectionsNo999") == v["ft"])
+            if ok and v["source"] == "formal":
+                ok = r.get("poolStatus") == "Payout" and str(r.get("matchResultStatus")) == "2"
+            elif ok:
+                ok = (r.get("matchPhaseTcName") == "比赛结束" and r.get("matchStatusName") in ("直播结束", "已完成")
+                      and not r.get("cancelStatus") and not r.get("sectionsExtra") and not r.get("sectionsPenalty"))
+            if not ok:
+                skipped += 1
+                print(f"注意：完场比分 {doc['date']} {v.get('number')}（{mid}）跟回执对不上，没有采用")
+                continue
+            src = doc["sources"][v["source"]]
+            con.execute(
+                "INSERT OR REPLACE INTO match_finals(mid,sale_date,number,ht,ft,line,source,checked,evidence)"
+                " VALUES(?,?,?,?,?,?,?,?,?)",
+                (int(mid), doc["date"], v["number"], v["ht"], v["ft"], m["line"],
+                 v["source"], src.get("checked"), src.get("evidence")))
+            n += 1
+    return n, skipped
+
+
 def settle_current(con):
-    """按官方赛果写当期整单判定。可反复跑。"""
-    from 口径 import judge_leg, judge_plan          # noqa: E402
+    """按赛果写当期整单判定，并标出赛前 / 迟到。可反复跑。
+
+    逐玩法正式开奖优先；某个玩法还没开奖、但完场比分已经核过的，用比分推算。
+    """
+    from 口径 import judge_leg, judge_plan, markets_from_score, elig_of   # noqa: E402
     import datetime
 
     n = 0
     rows = con.execute("""
-        SELECT p.id, l.seq, l.main_json, l.cover_json, l.match_number,
-               m.number AS num, r.state, r.had, r.hhad, r.ttg, r.hafu, r.crs
+        SELECT p.id, p.received, l.seq, l.main_json, l.cover_json, l.match_number,
+               m.mid, m.kickoff, r.state, r.had, r.hhad, r.ttg, r.hafu, r.crs,
+               f.ht, f.ft, f.line
           FROM plans p
           JOIN legs l ON l.plan_id = p.id
           LEFT JOIN matches m ON m.sale_date = p.sale_date AND m.number = l.match_number
           LEFT JOIN match_results r ON r.mid = m.mid
+          LEFT JOIN match_finals f ON f.mid = m.mid
          ORDER BY p.id, l.seq
     """).fetchall()
     by_plan = {}
     for row in rows:
-        markets = {"HAD": row["had"], "HHAD": row["hhad"], "TTG": row["ttg"],
-                   "HAFU": row["hafu"], "CRS": row["crs"]}
+        official = {k: row[k.lower()] for k in ("HAD", "HHAD", "TTG", "HAFU", "CRS")
+                    if row[k.lower()] not in (None, "")}
         leg = {"main": json.loads(row["main_json"] or "[]"),
                "cover": json.loads(row["cover_json"] or "[]")}
-        by_plan.setdefault(row["id"], []).append(
-            judge_leg(leg, markets, row["state"] or "待开奖"))
+        used = {k for k, _ in leg["main"] + leg["cover"]}
+        state = row["state"] or "待开奖"
+        markets, basis = dict(official), "官方开奖" if official else ""
+        if state != "无效" and row["ft"] and not used.issubset(official):
+            derived = markets_from_score(row["ht"], row["ft"], row["line"])
+            for k in used - set(official):
+                if k in derived:
+                    markets[k] = derived[k]
+            basis = "完场比分"
+            state = "已开奖"
+        d = by_plan.setdefault(row["id"], {"vs": [], "basis": set(), "ko": [],
+                                           "received": row["received"]})
+        d["vs"].append(judge_leg(leg, markets, state))
+        if basis and state == "已开奖":
+            d["basis"].add(basis)
+        d["ko"].append(row["kickoff"])
     stamp = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
-    for pid, vs in by_plan.items():
+    for pid, d in by_plan.items():
+        kos = [k for k in d["ko"] if k]
         con.execute(
             "INSERT OR REPLACE INTO plan_results"
-            "(plan_id,verdict,leg_verdicts,basis,computed_at) VALUES(?,?,?,?,?)",
-            (pid, judge_plan(vs), ",".join(vs), "官方赛果", stamp))
+            "(plan_id,verdict,leg_verdicts,basis,elig,first_kickoff,computed_at)"
+            " VALUES(?,?,?,?,?,?,?)",
+            (pid, judge_plan(d["vs"]), ",".join(d["vs"]), "+".join(sorted(d["basis"])) or None,
+             elig_of(d["received"], d["ko"]), min(kos) if kos else None, stamp))
         n += 1
     return n
 
 
 def main():
-    rebuild = "--重建" in sys.argv
     con = connect()
-    build_schema(con, rebuild=rebuild)
+    build_schema(con)                    # --重建 已是默认，参数保留只为兼容旧习惯
     h, nf = load_history(con)
     p, i, r = load_current(con)
+    fn, fs = load_finals(con)
     con.execute("INSERT OR IGNORE INTO settings(key,value) VALUES('unit','1000')")
     s = settle_current(con)
     con.commit()
 
     print(f"往期：{h} 行（{nf} 个转录批次）")
-    print(f"当期：{p} 单，{i} 张原图，{r} 条官方赛果，{s} 单已判")
+    print(f"当期：{p} 单，{i} 张原图，{r} 条逐玩法开奖，{fn} 场完场比分"
+          + (f"（{fs} 场没对上回执）" if fs else "") + f"，{s} 单已判")
     print(f"来源 {con.execute('SELECT COUNT(*) FROM sources').fetchone()[0]} 家，"
           f"系列 {con.execute('SELECT COUNT(*) FROM series').fetchone()[0]} 个")
     print(f"库文件 {DB}")

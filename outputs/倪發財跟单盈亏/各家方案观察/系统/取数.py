@@ -1,28 +1,53 @@
-"""给页面用的取数函数。只读，不改库。"""
+"""给页面用的取数函数。只读，不改库。
+
+页面上的每一块数据都来自这里的 route()；快照.py 也调用同一个 route()，
+所以本地服务和单文件快照看到的是同一份东西。
+"""
 import json
+import re
 import sys
+from collections import Counter, defaultdict
 from pathlib import Path
 
 SYS = Path(__file__).resolve().parent
+ROOT = SYS.parent
 sys.path.insert(0, str(SYS))
 
-from 口径 import evaluate                      # noqa: E402
+from 口径 import (evaluate, verdict_of, mark_rule, recent_rate, period_seq,   # noqa: E402
+                  wilson, conclude, CONCLUSIONS)
 
-RULES_FILE = SYS.parent / "维护" / "重点观察条件.json"
-DEFAULT_RULES = {"minHit": 0.7, "minOdds": 3, "minDecided": 30, "minCoverage": 0.9}
+RULE_FILES = [ROOT / "维护" / "重点观察条件.json", ROOT / "维护" / "跟单结论条件.json"]
+DEFAULT_RULES = {"minHit": 0.7, "minOdds": 3, "minDecided": 30, "minCoverage": 0.9,
+                 "minLive": 10, "recentK": 30}
+NUM3 = re.compile(r"(?<!\d)\d{3}(?!\d)")
 
 
 def rules():
-    try:
-        return {**DEFAULT_RULES, **json.loads(RULES_FILE.read_text())}
-    except Exception:
-        return dict(DEFAULT_RULES)
+    out = dict(DEFAULT_RULES)
+    for f in RULE_FILES:
+        try:
+            out.update(json.loads(f.read_text()))
+        except Exception:
+            pass
+    return out
 
 
 def unit_of(con):
     row = con.execute("SELECT value FROM settings WHERE key='unit'").fetchone()
     return float(row["value"]) if row else 1000.0
 
+
+def sources(con):
+    return [r[0] for r in con.execute("SELECT name FROM sources ORDER BY name")]
+
+
+def series_of(con, name):
+    return [x[0] for x in con.execute(
+        "SELECT s.name FROM series s JOIN sources src ON src.id=s.source_id "
+        "WHERE src.name=? ORDER BY s.name", (name,))]
+
+
+# ---------- 自报历史 ----------
 
 def history_rows(con, source=None, series=None):
     sql = ("SELECT h.*, s.name AS series, src.name AS source FROM history_rows h "
@@ -36,12 +61,12 @@ def history_rows(con, source=None, series=None):
         args.append(series)
     if where:
         sql += " WHERE " + " AND ".join(where)
-    sql += " ORDER BY h.play_date, h.day_index, h.id"
+    sql += " ORDER BY h.play_date, h.day_index, h.image_row, h.id"
     return [dict(r) for r in con.execute(sql, args)]
 
 
 def classify(m, r):
-    """"观察分类"，口径照搬 维护/复核历史汇总.py 的 hist_class()。"""
+    """自报分类，口径照搬 维护/复核历史汇总.py 的 hist_class()。只作参考，不是结论。"""
     if m["hit_rate"] is None:
         return "无胜负记录"
     if m["net_lo"] is None or m["avg_odds_lo"] is None:
@@ -64,78 +89,183 @@ def classify(m, r):
     return "其他盈利"
 
 
-def overview(con):
-    unit, r = unit_of(con), rules()
-    total = evaluate(history_rows(con), unit)
-    srcs = []
-    for row in con.execute("SELECT name FROM sources ORDER BY name"):
-        name = row["name"]
-        rows = history_rows(con, source=name)
-        m = evaluate(rows, unit)
-        m["source"] = name
-        m["series"] = [x[0] for x in con.execute(
-            "SELECT s.name FROM series s JOIN sources src ON src.id=s.source_id "
-            "WHERE src.name=? ORDER BY s.name", (name,))]
-        m["category"] = classify(m, r)
-        m["coverage"] = (m["computable"] / m["decided"]) if m["decided"] else None
-        srcs.append(m)
-    return {"unit": unit, "rules": r, "total": total, "sources": srcs}
+def hist_metrics(rows, unit, r):
+    m = evaluate(rows, unit)
+    m["recent_rate"], m["recent_n"] = recent_rate(rows, r["recentK"])
+    m["category"] = classify(m, r)
+    m["coverage"] = (m["computable"] / m["decided"]) if m["decided"] else None
+    return m
 
 
-def periods(rows):
-    """把逐行记录摊成逐期序列：未中写 N 的，摊成 N 个 -1 期。"""
+# ---------- 实测：我们收到的单 ----------
+
+def live_plans(con, source=None, date=None):
+    sql = """SELECT p.id, p.sale_date, p.raw, p.shown_stake, p.shown_amount, p.received,
+                    p.evidence, p.note, p.image_ids, s.name AS series, src.name AS source,
+                    pr.verdict, pr.leg_verdicts, pr.basis, pr.elig, pr.first_kickoff
+               FROM plans p
+               JOIN series s ON s.id=p.series_id
+               JOIN sources src ON src.id=s.source_id
+               LEFT JOIN plan_results pr ON pr.plan_id=p.id"""
+    args, where = [], []
+    if source:
+        where.append("src.name=?")
+        args.append(source)
+    if date:
+        where.append("p.sale_date=?")
+        args.append(date)
+    if where:
+        sql += " WHERE " + " AND ".join(where)
+    sql += " ORDER BY p.sale_date, p.id"
+    plans = [dict(r) for r in con.execute(sql, args)]
+    legs = defaultdict(list)
+    ids = {p["id"] for p in plans}
+    for r in con.execute("""
+        SELECT l.plan_id, l.seq, l.match_number, l.selection, l.cover_text,
+               m.home, m.away, m.kickoff, m.line, r.state, r.ft AS off_ft, f.ht, f.ft
+          FROM legs l JOIN plans p ON p.id=l.plan_id
+          LEFT JOIN matches m ON m.sale_date=p.sale_date AND m.number=l.match_number
+          LEFT JOIN match_results r ON r.mid=m.mid
+          LEFT JOIN match_finals f ON f.mid=m.mid
+         ORDER BY l.plan_id, l.seq"""):
+        if r["plan_id"] in ids:
+            legs[r["plan_id"]].append(dict(r))
+    for p in plans:
+        p["legs"] = legs.get(p["id"], [])
+        p["verdict"] = p["verdict"] or "待开奖"
+        lv = (p["leg_verdicts"] or "").split(",")
+        for leg, v in zip(p["legs"], lv):
+            leg["verdict"] = v
+        st, am = p["shown_stake"], p["shown_amount"]
+        p["odds"] = am / st if st and am and am / st >= 1 else None
+    return plans
+
+
+def live_stats(plans, unit):
+    pre = [p for p in plans if p["elig"] == "赛前"]
+    c = Counter(p["verdict"] for p in pre)
+    hits, cover, miss = c["命中"], c["仅防守"], c["未中"]
+    decided = hits + cover + miss
+    lo, hi = wilson(hits, decided)
+    funded = [p for p in pre if p["verdict"] in ("命中", "未中") and p["odds"]]
+    stake = unit * len(funded)
+    ret = sum(unit * p["odds"] for p in funded if p["verdict"] == "命中")
+    quotes = [p["odds"] for p in pre if p["odds"]]
+    days = sorted({p["sale_date"] for p in plans})
+    return {
+        "plans": len(plans), "pre": len(pre), "decided": decided,
+        "hits": hits, "cover": cover, "miss": miss,
+        "pending": c["待开奖"] + c["待核对"], "invalid": c["无效"],
+        "late": sum(p["elig"] == "迟到" for p in plans),
+        "unknown": sum(p["elig"] == "时间待证" for p in plans),
+        "hit_rate": hits / decided if decided else None, "lo": lo, "hi": hi,
+        "funded": len(funded), "stake": stake if funded else None,
+        "ret": ret if funded else None, "net": ret - stake if funded else None,
+        "avg_odds": sum(quotes) / len(quotes) if quotes else None,
+        "days": len(days), "first": days[0] if days else None, "last": days[-1] if days else None,
+    }
+
+
+# ---------- 自报对实测：它后来发的战绩图，跟我们赛前收到的单对不对得上 ----------
+
+LEVEL = {"一致": "ok", "并入连挂": "ok",
+         "报中实挂": "bad", "方案对不上": "bad", "漏报挂单": "bad", "金额改了": "bad",
+         "报挂实中": "note", "防守中算中": "note", "漏报中单": "note", "末栏待判": "note",
+         "等它下一张战绩图": "wait", "还没开奖": "wait", "这个系列没有战绩图": "wait"}
+
+
+def crosscheck(con, source=None):
+    plans = live_plans(con, source)
+    hist = defaultdict(list)
+    for r in history_rows(con, source=source):
+        if r["kind"] == "方案":
+            r["verdict"], r["n"] = verdict_of(r)
+            hist[r["series"]].append(r)
     out = []
-    for r in rows:
-        s, take = r["verdict"], r["take"]
-        if not take:
-            continue
-        if s == "命中":
-            out.append({"date": r["play_date"], "kind": "命中", "series": r["series"],
-                        "raw": r["plan"], "net": float(r["returns"][0] - r["cost"]),
-                        "odds": float(r["odds"][0]) if r["odds"] else None,
-                        "cost": float(r["cost"])})
-        elif s == "保本":
-            out.append({"date": r["play_date"], "kind": "保本", "series": r["series"],
-                        "raw": r["plan"], "net": 0.0, "odds": None,
-                        "cost": float(r["cost"])})
+    for p in plans:
+        H = hist.get(p["series"], [])
+        nums = {leg["match_number"] for leg in p["legs"]}
+        ours = p["verdict"]
+        row = {"plan_id": p["id"], "source": p["source"], "series": p["series"],
+               "date": p["sale_date"], "raw": p["raw"], "ours": ours, "elig": p["elig"],
+               "shown_amount": p["shown_amount"], "their": None}
+        if ours not in ("命中", "未中", "仅防守"):
+            status = "还没开奖"
+        elif not H:
+            status = "这个系列没有战绩图"
+        elif max(r["play_date"] for r in H) < p["sale_date"]:
+            status = "等它下一张战绩图"
         else:
-            for i in range(take):
-                out.append({"date": r["play_date"], "kind": "未中", "series": r["series"],
-                            "raw": r["plan"], "net": float(-r["cost"] / take),
-                            "odds": None, "cost": float(r["cost"] / take)})
+            same = [r for r in H if r["play_date"] == p["sale_date"]]
+            if same:
+                best = max(same, key=lambda r: len(nums & set(NUM3.findall(r["plan"] or ""))))
+                row["their"] = {k: best[k] for k in ("play_date", "plan", "result_printed", "amount", "id")}
+                theirs = best["verdict"]
+                hn = set(NUM3.findall(best["plan"] or ""))
+                if hn and not (hn & nums):
+                    status = "方案对不上"
+                elif theirs == "待判":
+                    status = "末栏待判"
+                elif theirs == "命中" and ours == "未中":
+                    status = "报中实挂"
+                elif theirs == "命中" and ours == "仅防守":
+                    status = "防守中算中"
+                elif theirs == "未中" and ours == "命中":
+                    status = "报挂实中"
+                elif (best["amount"] not in (None, "") and p["shown_amount"]
+                      and str(best["amount"]).strip() != str(int(p["shown_amount"]))):
+                    status = "金额改了"
+                else:
+                    status = "一致"
+            else:
+                nxt = next((r for r in H if r["play_date"] > p["sale_date"]), None)
+                if nxt:
+                    row["their"] = {k: nxt[k] for k in ("play_date", "plan", "result_printed", "amount", "id")}
+                if nxt and nxt["verdict"] == "未中" and nxt["n"] > 1:
+                    status = "并入连挂" if ours != "命中" else "报挂实中"
+                else:
+                    status = "漏报挂单" if ours != "命中" else "漏报中单"
+        row["status"], row["level"] = status, LEVEL[status]
+        out.append(row)
     return out
 
 
-def source_detail(con, name):
-    unit, r = unit_of(con), rules()
-    rows = history_rows(con, source=name)
-    if not rows:
-        return None
-    m = evaluate(rows, unit)
-    m["source"] = name
-    m["category"] = classify(m, r)
-    m["coverage"] = (m["computable"] / m["decided"]) if m["decided"] else None
+def xc_counts(rows):
+    c = Counter(r["level"] for r in rows)
+    return {"ok": c["ok"], "bad": c["bad"], "note": c["note"], "wait": c["wait"], "n": len(rows)}
 
-    ps = periods(rows)
-    cum, curve = 0.0, []
-    for i, p in enumerate(ps, 1):
-        cum += p["net"]
-        p["i"] = i
-        p["cum"] = cum
-        curve.append(p)
 
-    # 按系列各自的曲线，用来在多系列来源里对比
-    series_stat = []
-    for s in [x[0] for x in con.execute(
-            "SELECT s.name FROM series s JOIN sources src ON src.id=s.source_id "
-            "WHERE src.name=? ORDER BY s.name", (name,))]:
-        sub = evaluate(history_rows(con, series=s), unit)
-        sub["series"] = s
-        sub["category"] = classify(sub, r)
-        series_stat.append(sub)
+# ---------- 页面数据 ----------
 
-    return {"source": name, "metrics": m, "curve": curve,
-            "series": series_stat, "recent": curve[-40:]}
+def overview(con):
+    unit, R = unit_of(con), rules()
+    plans = live_plans(con)
+    xc = crosscheck(con)
+    by_src_plans, by_src_xc = defaultdict(list), defaultdict(list)
+    for p in plans:
+        by_src_plans[p["source"]].append(p)
+    for x in xc:
+        by_src_xc[x["source"]].append(x)
+    srcs = []
+    for name in sources(con):
+        h = hist_metrics(history_rows(con, source=name), unit, R)
+        lv = live_stats(by_src_plans[name], unit)
+        x = xc_counts(by_src_xc[name])
+        concl, reason = conclude(lv, x["bad"], h["avg_odds_lo"], R)
+        srcs.append({"source": name, "series": series_of(con, name), "hist": h, "live": lv,
+                     "xc": x, "conclusion": concl, "reason": reason})
+    order = {c: i for i, c in enumerate(CONCLUSIONS)}
+    srcs.sort(key=lambda s: (order[s["conclusion"]], -(s["live"]["decided"] or 0),
+                             -(s["hist"]["decided"] or 0)))
+    days = day_list(con)
+    last_recv = con.execute("SELECT MAX(received) FROM plans").fetchone()[0]
+    last_check = con.execute("SELECT MAX(x) FROM (SELECT MAX(checked) x FROM match_results "
+                             "UNION SELECT MAX(checked) FROM match_finals)").fetchone()[0]
+    return {"unit": unit, "rules": R,
+            "hist_total": evaluate(history_rows(con), unit),
+            "live_total": live_stats(plans, unit), "xc_total": xc_counts(xc),
+            "sources": srcs, "days": days, "last_received": last_recv, "last_check": last_check,
+            "conclusion_counts": Counter(s["conclusion"] for s in srcs)}
 
 
 def day_list(con):
@@ -144,37 +274,157 @@ def day_list(con):
 
 
 def day_view(con, sale_date):
+    unit = unit_of(con)
     matches = [dict(r) for r in con.execute("""
-        SELECT m.*, r.state, r.ft, r.had, r.hhad, r.ttg, r.hafu, r.checked
+        SELECT m.*, r.state, r.ft AS off_ft, r.had, r.hhad, r.ttg, r.hafu, r.crs, r.checked,
+               f.ht, f.ft, f.source AS final_source, f.checked AS final_checked
           FROM matches m LEFT JOIN match_results r ON r.mid=m.mid
+          LEFT JOIN match_finals f ON f.mid=m.mid
          WHERE m.sale_date=? ORDER BY m.number""", (sale_date,))]
-    plans = [dict(r) for r in con.execute("""
-        SELECT p.id, p.raw, p.shown_stake, p.shown_amount, p.printed, p.received,
-               s.name AS series, src.name AS source, pr.verdict, pr.leg_verdicts
-          FROM plans p
-          JOIN series s ON s.id=p.series_id
-          JOIN sources src ON src.id=s.source_id
-          LEFT JOIN plan_results pr ON pr.plan_id=p.id
-         WHERE p.sale_date=? ORDER BY p.id""", (sale_date,))]
-    legs = {}
-    for r in con.execute("""
-        SELECT l.plan_id, l.seq, l.match_number, l.selection, l.cover_text
-          FROM legs l JOIN plans p ON p.id=l.plan_id
-         WHERE p.sale_date=? ORDER BY l.plan_id, l.seq""", (sale_date,)):
-        legs.setdefault(r["plan_id"], []).append(dict(r))
+    plans = live_plans(con, date=sale_date)
+    by = defaultdict(list)
     for p in plans:
-        p["legs"] = legs.get(p["id"], [])
+        by[p["source"]].append(p)
+    rows = []
+    for name, ps in by.items():
+        s = live_stats(ps, unit)
+        s["source"] = name
+        rows.append(s)
+    rows.sort(key=lambda s: (-s["plans"], s["source"]))
+    got = set(by)
+    return {"sale_date": sale_date, "matches": matches, "plans": plans, "sources": rows,
+            "missing": [n for n in sources(con) if n not in got],
+            "total": live_stats(plans, unit)}
 
-    by_source = {}
-    for p in plans:
-        k = p["source"]
-        d = by_source.setdefault(k, {"source": k, "n": 0, "命中": 0, "仅防守": 0,
-                                     "未中": 0, "待开奖": 0, "待核对": 0, "无效": 0})
-        d["n"] += 1
-        v = p["verdict"] or "待开奖"
-        d[v] = d.get(v, 0) + 1
-    for d in by_source.values():
-        done = d["命中"] + d["仅防守"] + d["未中"]
-        d["hit_rate"] = d["命中"] / done if done else None
-    return {"sale_date": sale_date, "matches": matches, "plans": plans,
-            "sources": sorted(by_source.values(), key=lambda x: -x["n"])}
+
+def calendar(con):
+    """收单日历：每家每天收到几单、赛前还是迟到、结果如何。"""
+    days = sorted(day_list(con))
+    cells = defaultdict(dict)
+    for p in live_plans(con):
+        c = cells[p["source"]].setdefault(p["sale_date"], Counter())
+        c["n"] += 1
+        c[p["elig"]] += 1
+        if p["elig"] == "赛前":
+            c[p["verdict"]] += 1
+    out = []
+    for name in sources(con):
+        out.append({"source": name, "cells": {d: dict(cells[name].get(d, {})) for d in days}})
+    return {"days": days, "rows": out}
+
+
+def source_detail(con, name):
+    unit, R = unit_of(con), rules()
+    rows = history_rows(con, source=name)
+    if not rows and name not in sources(con):
+        return {"error": "没有这家"}
+    h = hist_metrics(rows, unit, R)
+    seq = period_seq([r for r in rows if r.get("verdict")])
+    strip = [{"date": r["play_date"], "series": r["series"], "raw": r["plan"], "kind": v,
+              "mark": r["result_printed"], "odds": float(r["odds"][0]) if r["odds"] and v == "命中" else None}
+             for r, v in seq]
+    curve, cum = [], 0.0
+    for r in rows:
+        if not r.get("take"):
+            continue
+        if r["verdict"] == "未中":
+            for _ in range(r["take"]):
+                cum -= unit
+                curve.append({"date": r["play_date"], "kind": "未中", "series": r["series"],
+                              "raw": r["plan"], "net": -unit, "cum": cum, "odds": None})
+        else:
+            net = float(r["returns"][0] - r["cost"])
+            cum += net
+            curve.append({"date": r["play_date"], "kind": r["verdict"], "series": r["series"],
+                          "raw": r["plan"], "net": net, "cum": cum,
+                          "odds": float(r["odds"][0]) if r["odds"] else None})
+    for i, p in enumerate(curve, 1):
+        p["i"] = i
+    series_stat = []
+    for s in series_of(con, name):
+        sub = hist_metrics(history_rows(con, series=s), unit, R)
+        sub["series"] = s
+        series_stat.append(sub)
+    plans = live_plans(con, source=name)
+    lv = live_stats(plans, unit)
+    xc = crosscheck(con, source=name)
+    x = xc_counts(xc)
+    concl, reason = conclude(lv, x["bad"], h["avg_odds_lo"], R)
+    hist_table = [{"date": r["play_date"], "series": r["series"], "plan": r["plan"],
+                   "stake": r["stake"], "amount": r["amount"], "mark": r["result_printed"],
+                   "verdict": r.get("verdict"), "n": r.get("n"), "rule": mark_rule(r),
+                   "kind": r["kind"], "basis": r.get("override_basis")}
+                  for r in rows][::-1]
+    return {"source": name, "hist": h, "curve": curve, "strip": strip, "series": series_stat,
+            "live": lv, "plans": plans[::-1], "xc": xc[::-1], "xc_counts": x,
+            "conclusion": concl, "reason": reason, "hist_rows": hist_table}
+
+
+def watchlist(con):
+    unit = unit_of(con)
+    plans = live_plans(con)
+    out = []
+    for f in sorted((ROOT / "观察名单").glob("*.json")):
+        doc = json.loads(f.read_text())
+        start = doc.get("history_through") or ""
+        members = []
+        for m in doc.get("members", []):
+            ps = [p for p in plans if p["source"] == m["group"] and p["sale_date"] > start]
+            members.append({**m, "live": live_stats(ps, unit)})
+        out.append({"file": f.name, "locked": doc.get("locked"), "history_through": start,
+                    "rule": doc.get("rule"), "members": members})
+    return out
+
+
+def rules_view(con):
+    R = rules()
+    rows = [r for r in history_rows(con) if r["kind"] == "方案"]
+    by_rule = defaultdict(Counter)
+    for r in rows:
+        by_rule[mark_rule(r)][str(r["result_printed"])] += 1
+    pend = [{"id": r["id"], "source": r["source"], "series": r["series"], "date": r["play_date"],
+             "plan": r["plan"], "mark": r["result_printed"], "note": r["note"]}
+            for r in rows if verdict_of(r)[0] == "待判"]
+    ov = [{"id": r["id"], "source": r["source"], "series": r["series"], "date": r["play_date"],
+           "plan": r["plan"], "mark": r["result_printed"], "verdict": r["override_verdict"],
+           "n": r["override_n"], "basis": r["override_basis"]}
+          for r in rows if r["override_verdict"]]
+    return {"rules": R, "unit": unit_of(con),
+            "marks": {k: v.most_common() for k, v in by_rule.items()},
+            "pending": pend, "overrides": ov}
+
+
+# ---------- 路由：服务和快照共用 ----------
+
+def route(con, path, q=None):
+    q = q or {}
+    if path == "/api/overview":
+        return overview(con)
+    if path == "/api/days":
+        return day_list(con)
+    if path == "/api/day":
+        d = q.get("date") or (day_list(con)[:1] or [None])[0]
+        return day_view(con, d) if d else {"error": "库里还没有当期收单"}
+    if path == "/api/calendar":
+        return calendar(con)
+    if path == "/api/check":
+        return crosscheck(con)
+    if path == "/api/source":
+        return source_detail(con, q.get("name") or "")
+    if path == "/api/watch":
+        return watchlist(con)
+    if path == "/api/rules":
+        return rules_view(con)
+    return None
+
+
+def bundle(con):
+    """快照用：把页面可能请求的每一个地址都先算好。"""
+    out = {}
+    for p in ("/api/overview", "/api/days", "/api/calendar", "/api/check", "/api/watch", "/api/rules"):
+        out[p] = route(con, p)
+    for d in out["/api/days"]:
+        out[f"/api/day?date={d}"] = route(con, "/api/day", {"date": d})
+    for name in sources(con):
+        out[f"/api/source?name={name}"] = route(con, "/api/source", {"name": name})
+    return out

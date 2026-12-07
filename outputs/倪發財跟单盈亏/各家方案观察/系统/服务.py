@@ -50,20 +50,11 @@ class Handler(BaseHTTPRequestHandler):
                                   "text/html; charset=utf-8")
             con = connect()
             try:
-                if path == "/api/overview":
-                    return self._json(取数.overview(con))
-                if path == "/api/source":
-                    name = (q.get("name") or [""])[0]
-                    d = 取数.source_detail(con, name)
-                    return self._json(d or {"error": "没有这家"}, 200 if d else 404)
-                if path == "/api/day":
-                    d = (q.get("date") or 取数.day_list(con)[:1] or [None])[0]
-                    return self._json(取数.day_view(con, d) if d
-                                      else {"error": "库里还没有当期收单"})
-                if path == "/api/days":
-                    return self._json(取数.day_list(con))
+                payload = 取数.route(con, path, {k: v[0] for k, v in q.items()})
             finally:
                 con.close()
+            if payload is not None:
+                return self._json(payload)
             self._send(404, "not found", "text/plain; charset=utf-8")
         except Exception as e:                  # 页面要能看到错误，别只留白
             self._json({"error": f"{type(e).__name__}: {e}"}, 500)

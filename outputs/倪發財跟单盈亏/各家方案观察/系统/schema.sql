@@ -51,7 +51,11 @@ CREATE TABLE IF NOT EXISTS history_rows (
   kind           TEXT,
   quality        TEXT,
   note           TEXT,
-  sweep_grade    TEXT
+  sweep_grade    TEXT,
+  -- 末栏补判（维护/末栏补判.json），只在原图末栏写法不能直接判定时使用
+  override_verdict TEXT,
+  override_n       INTEGER,
+  override_basis   TEXT
 );
 CREATE INDEX IF NOT EXISTS ix_history_series ON history_rows(series_id, play_date);
 
@@ -83,6 +87,19 @@ CREATE TABLE IF NOT EXISTS match_results (
   crs      TEXT,
   checked  TEXT,
   evidence TEXT
+);
+
+-- 完场比分（赛果记录/完场比分/*.json）。正式逐玩法开奖没出来之前，按常规时间比分判定
+CREATE TABLE IF NOT EXISTS match_finals (
+  mid       INTEGER PRIMARY KEY REFERENCES matches(mid),
+  sale_date TEXT NOT NULL,
+  number    TEXT NOT NULL,
+  ht        TEXT NOT NULL,
+  ft        TEXT NOT NULL,
+  line      REAL,
+  source    TEXT,
+  checked   TEXT,
+  evidence  TEXT
 );
 
 -- 当期收单原图
@@ -129,6 +146,8 @@ CREATE TABLE IF NOT EXISTS plan_results (
   plan_id     TEXT PRIMARY KEY REFERENCES plans(id) ON DELETE CASCADE,
   verdict     TEXT NOT NULL,
   leg_verdicts TEXT,
-  basis       TEXT,
+  basis       TEXT,              -- 官方开奖 / 完场比分 / 官方开奖+完场比分
+  elig        TEXT,              -- 赛前 / 迟到 / 时间待证：收到时间对比各腿最早开球
+  first_kickoff TEXT,
   computed_at TEXT
 );
