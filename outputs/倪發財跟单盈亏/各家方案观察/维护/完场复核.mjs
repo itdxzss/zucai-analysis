@@ -8,7 +8,7 @@ const marketCol = {HAD:'U', HHAD:'V', TTG:'W', HAFU:'X', CRS:'Y'};
 export async function loadFinals(root,matches){
   const dir=path.join(root,'赛果记录','完场比分');
   const files=(await fs.readdir(dir).catch(e=>{if(e.code==='ENOENT')return [];throw e;})).filter(n=>/^\d{4}-\d{2}-\d{2}\.json$/.test(n)).sort();
-  const byKey=new Map();
+  const byMid=new Map();
   for(const name of files){
     const d=await read(path.join(dir,name));if(name!==d.date+'.json')throw Error('完场档案销售日不符');
     const sources=new Map();
@@ -21,12 +21,17 @@ export async function loadFinals(root,matches){
     for(const [id,v] of Object.entries(d.matches)){
       const key=d.date+'\t'+v.number,m=matches.get(key),s=d.sources[v.source],r=sources.get(v.source)?.get(id);
       const formal=v.source==='formal';
-      if(!r||!m||String(m.mid)!==id||v.home!==m.home||v.away!==m.away||v.line!==m.line||r.matchDate!==m.kickoff.slice(0,10)||String(r.matchNum).slice(-3)!==m.number||
+      if(!r||!m||String(m.mid)!==id||v.home!==m.home||v.away!==m.away||v.line!==m.line||r.matchDate!==m.kickoff.slice(0,10)||!String(r.matchNum).endsWith(m.number)||
         (formal?r.allHomeTeam:r.homeTeamAllName)!==m.home||(formal?r.allAwayTeam:r.awayTeamAllName)!==m.away||
-        (formal?!(r.poolStatus==='Payout'&&String(r.matchResultStatus)==='2'):!(r.matchPhaseTcName==='比赛结束'&&r.matchStatusName==='直播结束'&&!r.cancelStatus))||
+        (formal?!(r.poolStatus==='Payout'&&String(r.matchResultStatus)==='2'):!(r.matchPhaseTcName==='比赛结束'&&['直播结束','已完成'].includes(r.matchStatusName)&&!r.cancelStatus&&!r.sectionsExtra&&!r.sectionsPenalty))||
         !/^\d+:\d+$/.test(v.ht)||!/^\d+:\d+$/.test(v.ft)||v.ht!==r.sectionsNo1||v.ft!==r.sectionsNo999)throw Error('无法验证完场记录 '+d.date+' '+id);
-      byKey.set(key,{...v,...s,day:d.date});
+      byMid.set(id,{...v,...s,day:d.date});
     }
+  }
+  const byKey=new Map();
+  for(const [key,m] of matches){
+    const final=byMid.get(String(m.mid));
+    if(final)byKey.set(key,final);
   }
   return byKey;
 }

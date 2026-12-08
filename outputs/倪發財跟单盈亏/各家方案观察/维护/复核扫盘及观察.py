@@ -21,6 +21,9 @@ def load_xlsx(name):
     return load_workbook(f,data_only=True)
 ob=load_xlsx('各家方案观察.xlsx');hi=load_xlsx('各家历史方案参考.xlsx')
 days={f.stem:get(f) for f in sorted((ROOT/'收单记录').glob('????-??-??.json'))}
+results={}
+for f in sorted((ROOT/'赛果记录').glob('????-??-??.json')):
+    results.update(get(f)['results'])
 group_plan=defaultdict(list);matches={};plans={};panel_records={}
 def evaluate(options, result):
     if not options:return None
@@ -31,9 +34,6 @@ def evaluate(options, result):
     if any(markets.get(k) in (None,'') for k,_ in options):return '待核对'
     return '未中'
 for day,d in days.items():
-    # 首次收单时可能尚未查过当日开奖。未取回任何结果与空结果集等价。
-    results_path=ROOT/'赛果记录'/(day+'.json')
-    results=get(results_path)['results'] if results_path.exists() else {}
     images={s['id']:s for s in d['images']};assert len(images)==len(d['images'])
     for i in images.values():
         assert hashlib.sha256((ROOT/i['path']).read_bytes()).hexdigest()==i['sha256']

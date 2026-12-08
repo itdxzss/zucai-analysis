@@ -1,0 +1,604 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "source": "用户在本聊天提供五张足球方案原图。四个新系列与高压锅当日续记入库。 同日补图02追加水花儿2.0及霸王体育，新增剑豪足球、阿瞒足球、奥拉夫足球。",
+  "schedule_url": "https://webapi.sporttery.cn/gateway/uniform/football/getMatchCalculatorV1.qry?channel=c&clientCode=3001&poolCode=had,hhad,ttg,crs,hafu",
+  "schedule_evidence": "赛程回执/2026-12-08/体彩在售赛程-补图02.json",
+  "schedule_sha256": "a4f0e9babf715739c07a5d35e2b19883be65c71ca5f0587066779cdd1c49bd05",
+  "schedule_checked": "2026-12-08 18:18:46 +0800",
+  "images": [
+    {
+      "id": "01",
+      "group": "八仙过海",
+      "series": "八仙过海",
+      "path": "每日原图/2026-12-08/01-八仙过海.jpg",
+      "sha256": "a27d3a4e9044e03fa3d00a41ed53d9e81eb86bc08bb6574718a65db00524d6ea",
+      "received": "2026-12-08 14:38",
+      "evidence": "本聊天首次提交同批五张图片，取附件全部落盘的北京时间 2026-12-08 14:38:29。未取得更早的微信收图时间。",
+      "duplicate_of": null
+    },
+    {
+      "id": "02",
+      "group": "飞机半全场",
+      "series": "飞机半全场",
+      "path": "每日原图/2026-12-08/02-飞机半全场.jpg",
+      "sha256": "296dc3075c009930f9af5e15e214d48da86fda653956b79b9338e322692dbfcb",
+      "received": "2026-12-08 14:38",
+      "evidence": "本聊天首次提交同批五张图片，取附件全部落盘的北京时间 2026-12-08 14:38:29。未取得更早的微信收图时间。",
+      "duplicate_of": null
+    },
+    {
+      "id": "03",
+      "group": "槟榔半全场",
+      "series": "槟榔半全场",
+      "path": "每日原图/2026-12-08/03-槟榔半全场.jpg",
+      "sha256": "e693fe93998f8ccb37c3bdafc35dd4fa140f4f214b18acf6b868091f93592d25",
+      "received": "2026-12-08 14:38",
+      "evidence": "本聊天首次提交同批五张图片，取附件全部落盘的北京时间 2026-12-08 14:38:29。未取得更早的微信收图时间。",
+      "duplicate_of": null
+    },
+    {
+      "id": "04",
+      "group": "孤舟足球",
+      "series": "孤舟2.0",
+      "path": "每日原图/2026-12-08/04-孤舟足球.jpg",
+      "sha256": "c3433ce34509d15eec4a87d9d5fc8500a45a2efdc64e5ac7cc030fa63d94c3e1",
+      "received": "2026-12-08 14:38",
+      "evidence": "本聊天首次提交同批五张图片，取附件全部落盘的北京时间 2026-12-08 14:38:29。未取得更早的微信收图时间。",
+      "duplicate_of": null
+    },
+    {
+      "id": "05",
+      "group": "高压锅",
+      "series": "高压锅",
+      "path": "每日原图/2026-12-08/05-高压锅.jpg",
+      "sha256": "4435b4ea5624b05b8dc5368cde91c41706f79658474c72b049693497a58b0b3d",
+      "received": "2026-12-08 14:38",
+      "evidence": "本聊天首次提交同批五张图片，取附件全部落盘的北京时间 2026-12-08 14:38:29。未取得更早的微信收图时间。",
+      "duplicate_of": null
+    },
+    {
+      "id": "06",
+      "group": "剑豪足球",
+      "series": "剑豪足球",
+      "path": "每日原图/2026-12-08/06-剑豪足球.jpg",
+      "sha256": "fd232111ef29f99e0c97609704d94fdcc1868bb99136f353287b20b90aaa77df",
+      "received": "2026-12-08 18:05",
+      "evidence": "本聊天本批五张原图，最后一张附件落盘于北京时间 2026-12-08 18:05:08，未取得更早的微信收图时间。",
+      "duplicate_of": null
+    },
+    {
+      "id": "07",
+      "group": "水花儿足球",
+      "series": "水花儿2.0",
+      "path": "每日原图/2026-12-08/07-水花儿2.0.jpg",
+      "sha256": "0ce729d4709d0e3df196a2d5b02d1e2ea93703bc402d34bcba91bf45bb1279c0",
+      "received": "2026-12-08 18:05",
+      "evidence": "本聊天本批五张原图，最后一张附件落盘于北京时间 2026-12-08 18:05:08，未取得更早的微信收图时间。",
+      "duplicate_of": null
+    },
+    {
+      "id": "08",
+      "group": "阿瞒足球",
+      "series": "阿瞒足球",
+      "path": "每日原图/2026-12-08/08-阿瞒足球.jpg",
+      "sha256": "7ecbaf6b7757ff30d7738024266e67abe1a30ea24d82be90154cbd004b4df99a",
+      "received": "2026-12-08 18:05",
+      "evidence": "本聊天本批五张原图，最后一张附件落盘于北京时间 2026-12-08 18:05:08，未取得更早的微信收图时间。",
+      "duplicate_of": null
+    },
+    {
+      "id": "09",
+      "group": "奥拉夫足球",
+      "series": "奥拉夫足球",
+      "path": "每日原图/2026-12-08/09-奥拉夫足球.jpg",
+      "sha256": "268b717e23d6d330a2e717a04a7ca7d1d7fa7a86be91ca80d5f622e07b13df4a",
+      "received": "2026-12-08 18:05",
+      "evidence": "本聊天本批五张原图，最后一张附件落盘于北京时间 2026-12-08 18:05:08，未取得更早的微信收图时间。",
+      "duplicate_of": null
+    },
+    {
+      "id": "10",
+      "group": "霸王体育",
+      "series": "霸王体育",
+      "path": "每日原图/2026-12-08/10-霸王体育.jpg",
+      "sha256": "5d569a98e0a4afb1f2e35bfe760b7ab177f411ee1af58e660c21e23813727b41",
+      "received": "2026-12-08 18:05",
+      "evidence": "本聊天本批五张原图，最后一张附件落盘于北京时间 2026-12-08 18:05:08，未取得更早的微信收图时间。",
+      "duplicate_of": null
+    }
+  ],
+  "matches": [
+    {
+      "number": "003",
+      "mid": 2043334,
+      "home": "女王公园巡游者",
+      "away": "伍尔弗汉普顿",
+      "league": "英冠",
+      "kickoff": "2026-12-09 03:45",
+      "line": 1,
+      "url": "https://webapi.sporttery.cn/gateway/uniform/football/getFixedBonusV1.qry?matchId=2043334&clientCode=3001"
+    },
+    {
+      "number": "004",
+      "mid": 2043335,
+      "home": "罗马",
+      "away": "里斯本竞技",
+      "league": "欧冠",
+      "kickoff": "2026-12-09 04:00",
+      "line": -1,
+      "url": "https://webapi.sporttery.cn/gateway/uniform/football/getFixedBonusV1.qry?matchId=2043335&clientCode=3001"
+    },
+    {
+      "number": "005",
+      "mid": 2043336,
+      "home": "拜仁慕尼黑",
+      "away": "布拉格斯拉维亚",
+      "league": "欧冠",
+      "kickoff": "2026-12-09 04:00",
+      "line": -2,
+      "url": "https://webapi.sporttery.cn/gateway/uniform/football/getFixedBonusV1.qry?matchId=2043336&clientCode=3001"
+    },
+    {
+      "number": "006",
+      "mid": 2043337,
+      "home": "巴塞罗那",
+      "away": "曼彻斯特城",
+      "league": "欧冠",
+      "kickoff": "2026-12-09 04:00",
+      "line": -1,
+      "url": "https://webapi.sporttery.cn/gateway/uniform/football/getFixedBonusV1.qry?matchId=2043337&clientCode=3001"
+    },
+    {
+      "number": "007",
+      "mid": 2043338,
+      "home": "那不勒斯",
+      "away": "布鲁日",
+      "league": "欧冠",
+      "kickoff": "2026-12-09 04:00",
+      "line": -1,
+      "url": "https://webapi.sporttery.cn/gateway/uniform/football/getFixedBonusV1.qry?matchId=2043338&clientCode=3001"
+    },
+    {
+      "number": "008",
+      "mid": 2043339,
+      "home": "阿斯顿维拉",
+      "away": "巴黎圣日尔曼",
+      "league": "欧冠",
+      "kickoff": "2026-12-09 04:00",
+      "line": 1,
+      "url": "https://webapi.sporttery.cn/gateway/uniform/football/getFixedBonusV1.qry?matchId=2043339&clientCode=3001"
+    },
+    {
+      "number": "009",
+      "mid": 2043340,
+      "home": "雅典AEK",
+      "away": "加拉塔萨雷",
+      "league": "欧冠",
+      "kickoff": "2026-12-09 04:00",
+      "line": 1,
+      "url": "https://webapi.sporttery.cn/gateway/uniform/football/getFixedBonusV1.qry?matchId=2043340&clientCode=3001"
+    },
+    {
+      "number": "3007",
+      "mid": 2043347,
+      "home": "斯图加特",
+      "away": "里尔",
+      "league": "欧冠",
+      "kickoff": "2026-12-10 04:00",
+      "line": -1,
+      "url": "https://webapi.sporttery.cn/gateway/uniform/football/getFixedBonusV1.qry?matchId=2043347&clientCode=3001",
+      "sale_date": "2026-12-09"
+    }
+  ],
+  "plans": [
+    {
+      "id": "2026-12-08-01",
+      "group": "八仙过海",
+      "series": "八仙过海",
+      "received": "2026-12-08 14:38",
+      "received_evidence": "本聊天首次提交同批五张图片，取附件全部落盘的北京时间 2026-12-08 14:38:29。未取得更早的微信收图时间。",
+      "images": [
+        "01"
+      ],
+      "raw": "005让胜 008负",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ]
+        },
+        {
+          "number": "008",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ]
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3160,
+      "printed": "各显神通",
+      "note": "12月8日当期方案。末栏照录，以独立赛果结算。"
+    },
+    {
+      "id": "2026-12-08-02",
+      "group": "飞机半全场",
+      "series": "飞机半全场",
+      "received": "2026-12-08 14:38",
+      "received_evidence": "本聊天首次提交同批五张图片，取附件全部落盘的北京时间 2026-12-08 14:38:29。未取得更早的微信收图时间。",
+      "images": [
+        "02"
+      ],
+      "raw": "007平胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "平胜",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ]
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4500,
+      "printed": "打飞机",
+      "note": "12月8日当期方案。末栏照录，以独立赛果结算。"
+    },
+    {
+      "id": "2026-12-08-03",
+      "group": "槟榔半全场",
+      "series": "槟榔半全场",
+      "received": "2026-12-08 14:38",
+      "received_evidence": "本聊天首次提交同批五张图片，取附件全部落盘的北京时间 2026-12-08 14:38:29。未取得更早的微信收图时间。",
+      "images": [
+        "03"
+      ],
+      "raw": "004 平胜 平负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "平胜或平负",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ]
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3270,
+      "printed": "吃得下",
+      "note": "12月8日当期方案。末栏照录，以独立赛果结算。"
+    },
+    {
+      "id": "2026-12-08-04",
+      "group": "孤舟足球",
+      "series": "孤舟2.0",
+      "received": "2026-12-08 14:38",
+      "received_evidence": "本聊天首次提交同批五张图片，取附件全部落盘的北京时间 2026-12-08 14:38:29。未取得更早的微信收图时间。",
+      "images": [
+        "04"
+      ],
+      "raw": "004胜 009让胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ]
+        },
+        {
+          "number": "009",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ]
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2080,
+      "printed": "孤舟足球",
+      "note": "12月8日当期方案。末栏照录，以独立赛果结算。"
+    },
+    {
+      "id": "2026-12-08-05",
+      "group": "高压锅",
+      "series": "高压锅",
+      "received": "2026-12-08 14:38",
+      "received_evidence": "本聊天首次提交同批五张图片，取附件全部落盘的北京时间 2026-12-08 14:38:29。未取得更早的微信收图时间。",
+      "images": [
+        "05"
+      ],
+      "raw": "006(2/3)球 008负",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "2球或3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ]
+        },
+        {
+          "number": "008",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ]
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4040,
+      "printed": "高压锅",
+      "note": "12月8日当期方案。末栏照录，以独立赛果结算。"
+    },
+    {
+      "id": "2026-12-08-06",
+      "group": "剑豪足球",
+      "series": "剑豪足球",
+      "received": "2026-12-08 18:05",
+      "received_evidence": "本聊天本批五张原图，最后一张附件落盘于北京时间 2026-12-08 18:05:08，未取得更早的微信收图时间。",
+      "images": [
+        "06"
+      ],
+      "raw": "006让负 009让胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ]
+        },
+        {
+          "number": "009",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ]
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 2770,
+      "printed": "明日上表",
+      "note": "红贴未另印销售日，按12月8日同批收图与周二赛程登记。“明日上表”为贴纸原话。贴纸未列本期投入。"
+    },
+    {
+      "id": "2026-12-08-07",
+      "group": "水花儿足球",
+      "series": "水花儿2.0",
+      "received": "2026-12-08 18:05",
+      "received_evidence": "本聊天本批五张原图，最后一张附件落盘于北京时间 2026-12-08 18:05:08，未取得更早的微信收图时间。",
+      "images": [
+        "07"
+      ],
+      "raw": "2004胜 3007胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ]
+        },
+        {
+          "number": "3007",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ]
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2190,
+      "printed": "要收",
+      "note": "原图明确跨两个竞彩销售日。2004为周二004罗马对里斯本竞技，3007为周三007斯图加特对里尔。"
+    },
+    {
+      "id": "2026-12-08-08",
+      "group": "阿瞒足球",
+      "series": "阿瞒足球",
+      "received": "2026-12-08 18:05",
+      "received_evidence": "本聊天本批五张原图，最后一张附件落盘于北京时间 2026-12-08 18:05:08，未取得更早的微信收图时间。",
+      "images": [
+        "08"
+      ],
+      "raw": "003 双平 009 双平",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "双平（平或让平）",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ]
+        },
+        {
+          "number": "009",
+          "selection": "双平（平或让平）",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ]
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": null,
+      "printed": "曹操说球",
+      "note": "双平按平或让平。SP格可见“3090000”，金额暂留空。末栏照原图保留，以独立赛果结算。",
+      "shown_amount_printed": "3090000"
+    },
+    {
+      "id": "2026-12-08-09",
+      "group": "奥拉夫足球",
+      "series": "奥拉夫足球",
+      "received": "2026-12-08 18:05",
+      "received_evidence": "本聊天本批五张原图，最后一张附件落盘于北京时间 2026-12-08 18:05:08，未取得更早的微信收图时间。",
+      "images": [
+        "09"
+      ],
+      "raw": "003 23球 008负",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "2球或3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ]
+        },
+        {
+          "number": "008",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ]
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2700,
+      "printed": "奥拉夫足球",
+      "note": "23球按总进球2球或3球。末栏照原图保留，以独立赛果结算。"
+    },
+    {
+      "id": "2026-12-08-10",
+      "group": "霸王体育",
+      "series": "霸王体育",
+      "received": "2026-12-08 18:05",
+      "received_evidence": "本聊天本批五张原图，最后一张附件落盘于北京时间 2026-12-08 18:05:08，未取得更早的微信收图时间。",
+      "images": [
+        "10"
+      ],
+      "raw": "003(2/3)球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "2球或3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ]
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1630,
+      "printed": "霸王别姬",
+      "note": "12月8日当期方案。末栏照原图保留，以独立赛果结算。"
+    }
+  ],
+  "comparison_reports": [
+    {
+      "id": "2026-12-08-05-核07",
+      "plan_id": "2026-12-07-02",
+      "date": "2026-12-07",
+      "image_id": "05",
+      "series": "高压锅",
+      "plan": "002胜 005(3/4)球",
+      "stake": 1000,
+      "amount": 3280,
+      "result_printed": "1"
+    },
+    {
+      "id": "2026-12-08-07-核07",
+      "plan_id": "2026-12-07-23",
+      "date": "2026-12-07",
+      "image_id": "07",
+      "series": "水花儿2.0",
+      "plan": "005胜+平 002双平",
+      "stake": 1000,
+      "amount": 1940,
+      "result_printed": "2"
+    },
+    {
+      "id": "2026-12-08-10-核07",
+      "plan_id": "2026-12-07-03",
+      "date": "2026-12-07",
+      "image_id": "10",
+      "series": "霸王体育",
+      "plan": "001(2/3)球",
+      "stake": 1000,
+      "amount": 1690,
+      "result_printed": "霸王体育"
+    }
+  ],
+  "schedule_revisions": [
+    {
+      "schedule_url": "https://webapi.sporttery.cn/gateway/uniform/football/getMatchCalculatorV1.qry?channel=c&clientCode=3001&poolCode=had,hhad,ttg,crs,hafu",
+      "schedule_evidence": "赛果复核/20261207-六家赛前对照/体彩在售奖金-215138.json",
+      "schedule_sha256": "75554c37acd765b1e8b4163d84c19af3966580020cfef57787c7add083529976",
+      "schedule_checked": "2026-12-08 14:48:10 +0800"
+    }
+  ]
+}

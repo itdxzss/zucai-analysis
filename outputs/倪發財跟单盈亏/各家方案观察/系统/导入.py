@@ -37,7 +37,7 @@ def connect():
 
 
 TABLES = ["basketball_records", "comparison_reports", "plan_results", "legs", "plans", "images", "match_finals", "match_results",
-          "matches", "history_rows", "image_archives", "series", "sources", "settings"]
+          "match_slots", "matches", "history_rows", "image_archives", "series", "sources", "settings"]
 OVERRIDES = ROOT / "维护" / "末栏补判.json"
 
 
@@ -167,14 +167,16 @@ def load_current(con):
             )
             images += 1
         for m in doc.get("matches", []):
+            match_day = m.get("sale_date", day)
             con.execute(
                 "INSERT OR REPLACE INTO matches"
                 "(mid,sale_date,number,league,home,away,kickoff,line,url,schedule_url)"
                 " VALUES(?,?,?,?,?,?,?,?,?,?)",
-                (m["mid"], day, m["number"], m.get("league"), m.get("home"),
+                (m["mid"], match_day, m["number"][-3:], m.get("league"), m.get("home"),
                  m.get("away"), m.get("kickoff"), m.get("line"), m.get("url"),
                  doc.get("schedule_url")),
             )
+            con.execute("INSERT INTO match_slots VALUES(?,?,?)", (day, m["number"], m["mid"]))
         for p in doc["plans"]:
             sid = series_id(con, p["group"], p["series"])
             con.execute(
@@ -295,9 +297,12 @@ def load_finals(con):
             raise SystemExit(f"{path.name} 里的销售日对不上文件名")
         rec = _finals_receipts(doc)
         for mid, v in (doc.get("matches") or {}).items():
-            m = con.execute("SELECT * FROM matches WHERE mid=?", (int(mid),)).fetchone()
+            m = con.execute("""
+                SELECT m.* FROM match_slots sl JOIN matches m ON m.mid=sl.mid
+                WHERE sl.sale_date=? AND sl.number=? AND m.mid=?
+            """, (doc["date"], v["number"], int(mid))).fetchone()
             r = (rec.get(v.get("source")) or {}).get(mid)
-            ok = bool(m and r and m["sale_date"] == doc["date"] and m["number"] == v["number"]
+            ok = bool(m and r and str(r.get("matchNum", "")).endswith(v["number"])
                       and m["home"] == v["home"] and m["away"] == v["away"]
                       and SCORE.fullmatch(v.get("ht") or "") and SCORE.fullmatch(v.get("ft") or "")
                       and r.get("sectionsNo1") == v["ht"] and r.get("sectionsNo999") == v["ft"])
@@ -335,7 +340,8 @@ def settle_current(con):
                f.ht, f.ft, f.line
           FROM plans p
           JOIN legs l ON l.plan_id = p.id
-          LEFT JOIN matches m ON m.sale_date = p.sale_date AND m.number = l.match_number
+          LEFT JOIN match_slots sl ON sl.sale_date = p.sale_date AND sl.number = l.match_number
+          LEFT JOIN matches m ON m.mid = sl.mid
           LEFT JOIN match_results r ON r.mid = m.mid
           LEFT JOIN match_finals f ON f.mid = m.mid
          ORDER BY p.id, l.seq

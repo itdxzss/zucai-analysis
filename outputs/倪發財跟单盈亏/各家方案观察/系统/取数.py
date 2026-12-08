@@ -19,7 +19,7 @@ from 口径 import (evaluate, verdict_of, mark_rule, recent_rate, recent_odds, p
 RULE_FILES = [ROOT / "维护" / "重点观察条件.json", ROOT / "维护" / "跟单结论条件.json"]
 DEFAULT_RULES = {"minHit": 0.7, "minOdds": 3, "minDecided": 30, "minCoverage": 0.9,
                  "minLive": 10, "recentK": 30}
-NUM3 = re.compile(r"(?<!\d)\d{3}(?!\d)")
+MATCH_NUMBER = re.compile(r"(?<!\d)[1-7]?\d{3}(?!\d)")
 
 
 def rules():
@@ -125,7 +125,8 @@ def live_plans(con, source=None, date=None):
         SELECT l.plan_id, l.seq, l.match_number, l.selection, l.cover_text,
                m.home, m.away, m.kickoff, m.line, r.state, r.ft AS off_ft, f.ht, f.ft
           FROM legs l JOIN plans p ON p.id=l.plan_id
-          LEFT JOIN matches m ON m.sale_date=p.sale_date AND m.number=l.match_number
+          LEFT JOIN match_slots sl ON sl.sale_date=p.sale_date AND sl.number=l.match_number
+          LEFT JOIN matches m ON m.mid=sl.mid
           LEFT JOIN match_results r ON r.mid=m.mid
           LEFT JOIN match_finals f ON f.mid=m.mid
          ORDER BY l.plan_id, l.seq"""):
@@ -201,6 +202,8 @@ def crosscheck(con, source=None):
     for p in plans:
         H = [direct[p["id"]]] if p["id"] in direct else hist.get(p["series"], [])
         nums = {leg["match_number"] for leg in p["legs"]}
+        if any(len(number) == 4 for number in nums):
+            nums.update(MATCH_NUMBER.findall(p["raw"] or ""))
         ours = p["verdict"]
         row = {"plan_id": p["id"], "source": p["source"], "series": p["series"],
                "date": p["sale_date"], "raw": p["raw"], "ours": ours, "elig": p["elig"],
@@ -214,10 +217,10 @@ def crosscheck(con, source=None):
         else:
             same = [r for r in H if r["play_date"] == p["sale_date"]]
             if same:
-                best = max(same, key=lambda r: len(nums & set(NUM3.findall(r["plan"] or ""))))
+                best = max(same, key=lambda r: len(nums & set(MATCH_NUMBER.findall(r["plan"] or ""))))
                 row["their"] = {k: best[k] for k in ("play_date", "plan", "result_printed", "amount", "id")}
                 theirs = best["verdict"]
-                hn = set(NUM3.findall(best["plan"] or ""))
+                hn = set(MATCH_NUMBER.findall(best["plan"] or ""))
                 if hn and not (hn & nums):
                     status = "方案对不上"
                 elif theirs == "待判":
@@ -380,11 +383,13 @@ def day_list(con):
 def day_view(con, sale_date):
     unit = unit_of(con)
     matches = [dict(r) for r in con.execute("""
-        SELECT m.*, r.state, r.ft AS off_ft, r.had, r.hhad, r.ttg, r.hafu, r.crs, r.checked,
+        SELECT m.mid, sl.sale_date, sl.number, m.league, m.home, m.away, m.kickoff, m.line,
+               m.url, m.schedule_url, r.state, r.ft AS off_ft, r.had, r.hhad, r.ttg, r.hafu, r.crs, r.checked,
                f.ht, f.ft, f.source AS final_source, f.checked AS final_checked
-          FROM matches m LEFT JOIN match_results r ON r.mid=m.mid
+          FROM match_slots sl JOIN matches m ON m.mid=sl.mid
+          LEFT JOIN match_results r ON r.mid=m.mid
           LEFT JOIN match_finals f ON f.mid=m.mid
-         WHERE m.sale_date=? ORDER BY m.number""", (sale_date,))]
+         WHERE sl.sale_date=? ORDER BY sl.number""", (sale_date,))]
     plans = live_plans(con, date=sale_date)
     by = defaultdict(list)
     for p in plans:

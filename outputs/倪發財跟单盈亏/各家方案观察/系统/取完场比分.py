@@ -66,13 +66,13 @@ def build(day, formal_doc, live_doc, formal_ev, live_ev, checked, urls):
         f, l = F.get(mid), L.get(mid)
         if (f and f.get("poolStatus") == "Payout" and str(f.get("matchResultStatus")) == "2"
                 and f.get("allHomeTeam") == m["home"] and f.get("allAwayTeam") == m["away"]
-                and str(f.get("matchNum", ""))[-3:] == m["number"]
+                and str(f.get("matchNum", "")).endswith(m["number"])
                 and SCORE.fullmatch(f.get("sectionsNo1") or "") and SCORE.fullmatch(f.get("sectionsNo999") or "")):
             matches[mid] = {**base, "ht": f["sectionsNo1"], "ft": f["sectionsNo999"], "source": "formal"}
         elif (l and l.get("matchPhaseTcName") == "比赛结束" and l.get("matchStatusName") in ("直播结束", "已完成")
                 and not l.get("cancelStatus") and not l.get("sectionsExtra") and not l.get("sectionsPenalty")
                 and l.get("homeTeamAllName") == m["home"] and l.get("awayTeamAllName") == m["away"]
-                and str(l.get("matchNum", ""))[-3:] == m["number"]
+                and str(l.get("matchNum", "")).endswith(m["number"])
                 and SCORE.fullmatch(l.get("sectionsNo1") or "") and SCORE.fullmatch(l.get("sectionsNo999") or "")):
             matches[mid] = {**base, "ht": l["sectionsNo1"], "ft": l["sectionsNo999"], "source": "live"}
         else:
@@ -91,10 +91,12 @@ def fetch(day):
     stamp, checked = now.strftime("%Y%m%d-%H%M%S"), now.strftime("%Y-%m-%d %H:%M")
     folder = ROOT / "赛果记录" / "完场回执" / day["date"]
     urls, docs, evs = {}, {}, {}
+    end = max([d + dt.timedelta(days=1)] +
+              [dt.date.fromisoformat(m["kickoff"][:10]) for m in day["matches"] if m.get("kickoff")])
     # 正式赛果列表：可能分页，逐页保存原件，再合成一份供清单引用
     rows, page, raws = [], 1, []
     while True:
-        u = FORMAL.format(b=d, e=d + dt.timedelta(days=1), p=page)
+        u = FORMAL.format(b=d, e=end, p=page)
         raw = get(u)
         doc = json.loads(raw)
         if doc.get("success") is not True:

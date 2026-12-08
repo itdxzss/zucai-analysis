@@ -75,6 +75,14 @@ CREATE TABLE IF NOT EXISTS matches (
 );
 CREATE INDEX IF NOT EXISTS ix_matches_day ON matches(sale_date, number);
 
+-- 收单销售日内使用的场号。跨日方案可用完整场号指向同一项官方比赛。
+CREATE TABLE IF NOT EXISTS match_slots (
+  sale_date TEXT NOT NULL,
+  number    TEXT NOT NULL,
+  mid       INTEGER NOT NULL REFERENCES matches(mid),
+  PRIMARY KEY (sale_date, number)
+);
+
 -- 官方开奖回执
 CREATE TABLE IF NOT EXISTS match_results (
   mid      INTEGER PRIMARY KEY REFERENCES matches(mid),

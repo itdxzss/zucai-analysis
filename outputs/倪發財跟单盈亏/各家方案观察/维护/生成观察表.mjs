@@ -13,6 +13,11 @@ const inputs=(await fs.readdir(path.join(root,'收单记录'))).filter(k=>/^\d{4
 if(!inputs.length)throw Error('尚无收单日');
 const histTop=process.env.HIST_TOP_FILE?await read(process.env.HIST_TOP_FILE):null;
 const days=[],groups=new Map(),series=new Map(),all=[],matches=new Map(),pictures=[],ids=new Set(),same=new Map();
+const resultsByMid=new Map();
+for(const name of [...inputs].reverse()){
+ const saved=await read(path.join(root,'赛果记录',name)).catch(e=>{if(e.code==='ENOENT')return {results:{}};throw e});
+ for(const [mid,result] of Object.entries(saved.results))resultsByMid.set(mid,result);
+}
 const ser=(a,b)=>a+'\t'+b;
 const safe=(s)=>s.replace(/[\[\]:*?/\\]/g,'·').slice(0,31);
 const dt=t=>t==null||t===''?null:(Date.parse((t.length===10?t+' 00:00':t).replace(' ','T')+'Z')/86400000+25569);
@@ -20,7 +25,6 @@ const pdate=t=>Math.round(dt(t)*1440);
 const metrics=(entries)=>{const isObs=p=>p.elig==='赛前';const of=(f)=>entries.filter(f).length;const n=of(isObs),hit=of(p=>isObs(p)&&p.verdict==='命中'),cover=of(p=>isObs(p)&&p.verdict==='仅防守'),miss=of(p=>isObs(p)&&p.verdict==='未中'),invalid=of(p=>isObs(p)&&p.verdict==='无效'),late=of(p=>p.elig==='迟到'),unk=of(p=>p.elig==='时间待证');return {n,hit,cover,miss,invalid,late,unk,done:hit+cover+miss,wait:n-hit-cover-miss-invalid};};
 for(const name of inputs){
  const a=await read(path.join(root,'收单记录',name));if(name.slice(0,10)!==a.date)throw Error('销售日不一致');
- const saved=await read(path.join(root,'赛果记录',name)).catch(e=>{if(e.code==='ENOENT')return {results:{}};throw e});
  days.push(a);
  const imap=new Map(a.images.map(i=>[i.id,i]));
  if(imap.size!==a.images.length)throw Error('同日原图编号重复');
@@ -33,7 +37,7 @@ for(const name of inputs){
   }
   pictures.push({...i,day:a.date});
  }
- for(const m of a.matches){const k=ser(a.date,m.number);if(matches.has(k))throw Error('同日场号重复 '+k);matches.set(k,{...m,day:a.date,result:saved.results[String(m.mid)]||null,source:a.schedule_url});}
+ for(const m of a.matches){const k=ser(a.date,m.number);if(matches.has(k))throw Error('同日场号重复 '+k);matches.set(k,{...m,day:a.date,result:resultsByMid.get(String(m.mid))||null,source:a.schedule_url});}
  for(const old of a.plans){
   if(ids.has(old.id))throw Error('方案编号重复 '+old.id);ids.add(old.id);
   if(!old.images.length||old.images.some(k=>!imap.has(k)))throw Error('缺少方案原图 '+old.id);
@@ -87,7 +91,7 @@ body(mSheet,5,mr,'Q');tab(mSheet,C.muted);mSheet.freezePanes.freezeRows(4);
 const markets={HAD:'J',HHAD:'K',TTG:'L',HAFU:'M',CRS:'N'};
 for(const [i,m] of mArr.entries()){
  let r=m.r=5+i;const o=m.result||{},x=o.markets||{};
- row(mSheet,r,[dt(m.day),m.number,m.league,m.home,m.away,dt(m.kickoff),m.line,o.state||'待开奖',o.ft||null,x.HAD||null,x.HHAD||null,x.TTG??null,x.HAFU||null,x.CRS||null,dt(o.checked),m.url,o.evidence||null]);mark(mSheet,'H'+r,o.state||'待开奖');
+ row(mSheet,r,[dt(m.sale_date??m.day),m.number,m.league,m.home,m.away,dt(m.kickoff),m.line,o.state||'待开奖',o.ft||null,x.HAD||null,x.HHAD||null,x.TTG??null,x.HAFU||null,x.CRS||null,dt(o.checked),m.url,o.evidence||null]);mark(mSheet,'H'+r,o.state||'待开奖');
 }
 fmt(mSheet,'A5:A'+mr,dayfmt);fmt(mSheet,'F5:F'+mr,timefmt);fmt(mSheet,'O5:O'+mr,timefmt);
 const legs=all.flatMap(p=>p.legs),lastLeg=4+legs.length;
