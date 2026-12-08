@@ -2,13 +2,13 @@
   "date": "2026-12-07",
   "sources": {
     "formal": {
-      "evidence": "赛果记录/完场回执/2026-12-07/体彩赛果列表-20261208-070023.json",
-      "checked": "2026-12-08 07:00",
+      "evidence": "赛果记录/完场回执/2026-12-07/体彩赛果列表-20261208-114314.json",
+      "checked": "2026-12-08 11:43",
       "url": "https://webapi.sporttery.cn/gateway/uniform/football/getUniformMatchResultV1.qry?matchBeginDate=2026-12-07&matchEndDate=2026-12-08&leagueId=&pageSize=100&pageNo=1&isFix=0&matchPage=1&pcOrWap=1"
     },
     "live": {
-      "evidence": "赛果记录/完场回执/2026-12-07/体彩完场比分-20261208-070023.json",
-      "checked": "2026-12-08 07:00",
+      "evidence": "赛果记录/完场回执/2026-12-07/体彩完场比分-20261208-114314.json",
+      "checked": "2026-12-08 11:43",
       "url": "https://webapi.sporttery.cn/gateway/uniform/fb/getMatchLiveV1.qry?matchIds=2043293%2C2043294%2C2043295%2C2043296%2C2043297&eventTc=goals%2Cpenalty_shootout&method=live"
     }
   },
@@ -20,7 +20,7 @@
       "line": -1,
       "ht": "0:1",
       "ft": "2:1",
-      "source": "live"
+      "source": "formal"
     },
     "2043294": {
       "number": "002",
@@ -29,7 +29,7 @@
       "line": -1,
       "ht": "2:1",
       "ft": "3:1",
-      "source": "live"
+      "source": "formal"
     },
     "2043295": {
       "number": "003",
@@ -38,7 +38,7 @@
       "line": 1,
       "ht": "0:1",
       "ft": "0:1",
-      "source": "live"
+      "source": "formal"
     },
     "2043296": {
       "number": "004",
@@ -47,7 +47,7 @@
       "line": -1,
       "ht": "2:1",
       "ft": "6:1",
-      "source": "live"
+      "source": "formal"
     },
     "2043297": {
       "number": "005",
@@ -56,7 +56,7 @@
       "line": -1,
       "ht": "2:0",
       "ft": "4:2",
-      "source": "live"
+      "source": "formal"
     }
   }
 }
