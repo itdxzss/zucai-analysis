@@ -35,11 +35,16 @@
   .side-search{margin:0 12px 6px;padding:6px 9px;border:1px solid var(--line);border-radius:7px;
         font:inherit;font-size:13px;background:var(--card);width:calc(100% - 24px)}
   .srclist{list-style:none;margin:0;padding:0 8px 8px;overflow:auto;flex:1}
-  .srclist li{display:flex;align-items:center;gap:7px;padding:4px 10px;border-radius:6px;cursor:pointer;font-size:13px}
+  .src-labels,.srclist li{display:grid;grid-template-columns:minmax(0,1fr) auto 44px;align-items:center;gap:3px}
+  .src-labels{margin:0 8px;padding:0 4px 4px;color:var(--muted);font-size:10.5px}
+  .src-labels span:not(:first-child),.srclist .k,.srclist .score{text-align:right;white-space:nowrap}
+  .srclist li{padding:4px;border-radius:6px;cursor:pointer;font-size:13px}
   .srclist li:hover{background:#e8e3d9}
   .srclist li.on{background:var(--card);box-shadow:0 0 0 1px var(--line)}
-  .srclist .nm{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-  .srclist .k{font-size:11px;color:var(--muted)}
+  .srclist .src-name{display:flex;align-items:center;gap:4px;min-width:0}
+  .srclist .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .srclist .k,.srclist .score{font-size:11px;font-variant-numeric:tabular-nums}
+  .srclist .count,.srclist .score{color:var(--muted)}
   .side-foot{padding:10px 18px 14px;border-top:1px solid var(--line);font-size:11.5px;color:var(--muted);line-height:1.6}
   .dot{width:8px;height:8px;border-radius:50%;display:inline-block;flex:0 0 8px}
   /* ---- 右侧 ---- */
@@ -143,6 +148,9 @@
   </nav>
   <div class="side-h"><span>单家</span><span id="n-src"></span></div>
   <input class="side-search" id="q" placeholder="搜来源或系列">
+  <div class="src-labels" title="先按实测命中率降序，同率再按自报历史命中率 × 命中期均赔降序。没有已判实测的排在最后。">
+    <span>来源</span><span>实测命中率 ↓</span><span>自报×赔 ↓</span>
+  </div>
   <ul class="srclist" id="srclist"></ul>
   <div class="side-foot" id="foot"></div>
 </aside>
@@ -775,11 +783,23 @@ function route(){
 
 function sideList(){
   const q = $('#q').value.trim();
-  const list = [...OV.sources].sort((a, b) => a.source.localeCompare(b.source, 'zh'))
-    .filter(s => !q || s.source.includes(q) || s.series.some(x => x.includes(q)));
-  $('#srclist').innerHTML = list.map(s => `<li data-src="${esc(s.source)}" title="${esc(s.conclusion)}：${esc(s.reason)}">
-    <i class="dot" style="background:${CONC_DOT[s.conclusion]}"></i><span class="nm">${esc(s.source)}</span>
-    <span class="k">${s.live.decided ? s.live.hits + '/' + s.live.decided : ''}</span></li>`).join('');
+  const list = OV.sources.filter(s => !q || s.source.includes(q) || s.series.some(x => x.includes(q)))
+    .map(s => {
+      const {hit_rate, win_odds_lo} = s.hist;
+      return {...s, score: hit_rate != null && win_odds_lo != null ? hit_rate * win_odds_lo : null};
+    })
+    .sort((a, b) => (b.live.hit_rate ?? -1) - (a.live.hit_rate ?? -1) ||
+      (b.score ?? -1) - (a.score ?? -1) || a.source.localeCompare(b.source, 'zh'));
+  $('#srclist').innerHTML = list.map(s => {
+    const live = pct1(s.live.hit_rate).replace('.0%', '%');
+    const sample = s.live.decided ? `${s.live.hits}/${s.live.decided}` : '';
+    const detail = [s.source, sample ? `实测 ${live}（${sample}）` : '暂无已判赛前单',
+      s.score == null ? '缺少自报命中率或命中期赔率' : `自报命中率 ${pct1(s.hist.hit_rate)} × 命中期均赔 ${odds(s.hist.win_odds_lo)} ≈ ${odds(s.score)}`,
+      `${s.conclusion} · ${s.reason}`].join('\n');
+    return `<li data-src="${esc(s.source)}" title="${esc(detail)}">
+      <span class="src-name"><i class="dot" style="background:${CONC_DOT[s.conclusion]}"></i><span class="nm">${esc(s.source)}</span></span>
+      <span class="k">${live} <span class="count">${sample}</span></span><span class="score">${odds(s.score)}</span></li>`;
+  }).join('');
   $('#srclist').querySelectorAll('li').forEach(li => li.onclick = () => go('one', li.dataset.src));
   const cur = decodeURIComponent(location.hash.slice(1));
   if (cur.startsWith('one=')) document.querySelectorAll('#srclist li').forEach(li => li.classList.toggle('on', li.dataset.src === cur.slice(4)));
