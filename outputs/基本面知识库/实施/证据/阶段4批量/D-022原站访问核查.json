@@ -1,0 +1,127 @@
+{
+ "起始北京时间": "2026-12-09T23:32:00+08:00",
+ "本轮原站请求数": 440,
+ "涉及站群": 197,
+ "单站当日最高": [
+  842,
+  "sportsmole.co.uk",
+  "2026-12-09"
+ ],
+ "同站最短间隔秒": 2.1002,
+ "停用后再次请求": {},
+ "受限停用站": {
+  "al-zaheer.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T23:35:33+08:00",
+   "位置": "正文"
+  },
+  "astonvillanews.co.uk": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T23:36:30+08:00",
+   "位置": "正文"
+  },
+  "bundesliiga.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T23:38:47+08:00",
+   "位置": "正文"
+  },
+  "dnoticias.pt": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T23:38:50+08:00",
+   "位置": "正文"
+  },
+  "duckcommando.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T23:36:24+08:00",
+   "位置": "正文"
+  },
+  "kingdom-sport.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 403,
+   "首次识别": "2026-12-09T23:36:09+08:00",
+   "位置": "robots.txt"
+  },
+  "nasdaq.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 403,
+   "首次识别": "2026-12-09T23:36:38+08:00",
+   "位置": "robots.txt"
+  },
+  "sahafahh.net": {
+   "状态": "被拦，不绕",
+   "响应状态": 403,
+   "首次识别": "2026-12-09T23:36:07+08:00",
+   "位置": "robots.txt"
+  },
+  "soccer365.net": {
+   "状态": "被拦，不绕",
+   "响应状态": 503,
+   "首次识别": "2026-12-09T23:36:10+08:00",
+   "位置": "正文"
+  },
+  "streamradar.soccer": {
+   "状态": "被拦，不绕",
+   "响应状态": 403,
+   "首次识别": "2026-12-09T23:35:33+08:00",
+   "位置": "正文"
+  }
+ },
+ "robots 禁止路径数": {
+  "seoul-tv.net": 1,
+  "www.estrepublicain.fr": 4,
+  "www.theguardian.com": 1,
+  "www.fcn.de": 3,
+  "www.rtl.nl": 1,
+  "www.ecuavisa.com": 1,
+  "www.kliknieuwsoss.nl": 1,
+  "statarena.fr": 3,
+  "toposs.nl": 1,
+  "www.diariodenavarra.es": 1,
+  "www.capology.com": 4,
+  "v.daum.net": 1,
+  "www.reutersconnect.com": 1,
+  "www.ledauphine.com": 2,
+  "nl.linkedin.com": 1,
+  "www.ladepeche.fr": 2,
+  "www.nieuwsblad.be": 1,
+  "www.lefigaro.fr": 1,
+  "www.vavel.com": 1,
+  "www.scorestv.com": 3,
+  "capology.com": 2,
+  "www.telemadrid.es": 2,
+  "cadenaser.com": 4,
+  "www.rugbyscope.fr": 1,
+  "www.aftonbladet.se": 1,
+  "psrwatch.com": 1,
+  "www.leparisien.fr": 1,
+  "www.footinsiders.com": 1,
+  "www.ogscore.com": 1,
+  "nabd.com": 1,
+  "www.kobe-np.co.jp": 1,
+  "www.neuepresse.de": 1
+ },
+ "robots 未取到": {
+  "floridasportsinjury.com": "robots 无可用响应",
+  "www.shango.media": "robots 无可用响应",
+  "lite.apex-football.com": "robots 无可用响应",
+  "www.difhockey.se": "robots 无可用响应",
+  "www.groot-waterland.nl": "robots 无可用响应",
+  "www.veikkausliiga.com": "robots 无可用响应",
+  "www.besoccer.es": "robots 无可用响应",
+  "stjd.org.br": "robots 无可用响应",
+  "linechoes.com": "robots 无可用响应",
+  "www.proff.fi": "robots 无可用响应",
+  "degerforsnews.info": "robots 无可用响应",
+  "liveblog.fcvolendam.nl": "robots 无可用响应",
+  "www.alriyadh.com": "robots 无可用响应",
+  "www.bandyplus.se": "robots 无可用响应",
+  "www.bild.de": "robots 无可用响应",
+  "www.clermontfoot.com": "robots 无可用响应"
+ },
+ "达到日上限": []
+}
