@@ -1,0 +1,50 @@
+{
+ "来源": "https://webapi.sporttery.cn/gateway/jc/football/getMatchCalculatorV1.qry?poolCode=hhad,had&channel=c",
+ "采集": "2026-12-09T16:15:35+08:00",
+ "接口更新": "2026-12-09 16:10:57",
+ "在售": 18,
+ "双方在范围": 17,
+ "排序": "北京时间开球，同刻按体彩场次号升序",
+ "样本": [
+  {
+   "matchId": 2043342,
+   "matchNumStr": "周三002",
+   "matchDate": "2026-12-10",
+   "matchTime": "01:45:00",
+   "homeTeamId": 505,
+   "homeTeamAllName": "皇家贝蒂斯",
+   "awayTeamId": 1040070,
+   "awayTeamAllName": "科莫"
+  },
+  {
+   "matchId": 2043343,
+   "matchNumStr": "周三003",
+   "matchDate": "2026-12-10",
+   "matchTime": "03:45:00",
+   "homeTeamId": 99,
+   "homeTeamAllName": "林肯城",
+   "awayTeamId": 59,
+   "awayTeamAllName": "斯托克城"
+  },
+  {
+   "matchId": 2043344,
+   "matchNumStr": "周三004",
+   "matchDate": "2026-12-10",
+   "matchTime": "04:00:00",
+   "homeTeamId": 250,
+   "homeTeamAllName": "PSV埃因霍温",
+   "awayTeamId": 172,
+   "awayTeamAllName": "马德里竞技"
+  },
+  {
+   "matchId": 2043345,
+   "matchNumStr": "周三005",
+   "matchDate": "2026-12-10",
+   "matchTime": "04:00:00",
+   "homeTeamId": 1128,
+   "homeTeamAllName": "LASK林茨",
+   "awayTeamId": 311,
+   "awayTeamAllName": "费内巴切"
+  }
+ ]
+}
