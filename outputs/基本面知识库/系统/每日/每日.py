@@ -99,7 +99,8 @@ def main():
         if capture['赛果日期']!=str(result_day):
             raise Blocker('早更新快照的赛果日期不合指定日期')
         r=process(day,capture)
-        print('9.1 双源一致',r['双源一致'],'新增',r['其中新增'],'未来赛程',r['未赛场数'],flush=True)
+        print('9.1 入库',r['入库'],'双源一致',r['双源一致'],'新增',r['其中新增'],
+              '未来赛程',r['未赛场数'],flush=True)
     if step in ('午','全部'):
         left()
         r=read(folder/'今日名单.json') if args.用现有采集 else midday(day)

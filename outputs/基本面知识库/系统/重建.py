@@ -172,7 +172,7 @@ def load_game_sources(db, mid, group):
     for site,r in group.items():
         sid = db.execute('INSERT INTO 来源(渠道,原始链接,获取时间,定位) VALUES (?,?,?,?)',
                          (site,r['url'],r['checked'],r['ref'])).lastrowid
-        state = '完' if r['score'] is not None else r['raw'].get('sectionsNo999') or '缺全场比分'
+        state = r.get('state') or ('完' if r['score'] is not None else r['raw'].get('sectionsNo999') or '缺全场比分')
         db.execute('INSERT INTO 比赛来源 VALUES (?,?,?,?,?,?,?,?,?,?,?,?)',
                    (mid,sid,site,str(r['date']),r['kick'],r['season'],r['raw_league'],
                     r['raw'].get('allHomeTeam',r['home']),r['raw'].get('allAwayTeam',r['away']),

@@ -19,6 +19,9 @@ def result_rows(client, day):
                                pageNo=page, isFix=0, matchPage=1, pcOrWap=1))
         meta, payload = client.required(SPORT+SPORT_RESULT+query)
         try:
+            if page==1 and payload['total']==0 and payload['pages']==0 and (
+                    payload['pageNo'] in (0,1) and not payload['matchResult']):
+                return []
             if page != payload['pageNo'] or (total is not None and total != payload['total']):
                 raise Blocker('体彩页码或总数不一致')
             pages, total = int(payload['pages']),int(payload['total'])
@@ -88,15 +91,16 @@ def morning(day,result_day):
     start = monotonic()
     folder = ARCHIVE/str(day)/('早-'+batch_name())
     clients = [Client(folder/part) for part in ('体彩','球探','Sportsmole')]
-    results = result_rows(clients[0],result_day)
     with ThreadPoolExecutor(2) as pool:
         one = pool.submit(calendar,clients[1],day,result_day)
         two = pool.submit(standings_pages,clients[2],day)
+        official = {str(d):result_rows(clients[0], d) for d in (result_day, result_day-DAY, result_day+DAY)}
         calendars,tables = one.result(),two.result()
     metrics = dict(用时秒=round(monotonic()-start,2),请求数=sum(sum(c.counts.values()) for c in clients),
                    按站请求={s:n for c in clients for s,n in c.counts.items()},
                    渠道缺口=sorted(set.union(*(c.gaps for c in clients))))
-    data = dict(赛果日期=str(result_day),体彩=results,球探=calendars,Sportsmole=tables,统计=metrics)
+    data = dict(赛果日期=str(result_day),体彩=official[str(result_day)],体彩各日=official,
+                球探=calendars,Sportsmole=tables,统计=metrics)
     save(local_day(day)/'早采集.json',data)
     return data
 
@@ -114,9 +118,7 @@ def selling(payload, scope, day):
             for row in group['subMatchList']:
                 listed += 1
                 suspended += row['matchStatus']=='Selling' and row['sellStatus']==2
-                if row['matchStatus']!='Selling' or row['sellStatus']!=1:
-                    continue
-                all_selling += 1
+                all_selling += row['matchStatus']=='Selling' and row['sellStatus']==1
                 kickoff = datetime.fromisoformat(row['matchDate']+'T'+row['matchTime']+'+08:00')
                 h,a = str(row['homeTeamId']),str(row['awayTeamId'])
                 if not begin <= kickoff < end or not {h,a} <= scope.keys():
@@ -126,6 +128,9 @@ def selling(payload, scope, day):
                     raise Blocker('今日名单赛程重复或主客队相同')
                 ids.add(ident)
                 fixtures.append(dict(比赛=ident,赛事=row['leagueAbbName'],开球=kickoff.isoformat(),
+                                     销售状态=('在售' if row['sellStatus']==1 else '暂停销售' if row['sellStatus']==2 else '其他')
+                                     if row['matchStatus']=='Selling' else row['matchStatus'],
+                                     比赛状态码=row['matchStatus'],销售状态码=row['sellStatus'],
                                      主队ID=h,客队ID=a,主队=scope[h]['简称'],客队=scope[a]['简称']))
     except (KeyError,TypeError,ValueError) as exc:
         raise Blocker('体彩在售接口字段变了') from exc

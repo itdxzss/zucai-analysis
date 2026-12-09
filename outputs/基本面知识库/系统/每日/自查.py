@@ -1,9 +1,12 @@
 """核对日更实际引用的外链以及北京时间访问账。只读原件，输出证据不含正文。"""
 import csv
+import hashlib
 from collections import Counter, defaultdict
 from datetime import datetime
 
+from 历史来源 import FD
 from 每日.通用 import LEDGER, ROOT, Blocker, family_of, lines, local_day, now, read, save
+from 每日.入库 import batch_games
 from 近况外链自查 import urlkey, visit_index
 
 
@@ -13,7 +16,7 @@ def used_urls(day):
     p=source/'入库批次.json'
     if p.is_file():
         obj=read(p)
-        urls.update(m['url'] for g in obj['双源'] for m in g.values())
+        urls.update(m['url'] for g in batch_games(obj) for site,m in g.items() if site!=FD)
         urls.update(m['url'] for g in obj['未赛'] for m in g['来源'])
         coverage=read(source/'早更新.json')['比对覆盖']
         urls.update(m['url'] for name,m in obj['榜页'].items() if coverage[name]['对照行'])
@@ -27,6 +30,29 @@ def used_urls(day):
     for p in source.glob('近况-*/引用自查.json'):
         urls.update(read(p))
     return {urlkey(s) for s in urls}
+
+
+def check_local_results(day):
+    source = local_day(day)
+    path = source/'入库批次.json'
+    if not path.is_file():
+        return 0
+    rows = [g[FD] for g in batch_games(read(path)) if FD in g]
+    if not rows:
+        return 0
+    base = ROOT/'快照/历史导入来源'
+    folder = base/read(source/'早更新.json')['本机文件']['批次']
+    manifest = read(folder/'来源.json')['足球文件']
+    checked = set()
+    for row in rows:
+        name,sep,line = row['ref'].partition('#L')
+        if not sep or not line.isdecimal() or name not in manifest or manifest[name]['url']!=row['url']:
+            raise Blocker('本机赛果没有可回查的文件或 CSV 行号')
+        if name not in checked:
+            if hashlib.sha256((folder/name).read_bytes()).hexdigest()!=manifest[name]['sha256']:
+                raise Blocker('本机赛果快照 SHA-256 核对失败')
+            checked.add(name)
+    return len(rows)
 
 
 def request_audit(day, since=None):
@@ -71,7 +97,9 @@ def check(day, publish=False, since=None):
     proofs=visit_index(wanted)
     if wanted!=proofs.keys():
         raise Blocker('日更外链缺核读记录：'+', '.join(sorted(wanted-proofs.keys())))
-    report=dict(核查于=begin,外链数=len(wanted),引用=proofs,访问=request_audit(day,since))
+    report=dict(核查于=begin,外链数=len(wanted),引用=proofs,本机赛果数=check_local_results(day),
+                访问=request_audit(day,since))
     if publish:
         save(ROOT/'实施/证据/阶段5'/f'{day}-引用自查.json',report)
+        save(local_day(day)/'日更自查.json',report)
     return report

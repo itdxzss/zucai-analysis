@@ -6,7 +6,7 @@ from pathlib import Path
 from subprocess import run
 from time import monotonic
 
-from 每日.通用 import ARCHIVE, ROOT, Blocker, Client, Unavailable, batch_name, local_day, now, read, replace, save, visible
+from 每日.通用 import ARCHIVE, ROOT, Blocker, Client, Unavailable, batch_name, lines, local_day, now, read, replace, save, visible
 from 近况外链自查 import links, urlkey, visit_index
 from 近况走势 import domestic
 from 存量赛程 import csv_rows
@@ -196,6 +196,61 @@ def prepare_revisions(teams, records, reads, stamp):
     return staged,changes,claims,verified
 
 
+def child_metrics(work):
+    thread, usage = None, None
+    searches = {}
+    for event in lines(work/'会话.jsonl'):
+        if event['type']=='thread.started':
+            thread = event['thread_id']
+        elif event['type']=='turn.completed':
+            usage = event['usage']
+        item = event.get('item',{})
+        action = item.get('action',{})
+        if event['type']=='item.completed' and item.get('type')=='web_search' and action.get('type')=='search':
+            searches[item['id']] = action.get('queries') or [action.get('query') or item['query']]
+    metrics = dict(会话=thread,令牌=usage,模型调用=None,周额度开始=None,周额度结束=None,
+                   网页检索词数=sum(len(q) for q in searches.values()))
+    if not thread or not re.fullmatch(r'[a-f0-9-]{36}',thread):
+        return metrics
+    # 用启动时返回的会话 ID 定位新会话，避免读到调度器的周额度和用量。
+    sessions = Path.home()/'.codex/sessions'
+    paths = list(sessions.rglob(f'rollout-*-{thread}.jsonl'))
+    if len(paths)!=1:
+        return metrics
+    calls, total = 0, 0
+    logged_usage = None
+    for event in lines(paths[0]):
+        p = event.get('payload',{})
+        if p.get('type')!='token_count':
+            continue
+        current = (p.get('info') or {}).get('total_token_usage') or {}
+        count = current.get('total_tokens',0)
+        if count>total:
+            calls += 1
+            total = count
+            logged_usage = current
+        limits = p.get('rate_limits') or {}
+        weekly = next((v for v in (limits.get('primary'),limits.get('secondary'))
+                       if v and v.get('window_minutes')==10080),None)
+        if weekly:
+            sample = dict(采样=event['timestamp'],周额度已用=weekly['used_percent'],
+                          重置=weekly.get('resets_at'),累计令牌=count)
+            if metrics['周额度开始'] is None:
+                metrics['周额度开始'] = sample
+            metrics['周额度结束'] = sample
+    metrics.update(模型调用=calls,累计令牌=total)
+    if logged_usage is not None and (usage is None or total>usage['input_tokens']+usage['output_tokens']):
+        metrics['令牌'] = {k:logged_usage.get(k,0) for k in ('input_tokens','cached_input_tokens','output_tokens')}
+    return metrics
+
+
+def refresh_command():
+    return ['codex','--search','exec','--sandbox','workspace-write','-C',str(ROOT),
+            '-c','model=gpt-6.2-sol','-c','model_reasoning_effort=xhigh',
+            '-c','sandbox_workspace_write.network_access=true','-c','model_auto_compact_token_limit=160000',
+            '-c','approval_policy=never','--json','-']
+
+
 def refresh(day, midday, limit=40, timeout=None):
     start=monotonic()
     folder=local_day(day)
@@ -206,11 +261,11 @@ def refresh(day, midday, limit=40, timeout=None):
         save(work/'队列.json',teams)
         prompt=(Path(__file__).parent/'近况提示词.md').read_text()
         source=work/'结果.json'
-        command=['codex','--search','exec','--sandbox','workspace-write','-C',str(ROOT),
-                 '--json','-']
         with (work/'会话.jsonl').open('w') as f:
-            child=run(command,input=prompt+f'\n\n本次计划：{work/"队列.json"}\n本次输出：{source}\n',
+            child=run(refresh_command(),input=prompt+f'\n\n本次计划：{work/"队列.json"}\n本次输出：{source}\n',
                       text=True,stdout=f,timeout=timeout)
+        model=child_metrics(work)
+        save(work/'模型用量.json',model)
         if child.returncode or not source.is_file():
             raise Blocker('近况检索会话未完整输出，未发布页')
         records=read(source)
@@ -224,7 +279,7 @@ def refresh(day, midday, limit=40, timeout=None):
         save(work/'缺阵声明.json',claims)
         save(work/'引用自查.json',attest)
         metrics=[json.loads(line) for line in (work/'请求.jsonl').read_text().splitlines()] if (work/'请求.jsonl').exists() else []
-        result.update(核查页=changes,改动=[r for r in changes if r['改动']],缺阵=len(claims),
+        result.update(模型=model,核查页=changes,改动=[r for r in changes if r['改动']],缺阵=len(claims),
                       检索数=sum(len(v['检索']) for v in records.values()),
                       请求数=sum(sum(row['请求'].values()) for row in metrics),
                       缺口=sorted({tuple(x) for row in metrics for x in row['缺']}))

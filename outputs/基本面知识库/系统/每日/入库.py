@@ -1,15 +1,16 @@
-"""把双源同比分赛果与公开未赛日历接入重建，保留渠道原值。"""
+"""把日更赛果与未赛日历接入重建，保留渠道原值和核对状态。"""
 import hashlib
 import json
 import re
 import sqlite3
+from collections import Counter
 import tempfile
 from collections import defaultdict
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from time import monotonic
 
-from 历史来源 import TC, QT, expected_files, freeze, season_for
+from 历史来源 import FD, TC, QT, expected_files, football_data, freeze, season_for
 from 同场核名 import BJ, ALIASES, ROWS, CELLS, score_pair, titan_records
 from 存量积分榜 import standings
 from 存量入库 import TABLES
@@ -22,20 +23,40 @@ LEAGUES = {v:k for k,v in NAMES.items()}
 LABELS = ALIASES | {alias:r['中文名'] for r in csv_rows('赛事.csv')
                     for alias in r['球探赛事名'].split('；') if alias}
 ROSTER = {r['体彩teamId']:r for r in csv_rows('球队对照表.csv')}
-TEAM_NAMES = {}
+NAMES_BY_SITE = {QT:{}, FD:{}}
 for row in [*ROSTER.values(),*csv_rows('非体彩球队.csv')]:
-    for name in [row['球探名字'],*row['球探别名'].split('；')]:
-        if name:
-            TEAM_NAMES[name] = row.get('体彩teamId') or row['本地编号']
+    for site, prefix in ((QT,'球探'),(FD,'football-data')):
+        for name in [row[prefix+'名字'],*row[prefix+'别名'].split('；')]:
+            if name:
+                NAMES_BY_SITE[site][name] = row.get('体彩teamId') or row['本地编号']
+TEAM_NAMES = NAMES_BY_SITE[QT]
+PROVISIONAL = '单源（待核）'
 
 
-def result_groups(capture):
-    day = date.fromisoformat(capture['赛果日期'])
+def pair_key(row):
+    return row['league'],row['home_id'],row['away_id']
+
+
+def candidates(row, rows):
+    day = date.fromisoformat(row['date'])
+    exact = [candidate for candidate in rows if candidate['date']==row['date']]
+    return exact or [candidate for candidate in rows if abs((date.fromisoformat(candidate['date'])-day).days)==1]
+
+
+def with_ids(row, site):
+    return dict(row,home_id=NAMES_BY_SITE[site].get(row['home']),away_id=NAMES_BY_SITE[site].get(row['away']))
+
+
+def compatible(first, second):
+    return (tuple(first['score']) == tuple(second['score']) and
+            (not first['half'] or not second['half'] or tuple(first['half']) == tuple(second['half'])))
+
+
+def calendar_results(capture, day):
     pages = capture['球探']['各页']
     records = {}
     with tempfile.TemporaryDirectory() as tmp:
         dest = Path(tmp)
-        # 优先采用页面日期等于开球日期的定位，邻页只补覆盖。
         present = sorted((p for p in pages if p.startswith('Over_') and '快照' in pages[p]),
                          key=lambda p:p != f'Over_{day:%Y%m%d}.htm')
         for name in present:
@@ -43,7 +64,8 @@ def result_groups(capture):
             path = dest/name
             path.symlink_to(ROOT/src['快照'])
             for r in titan_records(dest,NAMES,LABELS):
-                if r['date']!=str(day):
+                dt = date.fromisoformat(r['date'])
+                if abs((dt-day).days)>1:
                     continue
                 old = records.get(r['id'])
                 if old:
@@ -51,53 +73,111 @@ def result_groups(capture):
                     if any(old[k]!=r[k] for k in signature):
                         raise Blocker(f"球探相邻日历对同一完场的字段不一致：{r['id']}")
                     continue
-                records[r['id']] = dict(r,url=src['url'],checked=src['checked'])
+                records[r['id']] = with_ids(dict(r,site=QT,raw={},url=src['url'],checked=src['checked'],
+                        season=season_for(r['league'],dt),kick=f"{dt}T{r['time']}:00+08:00"), QT)
             path.unlink()
+    return list(records.values())
 
-    by_pair = defaultdict(list)
-    for r in records.values():
-        by_pair[r['league'],TEAM_NAMES.get(r['home']),TEAM_NAMES.get(r['away'])].append(r)
-    matched, differences, finished = [], [], []
-    used = set()
-    for official in capture['体彩']:
-        lid = int(official['leagueId'])
-        league = LEAGUES.get(lid)
-        ident = str(official['matchId'])
-        final = score_pair(official['sectionsNo999'])
-        if not league:
+
+def local_results(folder, day):
+    result = defaultdict(list)
+    manifest = read(folder/'来源.json')
+    for item in football_data(folder,manifest):
+        if abs((item['date']-day).days)>1 or item['score'] is None:
             continue
-        h,a = str(official['homeTeamId']),str(official['awayTeamId'])
-        pairs = by_pair[league,h,a]
-        row = dict(比赛=ident,赛事=league,主队ID=h,客队ID=a,主队=official['allHomeTeam'],
-                   客队=official['allAwayTeam'],体彩=official['sectionsNo999'])
-        if final:
-            finished.append(row)
-        if len(pairs)!=1 or not final:
-            differences.append(dict(row,原因='体彩无有效全场' if not final else
-                                    '球探同日同主客不唯一' if pairs else '球探无同日已核名场次'))
+        row = with_ids(dict(item,date=str(item['date'])), FD)
+        result[pair_key(row)].append(row)
+    return result
+
+
+def result_groups(capture, fd_folder):
+    day = date.fromisoformat(capture['赛果日期'])
+    if not set(str(day+offset*DAY) for offset in (-1,0,1)) <= capture.get('体彩各日',{}).keys():
+        raise Blocker('重取含北京日期前后各一天的体彩赛果后再配对')
+    records = calendar_results(capture,day)
+    qt_index, official_index = defaultdict(list), defaultdict(list)
+    for row in records:
+        qt_index[pair_key(row)].append(row)
+    official_ids = set()
+    for games in capture['体彩各日'].values():
+        for r in games:
+            league = LEAGUES.get(int(r['leagueId']))
+            if not league:
+                continue
+            h,a = str(r['homeTeamId']),str(r['awayTeamId'])
+            item = dict(site=TC,league=league,raw_league=r['leagueName'],date=r['matchDate'],
+                        home_id=h,away_id=a,home=h,away=a,raw=r,kick=None,
+                        season=season_for(league,date.fromisoformat(r['matchDate'])),
+                        score=score_pair(r['sectionsNo999']),half=score_pair(r['sectionsNo1']),
+                        ref=str(r['matchId']),url=r['来源']['url'],checked=r['来源']['checked'])
+            if item['ref'] in official_ids:
+                raise Blocker(f"体彩比赛号跨日重复：{item['ref']}")
+            official_ids.add(item['ref'])
+            official_index[pair_key(item)].append(item)
+    fd_index = local_results(fd_folder,day)
+    matched, provisional, differences, finished, omissions = [], [], [], [], []
+    paired, used = set(), set()
+    for key, official in official_index.items():
+        for tc in official:
+            pairs = candidates(tc,qt_index[key])
+            qt = pairs[0] if len(pairs)==1 else None
+            if tc['date']!=str(day) and not any(p['date']==str(day) for p in pairs):
+                continue
+            row = dict(比赛=tc['ref'],赛事=tc['league'],主队ID=tc['home_id'],客队ID=tc['away_id'],
+                       主队=tc['raw']['allHomeTeam'],客队=tc['raw']['allAwayTeam'],
+                       体彩=tc['raw']['sectionsNo999'])
+            if tc['score']:
+                finished.append(row)
+            used.update(p['id'] for p in pairs)
+            if not qt or not tc['score']:
+                differences.append(dict(row,原因='体彩无有效全场' if not tc['score'] else
+                                    '球探同主客不唯一' if pairs else '球探前后一天没有同主客完场'))
+                continue
+            row.update(球探=':'.join(map(str,qt['score'])),开球=qt['kick'],球探场次=qt['id'])
+            if [item['ref'] for item in candidates(qt,official)]!=[tc['ref']] or qt['id'] in paired:
+                raise Blocker(f"体彩与球探在前后一天不能唯一配对：{tc['ref']}、{qt['id']}")
+            if not compatible(tc,qt):
+                differences.append(dict(row,原因='全场比分不同' if tc['score']!=qt['score'] else '半场比分不同',
+                                        体彩半场=tc['half'],球探半场=qt['half']))
+                continue
+            if tc['home_id'] not in ROSTER or tc['away_id'] not in ROSTER:
+                differences.append(dict(row,原因='有体彩球队未入名册'))
+                continue
+            paired.add(qt['id'])
+            matched.append({QT:qt,TC:tc})
+
+    target = [r for r in records if r['date']==str(day)]
+    singles = []
+    for qt in target:
+        key = pair_key(qt)
+        if qt['id'] in used:
             continue
-        qt = pairs[0]
-        row.update(球探=':'.join(map(str,qt['score'])),开球=f"{day}T{qt['time']}:00+08:00",球探场次=qt['id'])
-        used.add(qt['id'])
-        half = score_pair(official['sectionsNo1'])
-        if qt['score']!=final or half and qt['half'] and half!=qt['half']:
-            differences.append(dict(row,原因='全场比分不同' if qt['score']!=final else '半场比分不同',
-                                    体彩半场=official['sectionsNo1'],球探半场=qt['half']))
+        row = dict(赛事=qt['league'],主队=qt['home'],客队=qt['away'],球探=':'.join(map(str,qt['score'])),
+                   球探场次=qt['id'])
+        if not all(key):
+            omissions.append(dict(row,原因='球探球队尚无核定名或本地编号，暂不能入库'))
             continue
-        if h not in ROSTER or a not in ROSTER:
-            differences.append(dict(row,原因='有体彩球队未入名册'))
+        if candidates(qt,official_index[key]):
+            omissions.append(dict(row,原因='有前后一天的挂牌记录，需核定同场后才能入库'))
             continue
-        shared = dict(league=league,date=str(day),kick=row['开球'],season=season_for(league,day),
-                      home_id=h,away_id=a)
-        matched.append({
-            QT: dict(shared,site=QT,raw_league=qt['raw_league'],home=qt['home'],away=qt['away'],raw={},
-                     score=qt['score'],half=qt['half'],ref=qt['ref'],url=qt['url'],checked=qt['checked']),
-            TC: dict(shared,site=TC,raw_league=official['leagueName'],home=h,away=a,raw=official,
-                     score=final,half=half,ref=ident,url=official['来源']['url'],checked=official['来源']['checked'])
-        })
-    only_qt = [dict(赛事=row['league'],主队=row['home'],客队=row['away'],球探=':'.join(map(str,row['score'])),
-                    球探场次=ident,原因='体彩未找到按已核队名配对的完场') for ident,row in records.items() if ident not in used]
-    return dict(双源=matched,差异=differences,球探单源=only_qt,体彩完场=finished,球探完场=len(records))
+        matches = candidates(qt,fd_index.get(key,()))
+        if matches and (len(matches)!=1 or [item['id'] for item in candidates(matches[0],qt_index[key])]!=[qt['id']]):
+            raise Blocker(f"本机 Football-data 和球探在前后一天不能唯一配对：{qt['id']}")
+        if matches:
+            fd = matches[0]
+            if not compatible(qt,fd):
+                raise Blocker(f"本机 Football-data 与球探比分不一致：{fd['ref']} 和 {qt['id']}")
+            matched.append({QT:qt,FD:fd})
+        else:
+            singles.append(dict(row,原因='体彩未售且本机 Football-data 无同场赛果'))
+            provisional.append({QT:dict(qt,state=PROVISIONAL)})
+
+    return dict(双源=matched,单源入库=provisional,差异=differences,球探单源=singles,
+                球探缺口=omissions,体彩完场=finished,球探完场=len(target))
+
+
+def batch_games(batch):
+    return [*batch['双源'],*batch.get('单源入库',[])]
 
 
 def next_fixtures(capture):
@@ -145,10 +225,11 @@ def current_football_data():
     changed,missing = [],[]
     for name in expected_files():
         file = ROOT/'本机/football-data'/name
-        if not file.is_file():
+        try:
+            blob = hashlib.sha256(file.read_bytes()).hexdigest()
+        except FileNotFoundError:
             missing.append(name)
             continue
-        blob = hashlib.sha256(file.read_bytes()).hexdigest()
         if old['足球文件'].get(name,{}).get('sha256')!=blob:
             changed.append(name)
     if not changed:
@@ -165,44 +246,61 @@ def daily_files():
 
 
 def was_available(db, lid, row):
-    key = (lid,row['home_id'],row['away_id'])
-    matches = db.execute("""SELECT 比赛ID,半场比分,全场比分,体彩matchId FROM 比赛
-        WHERE 赛事=? AND 主队ID=? AND 客队ID=? AND 开球日期=?""",(*key,row['date'])).fetchall()
+    day = date.fromisoformat(row['date'])
+    matches = db.execute("""SELECT 比赛ID,半场比分,全场比分,体彩matchId,开球日期 FROM 比赛
+        WHERE 赛事=? AND 主队ID=? AND 客队ID=? AND 开球日期 BETWEEN ? AND ?""",
+        (lid,row['home_id'],row['away_id'],str(day-DAY),str(day+DAY))).fetchall()
+    matches = [m for m in matches if m[4]==str(day)] or matches
     if len(matches)>1:
-        raise Blocker(f"库内同日同主客多场：{row['date']} {key}")
+        raise Blocker(f"库内前后一天同主客多场：{day} {pair_key(row)}")
     return matches[0] if matches else None
 
 
-def load_daily(db, leagues):
-    # 重建入口以脚本运行时__main__也可调用，函数定义本身不会再次执行主程序。
+def merge_result(db, leagues, group):
     from 重建 import load_games, load_game_sources, score
+    row = group[QT]
+    lid = leagues[row['league']]
+    tc = group.get(TC)
+    existing = was_available(db,lid,row)
+    if not existing:
+        load_games(db,[group],leagues)
+        return
+    mid,half,full,sport_id,_ = existing
+    if (full and full!=score(row['score']) or
+            half and row['half'] and half!=score(row['half']) or
+            tc and sport_id is not None and str(sport_id)!=tc['ref']):
+        raise Blocker(f"日更与库内同场资料冲突：{row['ref']}")
+    previous = {site:(ht,ft) for site,ht,ft in db.execute(
+        'SELECT 渠道,半场比分,全场比分 FROM 比赛来源 WHERE 比赛ID=?',(mid,))}
+    additions = {}
+    for site,item in group.items():
+        if site in previous:
+            p_half,p_full = previous[site]
+            if (p_full and p_full != score(item['score']) or
+                    p_half and item['half'] and p_half!=score(item['half'])):
+                raise Blocker(f"日更与库内同渠道比分冲突：{site} {item['ref']}")
+            if p_full is None:
+                db.execute('UPDATE 比赛来源 SET 全场比分=?,半场比分=COALESCE(半场比分,?),状态=? WHERE 比赛ID=? AND 渠道=?',
+                           (score(item['score']),score(item['half']),item.get('state','完'),mid,site))
+        else:
+            additions[site] = item
+    # 沿用球探确认的北京时间开球日，渠道原日期仍保存在比赛来源。
+    db.execute('UPDATE 比赛 SET 开球日期=?,开球时间=?,半场比分=COALESCE(半场比分,?),'
+               '全场比分=?,体彩matchId=COALESCE(体彩matchId,?) WHERE 比赛ID=?',
+               (row['date'],row['kick'],score((tc or row)['half'] or row['half']),
+                score(row['score']),tc['ref'] if tc else None,mid))
+    load_game_sources(db,mid,additions)
+    count = db.execute('SELECT COUNT(*) FROM 比赛来源 WHERE 比赛ID=? AND 全场比分=?',
+                       (mid,score(row['score']))).fetchone()[0]
+    state = '完' if count>=2 else PROVISIONAL
+    db.execute('UPDATE 比赛来源 SET 状态=? WHERE 比赛ID=? AND 渠道=?',(state,mid,QT))
+
+
+def load_daily(db, leagues):
     files = [(p,read(p)) for p in daily_files()]
     for _,batch in files:
-        for group in batch['双源']:
-            row = group[TC]
-            existing = was_available(db,leagues[row['league']],row)
-            if not existing:
-                load_games(db,[group],leagues)
-                continue
-            mid,half,full,sport_id = existing
-            if (full and full!=score(row['score']) or
-                    half and row['half'] and half!=score(row['half']) or
-                    sport_id is not None and str(sport_id)!=row['ref']):
-                raise Blocker(f"日更与库内同场资料冲突：{row['ref']}")
-            previous = {site:(ht,ft) for site,ht,ft in db.execute(
-                'SELECT 渠道,半场比分,全场比分 FROM 比赛来源 WHERE 比赛ID=?',(mid,))}
-            additions = {}
-            for site,item in group.items():
-                if site in previous:
-                    p_half,p_full = previous[site]
-                    if p_full != score(item['score']) or p_half and item['half'] and p_half!=score(item['half']):
-                        raise Blocker(f"日更与库内同渠道比分冲突：{site} {item['ref']}")
-                else:
-                    additions[site] = item
-            db.execute('UPDATE 比赛 SET 开球时间=COALESCE(开球时间,?), 半场比分=COALESCE(半场比分,?), '
-                       '全场比分=?,体彩matchId=? WHERE 比赛ID=?',
-                       (row['kick'],score(row['half'] or group[QT]['half']),score(row['score']),row['ref'],mid))
-            load_game_sources(db,mid,additions)
+        for group in batch_games(batch):
+            merge_result(db,leagues,group)
     for p,batch in files:
         day = p.parent.name
         # 本日未赛只取重新公布的球探日历。已完场定位存在比赛表。
@@ -215,30 +313,42 @@ def load_daily(db, leagues):
                                    for k in fields]] for r in rows))
 
 
-def existing_ids(db, rows):
-    return {row[0] for row in db.execute('SELECT 体彩matchId FROM 比赛 WHERE 体彩matchId IS NOT NULL')
-            if str(row[0]) in rows}
+def stored_results(db, games):
+    from 重建 import score
+    stored = {}
+    for group in games:
+        row = group[QT]
+        match = was_available(db,NAMES[row['league']],row)
+        if not match or not match[2]:
+            continue
+        mid = match[0]
+        sources = [r[0] for r in db.execute(
+            'SELECT 渠道 FROM 比赛来源 WHERE 比赛ID=? AND 全场比分=?',(mid,score(row['score'])))]
+        stored[row['id']] = (mid,sources)
+    return stored
 
 
 def process(day, capture):
     from subprocess import run
     start = monotonic()
     folder = local_day(day)
-    batch = result_groups(capture)
+    fd = current_football_data()
+    folder_fd = ROOT/'快照/历史导入来源'/fd['批次']
+    batch = result_groups(capture,folder_fd)
+    games = batch_games(batch)
     batch['赛果日期'] = capture['赛果日期']
     batch['未赛'] = next_fixtures(capture)
     batch['榜页'] = capture['Sportsmole']
     path = folder/'入库批次.json'
     old = path.read_bytes() if path.is_file() else None
     with sqlite3.connect('file:'+str(ROOT/'知识库.db')+'?mode=ro',uri=True) as db:
-        before = existing_ids(db,{r[TC]['ref'] for r in batch['双源']})
-    fd = current_football_data()
+        before = stored_results(db,games)
     save(path,batch)
     try:
         result = run(['python3',str(ROOT/'系统/重建.py'),'--仅重建数据库','--快照',fd['批次']],
                      capture_output=True,text=True,check=False)
         if result.returncode:
-            raise Blocker('重建未发布：'+result.stderr.splitlines()[-1])
+            raise Blocker('重建未发布：'+(result.stderr.strip().splitlines() or ['无错误输出'])[-1])
     except BaseException:
         if old is None:
             path.unlink(missing_ok=True)
@@ -247,10 +357,10 @@ def process(day, capture):
             replace(path,old)
         raise
     with sqlite3.connect('file:'+str(ROOT/'知识库.db')+'?mode=ro',uri=True) as db:
-        pairs = {r[TC]['ref'] for r in batch['双源']}
-        after = existing_ids(db,pairs)
-        if {str(x) for x in after} != pairs:
-            raise Blocker('重建后双源入库数量不一致')
+        after = stored_results(db,games)
+        if (len(after)!=len(games) or len({mid for mid,_ in after.values()})!=len(games)
+                or any(not set(g)<=set(after[g[QT]['id']][1]) for g in games)):
+            raise Blocker('重建后日更比赛数或有效来源不一致')
         mismatches = []
         coverage = defaultdict(lambda:dict(库榜行=0,对照行=0,差异行=0))
         for league,team,compared,diff,reason in db.execute(
@@ -262,9 +372,15 @@ def process(day, capture):
                 if (dif:=json.loads(diff)):
                     row['差异行']+=1
                     mismatches.append(dict(赛事=league,球队=team,差异=dif,说明=reason))
-    result = dict(双源一致=len(matched:=batch['双源']),其中新增=len(after-before),已在库=len(before),
+    source_counts = Counter('体彩加球探' if TC in channels else
+                            '本机文件加球探' if FD in channels else PROVISIONAL
+                            for _,channels in after.values())
+    result = dict(入库=len(after),双源一致=len(after)-source_counts[PROVISIONAL],
+                  来源计数=dict(source_counts),其中新增=len(after.keys()-before.keys()),已在库=len(before),
                   体彩完场数=len(batch['体彩完场']),球探完场数=batch['球探完场'],体彩差异=batch['差异'],
-                  球探单源=batch['球探单源'],未赛场数=len(batch['未赛']),未赛公布截止=capture['球探']['未赛公布截止'],
-                  比对覆盖={name:coverage[name] for name in NAMES},榜差异=mismatches,本机文件=fd,重建=result.stdout.strip(),用时秒=round(monotonic()-start,2))
+                  球探单源=[r for r in batch['球探单源'] if len(after[r['球探场次']][1])==1],
+                  球探缺口=batch['球探缺口'],未赛场数=len(batch['未赛']),未赛公布截止=capture['球探']['未赛公布截止'],
+                  比对覆盖={name:coverage[name] for name in NAMES},榜差异=mismatches,本机文件=fd,
+                  重建=result.stdout.strip(),用时秒=round(monotonic()-start,2))
     save(folder/'早更新.json',result)
     return result
