@@ -63,14 +63,17 @@ def reference(league, day, slug, ledger):
         snapshot(metadata,dump(hits[-1]))
     meta=source(json.loads(metadata.read_text()))
     if not saved.exists():return {},meta
-    text=saved.read_text()
+    return parse_reference(league, saved.read_text()),meta
+
+
+def parse_reference(league, text):
     tables={}
     for m in re.finditer('<table\\b.*?</table>',text,re.S|re.I):
         heads=re.findall('<h2[^>]*>(.*?)</h2>',text[:m.start()],re.S|re.I)
         title=clean(heads[-1]) if heads else ''
-        if not re.search('Overall Table|Regular Season|Eastern Conference|Western Conference|Championship Round|Relegation Round|2026-2027 table',title):continue
+        if not re.search(r'Overall Table|Regular Season|Eastern Conference|Western Conference|Championship Round|Relegation Round|20\d{2}-20\d{2} table',title):continue
         rows=re.findall('<tr\\b[^>]*>(.*?)</tr>',m[0],re.S|re.I)
-        if [clean(x) for x in re.findall('<th[^>]*>(.*?)</th>',rows[0],re.S)]!=['Pos','Team','P','W','D','L','GF','GA','GD','Pts']:continue
+        if not rows or [clean(x) for x in re.findall('<th[^>]*>(.*?)</th>',rows[0],re.S)]!=['Pos','Team','P','W','D','L','GF','GA','GD','Pts']:continue
         for row in rows[1:]:
             cells=re.findall('<td[^>]*>(.*?)</td>',row,re.S)
             if len(cells)!=10:continue
@@ -80,31 +83,32 @@ def reference(league, day, slug, ledger):
             if league=='芬超' and group=='Regular Season':continue
             tables[href[1].split('/')[2]]=dict(组=group,排名=int(clean(cells[0])),
                                                   **dict(zip(KEYS,[int(clean(x)) for x in cells[2:]])))
-    return tables,meta
+    return tables
 
 
-def standings(db,day):
+def standings(db, day, daily_refs=None):
     teamrows=csv_rows('球队对照表.csv')
     scoped={r['体彩teamId']:r for r in teamrows if r['本季范围']=='是'}
     slugs={r['体彩teamId']:r['Sportsmole编号（网址标识）'] for r in teamrows}
     # 奥斯汀参加西部，球探和本机 CSV 的同场已在非体彩球队表核实。
     for r in csv_rows('非体彩球队.csv'):
         if r['football-data名字']=='Austin FC':slugs[r['本地编号']]='austin-fc'
-    ledger=[json.loads(x) for x in (ROOT/'本机/访问流水/Sportsmole.jsonl').read_text().splitlines()
-            if day.isoformat() in x]
-    # 只用于解释两个截点的差异，不将 12 月 9 日比赛追加到 2A 已赛库。
-    from 同场核名 import titan_records
-    clubs={}
-    for team in teamrows+csv_rows('非体彩球队.csv'):
-        for n in [team['球探名字'],*team['球探别名'].split('；')]:
-            if n:clubs[n]=team.get('体彩teamId') or team['本地编号']
     extra=defaultdict(list)
-    before=ROOT/'快照/球探日历'/str(day)
-    for match in titan_records(before, {r['中文名'] for r in csv_rows('赛事.csv')}):
-        if match['date']!=str(day):continue
-        x,y=match['score']
-        for side,gf,ga in [('home',x,y),('away',y,x)]:
-            extra[match['league'],clubs.get(match[side])].append((match['ref'],gf,ga))
+    if daily_refs is None:
+        ledger=[json.loads(x) for x in (ROOT/'本机/访问流水/Sportsmole.jsonl').read_text().splitlines()
+                if day.isoformat() in x]
+        # 只用于解释两个截点的差异，不将 12 月 9 日比赛追加到 2A 已赛库。
+        from 同场核名 import titan_records
+        clubs={}
+        for team in teamrows+csv_rows('非体彩球队.csv'):
+            for n in [team['球探名字'],*team['球探别名'].split('；')]:
+                if n:clubs[n]=team.get('体彩teamId') or team['本地编号']
+        before=ROOT/'快照/球探日历'/str(day)
+        for match in titan_records(before, {r['中文名'] for r in csv_rows('赛事.csv')}):
+            if match['date']!=str(day):continue
+            x,y=match['score']
+            for side,gf,ga in [('home',x,y),('away',y,x)]:
+                extra[match['league'],clubs.get(match[side])].append((match['ref'],gf,ga))
     penalties=defaultdict(list)
     known_names={r['简称']:r['体彩teamId'] for r in teamrows}
     seen=set()
@@ -120,17 +124,26 @@ def standings(db,day):
             penalties[key].append((points,dict(channel=entry['渠道'],url=entry['依据链接'],checked=entry['获取时间'])))
     out=[]
     for league in csv_rows('赛事.csv'):
-        name=league['中文名'];ss=season(name,day.year)
-        ext,meta=reference(name,day,league['Sportsmole代码'],ledger)
+        name=league['中文名']
+        if daily_refs is None:
+            ss=season(name,day.year)
+            ext,meta=reference(name,day,league['Sportsmole代码'],ledger)
+        else:
+            from 历史来源 import season_for
+            ss=season_for(name,day) if name!='日职' or day.month not in (7,) else season(name,day.year)
+            raw=daily_refs.get(name,{})
+            meta={k:raw[k] for k in ('url','checked','channel') if k in raw}
+            ext=parse_reference(name,(ROOT/raw['快照']).read_text(errors='replace')) if '快照' in raw else {}
         games=list(db.execute('''SELECT m.比赛ID,开球日期,主队ID,客队ID,m.全场比分,s.原赛事
             FROM 比赛 m LEFT JOIN 比赛来源 s ON s.比赛ID=m.比赛ID AND s.渠道='球探'
-            WHERE m.赛事=? AND m.赛季=? AND m.全场比分 IS NOT NULL ORDER BY 开球日期,m.开球时间,m.比赛ID''',(league['leagueId'],ss)))
+            WHERE m.赛事=? AND m.赛季=? AND m.全场比分 IS NOT NULL
+              AND (? OR m.开球日期<?) ORDER BY 开球日期,m.开球时间,m.比赛ID''',(league['leagueId'],ss,daily_refs is None,str(day))))
         active=defaultdict(list)
         groups={}
         for mid,dt,h,a,ft,label in games:
-            if name in EUROPE and dt < f'{day.year}-09-01':continue
-            if name=='美职' and dt>'2026-11-08':continue  # 常规赛 30 队各 34 场，之后为季后赛。
-            if name=='芬超' and label=='芬超' and dt>'2026-10-01':continue  # 跨级附加赛；常规阶段已结束。
+            if name in EUROPE and dt < f'{ss[:4]}-09-01':continue
+            if name=='美职' and ss=='2026' and dt>'2026-11-08':continue  # 常规赛 30 队各 34 场，之后为季后赛。
+            if name=='芬超' and ss=='2026' and label=='芬超' and dt>'2026-10-01':continue  # 跨级附加赛；常规阶段已结束。
             if name in ('芬超','韩职') and label in ('韩K联冠','韩K联降','芬超冠','芬超降'):
                 groups[h]=groups[a]='Championship Round' if label.endswith('冠') else 'Relegation Round'
             x,y=map(int,ft.split(':'))

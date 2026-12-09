@@ -34,7 +34,7 @@ def expected_files():
                 yield f'{code}_{season}.csv'
 
 
-def freeze(day):
+def freeze(day, previous=None):
     dest=ROOT/'快照/历史导入来源'
     dest.mkdir(parents=True,exist_ok=True)
     with tempfile.TemporaryDirectory(dir=dest) as tmp:
@@ -58,6 +58,12 @@ def freeze(day):
             manifest['足球文件'][name]=dict(url='https://www.football-data.co.uk/'+route,
                 checked=datetime.now(BJ).isoformat(timespec='seconds'), sha256=hashlib.sha256(data).hexdigest())
             (build/name).write_bytes(data)
+        if previous:
+            retained = json.loads((previous/'来源.json').read_text())['足球文件']
+            for name, meta in retained.items():
+                if name not in manifest['足球文件']:
+                    (build/name).write_bytes((previous/name).read_bytes())
+                    manifest['足球文件'][name] = meta
         ledger=ROOT/'本机/访问流水/球探.jsonl'
         for line in ledger.read_text().splitlines():
             m=json.loads(line)

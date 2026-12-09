@@ -165,20 +165,24 @@ def load_games(db, groups, leagues):
         db.execute('INSERT INTO 比赛 VALUES (?,?,?,?,?,?,?,?,?,?)',
                    (mid,leagues[first['league']],first['season'],str(first['date']),first['kick'],
                     first['home_id'],first['away_id'],score(half),score(final),tc['ref'] if tc else None))
-        for site,r in group.items():
-            sid = db.execute('INSERT INTO 来源(渠道,原始链接,获取时间,定位) VALUES (?,?,?,?)',
-                             (site,r['url'],r['checked'],r['ref'])).lastrowid
-            state = '完' if r['score'] is not None else r['raw'].get('sectionsNo999') or '缺全场比分'
-            db.execute('INSERT INTO 比赛来源 VALUES (?,?,?,?,?,?,?,?,?,?,?,?)',
-                       (mid,sid,site,str(r['date']),r['kick'],r['season'],r['raw_league'],
-                        r['raw'].get('allHomeTeam',r['home']),r['raw'].get('allAwayTeam',r['away']),
-                        score(r['half']),score(r['score']),state))
-            values = [num(r['raw'].get(k)) for k in STATS]
-            if any(v is not None for v in values):
-                db.execute('INSERT INTO 比赛统计 VALUES ('+','.join('?' for _ in range(17))+')',
-                           (mid,sid,site,*values))
-            db.executemany('INSERT INTO 赔率 VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)',
-                           ((mid,sid,site,*p,r['checked']) for p in prices(r)))
+        load_game_sources(db,mid,group)
+
+
+def load_game_sources(db, mid, group):
+    for site,r in group.items():
+        sid = db.execute('INSERT INTO 来源(渠道,原始链接,获取时间,定位) VALUES (?,?,?,?)',
+                         (site,r['url'],r['checked'],r['ref'])).lastrowid
+        state = '完' if r['score'] is not None else r['raw'].get('sectionsNo999') or '缺全场比分'
+        db.execute('INSERT INTO 比赛来源 VALUES (?,?,?,?,?,?,?,?,?,?,?,?)',
+                   (mid,sid,site,str(r['date']),r['kick'],r['season'],r['raw_league'],
+                    r['raw'].get('allHomeTeam',r['home']),r['raw'].get('allAwayTeam',r['away']),
+                    score(r['half']),score(r['score']),state))
+        values = [num(r['raw'].get(k)) for k in STATS]
+        if any(v is not None for v in values):
+            db.execute('INSERT INTO 比赛统计 VALUES ('+','.join('?' for _ in range(17))+')',
+                       (mid,sid,site,*values))
+        db.executemany('INSERT INTO 赔率 VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)',
+                       ((mid,sid,site,*p,r['checked']) for p in prices(r)))
 
 
 def main():
@@ -186,6 +190,7 @@ def main():
     src = parser.add_mutually_exclusive_group()
     src.add_argument('--准备来源',metavar='快照日期')
     src.add_argument('--快照',metavar='批次名')
+    parser.add_argument('--仅重建数据库', action='store_true')
     args = parser.parse_args()
     start = time.monotonic()
     base = ROOT/'快照/历史导入来源'
@@ -210,10 +215,13 @@ def main():
                 register_leagues(db, extra)
                 load_games(db, fixtures(extra, lookup), LOCAL)
                 load_snapshot(db)
+                from 每日.入库 import load_daily
+                load_daily(db, leagues)
             if db.execute('PRAGMA integrity_check').fetchone()!=('ok',) or list(db.execute('PRAGMA foreign_key_check')):
                 raise ValueError('SQLite 完整性检查失败')
-            output = reports(db)
-            output.update(standings_report(db))
+            output = {} if args.仅重建数据库 else reports(db)
+            if not args.仅重建数据库:
+                output.update(standings_report(db))
         finally:
             db.close()
         os.replace(target, ROOT/'知识库.db')

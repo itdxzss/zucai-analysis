@@ -51,7 +51,8 @@ def visit_index(wanted):
             else:
                 bodies[urlkey(url)].append((row, raw[0]))
     for path in (ROOT/'快照').rglob('*.json'):
-        if path.parent.name != '新闻' and not path.name.endswith('.meta.json'):
+        daily_robots = path.is_relative_to(ROOT/'快照/每日') and path.name.endswith('-robots.json')
+        if path.parent.name != '新闻' and not path.name.endswith('.meta.json') and not daily_robots:
             continue
         if path.name.endswith('-robots.json'):
             rec = read_json(path)
@@ -59,11 +60,14 @@ def visit_index(wanted):
             if row.get('url'):
                 rules[urlsplit(row['url']).netloc].append((row, path, rec))
             continue
+        row = read_json(path)
+        if not row.get('url') or urlkey(row['url']) not in wanted:
+            continue
         raw = path.with_name(path.name.removesuffix('.meta.json')+'.html') if path.name.endswith('.meta.json') else path.with_suffix('.html')
+        if path.is_relative_to(ROOT/'快照/每日') and row.get('快照'):
+            raw = ROOT/row['快照']
         if raw.is_file():
-            row = read_json(path)
-            if row.get('url') and urlkey(row['url']) in wanted:
-                bodies[urlkey(row['url'])].append((row,raw))
+            bodies[urlkey(row['url'])].append((row,raw))
     def logged(row):
         return (row['url'], row.get('checked'), row.get('status')) in visits
     result = {}
@@ -91,7 +95,7 @@ def visit_index(wanted):
             if not allowed(p.path + ('?' + p.query if p.query else ''),policy):
                 continue
             body = raw.read_bytes()
-            if not body.strip() or blocked_page(body,200):
+            if not body.strip() or (not body.startswith(b'%PDF-') and blocked_page(body,200)):
                 continue
             result[url] = {'结论':'robots 允许、已读','robots核读':rob['checked'],'正文核读':row['checked'],
                            '正文SHA256':hashlib.sha256(body).hexdigest()}
