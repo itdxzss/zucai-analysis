@@ -37,20 +37,22 @@
 
 用户下单的截止时间是每晚 22:00，之后买不了（D-004）。凌晨开球的欧洲比赛，22:00 前首发一般还没公布，只能看预计首发。
 
-## 每类信息至少两个渠道
+## 渠道
 
-渠道在阶段 0 实测后定稿。下表是初稿。
+下表按阶段 0 实测（12-09，G0 通过）定，逐项见 `数据/渠道清单.md`。
 
 | 信息 | 渠道 | 以谁为准 |
 |---|---|---|
-| 赛程、赛果、比分 | 体彩官网、ESPN；football-data.co.uk（禁止 AI 访问，要用由用户自己下载） | 结算以体彩为准；渠道之间对不上的列出来 |
-| 射门、xG | Understat（五大联赛）、ESPN；football-data.co.uk（本赛季起主要联赛有 xG，用户下载） | 差得多的标出来 |
-| 球队名单、教练 | ESPN、球探或雷速、各联赛官网（Transfermarkt 禁止 AI 访问，不用） | 多数一致为准 |
-| 伤停、停赛 | 球探或雷速、Sportsmole、各联赛官网、新闻搜索；可选 API-Football | 按下面的核对规则 |
-| 预计首发 | Sportsmole、球探或雷速、新闻搜索 | 赛后按猜对几个人给渠道记分 |
-| 实际首发 | ESPN、各联赛官网 | 用来核对伤停和预计首发 |
-| 赔率 | 体彩官网；国际赔率：football-data.co.uk（只有赛后的收盘价，用户下载），实时的另找 | 体彩是要买的价，国际赔率作参考 |
-| 新闻、发布会 | Codex 网页搜索，各国主流体育媒体 | 至少两家互不相干的媒体都说才算 |
+| 赛程、赛果、比分 | 体彩官网、球探；API-Football（待注册）；football-data.co.uk（用户下载） | 结算以体彩为准；对不上的列出来 |
+| 射门、xG | API-Football（待注册）；football-data.co.uk（主要联赛，用户下载）；Understat 维护中，之后再测 | 一家可靠的就够，写明出处 |
+| 球队名单、教练 | Sportsmole、API-Football（待注册）、各联赛和俱乐部官网 | 多数一致为准 |
+| 伤停、停赛 | Sportsmole 赛前稿、联赛官网（如英超官网）、API-Football（待注册）、新闻搜索 | 按下面的核对规则 |
+| 预计首发 | Sportsmole、新闻搜索（LigaInsider、The Stats Zone 等） | 赛后按猜对几个人给渠道记分 |
+| 实际首发 | API-Football（待注册）、Sportsmole（英超、欧冠）、联赛和俱乐部官网 | 官方公布的为准，一家就够 |
+| 赔率 | 体彩官网；国际赔率：API-Football 或 The Odds API（待注册），历史收盘价用 football-data.co.uk（用户下载） | 体彩是要买的价，国际赔率作参考 |
+| 新闻、发布会 | Codex 网页搜索；读原站之前先看它的 robots.txt | 至少两家互不相干的媒体都说才算 |
+
+不能用的（G0 实测）：football-data.co.uk、ESPN、BBC、Transfermarkt 的 robots.txt 禁止 AI；懂球帝、Sofascore、FBref、雷速、500.com 拦程序，不绕；Understat 维护中。免费渠道补不齐名单、伤停、首发、统计和国际赔率，所以要接 API-Football（D-006）。伤停、预计首发、换帅、转会要两家互相印证；实际首发、统计、国际赔率有一家可靠的就够。
 
 ## 核对规则
 
