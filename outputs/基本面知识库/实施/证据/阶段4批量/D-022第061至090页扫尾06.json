@@ -278,6 +278,21 @@
     ]
    },
    {
+    "键": "592-t-en-more089",
+    "块": "阵容变化",
+    "语言": "英文",
+    "检索词": "\"FC Lahti\" summer signing July 2026 Veikkausliiga",
+    "检索于": "2026-12-09T16:01:14.291Z",
+    "轮次": "G4 扫尾",
+    "前五标题": [
+     "Uutiset | Veikkausliiga",
+     "\"Pelaajat ovat pelanneet niin hyvin\" - FC Lahdesta saattaa tapahtua vielä siirtoja ulkomaille | Uutiset | Veikkausliiga",
+     "Uutiset | Veikkausliiga",
+     "Ekstra: Tämän pelaajan FC Lahden Armend Kabashi nostaa esille omasta joukkueestaan | Uutiset | Veikkausliiga",
+     "FC Lahdelle tärkeä jatkosopimus - \"Vahva tahtotila jatkaa yhdessä\" | Uutiset | Veikkausliiga"
+    ]
+   },
+   {
     "键": "592-t-local-fallback061",
     "块": "阵容变化",
     "语言": "当地语言",
@@ -460,6 +475,36 @@
      "Suomenjalkapallo.fi: Uutiset ja ottelut",
      "Kansallinen Ykkönen - FC Lahti matkaa sarjakärki EBK vieraaksi - FC Lahti"
     ]
+   },
+   {
+    "键": "592-t-local-more088",
+    "块": "阵容变化",
+    "语言": "当地语言",
+    "检索词": "\"FC Lahti\" pelaajasiirrot kesä 2026 site:fclahti.fi",
+    "检索于": "2026-12-09T16:01:15.271Z",
+    "轮次": "G4 扫尾",
+    "前五标题": [
+     "Kansallinen Ykkönen - FC Lahti jäi pisteittä Tuusulassa - FC Lahti",
+     "Pelaajat - FC Lahti",
+     "Tulevat harjoitusottelut! - FC Lahti",
+     "Uutiset - FC Lahti",
+     "Etusivu - FC Lahti"
+    ]
+   },
+   {
+    "键": "592-t-local-more090",
+    "块": "阵容变化",
+    "语言": "当地语言",
+    "检索词": "\"FC Lahti\" \"pelaajasopimus\" heinäkuu 2026",
+    "检索于": "2026-12-09T16:01:15.825Z",
+    "轮次": "G4 扫尾",
+    "前五标题": [
+     "Uutiset - SJK",
+     "Uutiset Archives - SJK",
+     "Veikkausliigan pelaajasiirrot ja -sopimukset | Sivu 56 | Ilvesfoorumi - Ilves-kannattajien oma keskustelupalsta",
+     "Kategoria: EDUSTUSJOUKKUE | Mikkelin Palloilijat",
+     "Veikkausliigan pelaajasiirrot ja -sopimukset | Sivu 56 | Ilvesfoorumi - Ilves-kannattajien oma keskustelupalsta"
+    ]
    }
   ],
   "核查": [
@@ -560,6 +605,10 @@
        [
         "592-t-en-club",
         4
+       ],
+       [
+        "592-t-local-more088",
+        2
        ]
       ],
       "结果": "robots 允许、已读",
@@ -652,7 +701,8 @@
       ],
       "结果": "robots 允许、已读",
       "原站核读于": "2026-12-09T22:58:37+08:00",
-      "发布日期": "2026-09-11"
+      "发布日期": "2026-09-11",
+      "核对": "女足对应转会，未计入男子一线队。"
      },
      {
       "编号": "7bd6e415",
@@ -730,6 +780,18 @@
        [
         "592-t-en-league",
         5
+       ]
+      ],
+      "结果": "robots不可读"
+     },
+     {
+      "编号": "baa7e2eb",
+      "标题": "Ekstra: Tämän pelaajan FC Lahden Armend Kabashi nostaa esille omasta joukkueestaan | Uutiset | Veikkausliiga",
+      "站点": "www.veikkausliiga.com",
+      "检索及名次": [
+       [
+        "592-t-en-more089",
+        4
        ]
       ],
       "结果": "robots不可读"
