@@ -1,0 +1,197 @@
+"""阶段 1 的公开数据读取。依次运行 sport、titan 或用 fetch() 读 Sportsmole 队表。"""
+import argparse
+import calendar
+import fcntl
+import json
+import os
+import re
+import tempfile
+import time
+from datetime import date, datetime, timedelta
+from pathlib import Path
+from urllib.error import HTTPError
+from urllib.parse import urlencode, urlsplit
+from urllib.request import HTTPRedirectHandler, Request, build_opener
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parents[1]
+ZONE = ZoneInfo('Asia/Shanghai')
+FIRST = date(2025, 12, 1)
+SITES = {'体彩官网': 'https://webapi.sporttery.cn', '球探': 'https://bf.titan007.com',
+         'Sportsmole': 'https://www.sportsmole.co.uk'}
+REQUIRED = ('matchId matchDate matchNumStr leagueId leagueName leagueNameAbbr homeTeamId '
+            'allHomeTeam awayTeamId allAwayTeam h d a goalLine sectionsNo1 sectionsNo999 '
+            'winFlag matchResultStatus bettingSingle').split()
+OPTIONAL = 'homeTeam awayTeam homeTeamAbbEnName awayTeamAbbEnName'.split()
+AGENTS = {'chatgpt-user', 'claude-web', 'claude-user'}
+RULES = {}
+
+
+def now():
+    return datetime.now(ZONE)
+
+
+def dump(value):
+    return json.dumps(value, ensure_ascii=False, indent=1).encode()
+
+
+def snapshot(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as f:
+        try:
+            f.write(data)
+            f.flush()
+            os.link(f.name, path)
+        finally:
+            os.unlink(f.name)
+
+
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, *args):
+        return None
+
+
+def http(site, url):
+    directory = ROOT/'本机/访问流水'
+    directory.mkdir(parents=True, exist_ok=True)
+    headers = json.loads((ROOT/'系统/渠道实测配置.json').read_text())
+    if site == '体彩官网':
+        headers = {'User-Agent': 'Mozilla/5.0', 'Referer': 'https://www.sporttery.cn/'}
+    with (directory/(site+'.jsonl')).open('a+') as log:
+        fcntl.flock(log, fcntl.LOCK_EX)
+        log.seek(0)
+        today = now().date().isoformat()
+        entries = [json.loads(line) for line in log if line.strip()]
+        if sum(entry['checked'].startswith(today) for entry in entries) >= 1000:
+            raise RuntimeError('已达同站当日 1,000 次')
+        if entries:
+            delay = 1.1 if site == '体彩官网' else 2.1
+            time.sleep(max(0, delay + entries[-1]['ended'] - time.time()))
+        meta = {'channel': site, 'url': url, 'start': now().isoformat(timespec='milliseconds')}
+        try:
+            try:
+                resp = build_opener(NoRedirect).open(Request(url, headers=headers), timeout=30)
+            except HTTPError as exc:
+                resp = exc
+            with resp:
+                meta['status'] = resp.status
+                data = resp.read()
+        except OSError as exc:
+            meta['error'] = str(exc)
+            raise
+        finally:
+            meta.update(checked=now().isoformat(timespec='seconds'), ended=time.time())
+            log.write(json.dumps(meta, ensure_ascii=False)+'\n')
+    return meta, data
+
+
+def groups(content):
+    result, agents, directives = [], [], []
+    for line in content.splitlines():
+        key, _, value = line.partition('#')[0].partition(':')
+        key, value = key.strip().lower(), value.strip()
+        if key == 'user-agent':
+            if directives:
+                result.append((agents, directives))
+                agents, directives = [], []
+            agents.append(value.lower())
+        elif key in ('allow','disallow','crawl-delay') and agents:
+            directives.append((key, value))
+    result.append((agents, directives))
+    specified = AGENTS.intersection(a for group, _ in result for a in group)
+    return [[rule for group, rules in result if agent in group for rule in rules]
+            for agent in specified or {'*'}]
+
+
+def allowed(path, rules):
+    for group in rules:
+        hits = []
+        for key, value in group:
+            if key not in ('allow', 'disallow') or not value:
+                continue
+            pattern = re.escape(value.rstrip('$')).replace(r'\*', '.*')
+            if re.match(pattern + ('$' if value.endswith('$') else ''), path):
+                hits.append((len(value.replace('*','').rstrip('$')), key == 'allow'))
+        if hits and not max(hits)[1]:
+            return False
+    return True
+
+
+def fetch(site, path):
+    if not path.startswith('/') or path.startswith('//') or (site == '球探' and '?' in path):
+        raise ValueError(path)
+    if site not in RULES:
+        meta, data = http(site, SITES[site]+'/robots.txt')
+        if meta['status'] in (404, 410):
+            RULES[site] = []
+        elif meta['status'] == 200 and not re.search(br'<html|<!doctype|challenge-platform', data, re.I):
+            RULES[site] = groups(data.decode('utf-8-sig'))
+        else:
+            raise RuntimeError(f"robots.txt 无法读取或被拦 {meta['status']}")
+    if not allowed(path, RULES[site]):
+        raise RuntimeError(f'AI 不可访问 {path}')
+    meta, data = http(site, SITES[site]+path)
+    if meta['status'] != 200 or re.search(br'<title[^>]*>\s*(?:just a moment|access denied|log in|sign in)|window\._cf_chl_opt|/cdn-cgi/challenge-platform', data[:30000], re.I):
+        raise RuntimeError(f"未取得公开数据 {meta['status']} {path}")
+    return meta, data
+
+
+def sport(day):
+    start, last = FIRST, day - timedelta(days=1)
+    while start <= last:
+        end = min(start.replace(day=calendar.monthrange(start.year, start.month)[1]), last)
+        out = ROOT/'快照/体彩赛果'/str(day)/(start.strftime('%Y-%m')+'.json')
+        if not out.exists():
+            records, sources, seen = [], [], set()
+            number, pages, total = 1, 1, None
+            while number <= pages:
+                params = dict(matchBeginDate=start, matchEndDate=end, leagueId='', pageSize=100,
+                              pageNo=number, isFix=0, matchPage=1, pcOrWap=1)
+                path = '/gateway/uniform/football/getUniformMatchResultV1.qry?' + urlencode(params)
+                meta, data = fetch('体彩官网', path)
+                doc = json.loads(data)
+                if doc.get('success') is not True:
+                    raise ValueError('体彩业务返回失败')
+                v = doc['value']
+                if v['pageNo'] != number or (total is not None and v['total'] != total):
+                    raise ValueError('体彩分页不一致')
+                pages, total = v['pages'], v['total']
+                sources.append(meta)
+                for r in v['matchResult']:
+                    if not str(start) <= r['matchDate'] <= str(end) or r['matchId'] in seen:
+                        raise ValueError(f'日期或页间重复异常 {r["matchId"]}')
+                    seen.add(r['matchId'])
+                    rec = {k:r[k] for k in REQUIRED}
+                    rec.update({k:r[k] for k in OPTIONAL if k in r})
+                    records.append(dict(rec, sourcePage=number))
+                number += 1
+            if len(records) != total:
+                raise ValueError(f'体彩月总数不符 {len(records)} / {total}')
+            snapshot(out, dump(dict(pages=sources, matchResult=records)))
+            print(start, len(records), len(sources), flush=True)
+        start = end + timedelta(days=1)
+
+
+def titan(day):
+    directory = ROOT/'快照/球探日历'/str(day)
+    curr = FIRST
+    while curr < day:
+        name = curr.strftime('Over_%Y%m%d.htm')
+        out = directory/name
+        if not out.exists():
+            meta, data = fetch('球探', '/football/'+name)
+            html = data.decode('gb18030', errors='replace')
+            title = re.search(r'<title[^>]*>(.*?)</title>', html, re.S|re.I)
+            if not title or curr.strftime('%Y年%m月%d日') not in title[1] or '完场比分' not in title[1]:
+                raise ValueError(f'日历内容未通过核实 {curr} {title[1] if title else ""}')
+            snapshot(out, data)
+            if curr.day in (1, 15):
+                print(curr, meta['checked'], len(data), flush=True)
+        curr += timedelta(days=1)
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('source', choices=['sport','titan'])
+    args = parser.parse_args()
+    (sport if args.source == 'sport' else titan)(now().date())
