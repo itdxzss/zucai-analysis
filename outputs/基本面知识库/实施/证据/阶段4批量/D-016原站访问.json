@@ -1,0 +1,242 @@
+{
+ "开始": "2026-12-09T17:45:34.261+08:00",
+ "本轮原站请求": 656,
+ "涉及站群": 257,
+ "最短请求间隔秒": 2.1,
+ "当日同站最高请求数": 553,
+ "停用后又请求": {},
+ "被拦及受限转载": {
+  "lse.co.uk": {
+   "状态": "被拦，不绕",
+   "HTTP": 403,
+   "位置": "正文",
+   "时间": "2026-12-09T17:48:59+08:00"
+  },
+  "psg.fr": {
+   "状态": "被拦，不绕",
+   "HTTP": 200,
+   "位置": "正文",
+   "时间": "2026-12-09T17:48:06+08:00"
+  },
+  "totalodds.co.uk": {
+   "状态": "被拦，不绕",
+   "HTTP": 200,
+   "位置": "正文",
+   "时间": "2026-12-09T17:48:15+08:00"
+  },
+  "amazonaws.com": {
+   "状态": "被拦，不绕",
+   "HTTP": 403,
+   "位置": "robots.txt",
+   "时间": "2026-12-09T17:48:48+08:00"
+  },
+  "ir-micware.com": {
+   "状态": "被拦，不绕",
+   "HTTP": 403,
+   "位置": "robots.txt",
+   "时间": "2026-12-09T17:50:30+08:00"
+  },
+  "bz-berlin.de": {
+   "状态": "被拦，不绕",
+   "HTTP": 403,
+   "位置": "robots.txt",
+   "时间": "2026-12-09T17:51:27+08:00"
+  },
+  "goalxa.com": {
+   "状态": "被拦，不绕",
+   "HTTP": 200,
+   "位置": "正文",
+   "时间": "2026-12-09T17:48:30+08:00"
+  },
+  "agerpres.ro": {
+   "状态": "被拦，不绕",
+   "HTTP": 200,
+   "位置": "正文",
+   "时间": "2026-12-09T17:48:33+08:00"
+  },
+  "sportsdunia.com": {
+   "状态": "被拦，不绕",
+   "HTTP": 200,
+   "位置": "正文",
+   "时间": "2026-12-09T17:48:06+08:00"
+  },
+  "scoutingstats.ai": {
+   "状态": "被拦，不绕",
+   "HTTP": 403,
+   "位置": "正文",
+   "时间": "2026-12-09T17:50:37+08:00"
+  },
+  "dgsl.pt": {
+   "状态": "被拦，不绕",
+   "HTTP": 403,
+   "位置": "正文",
+   "时间": "2026-12-09T17:49:32+08:00"
+  },
+  "premierinjuries.com": {
+   "状态": "被拦，不绕",
+   "HTTP": 200,
+   "位置": "正文",
+   "时间": "2026-12-09T17:51:09+08:00"
+  },
+  "pappers.fr": {
+   "状态": "被拦，不绕",
+   "HTTP": 403,
+   "位置": "正文",
+   "时间": "2026-12-09T17:48:06+08:00"
+  },
+  "alyaum.com": {
+   "状态": "被拦，不绕",
+   "HTTP": 403,
+   "位置": "robots.txt",
+   "时间": "2026-12-09T17:48:45+08:00"
+  },
+  "gov.au": {
+   "状态": "被拦，不绕",
+   "HTTP": 403,
+   "位置": "robots.txt",
+   "时间": "2026-12-09T17:50:57+08:00"
+  },
+  "fourfourtwo.com": {
+   "状态": "转载受限来源，停用",
+   "HTTP": 200,
+   "位置": "正文",
+   "时间": "2026-12-09T17:50:30+08:00"
+  },
+  "fcupdate.nl": {
+   "状态": "被拦，不绕",
+   "HTTP": 200,
+   "位置": "正文",
+   "时间": "2026-12-09T17:49:03+08:00"
+  },
+  "soccernews.com": {
+   "状态": "被拦，不绕",
+   "HTTP": 200,
+   "位置": "正文",
+   "时间": "2026-12-09T17:48:14+08:00"
+  },
+  "footix.fr": {
+   "状态": "被拦，不绕",
+   "HTTP": 200,
+   "位置": "正文",
+   "时间": "2026-12-09T17:48:58+08:00"
+  },
+  "rotowire.com": {
+   "状态": "被拦，不绕",
+   "HTTP": 200,
+   "位置": "正文",
+   "时间": "2026-12-09T17:48:13+08:00"
+  },
+  "footballfallout.com": {
+   "状态": "被拦，不绕",
+   "HTTP": 200,
+   "位置": "正文",
+   "时间": "2026-12-09T17:49:28+08:00"
+  },
+  "dn.pt": {
+   "状态": "被拦，不绕",
+   "HTTP": 200,
+   "位置": "正文",
+   "时间": "2026-12-09T17:49:33+08:00"
+  },
+  "campo.dk": {
+   "状态": "被拦，不绕",
+   "HTTP": 200,
+   "位置": "正文",
+   "时间": "2026-12-09T17:49:09+08:00"
+  },
+  "melbournefc.com.au": {
+   "状态": "被拦，不绕",
+   "HTTP": 403,
+   "位置": "正文",
+   "时间": "2026-12-09T17:51:06+08:00"
+  },
+  "beehiiv.com": {
+   "状态": "被拦，不绕",
+   "HTTP": 200,
+   "位置": "正文",
+   "时间": "2026-12-09T17:48:26+08:00"
+  },
+  "betimate.com": {
+   "状态": "被拦，不绕",
+   "HTTP": 403,
+   "位置": "robots.txt",
+   "时间": "2026-12-09T17:48:18+08:00"
+  },
+  "osakascene.com": {
+   "状态": "被拦，不绕",
+   "HTTP": 200,
+   "位置": "正文",
+   "时间": "2026-12-09T17:50:15+08:00"
+  },
+  "tkr-app.com": {
+   "状态": "被拦，不绕",
+   "HTTP": 200,
+   "位置": "正文",
+   "时间": "2026-12-09T17:50:38+08:00"
+  },
+  "tips.gg": {
+   "状态": "被拦，不绕",
+   "HTTP": 403,
+   "位置": "robots.txt",
+   "时间": "2026-12-09T17:51:04+08:00"
+  },
+  "pitchbook.com": {
+   "状态": "被拦，不绕",
+   "HTTP": 403,
+   "位置": "正文",
+   "时间": "2026-12-09T17:50:43+08:00"
+  },
+  "soraretactics.com": {
+   "状态": "被拦，不绕",
+   "HTTP": 200,
+   "位置": "正文",
+   "时间": "2026-12-09T17:50:00+08:00"
+  },
+  "wiley.com": {
+   "状态": "被拦，不绕",
+   "HTTP": 403,
+   "位置": "正文",
+   "时间": "2026-12-09T17:51:01+08:00"
+  }
+ },
+ "AI不可访问": {
+  "apnews.com": "所需路径受 robots.txt 限制",
+  "ballnomics.com": "所需路径受 robots.txt 限制",
+  "cadenaser.com": "所需路径受 robots.txt 限制",
+  "cafescore.com": "所需路径受 robots.txt 限制",
+  "coastcommunitynews.com.au": "所需路径受 robots.txt 限制",
+  "elpais.com": "所需路径受 robots.txt 限制",
+  "footballcap.net": "所需路径受 robots.txt 限制",
+  "fr.linkedin.com": "所需路径受 robots.txt 限制",
+  "gate.ahram.org.eg": "所需路径受 robots.txt 限制",
+  "germanleague.net": "所需路径受 robots.txt 限制",
+  "hack.inti.io": "所需路径受 robots.txt 限制",
+  "nabdapp.com": "所需路径受 robots.txt 限制",
+  "osmeusresultados.com": "所需路径受 robots.txt 限制",
+  "psrwatch.com": "所需路径受 robots.txt 限制",
+  "search.yahoo.co.jp": "所需路径受 robots.txt 限制",
+  "sportlumy.com": "所需路径受 robots.txt 限制",
+  "thefootballtube.com": "所需路径受 robots.txt 限制",
+  "underdogfi.com": "所需路径受 robots.txt 限制",
+  "www.aftenbladet.no": "所需路径受 robots.txt 限制",
+  "www.ansa.it": "所需路径受 robots.txt 限制",
+  "www.ausleisure.com.au": "所需路径受 robots.txt 限制",
+  "www.diariodenavarra.es": "所需路径受 robots.txt 限制",
+  "www.forzanec.nl": "所需路径受 robots.txt 限制",
+  "www.friendsoffootballnz.com": "所需路径受 robots.txt 限制",
+  "www.frosinonecalcio.com": "所需路径受 robots.txt 限制",
+  "www.fussballeuropa.com": "所需路径受 robots.txt 限制",
+  "www.gazzetta.it": "所需路径受 robots.txt 限制",
+  "www.ka-news.de": "所需路径受 robots.txt 限制",
+  "www.ladepeche.fr": "所需路径受 robots.txt 限制",
+  "www.lemonde.fr": "所需路径受 robots.txt 限制",
+  "www.linkedin.com": "所需路径受 robots.txt 限制",
+  "www.neuepresse.de": "所需路径受 robots.txt 限制",
+  "www.record.pt": "所需路径受 robots.txt 限制",
+  "www.scorebase.kr": "所需路径受 robots.txt 限制",
+  "www.sueddeutsche.de": "所需路径受 robots.txt 限制",
+  "www.telemadrid.es": "所需路径受 robots.txt 限制",
+  "www.theguardian.com": "所需路径受 robots.txt 限制",
+  "www.tifolab.com": "所需路径受 robots.txt 限制"
+ }
+}
