@@ -1,0 +1,117 @@
+{
+ "起始北京时间": "2026-12-09T21:03:21+08:00",
+ "本轮原站请求数": 508,
+ "涉及站群": 194,
+ "单站当日最高": [
+  825,
+  "sportsmole.co.uk",
+  "2026-12-09"
+ ],
+ "同站最短间隔秒": 2.0997,
+ "停用后再次请求": {},
+ "受限停用站": {
+  "diariodominho.pt": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T21:23:18+08:00",
+   "位置": "正文"
+  },
+  "elcomercio.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T21:23:27+08:00",
+   "位置": "正文"
+  },
+  "freshdesk.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T21:22:23+08:00",
+   "位置": "正文"
+  },
+  "mainz05.de": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T21:23:06+08:00",
+   "位置": "正文"
+  },
+  "nilescore.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T21:25:46+08:00",
+   "位置": "正文"
+  },
+  "qms.tools": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T21:24:50+08:00",
+   "位置": "robots.txt"
+  },
+  "sideaction.co.uk": {
+   "状态": "疑似转载受限，停用",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T21:28:23+08:00",
+   "位置": "正文"
+  },
+  "transferslens.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T21:19:41+08:00",
+   "位置": "正文"
+  }
+ },
+ "robots 禁止路径数": {
+  "www.aftenbladet.no": 1,
+  "cadenaser.com": 6,
+  "sportlumy.com": 2,
+  "www.record.pt": 8,
+  "www.fotball.no": 6,
+  "www.vg.no": 8,
+  "www.rum.pt": 1,
+  "nos.nl": 2,
+  "elpais.com": 2,
+  "www.aftonbladet.se": 2,
+  "psrwatch.com": 4,
+  "theorangeledger.com": 1,
+  "www.sueddeutsche.de": 1,
+  "kickoffscore.com": 1,
+  "www.eluniverso.com": 1,
+  "wire-media.net": 2,
+  "www.weltfussball.de": 2,
+  "www.zeit.de": 1,
+  "alvercasad.pt": 3,
+  "apnews.com": 1,
+  "www.rainews.it": 1,
+  "ballnomics.com": 2,
+  "www.mediasportif.fr": 1,
+  "www.lefigaro.fr": 1,
+  "www.iamcalcio.it": 1,
+  "radioregional.pt": 1,
+  "www.aftenposten.no": 1,
+  "www.reutersconnect.com": 1,
+  "www.rtl.nl": 1,
+  "eiendomssjekk.no": 1,
+  "www.bt.no": 1,
+  "www.gazzetta.it": 1,
+  "openregister.de": 1
+ },
+ "robots 未取到": {
+  "swoopfootball.com": "robots 无可用响应",
+  "assets.fc-heidenheim.de": "robots 无可用响应",
+  "fcbayern.com": "robots 无可用响应",
+  "www.rtve.es": "robots 无可用响应",
+  "www.wii-betrokken.nl": "robots 无可用响应",
+  "www.alvercasad.pt": "robots 无可用响应",
+  "data.brreg.no": "robots 无可用响应",
+  "www.casapiaac.pt": "robots 无可用响应",
+  "livepreview.nottinghamforest.co.uk": "robots 无可用响应",
+  "www.moreirensefc.pt": "robots 无可用响应",
+  "dashboard.football-genie.com": "robots 无可用响应",
+  "prod.nacional.uy": "robots 无可用响应",
+  "ssl.maxifoot.fr": "robots 无可用响应",
+  "valerenganews.info": "robots 无可用响应",
+  "www.estadiodeportivo.com": "robots 无可用响应",
+  "www.hz.de": "robots 无可用响应",
+  "www.theguardian.com": "robots 无可用响应"
+ },
+ "达到日上限": []
+}
