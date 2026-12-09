@@ -20,6 +20,8 @@ from 历史来源 import FD, QT, TC, all_rows, freeze
 from 核名自查 import check
 from 球队名册 import ROOT
 from 历史报告 import reports
+from 存量入库 import load_snapshot
+from 存量积分榜 import report as standings_report
 
 SYSTEM = Path(__file__).resolve().parent
 STATS = 'HS AS HST AST HxG AxG HC AC HY AY HR AR HF AF'.split()
@@ -203,9 +205,11 @@ def main():
                 rows = all_rows(folder,manifest,leagues)
                 groups = fixtures(rows,lookup)
                 load_games(db,groups,leagues)
+                load_snapshot(db)
             if db.execute('PRAGMA integrity_check').fetchone()!=('ok',) or list(db.execute('PRAGMA foreign_key_check')):
                 raise ValueError('SQLite 完整性检查失败')
             output = reports(db)
+            output.update(standings_report(db))
         finally:
             db.close()
         os.replace(target, ROOT/'知识库.db')

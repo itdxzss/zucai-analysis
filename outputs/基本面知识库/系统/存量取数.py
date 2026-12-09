@@ -5,6 +5,7 @@ import json
 from datetime import date, timedelta
 from pathlib import Path
 from urllib.parse import urlsplit
+from urllib.error import URLError
 
 from 阶段一取数 import ROOT, fetch, now, snapshot, dump, SITES
 
@@ -23,13 +24,19 @@ def collect(site, url, dest, cached=None):
     if cached:
         source, data = cached
     else:
-        try:
-            source, data = fetch(site,urlsplit(url).path)
-        except RuntimeError as err:
-            if str(err).startswith('未取得公开数据 404 '):
-                snapshot(meta,dump(dict(channel=site,url=url,status=404,checked=now().isoformat(timespec='seconds'))))
-                return
-            raise
+        for attempt in range(2):
+            try:
+                source, data = fetch(site,urlsplit(url).path)
+                break
+            except (URLError, TimeoutError) as err:
+                # 仅传输中断按原 URL 复核一次。拒访与校验页不重试。
+                if attempt==0:continue
+                failure=dict(status=None,error=str(err))
+            except RuntimeError as err:
+                if not str(err).startswith('未取得公开数据 404 '):raise
+                failure=dict(status=404)
+            snapshot(meta,dump(dict(channel=site,url=url,checked=now().isoformat(timespec='seconds'),**failure)))
+            return
     snapshot(dest,data)
     snapshot(meta,dump(source))
 

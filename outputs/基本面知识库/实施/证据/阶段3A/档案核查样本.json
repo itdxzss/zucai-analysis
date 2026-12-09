@@ -1,0 +1,157 @@
+{
+  "日期": "2026-12-09",
+  "核查时间": "2026-12-09T16:01:05+08:00",
+  "表行数": {
+    "赛季赛程": 4293,
+    "赛季积分榜": 445,
+    "球队资料": 391,
+    "教练": 391,
+    "球员": 11500,
+    "伤停核查": 391,
+    "伤停": 445,
+    "球员本季数据": 391,
+    "首发": 0,
+    "首发覆盖": 23
+  },
+  "教练样本": {
+    "球队ID": "1",
+    "姓名": "Mikel Arteta",
+    "国籍": "Spanish",
+    "上任日期": null,
+    "前任": null,
+    "离任日期": null,
+    "状态": "待核",
+    "来源": {
+      "channel": "Sportsmole",
+      "url": "https://www.sportsmole.co.uk/football/arsenal/squad.html",
+      "checked": "2026-12-09T13:22:09+08:00"
+    }
+  },
+  "名单样本": {
+    "简称": "阿森纳",
+    "一线队人数": 24,
+    "未具名人数": 0,
+    "主场": "Emirates Stadium",
+    "名单来源": {
+      "channel": "Sportsmole",
+      "url": "https://www.sportsmole.co.uk/football/arsenal/squad.html",
+      "checked": "2026-12-09T13:22:09+08:00"
+    }
+  },
+  "球员样本": {
+    "球队ID": "1",
+    "姓名": "David Raya",
+    "球员页": "/people/david-raya/",
+    "号码": "1",
+    "国籍": "Spanish",
+    "位置": "Goalkeeper",
+    "中文译名": null,
+    "出生日期": null,
+    "名单组": "Current Squad",
+    "变动": null,
+    "状态": "待核",
+    "来源": {
+      "channel": "Sportsmole",
+      "url": "https://www.sportsmole.co.uk/football/arsenal/squad.html",
+      "checked": "2026-12-09T13:22:09+08:00"
+    }
+  },
+  "伤停样本": [
+    {
+      "球队ID": "11",
+      "比赛标识": "QT3003996",
+      "球员": "Bradley Barcola",
+      "核对状态": "确认",
+      "情况": "缺阵",
+      "原因": "联赛第15轮停赛；联赛停赛",
+      "开始日期": null,
+      "预计复出": null,
+      "各家记录": [
+        {
+          "姓名": "Bradley Barcola",
+          "情况": "缺阵",
+          "原因": "联赛第15轮停赛",
+          "预计复出": null,
+          "来源": {
+            "channel": "英超官网",
+            "url": "https://www.premierleague.com/en/news/4425344",
+            "checked": "2026-12-09T15:21:34+08:00"
+          }
+        },
+        {
+          "姓名": "Bradley Barcola",
+          "情况": "缺阵",
+          "原因": "联赛停赛",
+          "预计复出": null,
+          "来源": {
+            "channel": "Sportsmole",
+            "url": "https://www.sportsmole.co.uk/football/liverpool/champions-league/preview/liverpool-vs-porto-prediction-team-news-lineups_610734.html",
+            "checked": "2026-12-09T15:26:17+08:00"
+          }
+        }
+      ]
+    },
+    {
+      "球队ID": "174",
+      "比赛标识": "QT2995426",
+      "球员": "Danny Loader",
+      "核对状态": "冲突",
+      "情况": null,
+      "原因": "脚踝",
+      "开始日期": null,
+      "预计复出": null,
+      "各家记录": [
+        {
+          "姓名": "Danny Loader",
+          "情况": "存疑",
+          "原因": "脚踝",
+          "预计复出": null,
+          "来源": {
+            "channel": "Sportsmole",
+            "url": "https://www.sportsmole.co.uk/football/aj-auxerre/preview/auxerre-vs-toulouse-prediction-team-news-lineups_610796.html",
+            "checked": "2026-12-09T15:35:57+08:00"
+          }
+        },
+        {
+          "姓名": "Namaso",
+          "情况": "缺阵",
+          "原因": null,
+          "预计复出": null,
+          "来源": {
+            "channel": "法甲官网",
+            "url": "https://ligue1.com/fr/articles/l1_article_5704-les-compositions-probables-l1-2026-2027",
+            "checked": "2026-12-09T15:42:20+08:00"
+          },
+          "核名依据": {
+            "channel": "法甲官网",
+            "url": "https://ligue1.com/en/articles/l1_article_3219-from-berkshire-to-burgundy-danny-namaso-s-fresh-start-in-ligue-1-mc-donald-s",
+            "checked": "2026-12-09T15:50:13+08:00"
+          }
+        }
+      ]
+    },
+    {
+      "球队ID": "551",
+      "比赛标识": "QT3000579",
+      "球员": "三竿 健斗",
+      "核对状态": "待核",
+      "情况": "缺阵",
+      "原因": "J1 第19轮停赛，公告代码 J1(f)",
+      "开始日期": null,
+      "预计复出": null,
+      "各家记录": [
+        {
+          "姓名": "三竿 健斗",
+          "情况": "缺阵",
+          "原因": "J1 第19轮停赛，公告代码 J1(f)",
+          "预计复出": null,
+          "来源": {
+            "channel": "日职官网",
+            "url": "https://www.jleague.jp/news/article/35563/",
+            "checked": "2026-12-09T15:48:48+08:00"
+          }
+        }
+      ]
+    }
+  ]
+}
