@@ -1,9 +1,9 @@
 {
  "起始北京时间": "2026-12-09T22:22:00+08:00",
- "本轮原站请求数": 1355,
- "涉及站群": 495,
+ "本轮原站请求数": 2088,
+ "涉及站群": 654,
  "单站当日最高": [
-  836,
+  839,
   "sportsmole.co.uk",
   "2026-12-09"
  ],
@@ -21,6 +21,12 @@
    "响应状态": 403,
    "首次识别": "2026-12-09T22:41:54+08:00",
    "位置": "正文"
+  },
+  "bizbuysell.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 403,
+   "首次识别": "2026-12-09T23:00:35+08:00",
+   "位置": "robots.txt"
   },
   "blog-rct.com": {
    "状态": "被拦，不绕",
@@ -40,11 +46,23 @@
    "首次识别": "2026-12-09T22:41:11+08:00",
    "位置": "robots.txt"
   },
+  "eleconomista.es": {
+   "状态": "被拦，不绕",
+   "响应状态": 429,
+   "首次识别": "2026-12-09T22:59:10+08:00",
+   "位置": "正文"
+  },
   "fallcoaste.it": {
    "状态": "被拦，不绕",
    "响应状态": 200,
    "首次识别": "2026-12-09T22:48:09+08:00",
    "位置": "正文"
+  },
+  "fcseoul.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 403,
+   "首次识别": "2026-12-09T23:02:02+08:00",
+   "位置": "robots.txt"
   },
   "footballfetch.com": {
    "状态": "被拦，不绕",
@@ -64,10 +82,22 @@
    "首次识别": "2026-12-09T22:46:54+08:00",
    "位置": "robots.txt"
   },
+  "gazetaesportiva.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T23:03:19+08:00",
+   "位置": "正文"
+  },
   "goodisonnews.com": {
    "状态": "被拦，不绕",
    "响应状态": 200,
    "首次识别": "2026-12-09T22:50:51+08:00",
+   "位置": "正文"
+  },
+  "helperjd.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T23:02:25+08:00",
    "位置": "正文"
   },
   "idrettspolitikk.no": {
@@ -82,6 +112,18 @@
    "首次识别": "2026-12-09T22:48:13+08:00",
    "位置": "正文"
   },
+  "krib.ca": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T22:59:14+08:00",
+   "位置": "正文"
+  },
+  "latimes.com": {
+   "状态": "疑似转载受限，停用",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T23:01:06+08:00",
+   "位置": "正文"
+  },
   "leaguespy.com": {
    "状态": "被拦，不绕",
    "响应状态": 200,
@@ -92,6 +134,12 @@
    "状态": "被拦，不绕",
    "响应状态": 403,
    "首次识别": "2026-12-09T22:31:22+08:00",
+   "位置": "robots.txt"
+  },
+  "mehilainen.fi": {
+   "状态": "被拦，不绕",
+   "响应状态": 429,
+   "首次识别": "2026-12-09T22:58:20+08:00",
    "位置": "robots.txt"
   },
   "milled.com": {
@@ -112,16 +160,46 @@
    "首次识别": "2026-12-09T22:39:32+08:00",
    "位置": "robots.txt"
   },
+  "predictvantage.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T22:58:32+08:00",
+   "位置": "正文"
+  },
   "rbbtoday.com": {
    "状态": "被拦，不绕",
    "响应状态": 200,
    "首次识别": "2026-12-09T22:40:34+08:00",
    "位置": "正文"
   },
+  "rebalancetoronto.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T22:58:58+08:00",
+   "位置": "正文"
+  },
+  "saopaulofc.com.br": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T23:00:20+08:00",
+   "位置": "正文"
+  },
+  "scorix.io": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T22:57:39+08:00",
+   "位置": "正文"
+  },
   "tipsme.hk": {
    "状态": "被拦，不绕",
    "响应状态": 200,
    "首次识别": "2026-12-09T22:31:51+08:00",
+   "位置": "正文"
+  },
+  "uhn.ca": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T22:59:03+08:00",
    "位置": "正文"
   },
   "urdupoint.com": {
@@ -145,19 +223,23 @@
  },
  "robots 禁止路径数": {
   "www.dordrecht.net": 1,
+  "link.springer.com": 1,
   "www.inkl.com": 1,
   "toposs.nl": 12,
   "www.leparisien.fr": 3,
   "www.record.pt": 1,
+  "chapecoense.com": 10,
   "www.tv4.se": 2,
   "lineupatlas.com": 2,
   "hockeypredicts.com": 1,
   "ballnomics.com": 8,
-  "apnews.com": 5,
+  "apnews.com": 9,
   "www.lemonde.fr": 4,
+  "acoulu.fi": 9,
   "www.fcn.de": 5,
   "cadenaser.com": 5,
   "www.hammarbyfotboll.se": 4,
+  "www.kci.go.kr": 1,
   "www.nikkansports.com": 1,
   "www.aftenposten.no": 2,
   "www.footballant.com": 1,
@@ -167,28 +249,33 @@
   "www.eluniverso.com": 1,
   "belgianleague.com": 2,
   "www.scorestv.com": 5,
+  "www.wildstat.com": 2,
   "dordtcentraal.nl": 2,
   "www.ledauphine.com": 3,
   "www.capology.com": 1,
   "psrwatch.com": 2,
+  "www.442fantasy.se": 3,
   "www.ansa.it": 1,
   "www.fpf.pt": 4,
   "norwegianleague.com": 1,
   "parisfc.fr": 9,
-  "www.ogscore.com": 2,
+  "www.ogscore.com": 3,
   "diegorama.ask-diego.com": 1,
   "www.svenskfotboll.se": 1,
   "www.em-consulte.com": 1,
+  "sportlumy.com": 4,
   "www.rodajckerkrade.nl": 4,
   "www.theguardian.com": 4,
   "www.footballcritic.nl": 1,
   "www.nieuwsblad.be": 1,
-  "capology.com": 2,
+  "capology.com": 3,
   "aisportlive.com": 5,
-  "www.reutersconnect.com": 2,
+  "www.reutersconnect.com": 3,
+  "www.aftonbladet.se": 1,
   "www.ga-eagles.nl": 6,
   "almamlakatv.com": 1,
   "www.khalijisport.com": 2,
+  "ma.to": 2,
   "www.der-betze-brennt.de": 1,
   "www.latribune.fr": 1,
   "www.nw.de": 1,
@@ -198,18 +285,25 @@
   "www.at5.nl": 1,
   "dutchleague.net": 1,
   "www.centrepresseaveyron.fr": 2,
+  "www.aol.com": 2,
   "www.eremnews.com": 1,
+  "oddsbook.com": 1,
   "www.nine.com.au": 1,
+  "v.daum.net": 1,
   "www.ladepeche.fr": 1,
+  "aamuset.fi": 1,
   "www.calciotel.it": 2,
-  "www.wildstat.com": 1,
-  "sportlumy.com": 1,
+  "gauchazh.clicrbs.com.br": 1,
   "gipedara.com": 1,
   "www.zorgkaartnederland.nl": 1,
   "www.telemadrid.es": 1,
+  "www.sportsbusinessjournal.com": 2,
+  "www.injuries.dk": 1,
+  "www.slmc.co.kr": 1,
   "www.noticiasaominuto.com": 1,
   "www.lefigaro.fr": 1,
   "www.vg.no": 1,
+  "www.findaprotest.info": 1,
   "www.spa.gov.sa": 2,
   "eiendomssjekk.no": 1,
   "www.aljazeera.net": 1,
@@ -217,10 +311,17 @@
  },
  "robots 未取到": {
   "www.veikkausliiga.com": "robots 无可用响应",
+  "hyundai-motorsfc.com": "robots 无可用响应",
+  "www.lfp.fr": "robots 无可用响应",
   "www.comune.venezia.it": "robots 无可用响应",
+  "kingka.tv": "robots 无可用响应",
+  "www.difhockey.se": "robots 无可用响应",
   "www.geekinco.com": "robots 无可用响应",
   "www.itv.com": "robots 无可用响应",
+  "steelers.co.kr": "robots 无可用响应",
   "1.fc-magdeburg.de": "robots 无可用响应",
+  "www.besoccer.es": "robots 无可用响应",
+  "bfc1995.com": "robots 无可用响应",
   "www.saff.com.sa": "robots 无可用响应",
   "www.centre-osteo-articulaire.fr": "robots 无可用响应",
   "saff.com.sa": "robots 无可用响应",
@@ -230,26 +331,34 @@
   "fc-eindhoven.nl": "robots 无可用响应",
   "scoutingweb.calciotel.it": "robots 无可用响应",
   "www.til.no": "robots 无可用响应",
-  "www.difhockey.se": "robots 无可用响应",
+  "www.keranews.org": "robots 无可用响应",
   "www.asnl.net": "robots 无可用响应",
+  "www.yna.co.kr": "robots 无可用响应",
   "www.stade-de-reims.com": "robots 无可用响应",
   "www.usldunkerque.com": "robots 无可用响应",
-  "www.lfp.fr": "robots 无可用响应",
   "alahlyegypt.com": "robots 无可用响应",
+  "fc-anyang.com": "robots 无可用响应",
   "www.shango.media": "robots 无可用响应",
-  "www.yna.co.kr": "robots 无可用响应",
   "rctoulon.com": "robots 无可用响应",
+  "fferj.com.br": "robots 无可用响应",
   "alhazemclub.com": "robots 无可用响应",
   "www.tippio.app": "robots 无可用响应",
   "www.academicodeviseu.pt": "robots 无可用响应",
+  "fodboldstat.dk": "robots 无可用响应",
+  "stjd.org.br": "robots 无可用响应",
   "liveblog.fcvolendam.nl": "robots 无可用响应",
+  "www.steelers.co.kr": "robots 无可用响应",
   "fcmetz.com": "robots 无可用响应",
   "mijn.fcdordrecht.nl": "robots 无可用响应",
   "portugal-news.today": "robots 无可用响应",
   "www.tipico.de": "robots 无可用响应",
+  "greenschool.hyundai-motorsfc.com": "robots 无可用响应",
+  "amp.kansascity.com": "robots 无可用响应",
   "angers-sco.fr": "robots 无可用响应",
   "atlas-france-2026.shipstatic.com": "robots 无可用响应",
+  "doi.org": "robots 无可用响应",
   "www.alriyadh.com": "robots 无可用响应",
+  "hockeyreference.net": "robots 无可用响应",
   "diadejogo.pt": "robots 无可用响应",
   "floridasportsinjury.com": "robots 无可用响应",
   "yokohamafc.com": "robots 无可用响应",
@@ -263,8 +372,14 @@
   "web-production-a0606.up.railway.app": "robots 无可用响应",
   "www.aimerboulogne.fr": "robots 无可用响应",
   "www.albiontrust.co.uk": "robots 无可用响应",
+  "www.fc-anyang.com": "robots 无可用响应",
+  "www.fcespoo.fi": "robots 无可用响应",
   "www.flashscore.fr": "robots 无可用响应",
-  "www.pianetaserieb.it": "robots 无可用响应"
+  "www.kansascity.com": "robots 无可用响应",
+  "www.miamiherald.com": "robots 无可用响应",
+  "www.pianetaserieb.it": "robots 无可用响应",
+  "www.redbullbragantino.com": "robots 无可用响应",
+  "www.tifolab.com": "robots 无可用响应"
  },
  "达到日上限": []
 }
