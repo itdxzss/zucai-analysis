@@ -1,0 +1,83 @@
+{
+ "起始北京时间": "2026-12-09T22:22:00+08:00",
+ "本轮原站请求数": 363,
+ "涉及站群": 153,
+ "单站当日最高": [
+  204,
+  "365scores.com",
+  "2026-12-09"
+ ],
+ "同站最短间隔秒": 2.1002,
+ "停用后再次请求": {},
+ "受限停用站": {
+  "blog-rct.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 403,
+   "首次识别": "2026-12-09T22:34:13+08:00",
+   "位置": "robots.txt"
+  },
+  "idrettspolitikk.no": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T22:32:04+08:00",
+   "位置": "正文"
+  },
+  "leballonrond.fr": {
+   "状态": "被拦，不绕",
+   "响应状态": 403,
+   "首次识别": "2026-12-09T22:31:22+08:00",
+   "位置": "robots.txt"
+  },
+  "tipsme.hk": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T22:31:51+08:00",
+   "位置": "正文"
+  },
+  "urdupoint.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T22:31:17+08:00",
+   "位置": "正文"
+  }
+ },
+ "robots 禁止路径数": {
+  "apnews.com": 3,
+  "www.fcn.de": 5,
+  "www.leparisien.fr": 1,
+  "www.ledauphine.com": 2,
+  "www.aftenposten.no": 1,
+  "www.scorestv.com": 1,
+  "norwegianleague.com": 1,
+  "www.em-consulte.com": 1,
+  "www.rodajckerkrade.nl": 4,
+  "www.footballcritic.nl": 1,
+  "aisportlive.com": 5,
+  "ballnomics.com": 1,
+  "almamlakatv.com": 1,
+  "www.khalijisport.com": 2,
+  "www.der-betze-brennt.de": 1,
+  "www.at5.nl": 1,
+  "www.eremnews.com": 1,
+  "cadenaser.com": 1,
+  "gipedara.com": 1,
+  "www.zorgkaartnederland.nl": 1,
+  "www.spa.gov.sa": 2
+ },
+ "robots 未取到": {
+  "www.geekinco.com": "robots 无可用响应",
+  "1.fc-magdeburg.de": "robots 无可用响应",
+  "www.saff.com.sa": "robots 无可用响应",
+  "www.spl.com.sa": "robots 无可用响应",
+  "alahlyegypt.com": "robots 无可用响应",
+  "saff.com.sa": "robots 无可用响应",
+  "rctoulon.com": "robots 无可用响应",
+  "www.tippio.app": "robots 无可用响应",
+  "www.tipico.de": "robots 无可用响应",
+  "www.alriyadh.com": "robots 无可用响应",
+  "floridasportsinjury.com": "robots 无可用响应",
+  "jarayid.com": "robots 无可用响应",
+  "www.lfp.fr": "robots 无可用响应"
+ },
+ "达到日上限": []
+}
