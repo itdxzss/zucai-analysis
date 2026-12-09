@@ -1,5 +1,6 @@
 """完全离线的口径自查。运行 python3 -m unittest 每日.测试（PYTHONPATH=系统）。"""
 import json
+import shlex
 import sqlite3
 import unittest
 from datetime import date
@@ -9,7 +10,9 @@ from unittest.mock import patch
 
 from 每日.采集 import result_rows, selling
 from 每日.入库 import FD, QT, TC, PROVISIONAL, Blocker, result_groups, merge_result
-from 每日.近况 import child_metrics, compose, parse_page, refresh_command
+from 每日.近况 import child_metrics, compose, match_records, parse_page, published_at, refresh_command, select_games
+from 每日.轻量护栏 import LIMITS, pre_tool, read_command, reserve
+from 每日.通用 import read
 from 每日.赛后 import score_one
 from 阶段一取数 import allowed, groups
 
@@ -80,15 +83,83 @@ Disallow: /league/one/private
             write(sessions/f'rollout-date-{thread}.jsonl',[sample(12,46),sample(12,46),sample(23,47)])
             event=dict(type='item.completed',
                        item=dict(type='web_search',id='web',action=dict(type='search',queries=['A','B'])))
-            write(home/'会话.jsonl',[dict(type='thread.started',thread_id=thread),event])
+            standalone = dict(type='item.completed',
+                              item=dict(type='web_search',id='exec-1',
+                                        action=dict(type='search',query='C'),
+                                        results=[dict(title=str(i)) for i in range(7)]))
+            write(home/'会话.jsonl',[dict(type='thread.started',thread_id=thread),event,standalone])
             with patch('每日.近况.Path.home',return_value=home):
                 metrics=child_metrics(home)
         self.assertEqual(2,metrics['模型调用'])
         self.assertEqual(2,metrics['网页检索词数'])
+        self.assertEqual(['C'],metrics['函数检索'])
+        self.assertEqual(['0','1','2','3','4'],metrics['前五标题']['C'])
         self.assertEqual(23,metrics['累计令牌'])
         self.assertEqual(21,metrics['令牌']['input_tokens'])
         self.assertEqual(46,metrics['周额度开始']['周额度已用'])
         self.assertEqual(47,metrics['周额度结束']['周额度已用'])
+
+    def test_match_search_limit_and_no_unchecked_web_open(self):
+        with TemporaryDirectory() as folder:
+            work = Path(folder)
+            for i in range(LIMITS['检索']):
+                event = dict(tool_name='webrun',tool_input={'search_query':[{'q':f'football club {i} news'}]})
+                self.assertEqual('allow',pre_tool(work,event)['hookSpecificOutput']['permissionDecision'])
+            self.assertEqual('deny',pre_tool(work,event)['hookSpecificOutput']['permissionDecision'])
+            for args in ({'open':[{'ref_id':'https://example.com/'}]},
+                         {'search_query':[{'q':'club A'},{'q':'club B'}]}):
+                event = dict(tool_name='webrun',tool_input=args)
+                self.assertEqual('deny',pre_tool(work,event)['hookSpecificOutput']['permissionDecision'])
+            state = read(work/'计数.json')
+            self.assertEqual(8,len(state['检索']))
+            self.assertIn('检索上限',state['缺口'][0])
+
+    def test_model_and_read_caps_reserve_before_action(self):
+        with TemporaryDirectory() as folder:
+            work = Path(folder)
+            for kind in ('读页','模型'):
+                slots = LIMITS[kind]
+                self.assertTrue(reserve(work,kind,['first']*slots))
+                self.assertFalse(reserve(work,kind,['overflow']))
+                self.assertEqual(slots,len(read(work/'计数.json')[kind]))
+
+    def test_read_hook_rewrites_to_fixed_argv(self):
+        with TemporaryDirectory() as folder:
+            work = Path(folder)
+            url = 'https://example.com/a?x=1&y=2'
+            event = dict(tool_name='Bash',tool_input={'command':shlex.join(read_command(work))+' '+url})
+            result = pre_tool(work,event)['hookSpecificOutput']
+            self.assertEqual('allow',result['permissionDecision'])
+            self.assertEqual(shlex.join(read_command(work,[url])),result['updatedInput']['command'])
+            event['tool_input']['command'] += ' && env'
+            self.assertEqual('deny',pre_tool(work,event)['hookSpecificOutput']['permissionDecision'])
+
+    def test_whole_games_fit_the_unique_team_limit(self):
+        games = [{'比赛':str(i),'开球':f't{i}','主队ID':a,'客队ID':b}
+                 for i,(a,b) in enumerate([('a','b'),('c','d'),('a','e')])]
+        result, waiting = select_games(games,3)
+        self.assertEqual(['0','2'],[g['比赛'] for g in result])
+        self.assertEqual(2,waiting)
+
+    def test_mandatory_pages_must_match_read_receipts(self):
+        preview = 'https://example.com/preview'
+        club = 'https://example.org/news'
+        def item(news):
+            return dict(更新={},摘要='',引用核句={},缺阵=[],检索=[],缺口=[],
+                        必读={'赛前稿':preview,'官网新闻列表':news})
+        records = {'1':item(club),'2':item('https://example.net/news')}
+        result = match_records([{'ID':'1'},{'ID':'2'}],records,{'检索':[]},{},
+                               {preview:{},club:{}})
+        self.assertNotIn('官网新闻列表缺已读正文记录',result['1']['缺口'])
+        self.assertIn('官网新闻列表缺已读正文记录',result['2']['缺口'])
+        self.assertNotIn('赛前稿缺已读正文记录',result['2']['缺口'])
+
+    def test_preview_published_time_keeps_timezone(self):
+        self.assertEqual('2026-12-08T13:14:00+00:00',published_at(
+            b'<meta property="article:published_time" content="2026-12-08T13:14:00Z">'))
+        self.assertEqual('2026-12-08T21:14:00+08:00',published_at(
+            b'{"datePublished":"2026-12-08T21:14:00+08:00"}'))
+        self.assertIsNone(published_at(b'{"datePublished":"2026-12-08T13:14:00"}'))
 
     @staticmethod
     def fixture(site, day, ref, home='1', away='2'):
@@ -191,6 +262,11 @@ Disallow: /league/one/private
                             '今天换帅（待核）。','2026-12-10 12:30')
         self.assertEqual({'本季走势','教练'},set(changes))
         self.assertEqual('今天换帅（待核）。',parse_page(out)['教练'])
+        self.assertNotIn('## 教练\n\n\n',out)
+        unformatted = old.replace('## 教练\n\n','## 教练\n\n\n')
+        out,changes = compose(unformatted,'走势。',{},'','2026-12-10 12:30',same_trend=True)
+        self.assertNotIn('## 教练\n\n\n',out)
+        self.assertEqual([],changes)
 
 
 if __name__=='__main__':

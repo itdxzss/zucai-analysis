@@ -1,4 +1,5 @@
 """仅发布日更汇总，快照和逐场原件留在本机。"""
+import re
 from collections import Counter
 from datetime import datetime
 
@@ -46,8 +47,13 @@ def report(day):
         stage2=f"{len(lunch['场次'])} 场，{len(lunch['球队'])} 支队"
     else:
         stage2='还未完成'
-    r=[f'# {day} 每日更新'+(' · 第二次试跑（D-025）' if retrial else '试跑' if trial_info else ''),'','以下时间和日期均为北京时间。只发布处理结果和汇总。','',
-       '| 步骤 | 用时 | 原站请求 | 结果 |','| --- | ---: | ---: | --- |']
+    light_trial = update is not None and '逐场' in update
+    edition = (' · 第三次试跑（D-026）' if light_trial and retrial else
+               ' · 第二次试跑（D-025）' if retrial else '试跑' if trial_info else '')
+    r=[f'# {day} 每日更新'+edition,'','以下时间和日期均为北京时间。只发布处理结果和汇总。','']
+    if light_trial and retrial:
+        r.extend(['本轮按 D-026 重跑 9.3。早更新及今日名单沿用 D-025 第二次试跑，赛后核对沿用首次试跑。',''])
+    r.extend(['| 步骤 | 用时 | 原站请求 | 结果 |','| --- | ---: | ---: | --- |'])
     if early:
         combined=step1.get('用时秒',0)+early['用时秒']
         r.append(f"| 9.1 早更新 | {fmt(combined)} | {step1.get('请求数',0)} | "
@@ -137,17 +143,103 @@ def report(day):
     audit=file('日更自查')
     if audit:
         access=audit['访问']
-        r.extend(['',f"本轮原站请求 {access['总请求']} 次（含 robots.txt），"
+        scope = '本轮'
+        if light_trial and retrial and access['总请求']>update['请求数']:
+            scope = '含首场诊断的审计时段'
+        r.extend(['',f"{scope}原站请求 {access['总请求']} 次（含 robots.txt），"
                      f"最短同站间隔 {access['最短同站间隔']} 秒，北京时间当日单站最高 {access['北京日单站最高']} 次。"
                      f"日更 {audit['外链数']} 个外链逐个核对。[引用和访问自查](../../实施/证据/阶段5/{day}-引用自查.json)"])
-    r.extend(['','## 9.3 模型用量与周额度','',*usage_report(update),
+    previous_update = folder/'第二次试跑/近况刷新.json'
+    previous = read(previous_update) if previous_update.is_file() else None
+    r.extend(['','## 9.3 模型用量与周额度','',*usage_report(update,previous),
               '', '未安装或改动任何定时任务。'])
     path=ROOT/'报告/每日'/f'{day}.md'
     replace(path,('\n'.join(r)+'\n').encode())
     return path
 
 
-def usage_report(update):
+def light_usage_report(update, previous):
+    rows = update['逐场']
+    if not rows:
+        return ['本轮没有完成逐场会话。']
+    n = len(rows)
+    net = ['| 比赛 | 模型调用 | 总 tokens | 缓存命中 | 用时 | 检索句 | 读页槽 | 读到正文 | 核查页 |',
+           '| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |']
+    total = cached = calls = 0
+    for g in rows:
+        m = g['模型']
+        hit = (m['令牌'] or {}).get('cached_input_tokens',0)
+        total += m['累计令牌']
+        cached += hit
+        calls += m['模型调用']
+        net.append(f"| {g['主队']}－{g['客队']} | {m['模型调用']} | {m['累计令牌']:,} | {hit:,} | "
+                   f"{fmt(g['用时秒'])} | {g['检索']} | {g['读页']} | {g['读取正文']} | {g['发布']} |")
+    net.append(f"| 合计（{n}/{update['计划场数']} 场） | {calls:,} | {total:,} | {cached:,} | "
+               f"{fmt(update['用时秒'])} | {update['检索数']} | {update['读页']} | "
+               f"{sum(g['读取正文'] for g in rows)} | {len(update['核查页'])} |")
+    net.extend(['','总 tokens 已含缓存命中的输入。读页槽含试读及同站跳转，robots.txt 计入原站请求。'
+                  '读到正文按场内去重后的成功核读计。模型调用按各会话 PreModelRequest 请求次数记，含重试。',
+                f"留存 {update['缺阵']} 条带同场正文和时间的缺阵声明，供赛后核对。"])
+    above = [f"{g['主队']}－{g['客队']}" for g in rows if g['模型']['累计令牌']>1_000_000]
+    if above:
+        net.append('超出每场 100 万 tokens 目标：'+'、'.join(above)+'。')
+    elif n==update['计划场数']:
+        net.append('所有场次均在每场 100 万 tokens 目标内。')
+    if n==8:
+        net.append('8 场合计超出每天 1,000 万 tokens 的目标。' if total>10_000_000
+                   else '8 场合计在每天 1,000 万 tokens 的目标内。')
+    if update.get('停止'):
+        net.append(update['停止']+'。')
+    first = rows[0]['模型'].get('周额度开始')
+    last = rows[-1]['模型'].get('周额度结束')
+    delta = None
+    if first and last:
+        def sample(value):
+            time = datetime.fromisoformat(value['采样']).astimezone(BJ)
+            return f"{time:%H:%M:%S} 已用 {value['周额度已用']:g}%"
+        net.append(f"本轮第一个会话最早周额度样本 {sample(first)}，最后会话末样本 {sample(last)}。")
+        if first['重置'] and last['重置'] and abs(first['重置']-last['重置'])<60:
+            delta = last['周额度已用']-first['周额度已用']
+        else:
+            net.append('周额度采样跨重置窗口，无法直接相减。')
+    else:
+        net.append('未取得首场及末场的完整周额度样本。')
+    if previous:
+        old = previous['模型']
+        a,b = (old.get(k) for k in ('周额度开始','周额度结束'))
+        weekly = f"，周额度 {a['周额度已用']:g}%→{b['周额度已用']:g}%" if a and b else ''
+        net.extend(['',f"第二次试跑同一批 8 场、{previous['排入']} 支队共 "
+                       f"{old['模型调用']:,} 次模型调用、{old['累计令牌']:,} tokens"
+                       f"（缓存命中 {old['令牌']['cached_input_tokens']:,}）、"
+                       f"{old['网页检索词数']:,} 句检索{weekly}。"])
+    net.extend(['','按本次逐场均值线性估算。假设每场两队、同等新闻量与缓存情况、无冬窗加搜。'
+                  '周末情景包含 30 场的完整工作量，单次试跑仍按 40 支队封顶。'
+                  f"平均每场 {update['检索数']/n:.2f} 句检索、{update['读页']/n:.2f} 次读页、"
+                  f"{calls/n:.2f} 次模型调用，折合每队 {update['检索数']/(2*n):.2f} 句检索。",'',
+                '| 假设 | 模型调用 | 检索句 | 读页槽 | 总 tokens | 缓存命中 |',
+                '| --- | ---: | ---: | ---: | ---: | ---: |'])
+    for label,games in (('平常 8 场 / 16 队',8),('周末 30 场 / 60 队',30)):
+        numbers = [calls,update['检索数'],update['读页'],total,cached]
+        net.append(f"| {label} | "+' | '.join(f'{round(v*games/n):,}' for v in numbers)+' |')
+    if delta is not None and delta>0:
+        net.extend(['',f"按周额度的整数读数直接外推，8 场约 {delta*8/n:.2g} 个点，"
+                       f"30 场约 {delta*30/n:.2g} 个点。读数跨档及账号同期使用都会影响这个粗估。"])
+    elif delta==0:
+        net.extend(['','本轮周额度显示值未变，无法用整数读数折算实际百分点。表内用量以各场会话令牌为准。'])
+    if any(g['缺口'] for g in rows):
+        net.extend(['','**逐场缺口**',''])
+        for g in rows:
+            if g['缺口']:
+                # 缺口只公布摘要，原始网址和完整核查文本留本机。
+                reasons = [re.sub(r'https?://[^\s、；，。！？（）]+','原站页面',v).strip('。；')
+                           for v in g['缺口']]
+                net.append(f"- {g['主队']}－{g['客队']}。"+'。'.join(dict.fromkeys(reasons))+'。')
+    return net
+
+
+def usage_report(update,previous=None):
+    if update and '逐场' in update:
+        return light_usage_report(update,previous)
     if not update or not update.get('排入'):
         return ['近况没有启动模型，暂无非空队列的日常额度实测。']
     model=update.get('模型',{})
