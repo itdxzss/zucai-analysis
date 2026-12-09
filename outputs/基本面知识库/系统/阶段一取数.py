@@ -26,6 +26,7 @@ REQUIRED = ('matchId matchDate matchNumStr leagueId leagueName leagueNameAbbr ho
 OPTIONAL = 'homeTeam awayTeam homeTeamAbbEnName awayTeamAbbEnName'.split()
 AGENTS = {'chatgpt-user', 'claude-web', 'claude-user'}
 RULES = {}
+BLOCKED_SITES = set()
 
 
 def now():
@@ -120,25 +121,40 @@ def allowed(path, rules):
     return True
 
 
-def blocked_page(data):
-    """公开页面返回人机校验或登录提示时停止读取。只检查响应内容。"""
-    head = data[:64000]
-    if re.search(br'window\._cf_chl_opt|/cdn-cgi/challenge-platform', head, re.I):
+def blocked_page(data, status=None):
+    """先识别拦截，连同 HTTP 200 的校验正文一起排除。"""
+    if status in (401, 403, 429, 503, 567):
         return True
-    title = re.search(br'<title\b[^>]*>(.*?)</title>', head, re.I | re.S)
-    if not title:
-        return False
-    label = html.unescape(title[1].decode('utf-8', errors='replace')).strip().casefold()
-    return label.startswith(('just a moment', 'access denied', 'log in', 'sign in',
-                             "making sure you're not a bot", 'verify you are human',
-                             'checking your browser', 'attention required! | cloudflare'))
+    if re.search(br'window\._cf_chl_opt|/cdn-cgi/challenge-platform', data, re.I):
+        return True
+    # 排除页面脚本、样式以及属性中的登录组件名，检查可见标题与正文。
+    visible = re.sub(br'<(script|style)\b[^>]*>.*?</\1\s*>|<!--.*?-->', b' ', data, flags=re.I | re.S)
+    visible = re.sub(br'<[^>]+>', b' ', visible)
+    words = ' '.join(html.unescape(visible.decode('utf-8', errors='replace')).casefold().split())
+    if re.search(r'just a moment|not a (?:bot|robot)|attention required|access denied|'
+                 r'captcha|verify (?:that )?you (?:are|are a) human|checking your browser|'
+                 r'human verification|人机(?:校验|验证)|人機(?:校驗|驗證)|验证码|驗證碼', words):
+        return True
+    if any(word.encode('gb18030') in visible for word in ('人机校验','人机验证','验证码')):
+        return True
+    return bool(re.search(br'<title[^>]*>\s*(?:log in|sign in)', data, re.I))
 
 
 def fetch(site, path):
     if not path.startswith('/') or path.startswith('//') or (site == '球探' and '?' in path):
         raise ValueError(path)
+    if site in BLOCKED_SITES:
+        raise RuntimeError(f'{site} 被拦，本轮已停用')
+
+    def checked_request(url):
+        meta, data = http(site, url)
+        if blocked_page(data, meta['status']):
+            BLOCKED_SITES.add(site)
+            raise RuntimeError(f"{site} 被拦 {meta['status']}，本轮停用")
+        return meta, data
+
     if site not in RULES:
-        meta, data = http(site, SITES[site]+'/robots.txt')
+        meta, data = checked_request(SITES[site]+'/robots.txt')
         if meta['status'] in (404, 410):
             RULES[site] = []
         elif meta['status'] == 200 and not re.search(br'<html|<!doctype|challenge-platform', data, re.I):
@@ -147,14 +163,14 @@ def fetch(site, path):
             raise RuntimeError(f"robots.txt 无法读取或被拦 {meta['status']}")
     if not allowed(path, RULES[site]):
         raise RuntimeError(f'AI 不可访问 {path}')
-    meta, data = http(site, SITES[site]+path)
+    meta, data = checked_request(SITES[site]+path)
     if site=='Sportsmole' and meta['status'] in (301,308) and meta.get('location'):
         moved = urlsplit(urljoin(meta['url'],meta['location']))
         if (moved.scheme=='https' and moved.netloc==urlsplit(SITES[site]).netloc
                 and not moved.query and moved.path.lower()==path.lower()
                 and moved.path!=path and allowed(moved.path,RULES[site])):
-            meta, data = http(site, SITES[site]+moved.path)
-    if meta['status'] != 200 or blocked_page(data):
+            meta, data = checked_request(SITES[site]+moved.path)
+    if meta['status'] != 200:
         raise RuntimeError(f"未取得公开数据 {meta['status']} {path}")
     return meta, data
 
