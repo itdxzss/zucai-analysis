@@ -11,7 +11,7 @@ import time
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.error import HTTPError
-from urllib.parse import urlencode, urlsplit, urljoin
+from urllib.parse import unquote, urlencode, urlsplit, urljoin
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 from zoneinfo import ZoneInfo
 
@@ -26,11 +26,18 @@ REQUIRED = ('matchId matchDate matchNumStr leagueId leagueName leagueNameAbbr ho
 OPTIONAL = 'homeTeam awayTeam homeTeamAbbEnName awayTeamAbbEnName'.split()
 AGENTS = {'chatgpt-user', 'claude-web', 'claude-user'}
 # D-003、D-017 明确停用的域名，含子域名；本机历史快照不能重新成为引用。
-FORBIDDEN_DOMAINS = ('football-data.co.uk', 'cityam.com', '20minutes.fr')
+FORBIDDEN_DOMAINS = ('football-data.co.uk', 'cityam.com', '20minutes.fr', 'arietiform.com', 'cindy.cat')
 
 
 def forbidden_domain(url):
-    domain = (urlsplit(url).hostname or '').lower().rstrip('.')
+    parts = urlsplit(url)
+    domain = (parts.hostname or '').lower().rstrip('.')
+    # 检索偶尔返回包装了另一个网址的中转页。只向原站请求。
+    target = unquote(unquote(parts.path + '?' + parts.query))
+    if re.search(r'(?:^|[/=?&])aHR0cH(?:M6|ov)', target):
+        return True
+    if re.search(r'(?i)(?:^|[/=])https?(?::?/{1,2})[a-z0-9.-]+\.[a-z]{2,}', target):
+        return True
     return any(domain == site or domain.endswith('.' + site) for site in FORBIDDEN_DOMAINS)
 
 
