@@ -1,5 +1,6 @@
 """按比赛计算各组胜平负及积分，另存 Sportsmole 的同季原榜和逐项差异。"""
 from collections import defaultdict
+from datetime import date
 import json
 import re
 from urllib.parse import urlsplit
@@ -104,6 +105,19 @@ def standings(db,day):
         x,y=match['score']
         for side,gf,ga in [('home',x,y),('away',y,x)]:
             extra[match['league'],clubs.get(match[side])].append((match['ref'],gf,ga))
+    penalties=defaultdict(list)
+    known_names={r['简称']:r['体彩teamId'] for r in teamrows}
+    seen=set()
+    for entry in csv_rows('处罚扣分.csv'):
+        tid=known_names[entry['球队']]
+        key=(entry['赛事'],entry['赛季'],tid)
+        locator=(key,entry['哪天'],entry['依据链接'])
+        points=int(entry['扣几分'])
+        if locator in seen or points<=0:
+            raise ValueError(f'处罚重复或分值无效 {locator}')
+        seen.add(locator)
+        if date.fromisoformat(entry['哪天'])<=day:
+            penalties[key].append((points,dict(channel=entry['渠道'],url=entry['依据链接'],checked=entry['获取时间'])))
     out=[]
     for league in csv_rows('赛事.csv'):
         name=league['中文名'];ss=season(name,day.year)
@@ -125,15 +139,9 @@ def standings(db,day):
         for tid,rows in active.items():
             wins=sum(x>y for _,x,y in rows); draws=sum(x==y for _,x,y in rows)
             gf=sum(x for _,x,y in rows);ga=sum(y for _,x,y in rows)
-            values[tid]=dict(zip(KEYS,[len(rows),wins,draws,len(rows)-wins-draws,gf,ga,gf-ga,3*wins+draws]))
+            values[tid]=dict(zip(KEYS,[len(rows),wins,draws,len(rows)-wins-draws,gf,ga,gf-ga,3*wins+draws-sum(n for n,_ in penalties[name,ss,tid])]))
             if name=='美职':groups[tid]=ext.get(slugs.get(tid),{}).get('组','分区待核')
         updated={tid:apply_extra(row,extra.get((name,tid),())) for tid,row in values.items()}
-        penalty=ROOT/'快照/存量'/str(day)/'南安普敦官网/积分说明.html'
-        penalty_source=None
-        if name=='英冠' and penalty.exists() and 'four-point deduction for the 2026/27 season' in penalty.read_text():
-            penalty_source=source(json.loads(penalty.with_suffix('.meta.json').read_text()))
-            for tid,v in updated.items():
-                if slugs.get(tid)=='southampton':v['积分']-=4
         for tid in set(scoped).intersection(active):
             v=values[tid];group=groups.get(tid,'积分榜')
             # 依本季已核的同分细则排序。尚需附加条件的并列保留区间。
@@ -144,7 +152,7 @@ def standings(db,day):
                 diff=[f'{k}：库 {v[k]}，渠道 {ref[k]}' for k in KEYS if ref[k]!=v[k]]
                 if not lo<=ref['排名']<=hi:diff.append(f'名次：库 {lo}～{hi}，渠道 {ref["排名"]}')
             reason=''
-            sanction=None
+            sanction=[src for _,src in penalties[name,ss,tid]] or None
             extra_refs=[]
             if diff and not ref:
                 reason='Sportsmole 同季榜无有效对应行，不能核实。'
@@ -153,17 +161,11 @@ def standings(db,day):
                 extra_refs=[r[0] for r in more]
                 new_lo,new_hi=positions(name,tid,updated,groups)
                 reproduced=all(updated[tid][k]==ref[k] for k in KEYS) and new_lo<=ref['排名']<=new_hi
-                if penalty_source and slugs.get(tid)=='southampton' and reproduced:
-                    reason=f'俱乐部公告载明本季扣 4 分。赛果积分 {v["积分"]} 分，渠道计入处分后为 {ref["积分"]} 分。'
-                    sanction=penalty_source
-                elif more and reproduced:
+                if more and reproduced:
                     reason='渠道已计入北京时间 12 月 9 日凌晨完场，2A 库截至 12 月 8 日。'
                 elif reproduced and all(v[k]==ref[k] for k in KEYS):
                     extra_refs=sorted({refid for (lg,_),matches in extra.items() if lg==name for refid,_,_ in matches})
                     reason='本队八项统计一致。同榜计入 12 月 9 日赛果后可复现渠道名次。'
-                    if penalty_source:
-                        reason+=' 英冠榜还计入南安普敦扣分。'
-                        sanction=penalty_source
                 elif name in {'荷甲','荷乙'} and all(v[k]==ref[k] for k in KEYS):
                     def by_goals(row):
                         return row['积分'],row['净'],row['进']
@@ -190,7 +192,7 @@ def report(db):
     changed = sum(bool(json.loads(r[2])) for r in rows) - absent
     lines = ['# 本季积分榜核对', '', f'核对日期为 {day}（北京时间）。共 {total} 个球队与赛事的组合。'
              f'可对照 {total-absent} 行，其中 {changed} 行有数字或名次差异。另有 {absent} 行缺同季渠道榜。', '',
-             '库内从有效完场比分计算场、胜、平、负、进、失、净和积分。积分保留赛果原值。欧战只计联赛阶段，美职只计常规赛并按东西部分区，芬超及韩职按争冠和保级分组。比较名次时使用同组全部参赛队，包含本地编号的对手。', '',
+             '库内从有效完场比分计算场、胜、平、负、进、失、净和积分。积分按胜场乘三加平场，再减去该赛事与赛季已生效的处罚分。欧战只计联赛阶段，美职只计常规赛并按东西部分区，芬超及韩职按争冠和保级分组。比较名次时使用同组全部参赛队，包含本地编号的对手。', '',
              '本次排序按已核实的同分规则逐项比较。美职和巴甲先比胜场，日职等先比净胜球，荷兰两级在赛季中先比失分。更细的排序条件尚缺时保留区间。'
              f'{sum(r[4]==r[5] for r in rows)} 行可从赛果排出单一名次，{sum(r[4]!=r[5] for r in rows)} 行保留区间。渠道名次另存于本机，未将它当作库算名次。'
              ' [荷兰足协职业联赛规程第 17 条](https://www.knvb.nl/downloads/bestand/18811/reglementen-betaald-voetbal-seizoen-2026-27#page=55)', '',

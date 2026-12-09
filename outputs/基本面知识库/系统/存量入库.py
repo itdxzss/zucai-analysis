@@ -17,10 +17,18 @@ TABLES={
 NUMBERS=set('场 胜 平 负 进 失 净 积分 积分名次下界 积分名次上界 一线队人数 未具名人数 七天场次 伤停条目 有效已赛 已有首发场数 容量'.split())
 
 
+def read_batch(file):
+    batch=json.loads(file.read_text())
+    changes=sorted(file.parent.glob('积分榜更正-*.json'))
+    if changes:
+        batch['赛季积分榜']=json.loads(changes[-1].read_text())
+    return batch
+
+
 def load_snapshot(db):
     base=ROOT/'数据/存量'
     for file in sorted(base.glob('????-??-??/整理表.json')):
-        batch=json.loads(file.read_text())
+        batch=read_batch(file)
         if set(batch)!=set(TABLES):raise ValueError(f'{file} 缺表')
         for name,columns in TABLES.items():
             fields=columns.split()

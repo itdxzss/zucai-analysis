@@ -6,13 +6,13 @@ import json
 import re
 import sqlite3
 
-from 存量入库 import TABLES
+from 存量入库 import TABLES, read_batch
 from 存量取数 import ROOT, scope
 
 
 def check(day):
     day = str(day)
-    batch = json.loads((ROOT/'数据/存量'/day/'整理表.json').read_text())
+    batch = read_batch(ROOT/'数据/存量'/day/'整理表.json')
     db = sqlite3.connect((ROOT/'知识库.db').as_uri()+'?mode=ro', uri=True)
     try:
         for table, columns in TABLES.items():
@@ -49,17 +49,27 @@ def check(day):
 
     current = Counter(r['球队ID'] for r in batch['球员'] if r['名单组']=='Current Squad')
     checked = 0
+    mismatches = []
+    missing = []
     for team in batch['球队资料']:
         tid = team['球队ID']
         if current[tid] != (team['一线队人数'] or 0):
             raise ValueError(f'{tid} 的档案人数与球员行不符')
         page = ROOT/'快照/存量'/day/'Sportsmole/名单'/(tid+'.html')
-        if page.exists():
+        if not page.exists():
+            missing.append(team['简称'])
+        else:
             total = re.search(r'Squad size</div>\s*<div[^>]*>(\d+)</div>', page.read_text())
             if total:
                 checked += 1
                 if int(total[1]) != current[tid]:
-                    raise ValueError(f'{tid} 的名单人数与原页不符')
+                    mismatches.append((tid, team['简称'], current[tid], int(total[1])))
+            else:
+                missing.append(team['简称'])
+    print('缺原页或 Squad size：', '、'.join(missing))
+    print('一线队行数与 Squad size 不符：', mismatches)
+    if mismatches:
+        raise ValueError('名单人数差异见上方逐队清单')
 
     for row in batch['伤停']:
         sources = {r['来源']['channel'] for r in row['各家记录']}

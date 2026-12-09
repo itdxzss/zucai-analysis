@@ -4,7 +4,8 @@ from collections import Counter
 from datetime import date
 import json
 import sqlite3
-from 存量取数 import ROOT, scope, snapshot
+from 存量取数 import ROOT, scope, snapshot, now
+from 存量入库 import read_batch
 from 存量赛程 import fixtures,csv_rows,season
 from 存量积分榜 import standings
 from 存量名单 import team_records
@@ -32,7 +33,14 @@ def prepare(day):
     out=target/'整理表.json'
     blob=(json.dumps(batch,ensure_ascii=False,indent=1)+'\n').encode()
     if not out.exists():snapshot(out,blob)
-    elif out.read_bytes()!=blob:raise ValueError('当天已发布批次与当前输入不同，须另建更正批次')
+    else:
+        previous=read_batch(out)
+        if any(previous[k]!=v for k,v in batch.items() if k!='赛季积分榜'):
+            raise ValueError('已发布批次的其他表有变化，须另建更正批次')
+        if previous['赛季积分榜']!=table:
+            correction=target/now().strftime('积分榜更正-%Y%m%d-%H%M%S-%f.json')
+            snapshot(correction,(json.dumps(table,ensure_ascii=False,indent=1)+'\n').encode())
+            print(correction.name)
     print({k:len(v) for k,v in batch.items()})
 
 
