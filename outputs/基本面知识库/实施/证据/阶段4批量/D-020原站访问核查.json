@@ -1,7 +1,7 @@
 {
  "起始北京时间": "2026-12-09T21:03:21+08:00",
- "本轮原站请求数": 1388,
- "涉及站群": 427,
+ "本轮原站请求数": 1520,
+ "涉及站群": 438,
  "单站当日最高": [
   828,
   "sportsmole.co.uk",
@@ -142,11 +142,23 @@
    "首次识别": "2026-12-09T21:38:34+08:00",
    "位置": "正文"
   },
+  "tntsports.co.uk": {
+   "状态": "被拦，不绕",
+   "响应状态": 403,
+   "首次识别": "2026-12-09T22:00:11+08:00",
+   "位置": "robots.txt"
+  },
   "transferslens.com": {
    "状态": "被拦，不绕",
    "响应状态": 200,
    "首次识别": "2026-12-09T21:19:41+08:00",
    "位置": "正文"
+  },
+  "tvn24.pl": {
+   "状态": "被拦，不绕",
+   "响应状态": 403,
+   "首次识别": "2026-12-09T22:00:13+08:00",
+   "位置": "robots.txt"
   },
   "uol.com.br": {
    "状态": "被拦，不绕",
@@ -156,12 +168,13 @@
   }
  },
  "robots 禁止路径数": {
-  "apnews.com": 10,
+  "apnews.com": 11,
   "www.aftenbladet.no": 1,
+  "acoulu.fi": 6,
   "stadiro.com": 1,
   "www.footinsiders.com": 1,
   "www.aftonbladet.se": 12,
-  "cadenaser.com": 9,
+  "cadenaser.com": 11,
   "sportlumy.com": 8,
   "www.record.pt": 9,
   "www.lemonde.fr": 3,
@@ -171,7 +184,7 @@
   "cafescore.com": 2,
   "psrwatch.com": 6,
   "www.vg.no": 8,
-  "v.daum.net": 3,
+  "v.daum.net": 4,
   "www.rum.pt": 1,
   "nos.nl": 2,
   "elpais.com": 4,
@@ -181,9 +194,9 @@
   "www.khan.co.kr": 2,
   "www.galaticosonline.com": 2,
   "www.diariodaregiao.com.br": 1,
+  "www.fotbollskanalen.se": 1,
   "theorangeledger.com": 1,
   "chapecoense.com": 3,
-  "acoulu.fi": 4,
   "www.fussballeuropa.com": 1,
   "www.sportsbusinessjournal.com": 2,
   "www.transferping.com": 1,
@@ -230,13 +243,15 @@
   "www.theguardian.com": "robots 无可用响应",
   "www.parmalive.com": "robots 无可用响应",
   "assets.fc-heidenheim.de": "robots 无可用响应",
-  "bfc1995.com": "robots 无可用响应",
+  "www.bfc1995.com": "robots 无可用响应",
   "www.veikkausliiga.com": "robots 无可用响应",
+  "bfc1995.com": "robots 无可用响应",
   "www.rtve.es": "robots 无可用响应",
   "www.kalmarhockey.com": "robots 无可用响应",
   "fcbayern.com": "robots 无可用响应",
   "www.wii-betrokken.nl": "robots 无可用响应",
   "fc-anyang.com": "robots 无可用响应",
+  "www.fc-anyang.com": "robots 无可用响应",
   "www.rating.se": "robots 无可用响应",
   "www.alvercasad.pt": "robots 无可用响应",
   "data.brreg.no": "robots 无可用响应",
@@ -248,7 +263,6 @@
   "futisforum5.fi": "robots 无可用响应",
   "sportliqa.az": "robots 无可用响应",
   "hyundai-motorsfc.com": "robots 无可用响应",
-  "www.fc-anyang.com": "robots 无可用响应",
   "livepreview.nottinghamforest.co.uk": "robots 无可用响应",
   "app.fcbayern.com": "robots 无可用响应",
   "www.galatasaray.org": "robots 无可用响应",
