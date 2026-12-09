@@ -4,7 +4,7 @@
 # 检查还没 push 的提交、暂存区、工作区和未跟踪文件：
 #   1. 只改了 outputs/基本面知识库/ 下的文件（.gitignore 只许追加）
 #   2. 没改 Claude 的文件（README.md、任务书、复核与决策、本脚本）
-#   3. 数据库、.venv、原始网页没进 git
+#   3. 数据库、.venv、原始网页、快照/、本机/ 没进 git（仓库公开期间第三方整批数据只存本机，D-003）
 #   4. 没有超过 5MB 的文件
 #   5. 没有疑似凭据
 set -u
@@ -33,7 +33,7 @@ while IFS= read -r f; do
     echo "✗ 改了 Claude 的文件：$f"; fail=1
   fi
   case "$f" in
-    *.db|*.sqlite|*.sqlite3|*/.venv/*|"${KB}原始/"*) echo "✗ 不该入库：$f"; fail=1 ;;
+    *.db|*.sqlite|*.sqlite3|*/.venv/*|"${KB}原始/"*|"${KB}快照/"*|"${KB}本机/"*) echo "✗ 不该入库：$f"; fail=1 ;;
   esac
   if [ -f "$f" ]; then
     size=$(wc -c < "$f" | tr -d ' ')

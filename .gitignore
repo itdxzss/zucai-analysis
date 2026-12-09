@@ -20,3 +20,6 @@ outputs/基本面知识库/**/*.db-wal
 outputs/基本面知识库/**/*.db-shm
 outputs/基本面知识库/原始/
 outputs/基本面知识库/.venv/
+# 仓库公开期间，第三方网站的整批数据只存本机（见 基本面知识库 D-003）。
+outputs/基本面知识库/快照/
+outputs/基本面知识库/本机/
