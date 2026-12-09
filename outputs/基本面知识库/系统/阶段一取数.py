@@ -25,6 +25,15 @@ REQUIRED = ('matchId matchDate matchNumStr leagueId leagueName leagueNameAbbr ho
             'winFlag matchResultStatus bettingSingle').split()
 OPTIONAL = 'homeTeam awayTeam homeTeamAbbEnName awayTeamAbbEnName'.split()
 AGENTS = {'chatgpt-user', 'claude-web', 'claude-user'}
+# D-003、D-017 明确停用的域名，含子域名；本机历史快照不能重新成为引用。
+FORBIDDEN_DOMAINS = ('football-data.co.uk', 'cityam.com', '20minutes.fr')
+
+
+def forbidden_domain(url):
+    domain = (urlsplit(url).hostname or '').lower().rstrip('.')
+    return any(domain == site or domain.endswith('.' + site) for site in FORBIDDEN_DOMAINS)
+
+
 RULES = {}
 BLOCKED_SITES = set()
 
@@ -54,6 +63,8 @@ class NoRedirect(HTTPRedirectHandler):
 
 
 def http(site, url):
+    if forbidden_domain(url):
+        raise ValueError('决策已停用该站')
     directory = ROOT/'本机/访问流水'
     directory.mkdir(parents=True, exist_ok=True)
     headers = json.loads((ROOT/'系统/渠道实测配置.json').read_text())
@@ -102,9 +113,10 @@ def groups(content):
         elif key in ('allow','disallow','crawl-delay') and agents:
             directives.append((key, value))
     result.append((agents, directives))
-    specified = AGENTS.intersection(a for group, _ in result for a in group)
+    specified = {agent for agents, _ in result for agent in agents}
+    applicable = {agent if agent in specified else '*' for agent in AGENTS}
     return [[rule for group, rules in result if agent in group for rule in rules]
-            for agent in specified or {'*'}]
+            for agent in sorted(applicable)]
 
 
 def allowed(path, rules):
