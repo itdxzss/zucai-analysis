@@ -12,3 +12,11 @@ outputs/倪發財跟单盈亏/各家方案观察/系统/方案.db
 outputs/倪發財跟单盈亏/各家方案观察/系统/方案.db-journal
 # 看板快照由 系统/快照.py 一键导出，不入库。
 outputs/倪發財跟单盈亏/各家方案观察/方案看板.html
+
+# 基本面知识库：库文件由 数据/ 和 快照/ 随时重建；原始网页只在本机留 14 天；虚拟环境不入库。
+outputs/基本面知识库/**/*.db
+outputs/基本面知识库/**/*.db-journal
+outputs/基本面知识库/**/*.db-wal
+outputs/基本面知识库/**/*.db-shm
+outputs/基本面知识库/原始/
+outputs/基本面知识库/.venv/
