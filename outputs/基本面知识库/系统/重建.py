@@ -19,6 +19,7 @@ from pathlib import Path
 from 历史来源 import FD, QT, TC, all_rows, freeze
 from 核名自查 import check
 from 球队名册 import ROOT
+from 欧战队国内赛果 import LOCAL, domestic_rows, register_leagues
 from 历史报告 import reports
 from 存量入库 import load_snapshot
 from 存量积分榜 import report as standings_report
@@ -205,6 +206,9 @@ def main():
                 rows = all_rows(folder,manifest,leagues)
                 groups = fixtures(rows,lookup)
                 load_games(db,groups,leagues)
+                extra = list(domestic_rows(manifest))
+                register_leagues(db, extra)
+                load_games(db, fixtures(extra, lookup), LOCAL)
                 load_snapshot(db)
             if db.execute('PRAGMA integrity_check').fetchone()!=('ok',) or list(db.execute('PRAGMA foreign_key_check')):
                 raise ValueError('SQLite 完整性检查失败')
@@ -219,7 +223,7 @@ def main():
             file = Path(tmp)/name
             file.write_text(body)
             os.replace(file,report_dir/name)
-    print(f'{folder.name}，{len(groups)} 场，从零重建及出表 {time.monotonic()-start:.2f} 秒')
+    print(f'{folder.name}，{len(groups)} 场及 {len(extra)} 场外部联赛，从零重建及出表 {time.monotonic()-start:.2f} 秒')
 
 
 if __name__=='__main__':

@@ -2,6 +2,7 @@
 import argparse
 import calendar
 import fcntl
+import html
 import json
 import os
 import re
@@ -119,6 +120,20 @@ def allowed(path, rules):
     return True
 
 
+def blocked_page(data):
+    """公开页面返回人机校验或登录提示时停止读取。只检查响应内容。"""
+    head = data[:64000]
+    if re.search(br'window\._cf_chl_opt|/cdn-cgi/challenge-platform', head, re.I):
+        return True
+    title = re.search(br'<title\b[^>]*>(.*?)</title>', head, re.I | re.S)
+    if not title:
+        return False
+    label = html.unescape(title[1].decode('utf-8', errors='replace')).strip().casefold()
+    return label.startswith(('just a moment', 'access denied', 'log in', 'sign in',
+                             "making sure you're not a bot", 'verify you are human',
+                             'checking your browser', 'attention required! | cloudflare'))
+
+
 def fetch(site, path):
     if not path.startswith('/') or path.startswith('//') or (site == '球探' and '?' in path):
         raise ValueError(path)
@@ -139,7 +154,7 @@ def fetch(site, path):
                 and not moved.query and moved.path.lower()==path.lower()
                 and moved.path!=path and allowed(moved.path,RULES[site])):
             meta, data = http(site, SITES[site]+moved.path)
-    if meta['status'] != 200 or re.search(br'<title[^>]*>\s*(?:just a moment|access denied|log in|sign in)|window\._cf_chl_opt|/cdn-cgi/challenge-platform', data[:30000], re.I):
+    if meta['status'] != 200 or blocked_page(data):
         raise RuntimeError(f"未取得公开数据 {meta['status']} {path}")
     return meta, data
 

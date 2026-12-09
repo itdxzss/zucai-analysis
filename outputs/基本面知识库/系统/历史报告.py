@@ -50,7 +50,7 @@ def pricing(db):
              LEFT JOIN 赔率 b ON b.来源ID=f.来源ID AND b.公司='BFE' AND b.玩法='胜平负' AND b.时点='收盘'
              LEFT JOIN 赔率 a ON a.来源ID=f.来源ID AND a.公司='Avg' AND a.玩法='胜平负' AND a.时点='收盘'
              WHERE c.渠道=? AND f.渠道=? AND c.全场比分 IS NOT NULL AND f.全场比分 IS NOT NULL'''
-    leagues = [r[0] for r in db.execute('''SELECT 中文名 FROM 赛事 ORDER BY CASE 档 WHEN '一' THEN 1 ELSE 2 END, leagueId''') ]
+    leagues = [r[0] for r in db.execute('''SELECT 中文名 FROM 赛事 WHERE 档 IN ('一','二') ORDER BY CASE 档 WHEN '一' THEN 1 ELSE 2 END, leagueId''') ]
     data = {name:defaultdict(list) for name in leagues}
     for league,result,*odds in db.execute(sql,(TC,FD)):
         d = data[league]

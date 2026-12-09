@@ -1,0 +1,30 @@
+{
+  "批次": "2026-12-09 16:40，北京时间",
+  "渠道": "Football Mania",
+  "原始页面仅存本机": true,
+  "请求": [
+    {
+      "时间": "2026-12-09T16:46:54.000+08:00",
+      "网址": "https://football-mania.com/zh-TW/team/palmeiras-7473",
+      "HTTP": 200,
+      "标题": "Making sure you're not a bot!"
+    },
+    {
+      "时间": "2026-12-09T16:46:57.388+08:00",
+      "网址": "https://football-mania.com/zh-TW/team/borussia-dortmund-10303",
+      "HTTP": 200,
+      "标题": "Making sure you're not a bot!"
+    },
+    {
+      "时间": "2026-12-09T16:47:00.895+08:00",
+      "网址": "https://football-mania.com/zh-CN/team/rc-lens-9998",
+      "HTTP": 200,
+      "标题": "Making sure you're not a bot!"
+    }
+  ],
+  "同批另行排除": {
+    "site.xiaohongdan.com": 12,
+    "m.dongdianqiu.com": 9
+  },
+  "离线复查": "三份存档均识别为拦截，未新发核验请求"
+}
