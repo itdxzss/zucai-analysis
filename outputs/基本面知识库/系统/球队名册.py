@@ -21,10 +21,11 @@ def leagues():
     return result
 
 
-def matches(day):
+def matches(day, index=None):
     start = date(2025, 12, 1)
     end = date.fromisoformat(day) - timedelta(days=1)
-    index = leagues()
+    if index is None:
+        index = leagues()
     seen = set()
     while start <= end:
         file = ROOT/'快照/体彩赛果'/day/(start.strftime('%Y-%m') + '.json')

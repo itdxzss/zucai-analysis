@@ -77,7 +77,7 @@ def fd_records(last):
                            ref=f'{file.name}#L{number}')
 
 
-def titan_records(directory, names):
+def titan_records(directory, names, aliases=ALIASES):
     for file in sorted(directory.glob('Over_*.htm')):
         base = datetime.strptime(file.stem,'Over_%Y%m%d').date()
         page = file.read_bytes().decode('gb18030', errors='replace')
@@ -87,7 +87,8 @@ def titan_records(directory, names):
                 continue
             text = [html.unescape(TAGS.sub('', s)).strip() for s in cells[:6]]
             league, kickoff, state, home, result, away = text
-            league = ALIASES.get(league, league)
+            raw_league = league
+            league = aliases.get(league, league)
             if league not in names or state!='完':
                 continue
             stamp = re.fullmatch(r'(\d+)日(\d\d:\d\d)',kickoff)
@@ -98,7 +99,7 @@ def titan_records(directory, names):
             if actual is None:
                 raise ValueError(f'{file.name} 比赛日期异常：{kickoff}')
             teams = [re.sub(r'\[[^\]]*\]|[(（]中[)）]', '', s).strip() for s in (home,away)]
-            yield dict(league=league,date=str(actual),home=teams[0],away=teams[1],
+            yield dict(league=league,raw_league=raw_league,date=str(actual),time=stamp[2],home=teams[0],away=teams[1],
                        half=score_pair(html.unescape(TAGS.sub('',cells[6])).strip()),
                        score=tuple(map(int,score.groups())),id=ident,ref=file.name+'#'+ident)
 

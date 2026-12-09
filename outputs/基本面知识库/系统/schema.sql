@@ -1,0 +1,40 @@
+PRAGMA foreign_keys = ON;
+
+CREATE TABLE 赛事 (
+    leagueId INTEGER PRIMARY KEY, 中文名 TEXT UNIQUE NOT NULL, 全称 TEXT NOT NULL, 档 TEXT NOT NULL,
+    "football-data代码" TEXT, 球探赛事名 TEXT, Sportsmole代码 TEXT, ESPN代码 TEXT, Understat代码 TEXT, "API-Football编号" TEXT,
+    代码依据 TEXT NOT NULL, 体彩来源 TEXT NOT NULL, 获取时间 TEXT NOT NULL
+);
+-- 对照表的原列逐列装入；本地编号的名册以同一主键接入。
+CREATE TABLE 球队 (球队ID TEXT PRIMARY KEY, 本地编号 TEXT UNIQUE, 首见日期 TEXT,
+                  首见渠道 TEXT, 首见链接 TEXT, 获取时间 TEXT);
+CREATE TABLE 比赛 (
+    比赛ID TEXT PRIMARY KEY, 赛事 INTEGER NOT NULL REFERENCES 赛事, 赛季 TEXT NOT NULL,
+    开球日期 TEXT NOT NULL, 开球时间 TEXT, 主队ID TEXT NOT NULL REFERENCES 球队,
+    客队ID TEXT NOT NULL REFERENCES 球队, 半场比分 TEXT, 全场比分 TEXT, 体彩matchId INTEGER UNIQUE,
+    CHECK (主队ID <> 客队ID)
+);
+CREATE TABLE 来源 (
+    来源ID INTEGER PRIMARY KEY, 渠道 TEXT NOT NULL, 原始链接 TEXT NOT NULL,
+    获取时间 TEXT NOT NULL, 定位 TEXT NOT NULL, UNIQUE (渠道, 定位)
+);
+CREATE TABLE 比赛来源 (
+    比赛ID TEXT NOT NULL REFERENCES 比赛, 来源ID INTEGER PRIMARY KEY REFERENCES 来源,
+    渠道 TEXT NOT NULL, 日期 TEXT NOT NULL, 开球时间 TEXT, 赛季 TEXT NOT NULL, 原赛事 TEXT NOT NULL,
+    主队原名 TEXT NOT NULL, 客队原名 TEXT NOT NULL, 半场比分 TEXT, 全场比分 TEXT, 状态 TEXT,
+    UNIQUE (比赛ID, 渠道)
+);
+CREATE TABLE 比赛统计 (
+    比赛ID TEXT NOT NULL REFERENCES 比赛, 来源ID INTEGER PRIMARY KEY REFERENCES 来源, 渠道 TEXT NOT NULL,
+    主射门 INTEGER, 客射门 INTEGER, 主射正 INTEGER, 客射正 INTEGER, 主xG REAL, 客xG REAL,
+    主角球 INTEGER, 客角球 INTEGER, 主黄牌 INTEGER, 客黄牌 INTEGER, 主红牌 INTEGER, 客红牌 INTEGER,
+    主犯规 INTEGER, 客犯规 INTEGER
+);
+CREATE TABLE 赔率 (
+    比赛ID TEXT NOT NULL REFERENCES 比赛, 来源ID INTEGER NOT NULL REFERENCES 来源, 渠道 TEXT NOT NULL,
+    公司 TEXT NOT NULL, 玩法 TEXT NOT NULL, 时点 TEXT NOT NULL, 主 REAL, 平 REAL, 客 REAL,
+    盘口 REAL, 大 REAL, 小 REAL, 获取时间 TEXT NOT NULL,
+    PRIMARY KEY (来源ID, 公司, 玩法, 时点)
+);
+CREATE INDEX 赔率按比赛 ON 赔率(比赛ID, 玩法, 时点, 公司);
+CREATE INDEX 比赛按赛事日期 ON 比赛(赛事, 开球日期);
