@@ -80,7 +80,9 @@ def visit_index(wanted):
                 continue
             rob, path, rec = max(prior, key=lambda item: item[0]['checked'])
             status = rob.get('status')
-            if status not in (200,404,410) or (rec is not None and not rec.get('valid')):
+            if not isinstance(status, int) or (status != 200 and not 400 <= status < 500):
+                continue
+            if rec is not None and not rec.get('valid'):
                 continue
             raw_rules = rec['rules'].encode() if rec is not None else path.read_bytes()
             if blocked_page(raw_rules,status) or status == 200 and re.search(br'<html|<!doctype',raw_rules,re.I):

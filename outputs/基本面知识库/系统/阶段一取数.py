@@ -26,7 +26,7 @@ REQUIRED = ('matchId matchDate matchNumStr leagueId leagueName leagueNameAbbr ho
 OPTIONAL = 'homeTeam awayTeam homeTeamAbbEnName awayTeamAbbEnName'.split()
 AGENTS = {'chatgpt-user', 'claude-web', 'claude-user'}
 # D-003、D-017 明确停用的域名，含子域名；本机历史快照不能重新成为引用。
-FORBIDDEN_DOMAINS = ('football-data.co.uk', 'cityam.com', '20minutes.fr', 'arietiform.com', 'cindy.cat')
+FORBIDDEN_DOMAINS = ('football-data.co.uk', 'cityam.com', 'arietiform.com', 'cindy.cat')
 
 
 def forbidden_domain(url):
@@ -85,7 +85,7 @@ def http(site, url):
         if sum(entry['checked'].startswith(today) for entry in entries) >= 1000:
             raise RuntimeError('已达同站当日 1,000 次')
         if entries:
-            delay = 1.1 if site == '体彩官网' else 2.1
+            delay = 2.1
             time.sleep(max(0, delay + entries[-1]['ended'] - time.time()))
         meta = {'channel': site, 'url': url, 'start': now().isoformat(timespec='milliseconds')}
         try:
@@ -174,7 +174,7 @@ def fetch(site, path):
 
     if site not in RULES:
         meta, data = checked_request(SITES[site]+'/robots.txt')
-        if meta['status'] in (404, 410):
+        if 400 <= meta['status'] < 500:
             RULES[site] = []
         elif meta['status'] == 200 and not re.search(br'<html|<!doctype|challenge-platform', data, re.I):
             RULES[site] = groups(data.decode('utf-8-sig'))

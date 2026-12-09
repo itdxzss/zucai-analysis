@@ -1,7 +1,7 @@
 {
  "自北京时间": "2026-12-09T18:17:00",
- "请求数": 2902,
- "站群数": 695,
+ "请求数": 2984,
+ "站群数": 719,
  "单站当日最高": [
   643,
   "sportsmole.co.uk"
@@ -102,6 +102,12 @@
    "识别前已请求的正文": 3,
    "首次正文响应": "2026-12-09T18:49:49+08:00"
   },
+  "superpronostici.it": {
+   "状态": "被拦，不绕",
+   "时间": "2026-12-09T19:08:30+08:00",
+   "HTTP": 403,
+   "位置": "正文"
+  },
   "newskenya.net": {
    "状态": "转载受限，停用",
    "时间": "2026-12-09T19:03:37+08:00",
@@ -195,6 +201,12 @@
    "HTTP": 403,
    "位置": "正文"
   },
+  "jornada.pt": {
+   "状态": "被拦，不绕",
+   "时间": "2026-12-09T19:08:35+08:00",
+   "HTTP": 503,
+   "位置": "robots.txt"
+  },
   "footologie.fr": {
    "状态": "被拦，不绕",
    "时间": "2026-12-09T18:56:06+08:00",
@@ -204,6 +216,12 @@
   "goalystats.com": {
    "状态": "转载受限，停用",
    "时间": "2026-12-09T18:53:49+08:00",
+   "HTTP": 200,
+   "位置": "正文"
+  },
+  "snrtnews.com": {
+   "状态": "被拦，不绕",
+   "时间": "2026-12-09T19:08:47+08:00",
    "HTTP": 200,
    "位置": "正文"
   },
@@ -260,6 +278,12 @@
    "时间": "2026-12-09T18:51:03+08:00",
    "HTTP": 200,
    "位置": "正文"
+  },
+  "website-files.com": {
+   "状态": "被拦，不绕",
+   "时间": "2026-12-09T19:08:41+08:00",
+   "HTTP": 403,
+   "位置": "robots.txt"
   },
   "mancity.com": {
    "状态": "被拦，不绕",
@@ -507,14 +531,17 @@
   "www.iamcalcio.it": "所需路径被 robots.txt 禁止",
   "www.scorestv.com": "所需路径被 robots.txt 禁止",
   "diegorama.ask-diego.com": "所需路径被 robots.txt 禁止",
+  "www.culturepsg.com": "所需路径被 robots.txt 禁止",
   "zerozero.football": "所需路径被 robots.txt 禁止",
   "additional-time.net": "所需路径被 robots.txt 禁止",
   "not4quarters.com": "所需路径被 robots.txt 禁止",
   "neoskosmos.com": "所需路径被 robots.txt 禁止",
   "www.assemercato.com": "所需路径被 robots.txt 禁止",
+  "www.dna.fr": "所需路径被 robots.txt 禁止",
   "www.duinkoerier.nl": "所需路径被 robots.txt 禁止",
   "www.fotbollskanalen.se": "所需路径被 robots.txt 禁止",
   "www.barcablaugranes.com": "所需路径被 robots.txt 禁止",
+  "bluemoon-mcfc.co.uk": "所需路径被 robots.txt 禁止",
   "sporpedia.com.tr": "所需路径被 robots.txt 禁止",
   "www.kn-online.de": "所需路径被 robots.txt 禁止",
   "footballdata.cn": "所需路径被 robots.txt 禁止",
