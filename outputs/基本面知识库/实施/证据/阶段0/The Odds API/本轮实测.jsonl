@@ -1,0 +1,2 @@
+{"channel": "The Odds API", "url": "https://api.the-odds-api.com/robots.txt", "start": "2026-12-09T13:13:02+08:00", "checked": "2026-12-09T13:13:04+08:00", "seconds": 2.138, "status": 404, "label": "robots-v12-0", "sample": {"reason": "", "groups": {}, "title": "404 Not Found"}}
+{"channel": "The Odds API", "url": "https://api.the-odds-api.com/v4/sports/", "start": "2026-12-09T13:13:44+08:00", "checked": "2026-12-09T13:13:50+08:00", "seconds": 6.014, "status": 401, "label": "公开入口", "sample": {"reason": "HTTP 401 ", "title": "", "errorCode": "MISSING_KEY"}}
