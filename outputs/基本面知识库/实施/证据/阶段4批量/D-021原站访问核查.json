@@ -1,7 +1,7 @@
 {
  "起始北京时间": "2026-12-09T22:22:00+08:00",
- "本轮原站请求数": 2165,
- "涉及站群": 669,
+ "本轮原站请求数": 2197,
+ "涉及站群": 674,
  "单站当日最高": [
   839,
   "sportsmole.co.uk",
@@ -75,6 +75,12 @@
    "响应状态": 503,
    "首次识别": "2026-12-09T22:50:01+08:00",
    "位置": "robots.txt"
+  },
+  "fotbolluppsala.se": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T23:21:14+08:00",
+   "位置": "正文"
   },
   "ft.dk": {
    "状态": "被拦，不绕",
@@ -232,18 +238,19 @@
   "chapecoense.com": 10,
   "www.tv4.se": 2,
   "lineupatlas.com": 2,
+  "www.fotbollskanalen.se": 4,
   "hockeypredicts.com": 1,
   "yle.fi": 1,
   "ballnomics.com": 8,
   "apnews.com": 9,
   "www.lemonde.fr": 4,
-  "acoulu.fi": 9,
+  "acoulu.fi": 10,
   "www.fcn.de": 5,
   "cadenaser.com": 5,
   "www.hammarbyfotboll.se": 4,
   "www.kci.go.kr": 1,
+  "www.tjb.co.kr": 1,
   "www.nikkansports.com": 1,
-  "www.fotbollskanalen.se": 2,
   "www.aftenposten.no": 2,
   "www.footballant.com": 1,
   "underdogfi.com": 2,
@@ -291,7 +298,7 @@
   "www.at5.nl": 1,
   "dutchleague.net": 1,
   "www.centrepresseaveyron.fr": 2,
-  "sports.news.nate.com": 1,
+  "sports.news.nate.com": 2,
   "www.aol.com": 2,
   "www.eremnews.com": 1,
   "oddsbook.com": 1,
@@ -300,6 +307,7 @@
   "www.ladepeche.fr": 1,
   "aamuset.fi": 1,
   "www.calciotel.it": 2,
+  "fk.a2d.tv": 2,
   "gauchazh.clicrbs.com.br": 1,
   "gipedara.com": 1,
   "www.zorgkaartnederland.nl": 1,
@@ -312,9 +320,9 @@
   "www.vg.no": 1,
   "www.findaprotest.info": 1,
   "www.spa.gov.sa": 2,
+  "theanalyst.com": 1,
   "eiendomssjekk.no": 1,
-  "www.aljazeera.net": 1,
-  "fk.a2d.tv": 1
+  "www.aljazeera.net": 1
  },
  "robots 未取到": {
   "www.veikkausliiga.com": "robots 无可用响应",
@@ -377,6 +385,7 @@
   "morning-foot.com": "robots 无可用响应",
   "next.sr.se": "robots 无可用响应",
   "test.admin.svenskafans.com": "robots 无可用响应",
+  "thefreekick.substack.com": "robots 无可用响应",
   "web-production-a0606.up.railway.app": "robots 无可用响应",
   "www.aimerboulogne.fr": "robots 无可用响应",
   "www.albiontrust.co.uk": "robots 无可用响应",
