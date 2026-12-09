@@ -6,6 +6,7 @@ import json
 import sqlite3
 from 存量取数 import ROOT, scope, snapshot, now
 from 存量入库 import read_batch
+from 球队页核验 import apply_reviews
 from 存量赛程 import fixtures,csv_rows,season
 from 存量积分榜 import standings
 from 存量名单 import team_records
@@ -30,6 +31,7 @@ def prepare(day):
            '首发':[],'首发覆盖':[dict(赛事=l['中文名'],赛季=season(l['中文名'],day.year),有效已赛=counts[l['中文名']],
                                 已有首发场数=0,覆盖率=0 if counts[l['中文名']] else None,状态='等 API-Football')
                                 for l in csv_rows('赛事.csv')]}
+    apply_reviews(batch, str(day))
     out=target/'整理表.json'
     blob=(json.dumps(batch,ensure_ascii=False,indent=1)+'\n').encode()
     if not out.exists():snapshot(out,blob)

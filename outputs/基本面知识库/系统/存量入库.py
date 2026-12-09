@@ -1,6 +1,7 @@
 """装入完整发布的日期批次。缺字段保留 NULL，来源 JSON 保留原网址和北京时间。"""
 import json
 from 球队名册 import ROOT
+from 球队页核验 import apply_reviews
 
 TABLES={
     '赛季赛程':'比赛标识 赛事 赛季 开球日期 开球时间 主队ID 主队 客队ID 客队 状态 全场比分 来源',
@@ -22,6 +23,7 @@ def read_batch(file):
     changes=sorted(file.parent.glob('积分榜更正-*.json'))
     if changes:
         batch['赛季积分榜']=json.loads(changes[-1].read_text())
+    apply_reviews(batch, file.parent.name)
     return batch
 
 

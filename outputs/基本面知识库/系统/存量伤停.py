@@ -35,6 +35,18 @@ def same_name(full, short):
     return bool(sep and len(first)==1 and full.startswith(first) and full.endswith(' '+last))
 
 
+def injury_record(tid, mid, g):
+    states={i['情况'] for i in g};sites={i['来源']['channel'] for i in g}
+    status='冲突' if len(states)>1 else '确认' if len(sites)>1 else '待核'
+    reasons=list(dict.fromkeys(i['原因'] for i in g if i['原因']))
+    starts=[m[1] for s in reasons if (m:=re.search('自([^，。]+?)起',s))]
+    returns=list(dict.fromkeys(i['预计复出'] for i in g if i['预计复出']))
+    return dict(球队ID=tid,比赛标识=mid,球员=g[0]['姓名'],核对状态=status,
+                        情况=next(iter(states)) if len(states)==1 else None,
+                        原因='；'.join(reasons) or None,开始日期='；'.join(starts) or None,
+                        预计复出='；'.join(returns) or None,各家记录=g)
+
+
 def injuries(scope,games,folder,review):
     asof=datetime.fromisoformat(read_meta(folder/'球探'/('Next_'+folder.name.replace('-','')+'.htm'))['checked'])
     upcoming={g['比赛标识']:g for g in games if g['状态']!='已赛' and asof<=datetime.fromisoformat(g['开球时间'])<asof+timedelta(days=7)}
@@ -193,15 +205,7 @@ def injuries(scope,games,folder,review):
             if len(candidates)==1:candidates[0].append(item)
             else:groups.append([item])
         for g in groups:
-            states={i['情况'] for i in g};sites={i['来源']['channel'] for i in g}
-            status='冲突' if len(states)>1 else '确认' if len(sites)>1 else '待核'
-            reasons=list(dict.fromkeys(i['原因'] for i in g if i['原因']))
-            starts=[m[1] for s in reasons if (m:=re.search('自([^，。]+?)起',s))]
-            returns=list(dict.fromkeys(i['预计复出'] for i in g if i['预计复出']))
-            details.append(dict(球队ID=tid,比赛标识=mid,球员=g[0]['姓名'],核对状态=status,
-                                情况=next(iter(states)) if len(states)==1 else None,
-                                原因='；'.join(reasons) or None,开始日期='；'.join(starts) or None,
-                                预计复出='；'.join(returns) or None,各家记录=g))
+            details.append(injury_record(tid,mid,g))
     calendar_sources=[read_meta(p) for p in sorted((folder/'球探').glob('Next_*.htm'))
                       if folder.name.replace('-','')<=p.stem[5:]<=(asof+timedelta(days=7)).strftime('%Y%m%d')]
     summary=[]

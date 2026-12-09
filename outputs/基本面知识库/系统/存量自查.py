@@ -49,6 +49,7 @@ def check(day):
 
     current = Counter(r['球队ID'] for r in batch['球员'] if r['名单组']=='Current Squad')
     checked = 0
+    excluded = []
     mismatches = []
     missing = []
     for team in batch['球队资料']:
@@ -58,6 +59,8 @@ def check(day):
         page = ROOT/'快照/存量'/day/'Sportsmole/名单'/(tid+'.html')
         if not page.exists():
             missing.append(team['简称'])
+        elif team['名单状态'].startswith('缺：'):
+            excluded.append(team['简称'])
         else:
             total = re.search(r'Squad size</div>\s*<div[^>]*>(\d+)</div>', page.read_text())
             if total:
@@ -66,6 +69,7 @@ def check(day):
                     mismatches.append((tid, team['简称'], current[tid], int(total[1])))
             else:
                 missing.append(team['简称'])
+    print('名单身份作废或待核，已隔离：', '、'.join(excluded))
     print('缺原页或 Squad size：', '、'.join(missing))
     print('一线队行数与 Squad size 不符：', mismatches)
     if mismatches:
