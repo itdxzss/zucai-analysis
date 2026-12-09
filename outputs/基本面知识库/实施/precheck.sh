@@ -47,10 +47,15 @@ if g diff "$base" -- .gitignore | grep -qE '^-[^-]'; then
   echo "✗ .gitignore 删改了已有的行（只许追加）"; fail=1
 fi
 
-if { g diff "$base" -- "$KB"; g diff --cached -- "$KB"; g diff -- "$KB"; } | grep -E '^\+' \
-   | grep -iqE '(api[_-]?key|apikey|x-apisports-key|secret|token|password|passwd)[^A-Za-z0-9]{1,4}[A-Za-z0-9_-]{16,}'; then
-  echo "✗ diff 里疑似有凭据"; fail=1
+SECRET_RE='(api[_-]?key|apikey|x-apisports-key|secret|token|password|passwd)[^A-Za-z0-9]{1,4}[A-Za-z0-9_-]{16,}'
+if { g diff "$base" -- "$KB"; g diff --cached -- "$KB"; g diff -- "$KB"; } | grep -E '^\+' | grep -iqE "$SECRET_RE"; then
+  echo "✗ 改动里疑似有凭据"; fail=1
 fi
+while IFS= read -r f; do
+  [ -n "$f" ] && [ -f "$f" ] && grep -iqE "$SECRET_RE" "$f" && { echo "✗ 未跟踪的文件里疑似有凭据：$f"; fail=1; }
+done <<EOF
+$(g ls-files --others --exclude-standard -- "$KB")
+EOF
 
 if [ "$fail" -eq 0 ]; then echo "✓ precheck 通过"; else echo "precheck 没通过，先改好再 push"; fi
 exit "$fail"
