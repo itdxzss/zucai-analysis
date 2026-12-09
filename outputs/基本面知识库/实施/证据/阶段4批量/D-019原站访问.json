@@ -1,7 +1,7 @@
 {
  "自北京时间": "2026-12-09T19:20:00",
- "请求数": 5249,
- "站群数": 1438,
+ "请求数": 5345,
+ "站群数": 1454,
  "单站当日最高": [
   820,
   "sportsmole.co.uk"
@@ -50,6 +50,12 @@
    "时间": "2026-12-09T19:52:00+08:00",
    "HTTP": 403,
    "位置": "正文"
+  },
+  "marcadoria.com": {
+   "状态": "被拦，不绕",
+   "时间": "2026-12-09T20:08:17+08:00",
+   "HTTP": 503,
+   "位置": "robots.txt"
   },
   "optimagoal.com": {
    "状态": "被拦，不绕",
@@ -702,6 +708,12 @@
    "HTTP": 200,
    "位置": "正文"
   },
+  "kickjolly.com": {
+   "状态": "转载受限，停用",
+   "时间": "2026-12-09T20:09:12+08:00",
+   "HTTP": 200,
+   "位置": "正文"
+  },
   "glasgowworld.com": {
    "状态": "被拦，不绕",
    "时间": "2026-12-09T19:33:05+08:00",
@@ -882,6 +894,12 @@
    "HTTP": 403,
    "位置": "正文"
   },
+  "clubedoremo.com.br": {
+   "状态": "被拦，不绕",
+   "时间": "2026-12-09T20:11:17+08:00",
+   "HTTP": 200,
+   "位置": "正文"
+  },
   "compabase.com": {
    "状态": "被拦，不绕",
    "时间": "2026-12-09T19:31:26+08:00",
@@ -906,6 +924,12 @@
    "HTTP": 403,
    "位置": "正文"
   },
+  "fc-arsenal.com": {
+   "状态": "被拦，不绕",
+   "时间": "2026-12-09T20:11:23+08:00",
+   "HTTP": 200,
+   "位置": "正文"
+  },
   "eurosport.nl": {
    "状态": "被拦，不绕",
    "时间": "2026-12-09T19:47:37+08:00",
@@ -917,6 +941,7 @@
   "www.sportsbusinessjournal.com": "所需路径被 robots.txt 禁止",
   "alvercasad.pt": "所需路径被 robots.txt 禁止",
   "www.nhnieuws.nl": "所需路径被 robots.txt 禁止",
+  "www.fmkorea.com": "所需路径被 robots.txt 禁止",
   "next.fotbollskanalen.se": "所需路径被 robots.txt 禁止",
   "www.leparisien.fr": "所需路径被 robots.txt 禁止",
   "www.idnes.cz": "所需路径被 robots.txt 禁止",
@@ -962,6 +987,7 @@
   "www.ceskenoviny.cz": "所需路径被 robots.txt 禁止",
   "napoli.corriere.it": "所需路径被 robots.txt 禁止",
   "www.ansa.it": "所需路径被 robots.txt 禁止",
+  "acoulu.fi": "所需路径被 robots.txt 禁止",
   "fcvideo.nl": "所需路径被 robots.txt 禁止",
   "www.capology.com": "所需路径被 robots.txt 禁止",
   "handelsregister-online.de": "所需路径被 robots.txt 禁止",
@@ -977,7 +1003,6 @@
   "www.slavia.cz": "所需路径被 robots.txt 禁止",
   "www.tageblatt.de": "所需路径被 robots.txt 禁止",
   "biz.chosun.com": "所需路径被 robots.txt 禁止",
-  "acoulu.fi": "所需路径被 robots.txt 禁止",
   "www.odt.co.nz": "所需路径被 robots.txt 禁止",
   "www.rtl.nl": "所需路径被 robots.txt 禁止",
   "www.brisbanetimes.com.au": "所需路径被 robots.txt 禁止",
@@ -989,6 +1014,7 @@
   "www.uol.com.br": "所需路径被 robots.txt 禁止",
   "bornceltic.com": "所需路径被 robots.txt 禁止",
   "scorexl.com": "所需路径被 robots.txt 禁止",
+  "chapecoense.com": "所需路径被 robots.txt 禁止",
   "almerecity.eu": "所需路径被 robots.txt 禁止",
   "www.football-transfer.news": "所需路径被 robots.txt 禁止",
   "english.ahram.org.eg": "所需路径被 robots.txt 禁止",
@@ -1030,13 +1056,13 @@
   "nabonytt.no": "所需路径被 robots.txt 禁止",
   "elpais.com": "所需路径被 robots.txt 禁止",
   "thefootball25.com": "所需路径被 robots.txt 禁止",
-  "chapecoense.com": "所需路径被 robots.txt 禁止",
   "statedge.pl": "所需路径被 robots.txt 禁止",
   "krafman.se": "所需路径被 robots.txt 禁止",
   "velt.no": "所需路径被 robots.txt 禁止",
   "www.waz.de": "所需路径被 robots.txt 禁止",
   "www.nine.com.au": "所需路径被 robots.txt 禁止",
   "www.nikkansports.com": "所需路径被 robots.txt 禁止",
+  "dailycannon.com": "所需路径被 robots.txt 禁止",
   "www.oulla.cy": "所需路径被 robots.txt 禁止",
   "tottenhamlive.com": "所需路径被 robots.txt 禁止",
   "diadejogo.pt": "所需路径被 robots.txt 禁止",
@@ -1046,7 +1072,6 @@
   "www.kliknieuwsdenbosch.nl": "所需路径被 robots.txt 禁止",
   "www.nw.de": "所需路径被 robots.txt 禁止",
   "genoacfc.it": "所需路径被 robots.txt 禁止",
-  "www.fmkorea.com": "所需路径被 robots.txt 禁止",
   "www.rainews.it": "所需路径被 robots.txt 禁止",
   "monaco-hebdo.com": "所需路径被 robots.txt 禁止",
   "rg.org": "所需路径被 robots.txt 禁止",
@@ -1057,6 +1082,7 @@
   "www.syria-scores.com": "所需路径被 robots.txt 禁止",
   "www.ctinsider.com": "所需路径被 robots.txt 禁止",
   "www.aftenbladet.no": "所需路径被 robots.txt 禁止",
+  "nabancada.pt": "所需路径被 robots.txt 禁止",
   "www.fcn.de": "所需路径被 robots.txt 禁止",
   "www.tv4.se": "所需路径被 robots.txt 禁止",
   "statarena.fr": "所需路径被 robots.txt 禁止",
@@ -1089,6 +1115,7 @@
   "www.ladepeche.fr": "所需路径被 robots.txt 禁止",
   "imnews.imbc.com": "所需路径被 robots.txt 禁止",
   "sports.news.nate.com": "所需路径被 robots.txt 禁止",
+  "www.mediasportif.fr": "所需路径被 robots.txt 禁止",
   "wire-media.net": "所需路径被 robots.txt 禁止",
   "www.skorgol.com": "所需路径被 robots.txt 禁止",
   "www.sfgate.com": "所需路径被 robots.txt 禁止",
