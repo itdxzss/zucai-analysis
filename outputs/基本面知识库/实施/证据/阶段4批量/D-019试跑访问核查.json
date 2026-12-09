@@ -1,0 +1,152 @@
+{
+ "起始北京时间": "2026-12-09T20:16:00",
+ "本轮原站请求数": 705,
+ "涉及站群": 229,
+ "单站当日最高": [
+  153,
+  "soccerbase.com"
+ ],
+ "同站最短间隔秒": 2.0998,
+ "停用后再次请求": {},
+ "受限停用站": {
+  "5chant.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T20:34:11+08:00",
+   "位置": "正文"
+  },
+  "bochum-journal.de": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T20:31:16+08:00",
+   "位置": "正文"
+  },
+  "eredivisie.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T20:30:00+08:00",
+   "位置": "正文"
+  },
+  "fieldinsider.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 403,
+   "首次识别": "2026-12-09T20:29:24+08:00",
+   "位置": "robots.txt"
+  },
+  "footballfanager.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T20:26:36+08:00",
+   "位置": "正文"
+  },
+  "lazionews.eu": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T20:30:24+08:00",
+   "位置": "正文"
+  },
+  "live4sport.net": {
+   "状态": "被拦，不绕",
+   "响应状态": 503,
+   "首次识别": "2026-12-09T20:31:58+08:00",
+   "位置": "正文"
+  },
+  "matchdayai.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T20:20:55+08:00",
+   "位置": "正文"
+  },
+  "oddsivio.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 429,
+   "首次识别": "2026-12-09T20:22:34+08:00",
+   "位置": "robots.txt"
+  },
+  "ownodds.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 429,
+   "首次识别": "2026-12-09T20:26:04+08:00",
+   "位置": "robots.txt"
+  },
+  "siamolaroma.it": {
+   "状态": "被拦，不绕",
+   "响应状态": 403,
+   "首次识别": "2026-12-09T20:30:40+08:00",
+   "位置": "robots.txt"
+  },
+  "stlmag.com": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T20:22:45+08:00",
+   "位置": "正文"
+  },
+  "svsport.ge": {
+   "状态": "被拦，不绕",
+   "响应状态": 200,
+   "首次识别": "2026-12-09T20:19:39+08:00",
+   "位置": "正文"
+  }
+ },
+ "robots 禁止路径数": {
+  "www.rum.pt": 1,
+  "www.friendsoffootballnz.com": 1,
+  "yellowfever.co.nz": 1,
+  "www.lemonde.fr": 1,
+  "sportlumy.com": 2,
+  "www.tifolab.com": 5,
+  "cadenaser.com": 11,
+  "nos.nl": 3,
+  "www.footballchannel.jp": 5,
+  "www.sporting.pt": 1,
+  "fortwelve.jp": 3,
+  "stadiro.com": 4,
+  "diadejogo.pt": 2,
+  "tricolore.yokohama": 1,
+  "tactix.football": 1,
+  "stakevista.com": 2,
+  "www.nhnieuws.nl": 1,
+  "scoremondo.com": 1,
+  "www.lapreferente.com": 1,
+  "theanalyst.com": 2,
+  "www.ansa.it": 3,
+  "www.record.pt": 3,
+  "www.rnd.de": 1,
+  "www.sportsbusinessjournal.com": 2,
+  "www.rainews.it": 1,
+  "www.theguardian.com": 3,
+  "www.nikkansports.com": 3,
+  "kadario.com": 2,
+  "t.co": 1,
+  "duckyodds.com": 1,
+  "newsdig.tbs.co.jp": 1,
+  "wire-media.net": 1,
+  "www.noticiasaominuto.com": 1,
+  "www.tv-tokyo.co.jp": 1,
+  "zerozero.football": 1,
+  "www.waz.de": 1,
+  "uk.lapresse.it": 1,
+  "www.cmjornal.pt": 1,
+  "gamesare.live": 1,
+  "www.chunichi.co.jp": 1
+ },
+ "robots 未取到": {
+  "sanga-fc.jp": "robots 无可用响应",
+  "yokohamafc.com": "robots 无可用响应",
+  "sanfrecce.mopita.com": "robots 无可用响应",
+  "soccer.yahoo.co.jp": "robots 无可用响应",
+  "www.geekinco.com": "robots 无可用响应",
+  "www.goal.com": "robots 无可用响应",
+  "app.n-tv.de": "robots 无可用响应",
+  "www.soccerstat.co.uk": "robots 无可用响应",
+  "sports.yahoo.co.jp": "robots 无可用响应",
+  "orcascore.com": "robots 无可用响应",
+  "voetbaltipsvandaag.nl": "robots 无可用响应",
+  "backoffice.sporting.pt": "robots 无可用响应",
+  "www.gamba-osaka.net": "robots 无可用响应",
+  "cafescore.com": "robots 无可用响应",
+  "truenorthfoot.ca": "robots 无可用响应",
+  "www.mito-hollyhock.or.jp": "robots 无可用响应",
+  "zerozero.dk": "robots 无可用响应"
+ }
+}
