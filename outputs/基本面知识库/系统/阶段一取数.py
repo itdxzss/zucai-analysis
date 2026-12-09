@@ -10,7 +10,7 @@ import time
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.error import HTTPError
-from urllib.parse import urlencode, urlsplit
+from urllib.parse import urlencode, urlsplit, urljoin
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 from zoneinfo import ZoneInfo
 
@@ -75,6 +75,8 @@ def http(site, url):
                 resp = exc
             with resp:
                 meta['status'] = resp.status
+                if resp.headers.get('Location'):
+                    meta['location'] = resp.headers['Location']
                 data = resp.read()
         except OSError as exc:
             meta['error'] = str(exc)
@@ -131,6 +133,12 @@ def fetch(site, path):
     if not allowed(path, RULES[site]):
         raise RuntimeError(f'AI 不可访问 {path}')
     meta, data = http(site, SITES[site]+path)
+    if site=='Sportsmole' and meta['status'] in (301,308) and meta.get('location'):
+        moved = urlsplit(urljoin(meta['url'],meta['location']))
+        if (moved.scheme=='https' and moved.netloc==urlsplit(SITES[site]).netloc
+                and not moved.query and moved.path.lower()==path.lower()
+                and moved.path!=path and allowed(moved.path,RULES[site])):
+            meta, data = http(site, SITES[site]+moved.path)
     if meta['status'] != 200 or re.search(br'<title[^>]*>\s*(?:just a moment|access denied|log in|sign in)|window\._cf_chl_opt|/cdn-cgi/challenge-platform', data[:30000], re.I):
         raise RuntimeError(f"未取得公开数据 {meta['status']} {path}")
     return meta, data
