@@ -473,7 +473,7 @@ def morning(day, result_day, client=None, kb_path=None, local=None, budget=None)
         out['失败'].append(dict(步骤='9.1 赛果', 原因=type(exc).__name__ + ': ' + str(exc)[:300]))
     try:
         prev = (Path(local) / str(result_day) if local else local_day(result_day)) / '今日名单.json'
-        out['9.4'] = lineups_step(run, result_day, every, prev, leagues())
+        out['9.4'] = lineups_step(run, result_day, every, prev, leagues(), today=day)
     except Exception as exc:
         out['失败'].append(dict(步骤='9.4 首发', 原因=type(exc).__name__ + ': ' + str(exc)[:300]))
     try:
@@ -619,27 +619,52 @@ def list_games(path, known_names):
     return games
 
 
-def lineups_step(run, result_day, fixtures, list_path, known):
-    """9.4：昨天今日名单里打完的比赛，逐场 /fixtures?id=。"""
-    out = dict(请求数=0, 名单场数=0, 有编号=0, 有首发=0, 对不上=[])
+FINISH = timedelta(minutes=150)  # 开球不到 150 分钟的不请求（D-032）
+
+
+def lineups_step(run, result_day, fixtures, list_path, known, today=None, clock=None):
+    """9.4：昨天今日名单里打完的比赛，逐场 /fixtures?id=（D-031、D-032）。
+
+    - 开球不到 150 分钟的不请求，记"未完场"；
+    - 状态不是 FT、AET、PEN 的不存首发，记进"未打完"（带状态）；
+    - 没有编号、又是今天开球的，补一次 /fixtures?date=<今天> 来配（只在有这种场次时请求）。"""
+    today = today or result_day + DAY
+    clock = clock or now()
+    out = dict(请求数=0, 名单场数=0, 有编号=0, 有首发=0, 对不上=[], 未完场=[], 未打完=[], 补今天赛程=0)
     games = list_games(list_path, set(known.values()))
     out['名单场数'] = len(games)
-    ids = {}
+
+    def who(g, **extra):
+        return dict(比赛=g['键'], 赛事=g['赛事'], 主队=g.get('主队'), 客队=g.get('客队'), **extra)
+
+    ripe = []
     for g in games:
+        if clock - g['开球'] < FINISH:
+            out['未完场'].append(who(g, 开球=g['开球'].isoformat(timespec='minutes')))
+        else:
+            ripe.append(g)
+    ids = {}
+    for g in ripe:
         row = run.db.execute('SELECT API比赛编号 FROM 比赛对照 WHERE 体彩matchId=?', (g['键'],)).fetchone()
         if row:
             ids[g['键']] = row[0]
-    rest = [g for g in games if g['键'] not in ids]
-    if rest and fixtures:
-        matched, missing, _ = pair(fixtures, rest, team_book(), check_score=False)
+    rest = [g for g in ripe if g['键'] not in ids]
+    pool = list(fixtures or [])
+    before = run.requests
+    if any(g['开球'].date() == today for g in rest):
+        r = run.call('9.4 首发', '/fixtures', {'date': str(today), 'timezone': TZ})
+        out['补今天赛程'] = 1
+        if r is not None:
+            pool += fixture_rows(r['response'], known)
+    if rest and pool:
+        matched, missing, _ = pair(pool, rest, team_book(), check_score=False)
         for g, f in matched:
             ids[g['键']] = f['id']
-        out['对不上'] = [dict(比赛=g['键'], 赛事=g['赛事'], 原因=g['原因']) for g in missing]
+        out['对不上'] = [who(g, 原因=g['原因']) for g in missing]
     elif rest:
-        out['对不上'] = [dict(比赛=g['键'], 赛事=g['赛事'], 原因='没有可配对的 API 赛程') for g in rest]
+        out['对不上'] = [who(g, 原因='没有可配对的 API 赛程') for g in rest]
     out['有编号'] = len(ids)
-    before = run.requests
-    for g in games:
+    for g in ripe:
         fid = ids.get(g['键'])
         if fid is None:
             continue
@@ -653,6 +678,10 @@ def lineups_step(run, result_day, fixtures, list_path, known):
         f = fixture_rows([item], known)
         if f:
             record_pairs(run.db, [(dict(g, 库比赛ID=None), f[0])], r)
+        state = ((item.get('fixture') or {}).get('status') or {}).get('short')
+        if state not in DONE:
+            out['未打完'].append(who(g, API比赛编号=fid, 状态=state))
+            continue
         store_fixture(run.db, item, r)
         out['有首发'] += bool(item.get('lineups'))
     run.db.commit()

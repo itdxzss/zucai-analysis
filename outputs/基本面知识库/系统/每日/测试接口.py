@@ -351,6 +351,62 @@ class LineupTest(unittest.TestCase):
             self.assertEqual(('5001',), run.db.execute('SELECT 体彩matchId FROM 比赛对照 WHERE API比赛编号=77').fetchone())
 
 
+class FinishedOnlyTest(unittest.TestCase):
+    def test_only_finished_and_today_date_once(self):
+        """D-032：不到 150 分钟不请求；非 FT/AET/PEN 不存首发；今天开球没编号的补一次今天的赛程。"""
+        import json
+        from datetime import timedelta, timezone
+        bj = timezone(timedelta(hours=8))
+        with TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            (tmp / 'list.json').write_text(json.dumps(dict(场次=[
+                dict(比赛='a', 赛事='英超', 开球='2026-12-09T20:00:00+08:00', 主队ID='1', 客队ID='2', 主队='阿森纳', 客队='曼联'),
+                dict(比赛='b', 赛事='英冠', 开球='2026-12-09T22:00:00+08:00', 主队ID='3', 客队ID='4', 主队='利兹', 客队='赫尔'),
+                dict(比赛='c', 赛事='英超', 开球='2026-12-10T04:00:00+08:00', 主队ID='3', 客队ID='4', 主队='利兹', 客队='赫尔'),
+                dict(比赛='d', 赛事='英超', 开球='2026-12-10T07:00:00+08:00', 主队ID='1', 客队ID='4', 主队='阿森纳', 客队='赫尔'),
+            ])), encoding='utf-8')
+            yesterday = J.fixture_rows([detail(71), fx(72, 40, '2026-12-09T22:00:00+08:00', (63, 'Leeds'), (64, 'Hull'))],
+                                       KNOWN)
+            postponed = detail(72, (63, 'Leeds'), (64, 'Hull'))
+            postponed['fixture']['status']['short'] = 'PST'
+            postponed['league']['id'] = 40
+            today = fx(73, 39, '2026-12-10T04:00:00+08:00', (63, 'Leeds'), (64, 'Hull'), (0, 0))
+            done_today = detail(73, (63, 'Leeds'), (64, 'Hull'))
+            T = lambda **k: tuple(sorted((a, str(b)) for a, b in dict(k, timezone=J.TZ).items()))
+            client = FakeClient({('/fixtures', T(id=71)): dict(response=[detail(71)]),
+                                 ('/fixtures', T(id=72)): dict(response=[postponed]),
+                                 ('/fixtures', T(date='2026-12-10')): dict(response=[today]),
+                                 ('/fixtures', T(id=73)): dict(response=[done_today])})
+            run = J.Run(client, J.open_db(tmp / '接口.db'))
+            orig = J.team_book
+            J.team_book = lambda: BOOK
+            try:
+                out = J.lineups_step(run, date(2026, 12, 9), yesterday, tmp / 'list.json', KNOWN,
+                                     today=date(2026, 12, 10), clock=datetime(2026, 12, 10, 9, 0, tzinfo=bj))
+            finally:
+                J.team_book = orig
+            self.assertEqual([('/fixtures', {'date': '2026-12-10', 'timezone': J.TZ})],
+                             [c for c in client.calls if 'date' in c[1]])
+            self.assertEqual(['71', '72', '73'], [c[1]['id'] for c in client.calls if 'id' in c[1]])
+            self.assertEqual((4, 3, 2, 4, 1), (out['名单场数'], out['有编号'], out['有首发'], out['请求数'], out['补今天赛程']))
+            self.assertEqual([('d', '阿森纳', '赫尔')], [(x['比赛'], x['主队'], x['客队']) for x in out['未完场']])
+            self.assertEqual([('b', 'PST', '利兹')], [(x['比赛'], x['状态'], x['主队']) for x in out['未打完']])
+            self.assertEqual(0, run.db.execute('SELECT COUNT(*) FROM 首发 WHERE API比赛编号=72').fetchone()[0])
+            self.assertEqual(28, run.db.execute('SELECT COUNT(*) FROM 首发 WHERE API比赛编号=73').fetchone()[0])
+
+    def test_no_today_request_when_nothing_needs_it(self):
+        with TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            (tmp / 'list.json').write_text(__import__('json').dumps(dict(场次=[
+                dict(比赛='d', 赛事='英超', 开球='2026-12-10T08:00:00+08:00', 主队ID='1', 客队ID='4')])))
+            client = FakeClient({})
+            run = J.Run(client, J.open_db(tmp / '接口.db'))
+            out = J.lineups_step(run, date(2026, 12, 9), [], tmp / 'list.json', KNOWN, today=date(2026, 12, 10),
+                                 clock=datetime.fromisoformat('2026-12-10T09:00:00+08:00'))
+            self.assertEqual([], client.calls)
+            self.assertEqual((0, 0, 1), (out['请求数'], out['补今天赛程'], len(out['未完场'])))
+
+
 class MiddayTest(unittest.TestCase):
     def test_ids_injuries_odds_and_quota_order(self):
         with TemporaryDirectory() as tmp:
