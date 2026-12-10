@@ -23,6 +23,7 @@ from pathlib import Path
 from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
+from 时间 import iso_time
 
 ROOT = Path(__file__).resolve().parents[2]
 BASE = 'https://v3.football.api-sports.io'
@@ -195,7 +196,7 @@ class Client:
         rows = self._rows()
         if rows:
             try:
-                prev = datetime.fromisoformat(rows[-1]['时间UTC']).timestamp()
+                prev = iso_time(rows[-1]['时间UTC']).timestamp()
                 last = prev if last is None else max(last, prev)
             except ValueError:
                 pass

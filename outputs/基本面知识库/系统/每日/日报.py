@@ -5,6 +5,7 @@ from datetime import datetime
 
 from 每日.通用 import ROOT, local_day, read, replace
 from 同场核名 import BJ
+from 时间 import iso_time
 
 
 def fmt(seconds):
@@ -150,7 +151,7 @@ def report(day):
                   f"本机 Football-data 新增或改动 {len(fd['变动'])} 个，缺 {', '.join(fd['缺']) or '无'}。未请求站点。"])
     if lunch:
         r.extend(['','## 今日名单与近况','',
-                 f"采集于 {datetime.fromisoformat(lunch['来源']['checked']):%Y-%m-%d %H:%M:%S}。接口应纳入的窗口为当日 12:00 至次日 12:00（不含终点）。"
+                 f"采集于 {iso_time(lunch['来源']['checked']):%Y-%m-%d %H:%M:%S}。接口应纳入的窗口为当日 12:00 至次日 12:00（不含终点）。"
                  f"按挂牌及双方本季范围筛选，计入暂停销售的场次，结果 {stage2}。"])
         if '挂牌' in lunch:
             r.append(f"接口挂牌 {lunch['挂牌']} 场，其中销售暂停 {lunch['暂停']} 场，实时可售 {lunch['全部在售']} 场。")
@@ -234,7 +235,7 @@ def light_usage_report(update, previous):
     delta = None
     if first and last:
         def sample(value):
-            time = datetime.fromisoformat(value['采样']).astimezone(BJ)
+            time = iso_time(value['采样']).astimezone(BJ)
             return f"{time:%H:%M:%S} 已用 {value['周额度已用']:g}%"
         net.append(f"本轮第一个会话最早周额度样本 {sample(first)}，最后会话末样本 {sample(last)}。")
         if first['重置'] and last['重置'] and abs(first['重置']-last['重置'])<60:
@@ -294,7 +295,7 @@ def usage_report(update,previous=None):
                      f"输出 {usage['output_tokens']:,}。")
     if a and b:
         def sample(value):
-            stamp=datetime.fromisoformat(value['采样']).astimezone(BJ)
+            stamp=iso_time(value['采样']).astimezone(BJ)
             return f"{stamp:%H:%M:%S} 已用 {value['周额度已用']:g}%"
         lines.append(f"同一新会话周额度最早样本 {sample(a)}，最后样本 {sample(b)}。"
                      "最早样本采于首次返回用量时。百分比是账号周窗口读数。")

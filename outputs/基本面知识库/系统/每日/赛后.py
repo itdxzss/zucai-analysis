@@ -17,6 +17,7 @@ from 每日.采集 import result_rows
 from 存量赛程 import csv_rows
 from 同场核名 import score_pair
 from 每日.接口 import API_BASE, api_actual, score_api
+from 时间 import iso_time
 
 ROSTER = {r['体彩teamId']:r for r in csv_rows('球队对照表.csv')}
 LEAGUES = {r['中文名']:r['Sportsmole代码'] for r in csv_rows('赛事.csv')}
@@ -79,7 +80,7 @@ def date_in_article(raw):
     dates=[]
     for value in items:
         try:
-            dt=datetime.fromisoformat(value.decode())
+            dt=iso_time(value.decode())
             if dt.tzinfo is not None:
                 dates.append(dt)
         except ValueError:
@@ -125,7 +126,7 @@ def mole_actual(raw, game):
     pair=re.search(r'(\d+)\s*[-–:]\s*(\d+)\s+FT',header)
     if not pair or ':'.join(pair.groups())!=game['体彩']:
         return None
-    kick=datetime.fromisoformat(game['开球']).astimezone(LONDON)
+    kick=iso_time(game['开球']).astimezone(LONDON)
     if not re.search(rf'\b{kick:%b} 0?{kick.day}, {kick.year}\b',header):
         return None
     club = [ROSTER.get(game[s+'队ID'],{}).get('Sportsmole名字','') for s in ('主','客')]
@@ -148,7 +149,7 @@ def wolves_actual(raw, game):
     if not game['开球']:
         return None
     text=visible(raw)
-    kickoff=datetime.fromisoformat(game['开球']).astimezone(LONDON)
+    kickoff=iso_time(game['开球']).astimezone(LONDON)
     match=re.search(r'Full-time \| QPR (\d+)-(\d+) Wolves QPR \| (.+?)\. Unused subs \| (.+?)\. '
                     r'Wolves \| (.+?)\. Unused subs \| (.+?)\.',text)
     if not match or ':'.join(match.group(1,2))!=game['体彩'] or (game['主队ID'],game['客队ID'])!=('55','64'):
@@ -176,7 +177,7 @@ def uefa_actual(raw, game, aliases=None):
         data=uefa_pdf(raw)
     except ValueError:
         return None
-    kick=datetime.fromisoformat(game['开球']).astimezone(BERLIN) if '开球' in game else None
+    kick=iso_time(game['开球']).astimezone(BERLIN) if '开球' in game else None
     if not kick or data['比分']!=game['体彩'] or not official_identity(data['标题'],game,aliases):
         return None
     if not re.search(rf'(?<!\d)0?{kick.day} {kick:%B %Y}$',data['场日']):
@@ -209,7 +210,7 @@ def find_actual(source, game, loc, preview_urls, sports_cache):
             return m,p
     official=list(loc.get('实际',[]))
     if league=='欧冠' and not official and '开球' in game:
-        season = datetime.fromisoformat(game['开球']).date()
+        season = iso_time(game['开球']).date()
         if (season.year,season.month)>=(2026,7) and (season.year,season.month)<(2027,7):
             _,idx=source.get(INDEX)
             if idx:
@@ -243,7 +244,7 @@ def official_minutes(source, game, actual_meta, actual, loc):
         stats=played_time(raw)
     except ValueError:
         return None
-    kick=datetime.fromisoformat(game['开球']).astimezone(BERLIN)
+    kick=iso_time(game['开球']).astimezone(BERLIN)
     if (stats['比分']!=game['体彩'] or not official_identity(stats['标题'],game,loc.get('欧足联队名'))
             or not re.search(rf'(?<!\d)0?{kick.day} {kick:%B %Y}$',stats['场日'])):
         return None
@@ -265,9 +266,9 @@ def recover_local_claims(previous):
 
 
 def claim_time(record, meta, raw, kick, allow_date_only=False):
-    if record.get('登记') and datetime.fromisoformat(record['登记'])>=kick:
+    if record.get('登记') and iso_time(record['登记'])>=kick:
         return False
-    fetched=datetime.fromisoformat(meta['checked'])
+    fetched=iso_time(meta['checked'])
     if fetched<kick:
         return True
     published=date_in_article(raw)
@@ -309,8 +310,8 @@ def completed_for_normal(day,current_list,original,source):
     by_id = {r['比赛']:r for r in original}
     # 午间窗口跨午夜。只查已经到开球时间、并且没被 9.1 覆盖的今天场次。
     candidates = [f for f in current_list['场次'] if f['比赛'] not in by_id
-                  and datetime.fromisoformat(f['开球']).date()==day
-                  and datetime.fromisoformat(f['开球'])<now()]
+                  and iso_time(f['开球']).date()==day
+                  and iso_time(f['开球'])<now()]
     if candidates:
         raw = {str(r['matchId']):r for r in result_rows(source.client,day)}
         for f in candidates:
@@ -360,7 +361,7 @@ def postmatch(day, previous_day, batch, trial=False, locate=None):
     rows=[]; notices=[]; sports_cache={}
     for game in sorted(games,key=lambda r:(r.get('开球',''),r['比赛'])):
         gid=game['比赛']; loc=references.get(gid,{})
-        kickoff = datetime.fromisoformat(game['开球']) if game.get('开球') else None
+        kickoff = iso_time(game['开球']) if game.get('开球') else None
         if kickoff is None:
             notices.append(dict(比赛=gid,原因='体彩完场未确认开球时间，不计缺阵'))
         claims=[c for c in prior if c['比赛']==gid]+loc.get('声明',[])

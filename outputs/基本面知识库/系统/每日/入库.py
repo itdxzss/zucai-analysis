@@ -16,6 +16,7 @@ from 存量积分榜 import standings
 from 存量入库 import TABLES
 from 存量赛程 import clean, csv_rows
 from 每日.通用 import LOCAL, ROOT, Blocker, read, save, local_day
+from 时间 import iso_time
 
 DAY = timedelta(days=1)
 NAMES = {r['中文名']:int(r['leagueId']) for r in csv_rows('赛事.csv')}
@@ -209,7 +210,7 @@ def next_fixtures(capture):
                     pass
             else:
                 continue
-            if kick<datetime.fromisoformat(meta['checked']):
+            if kick<iso_time(meta['checked']):
                 continue
             seen.add(ident)
             fixtures.append(dict(zip(TABLES['赛季赛程'].split(),[

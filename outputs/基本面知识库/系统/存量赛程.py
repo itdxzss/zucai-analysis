@@ -8,6 +8,7 @@ from pathlib import Path
 
 from 同场核名 import BJ, CELLS, ROWS, TAGS
 from 球队名册 import ROOT
+from 时间 import iso_time
 
 FIELDS = '比赛标识 赛事 赛季 开球日期 开球时间 主队ID 主队 客队ID 客队 状态 全场比分 来源'.split()
 
@@ -60,7 +61,7 @@ def fixtures(db, day, folder):
             label,clock,state,h,score,a=map(clean,cells[:6])
             if label not in labels:continue
             k=datetime.strptime(f'{day.year}-{clock}','%Y-%m-%d %H:%M').replace(tzinfo=BJ)
-            if k<datetime.fromisoformat(m['checked']) or ident in seen or score!='-':continue
+            if k<iso_time(m['checked']) or ident in seen or score!='-':continue
             h,a=[re.sub(r'\[[^\]]*\]|[(（]中[)）]', '',n).strip() for n in (h,a)]
             hid,aid=names.get(h),names.get(a)
             if not {hid,aid}&scope:continue

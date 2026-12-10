@@ -8,6 +8,7 @@ from 历史来源 import FD
 from 每日.通用 import LEDGER, ROOT, Blocker, family_of, lines, local_day, now, read, save
 from 每日.入库 import batch_games
 from 近况外链自查 import urlkey, visit_index
+from 时间 import iso_time
 
 
 def used_urls(day):
@@ -74,7 +75,7 @@ def request_audit(day, since=None):
                 all_selected.append(r)
         for a,b in zip(entries,entries[1:]):
             if since is None or b['start']>=since:
-                gaps.append(datetime.fromisoformat(b['start']).timestamp()-a['ended'])
+                gaps.append(iso_time(b['start']).timestamp()-a['ended'])
     stops=[]
     for path in (LEDGER/'每日停用').glob('*.json'):
         meta=read(path)['meta']

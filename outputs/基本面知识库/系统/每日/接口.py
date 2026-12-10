@@ -19,6 +19,7 @@ from pathlib import Path
 from unicodedata import normalize
 
 from 每日.通用 import ROOT, local_day, now, read, replace, save
+from 时间 import iso_time
 
 SYSTEM = Path(__file__).resolve().parents[1]
 API = 'API-Football'
@@ -127,7 +128,7 @@ def team_book(roster=None, others=None):
 
 # ---------- 接口响应整理 ----------
 def bj(iso):
-    value = datetime.fromisoformat(iso.replace('Z', '+00:00'))
+    value = iso_time(iso)
     if value.tzinfo is None:
         value = value.replace(tzinfo=timezone.utc)
     return value.astimezone(now().tzinfo)
@@ -369,7 +370,7 @@ def library_games(db, result_day):
         channels = {c: (s, st) for c, s, st in db.execute(
             'SELECT 渠道,全场比分,状态 FROM 比赛来源 WHERE 比赛ID=?', (mid,))}
         games.append(dict(键=mid, 库比赛ID=mid, 赛事=names[lid], leagueId=lid, 日期=day,
-                          开球=datetime.fromisoformat(kick) if kick else None, 主队ID=home, 客队ID=away,
+                          开球=iso_time(kick) if kick else None, 主队ID=home, 客队ID=away,
                           比分=tuple(map(int, full.split(':'))) if full else None,
                           体彩matchId=str(sport) if sport else None, 渠道=channels))
     return games
@@ -612,7 +613,7 @@ def list_games(path, known_names):
     for r in read(path)['场次']:
         if r['赛事'] not in known_names:
             continue
-        kick = datetime.fromisoformat(r['开球'])
+        kick = iso_time(r['开球'])
         games.append(dict(键=r['比赛'], 体彩matchId=r['比赛'], 赛事=r['赛事'], 开球=kick, 日期=str(kick.date()),
                           主队ID=r['主队ID'], 客队ID=r['客队ID'], 比分=None, 主队=r.get('主队'), 客队=r.get('客队')))
     return games

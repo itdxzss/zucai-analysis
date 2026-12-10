@@ -7,6 +7,7 @@ from urllib.parse import urlencode
 from 每日.通用 import ARCHIVE, ROOT, SPORT, MOLE, TITAN, SPORT_RESULT, SPORT_LIST
 from 每日.通用 import Blocker, Client, Unavailable, batch_name, local_day, save
 from 存量赛程 import csv_rows
+from 时间 import iso_time
 
 DAY = timedelta(days=1)
 
@@ -119,7 +120,7 @@ def selling(payload, scope, day):
                 listed += 1
                 suspended += row['matchStatus']=='Selling' and row['sellStatus']==2
                 all_selling += row['matchStatus']=='Selling' and row['sellStatus']==1
-                kickoff = datetime.fromisoformat(row['matchDate']+'T'+row['matchTime']+'+08:00')
+                kickoff = iso_time(row['matchDate']+'T'+row['matchTime']+'+08:00')
                 h,a = str(row['homeTeamId']),str(row['awayTeamId'])
                 if not begin <= kickoff < end or not {h,a} <= scope.keys():
                     continue

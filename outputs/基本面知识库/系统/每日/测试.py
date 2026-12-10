@@ -271,3 +271,30 @@ Disallow: /league/one/private
 
 if __name__=='__main__':
     unittest.main()
+
+
+class IsoTimeTest(unittest.TestCase):
+    """D-032：/usr/bin/python3 3.9 的 fromisoformat 不认 Z，统一走 时间.iso_time。"""
+
+    def test_iso_time(self):
+        from datetime import datetime, timedelta, timezone
+        from 时间 import iso_time
+        utc = datetime(2026, 12, 10, 1, 2, 3, tzinfo=timezone.utc)
+        self.assertEqual(utc, iso_time('2026-12-10T01:02:03Z'))
+        self.assertEqual(utc, iso_time(b'2026-12-10T01:02:03z'))
+        self.assertEqual(utc.replace(microsecond=123000), iso_time('2026-12-10T01:02:03.123Z'))
+        self.assertEqual(utc.replace(microsecond=123456), iso_time('2026-12-10T01:02:03.1234567Z'))
+        self.assertEqual(utc.replace(microsecond=100000), iso_time('2026-12-10T01:02:03.1+00:00'))
+        self.assertEqual(timedelta(hours=8), iso_time('2026-12-10T09:02:03+08:00').utcoffset())
+        self.assertIsNone(iso_time('2026-12-10T09:02:03').tzinfo)
+
+    def test_report_reads_z_samples(self):
+        from 每日 import 日报
+        m = {'模型调用': 3, '令牌': {'input_tokens': 10, 'output_tokens': 2, 'cached_input_tokens': 1}, '累计令牌': 12,
+             '周额度开始': {'采样': '2026-12-10T01:02:03.123Z', '周额度已用': 5.0, '重置': 100},
+             '周额度结束': {'采样': '2026-12-10T02:02:03Z', '周额度已用': 6.0, '重置': 100}}
+        rows = [dict(主队='A', 客队='B', 用时秒=1, 检索=1, 读页=1, 读取正文=1, 发布=1, 缺口=[], 模型=m)]
+        text = '\n'.join(日报.light_usage_report(dict(逐场=rows, 计划场数=1, 用时秒=1, 检索数=1, 读页=1, 核查页=[],
+                                                     缺阵=0), None))
+        self.assertIn('09:02:03 已用 5%', text)
+        self.assertIn('10:02:03 已用 6%', text)

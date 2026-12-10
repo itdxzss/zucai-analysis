@@ -16,6 +16,7 @@ from urllib.parse import urldefrag, urljoin, urlsplit
 SYSTEM = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(SYSTEM))
 from 阶段一取数 import ROOT, allowed, blocked_page, dump, forbidden_domain, groups, http, now, snapshot
+from 时间 import iso_time  # noqa: F401  解析 ISO 时间都用它（D-032）
 
 LOCAL = ROOT / '本机/每日'
 ARCHIVE = ROOT / '快照/每日'

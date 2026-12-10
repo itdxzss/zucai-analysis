@@ -19,6 +19,7 @@ from 近况外链自查 import links, urlkey, visit_index
 from 近况走势 import domestic
 from 每日.接口 import injury_table
 from 存量赛程 import csv_rows
+from 时间 import iso_time
 
 SECTIONS = ('本季走势','教练','阵容变化','长期伤停','场外')
 HEADER = re.compile(r'^## ([^\n]+?)[ \t]*$',re.M)
@@ -154,7 +155,7 @@ def published_at(raw):
         match = re.search(pattern,raw,re.I)
         if match:
             try:
-                value = datetime.fromisoformat(match[1].decode('ascii').replace('Z','+00:00'))
+                value = iso_time(match[1])
             except ValueError:
                 continue
             if value.utcoffset() is not None:

@@ -12,6 +12,7 @@ from tempfile import TemporaryDirectory
 
 from 每日 import 接口 as J
 from 每日.通用 import read
+from 时间 import iso_time
 
 SYSTEM = Path(__file__).resolve().parents[1]
 KNOWN = {39: '英超', 40: '英冠'}
@@ -32,7 +33,7 @@ BOOK = {'1': dict(names={J.key('Arsenal')}, api=None), '2': dict(names={J.key('M
 
 
 def game(k, league, kick, home, away, score=None):
-    t = datetime.fromisoformat(kick)
+    t = iso_time(kick)
     return dict(键=k, 赛事=league, 开球=t, 日期=str(t.date()), 主队ID=home, 客队ID=away, 比分=score)
 
 

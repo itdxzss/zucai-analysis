@@ -7,6 +7,7 @@ from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 from 存量赛程 import clean, source
+from 时间 import iso_time
 
 GERMAN = dict(zip('Hamburg Schalke Dortmund Augsburg Stuttgart Union Cologne Leipzig Paderborn Elversberg Gladbach Frankfurt Mainz Freiburg Hoffenheim Bayern Bremen Leverkusen'.split(),
                   '汉堡 沙尔克04 多特蒙德 奥格斯堡 斯图加特 柏林联合 科隆 RB莱比锡 帕德博恩 埃尔沃斯贝格 门兴格拉德巴赫 法兰克福 美因茨 弗赖堡 霍芬海姆 拜仁慕尼黑 云达不莱梅 勒沃库森'.split()))
@@ -48,8 +49,8 @@ def injury_record(tid, mid, g):
 
 
 def injuries(scope,games,folder,review):
-    asof=datetime.fromisoformat(read_meta(folder/'球探'/('Next_'+folder.name.replace('-','')+'.htm'))['checked'])
-    upcoming={g['比赛标识']:g for g in games if g['状态']!='已赛' and asof<=datetime.fromisoformat(g['开球时间'])<asof+timedelta(days=7)}
+    asof=iso_time(read_meta(folder/'球探'/('Next_'+folder.name.replace('-','')+'.htm'))['checked'])
+    upcoming={g['比赛标识']:g for g in games if g['状态']!='已赛' and asof<=iso_time(g['开球时间'])<asof+timedelta(days=7)}
     teams={r['体彩teamId'] for r in scope}
     slugs={r['体彩teamId']:r['Sportsmole编号（网址标识）'] for r in scope}
     checks=defaultdict(list);facts=defaultdict(list)
@@ -76,7 +77,7 @@ def injuries(scope,games,folder,review):
             try:dt=datetime.strptime(local,fmt).replace(tzinfo=ZoneInfo('Europe/London'));break
             except ValueError:continue
         else:raise ValueError(f'无法匹配比赛日期：{mid} {raw[1]}')
-        if abs((dt-datetime.fromisoformat(upcoming[mid]['开球时间'])).total_seconds())>3600:
+        if abs((dt-iso_time(upcoming[mid]['开球时间'])).total_seconds())>3600:
             raise ValueError(f'赛前稿开球与球探不符：{mid} {raw[1]}')
         clubs=re.findall(r'<div class="team-title">\s*<a href="/football/([^"/]+)/">',s)
         if len(clubs)<2:raise ValueError(f'赛前稿缺主客队标识：{mid}')
