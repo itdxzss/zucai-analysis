@@ -680,12 +680,22 @@ def store_injuries(db, day, response, teams, result):
     return n
 
 
+# 赔率表只留这三种玩法（D-032），按 /odds 响应里 bets[].id 筛；API-Football 的玩法编号各家公司通用，
+# 名字只作对照、不参与筛选。别的玩法只留在原始响应里。
+ODDS_BETS = {1: 'Match Winner', 4: 'Asian Handicap', 5: 'Goals Over/Under'}
+
+
 def store_odds(db, response, result):
     got, src, n = fetched(result), origin(result), 0
     for item in response or []:
         fid = int(item['fixture']['id'])
         for bm in item.get('bookmakers') or []:
             for bet in bm.get('bets') or []:
+                try:
+                    if int(bet.get('id')) not in ODDS_BETS:
+                        continue
+                except (TypeError, ValueError):
+                    continue
                 for v in bet.get('values') or []:
                     db.execute('INSERT OR REPLACE INTO 赔率 VALUES (?,?,?,?,?,?,?,?,?,?)',
                                (fid, bm['id'], bm.get('name'), bet['id'], bet.get('name'), str(v.get('value')),

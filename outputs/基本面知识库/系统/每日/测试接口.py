@@ -396,6 +396,25 @@ class MiddayTest(unittest.TestCase):
             self.assertEqual([], J.injury_table('2', date(2026, 12, 10), tmp / '接口.db'))
 
 
+class OddsTest(unittest.TestCase):
+    def test_only_three_bets(self):
+        """D-032：只留胜平负(1)、亚盘(4)、大小球(5)，按玩法编号筛。"""
+        bets = [dict(id=1, name='Match Winner', values=[dict(value='Home', odd='1.80')]),
+                dict(id=4, name='Asian Handicap', values=[dict(value='Home -0.5', odd='1.95')]),
+                dict(id=5, name='Goals Over/Under', values=[dict(value='Over 2.5', odd='2.00')]),
+                dict(id=8, name='Both Teams Score', values=[dict(value='Yes', odd='1.70')]),
+                dict(id=10, name='Exact Score', values=[dict(value='1:0', odd='7.00')]),
+                dict(name='No Id', values=[dict(value='x', odd='1.01')])]
+        odds = [dict(fixture=dict(id=81), update='2026-12-10T03:00:00+00:00',
+                     bookmakers=[dict(id=8, name='Bet365', bets=bets)])]
+        r = dict(时间UTC='2026-12-10T01:00:00Z', 端点='/odds', 原始文件=None)
+        with TemporaryDirectory() as tmp:
+            db = J.open_db(Path(tmp) / '接口.db')
+            self.assertEqual(3, J.store_odds(db, odds, r))
+            self.assertEqual([1, 4, 5], [x for (x,) in db.execute('SELECT DISTINCT 玩法编号 FROM 赔率 ORDER BY 1')])
+            db.close()
+
+
 class ReportTest(unittest.TestCase):
     def test_report_has_failures_and_no_odds(self):
         from 每日.日报 import api_section
