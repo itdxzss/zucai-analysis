@@ -311,6 +311,9 @@ def load_daily(db, leagues):
             db.executemany(f'INSERT INTO "{name}" VALUES ({",".join("?" for _ in range(len(fields)+1))})',
                            ([day,*[json.dumps(r[k],ensure_ascii=False) if isinstance(r[k],(list,dict)) else r[k]
                                    for k in fields]] for r in rows))
+    # D-031：9.1 对上且比分一致的 API-Football 赛果，当一个来源并进来。
+    from 每日.接口 import load_api_results
+    load_api_results(db, LOCAL)
 
 
 def stored_results(db, games):

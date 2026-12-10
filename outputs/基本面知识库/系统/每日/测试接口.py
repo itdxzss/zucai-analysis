@@ -1,0 +1,214 @@
+"""D-031 接口部分的离线测试。运行：PYTHONPATH=系统 python3 -m unittest 每日.测试接口
+
+测试数据按 API-Football 的响应格式自己造，不联网、不读 key、不用真实响应。
+"""
+import csv
+import io
+import sqlite3
+import unittest
+from datetime import date, datetime
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+from 每日 import 接口 as J
+from 每日.通用 import read
+
+SYSTEM = Path(__file__).resolve().parents[1]
+KNOWN = {39: '英超', 40: '英冠'}
+
+
+def fx(fid, league, when, home, away, score=None, state='FT', half=None):
+    """造一条 /fixtures 的 response 元素。"""
+    (hid, hname), (aid, aname) = home, away
+    ft = dict(home=score[0], away=score[1]) if score else dict(home=None, away=None)
+    ht = dict(home=half[0], away=half[1]) if half else dict(home=None, away=None)
+    return dict(fixture=dict(id=fid, date=when, status=dict(short=state if score else 'NS')),
+                league=dict(id=league), teams=dict(home=dict(id=hid, name=hname), away=dict(id=aid, name=aname)),
+                goals=dict(home=None, away=None), score=dict(fulltime=ft, halftime=ht))
+
+
+BOOK = {'1': dict(names={J.key('Arsenal')}, api=None), '2': dict(names={J.key('Man United'), J.key('Manchester United')}, api=None),
+        '3': dict(names={J.key('Leeds')}, api=None), '4': dict(names={J.key('Hull')}, api=None)}
+
+
+def game(k, league, kick, home, away, score=None):
+    t = datetime.fromisoformat(kick)
+    return dict(键=k, 赛事=league, 开球=t, 日期=str(t.date()), 主队ID=home, 客队ID=away, 比分=score)
+
+
+class FakeClient:
+    def __init__(self, answers):
+        self.answers, self.stopped, self.calls = answers, None, []
+
+    def request(self, endpoint, params):
+        self.calls.append((endpoint, params))
+        body = self.answers[(endpoint, tuple(sorted(params.items())))]
+        return dict(ok=not body.get('errors'), errors=body.get('errors') or [], response=body.get('response'),
+                    端点=endpoint, 参数=params, 时间UTC='2026-12-10T01:00:00.000+00:00', 原始文件=None)
+
+
+def kb(path):
+    db = sqlite3.connect(path)
+    db.executescript((SYSTEM / 'schema.sql').read_text())
+    for lid, name in ((25, '英超'), (26, '英冠')):
+        db.execute('INSERT INTO 赛事(leagueId,中文名,全称,档,代码依据,体彩来源,获取时间) VALUES (?,?,?,?,?,?,?)',
+                   (lid, name, name, '一', 'x', 'x', 'x'))
+    for t in '1234':
+        db.execute('INSERT INTO 球队(球队ID) VALUES (?)', (t,))
+    return db
+
+
+def add_game(db, mid, lid, day, kick, home, away, sources):
+    db.execute('INSERT INTO 比赛 VALUES (?,?,?,?,?,?,?,?,?,?)',
+               (mid, lid, '2026-27', day, kick, home, away, None, sources[0][1], sources[0][3]))
+    for site, full, state, ref in sources:
+        sid = db.execute('INSERT INTO 来源(渠道,原始链接,获取时间,定位) VALUES (?,?,?,?)',
+                         (site, 'x', 'x', mid + site)).lastrowid
+        db.execute('INSERT INTO 比赛来源 VALUES (?,?,?,?,?,?,?,?,?,?,?,?)',
+                   (mid, sid, site, day, kick, '2026-27', 'x', 'h', 'a', None, full, state))
+
+
+class PairTest(unittest.TestCase):
+    def test_key_folds_accents_and_punctuation(self):
+        self.assertEqual(J.key('Atlético Madrid'), J.key('atletico-madrid'))
+        self.assertEqual(J.key('Bodø/Glimt'), J.key('Bodo Glimt'))
+
+    def test_fixture_rows_uses_fulltime_not_goals(self):
+        item = fx(9, 39, '2026-12-09T20:00:00+08:00', (42, 'Arsenal'), (33, 'Manchester United'), (1, 1))
+        item['goals'] = dict(home=2, away=1)  # 含加时，不用
+        item['fixture']['status']['short'] = 'AET'
+        rows = J.fixture_rows([item, fx(10, 999, '2026-12-09T20:00:00+08:00', (1, 'x'), (2, 'y'), (0, 0))], KNOWN)
+        self.assertEqual([(9, (1, 1), '英超')], [(r['id'], r['score'], r['league']) for r in rows])
+
+    def test_pair_window_names_and_uniqueness(self):
+        f = J.fixture_rows([
+            fx(1, 39, '2026-12-09T21:30:00+08:00', (42, 'Arsenal'), (33, 'Manchester United'), (2, 0)),
+            fx(2, 40, '2026-12-09T20:00:00+08:00', (63, 'Leeds'), (64, 'Hull City'), (1, 0)),
+        ], KNOWN)
+        games = [game('a', '英超', '2026-12-09T20:00:00+08:00', '1', '2', (2, 0)),
+                 game('b', '英冠', '2026-12-09T20:00:00+08:00', '3', '4', (1, 0))]
+        matched, missing, differ = J.pair(f, games, BOOK)
+        self.assertEqual([('a', 1)], [(g['键'], x['id']) for g, x in matched])
+        self.assertEqual([('b', 'API 没有同场')], [(g['键'], g['原因']) for g in missing])  # Hull City 不在名字里
+        far = [game('a', '英超', '2026-12-09T23:31:00+08:00', '1', '2')]
+        self.assertEqual(1, len(J.pair(f, far, BOOK)[1]))  # 超过 2 小时
+
+    def test_pair_ambiguous_and_score(self):
+        f = J.fixture_rows([
+            fx(1, 39, '2026-12-09T20:00:00+08:00', (42, 'Arsenal'), (33, 'Man United'), (2, 0)),
+            fx(2, 39, '2026-12-09T21:00:00+08:00', (42, 'Arsenal'), (33, 'Man United'), (2, 0)),
+        ], KNOWN)
+        g = [game('a', '英超', '2026-12-09T20:30:00+08:00', '1', '2', (2, 0))]
+        self.assertEqual('API 同场不唯一', J.pair(f, g, BOOK)[1][0]['原因'])
+        g = [game('a', '英超', '2026-12-09T20:00:00+08:00', '1', '2', (1, 0))]
+        self.assertEqual(1, len(J.pair(f[:1], g, BOOK)[2]))
+        self.assertEqual(1, len(J.pair(f[:1], g, BOOK, check_score=False)[0]))
+
+    def test_confirmed_id_beats_name(self):
+        book = dict(BOOK, **{'1': dict(names={J.key('Arsenal')}, api=42)})
+        f = J.fixture_rows([fx(1, 39, '2026-12-09T20:00:00+08:00', (99, 'Arsenal'), (33, 'Man United'), (0, 0))], KNOWN)
+        g = [game('a', '英超', '2026-12-09T20:00:00+08:00', '1', '2')]
+        self.assertEqual([], J.pair(f, g, book)[0])
+        # 编号 42 已确认给 1 号队，名字对得上别的队也不算
+        book['3'] = dict(names={J.key('Gunners')}, api=None)
+        f = J.fixture_rows([fx(1, 40, '2026-12-09T20:00:00+08:00', (42, 'Gunners'), (64, 'Hull'), (0, 0))], KNOWN)
+        self.assertEqual([], J.pair(f, [game('b', '英冠', '2026-12-09T20:00:00+08:00', '3', '4')], book)[0])
+
+
+class StoreTest(unittest.TestCase):
+    def test_team_status_needs_two_games(self):
+        with TemporaryDirectory() as tmp:
+            db = J.open_db(Path(tmp) / 'a.db')
+            J.open_db(Path(tmp) / 'a.db').close()  # IF NOT EXISTS，重开不坏
+            rows = [('1', 42, 'Arsenal', 1), ('1', 42, 'Arsenal', 2), ('2', 33, 'Man Utd', 1),
+                    ('3', 63, 'Leeds', 1), ('3', 70, 'Leeds U', 2), ('4', 80, 'Hull', 3), ('9', 80, 'Hull', 4)]
+            db.executemany('INSERT INTO 球队配对 VALUES (?,?,?,?,"t","t")', rows)
+            s = J.team_status(db)
+            self.assertEqual(('Arsenal', '42', '确认'), s['1'])
+            self.assertEqual(('Man Utd', '33', '待核（1 场）'), s['2'])
+            self.assertEqual('冲突', s['3'][2])
+            self.assertEqual('冲突', s['4'][2])
+
+    def test_write_roster_keeps_format_and_flags_conflicts(self):
+        head = '体彩teamId,中文全名,简称,球探名字,球探别名,football-data名字,football-data别名,Sportsmole名字,API-Football名字,API-Football编号,API-Football状态\n'
+        body = ('1,阿森纳,阿森纳,阿森纳,,Arsenal,,Arsenal,,,等 key\n'
+                '2,曼联,曼联,曼联,,Man United,,Manchester United,Man Utd,33,确认\n'
+                '3,利兹,利兹,利兹,,Leeds,,Leeds United,,,等 key\n')
+        with TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'r.csv'
+            path.write_text(head + body)
+            status = {'1': ('Arsenal', '42', '确认'), '2': ('Man Utd', '34', '确认'), '3': ('Arsenal', '63', '待核（1 场）')}
+            changed, conflicts = J.write_roster(status, path)
+            rows = list(csv.DictReader(io.StringIO(path.read_text())))
+            self.assertEqual(['Arsenal', '42', '确认'], [rows[0][k] for k in ('API-Football名字', 'API-Football编号', 'API-Football状态')])
+            self.assertEqual('33', rows[1]['API-Football编号'])  # 已确认的不改
+            self.assertEqual('冲突', rows[2]['API-Football状态'])  # 名字和别队重名
+            self.assertEqual({'2', '3'}, {c['球队ID'] for c in conflicts})
+            self.assertTrue(path.read_text().startswith(head))
+            self.assertNotIn('\r\n', path.read_text())
+
+
+class MorningTest(unittest.TestCase):
+    def test_results_three_way_two_way_and_upgrade(self):
+        with TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            db = kb(tmp / '知识库.db')
+            k = '2026-12-09T20:00:00+08:00'
+            add_game(db, 'M1', 25, '2026-12-09', k, '1', '2', [(J.TC, '2:0', '完', 1001), (J.QT, '2:0', '完', None)])
+            add_game(db, 'M2', 26, '2026-12-09', k, '3', '4', [(J.QT, '1:1', J.PROVISIONAL, None)])
+            add_game(db, 'M3', 26, '2026-12-09', '2026-12-09T22:00:00+08:00', '4', '3', [(J.QT, '0:1', J.PROVISIONAL, None)])
+            db.commit()
+            db.close()
+            resp = [fx(11, 39, k, (42, 'Arsenal'), (33, 'Manchester United'), (2, 0)),
+                    fx(12, 40, k, (63, 'Leeds'), (64, 'Hull'), (1, 1), half=(0, 1)),
+                    fx(13, 40, '2026-12-09T22:00:00+08:00', (64, 'Hull'), (63, 'Leeds'), (0, 2)),
+                    fx(14, 40, k, (65, 'Nobody'), (66, 'Else'), (3, 3))]
+            client = FakeClient({('/fixtures', (('date', '2026-12-09'), ('timezone', J.TZ))): dict(response=resp)})
+            run = J.Run(client, J.open_db(tmp / '接口.db'))
+            orig = J.team_book
+            J.team_book = lambda: BOOK
+            try:
+                out, items = J.results_step(run, date(2026, 12, 9), tmp / '知识库.db', KNOWN)
+                again, _ = J.results_step(run, date(2026, 12, 9), tmp / '知识库.db', KNOWN)
+            finally:
+                J.team_book = orig
+            self.assertEqual((1, 1, 1, 2), (out['三家一致'], out['两家一致'], out['升级'], out['对上']))
+            self.assertEqual(['M3'], [d['比赛ID'] for d in out['不一致']])
+            self.assertEqual(0, again['升级'])  # 再跑不重复并
+            db = sqlite3.connect(tmp / '知识库.db')
+            self.assertEqual([('M2', '完')], db.execute(
+                "SELECT 比赛ID,状态 FROM 比赛来源 WHERE 渠道=? AND 比赛ID='M2'", (J.QT,)).fetchall())
+            self.assertEqual([('M3', J.PROVISIONAL)], db.execute(
+                "SELECT 比赛ID,状态 FROM 比赛来源 WHERE 渠道=? AND 比赛ID='M3'", (J.QT,)).fetchall())
+            self.assertEqual(2, db.execute('SELECT COUNT(*) FROM 比赛来源 WHERE 渠道=?', (J.API,)).fetchone()[0])
+            self.assertEqual(('0:1',), db.execute("SELECT 半场比分 FROM 比赛来源 WHERE 比赛ID='M2' AND 渠道=?", (J.API,)).fetchone())
+            # 重建：接口赛果.json 再并一次，结果一样
+            db.close()
+            db = kb(tmp / '新.db')
+            add_game(db, 'M2', 26, '2026-12-09', k, '3', '4', [(J.QT, '1:1', J.PROVISIONAL, None)])
+            (tmp / '每日/2026-12-10').mkdir(parents=True)
+            (tmp / '每日/2026-12-10/接口赛果.json').write_text(__import__('json').dumps(dict(入库=items)))
+            J.load_api_results(db, tmp / '每日')
+            self.assertEqual(('完',), db.execute("SELECT 状态 FROM 比赛来源 WHERE 渠道=?", (J.QT,)).fetchone())
+            pairs = run.db.execute('SELECT 球队ID,API队编号 FROM 球队配对 ORDER BY 1').fetchall()
+            self.assertEqual([('1', 42), ('2', 33), ('3', 63), ('4', 64)], pairs)
+
+    def test_failure_is_recorded_not_raised(self):
+        with TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            kb(tmp / '知识库.db').close()
+            client = FakeClient({('/fixtures', (('date', '2026-12-09'), ('timezone', J.TZ))):
+                                 dict(errors={'plan': 'Free plans do not have access to this date'})})
+            out = J.morning(date(2026, 12, 10), date(2026, 12, 9), client, tmp / '知识库.db', tmp)
+            self.assertEqual(1, out['请求数'])
+            self.assertEqual('9.1 赛果', out['失败'][0]['步骤'])
+            self.assertTrue(read(tmp / '2026-12-10/接口早.json')['失败'])
+
+    def test_budget_skips_and_records(self):
+        run = J.Run(FakeClient({}), None, budget=0)
+        self.assertIsNone(run.call('赔率', '/odds', {'fixture': 1}))
+        self.assertIn('跳过', run.failures[0]['原因'])
+
+
+if __name__ == '__main__':
+    unittest.main()

@@ -51,7 +51,7 @@ def stand_alone_batch(day,result_day):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('步骤',choices=('早','午','近况','赛后','全部','报告','核读','额度','自查'))
+    parser.add_argument('步骤',choices=('早','午','近况','赛后','全部','报告','核读','额度','自查','接口'))
     parser.add_argument('网址',nargs='*')
     parser.add_argument('--日期',type=date.fromisoformat,default=now().date(),help='报告日期，北京时间')
     parser.add_argument('--赛果日',type=date.fromisoformat,help='默认报告日的前一天')
@@ -65,6 +65,16 @@ def main():
     parser.add_argument('--发布证据',action='store_true',help='自查仅发布核读摘要与访问统计')
     parser.add_argument('--访问起点',help='自查可指定本轮起点，北京时间 ISO 格式')
     args=parser.parse_intermixed_args()
+    if args.步骤=='接口':
+        # 只跑 API-Football 的部分（D-031），给试跑用：每日.py 接口 早｜午 --日期 … [--赛果日 …]
+        from 每日 import 接口
+        part=args.网址[0] if args.网址 else ''
+        if part not in ('早',):
+            parser.error('接口后面跟 早（9.1）')
+        day=args.日期; result_day=args.赛果日 or day-DAY
+        r=接口.morning(day,result_day)
+        print(json.dumps(r,ensure_ascii=False,indent=1))
+        return 0 if not r['失败'] else 4
     if args.步骤=='核读':
         if not args.工作目录 or not args.网址:
             parser.error('核读需要 --工作目录 和至少一个网址')
