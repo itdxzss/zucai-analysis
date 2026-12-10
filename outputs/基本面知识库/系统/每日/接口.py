@@ -1,7 +1,7 @@
 """阶段 5 里 API-Football 的部分（D-031）。只用标准库，Python 3.9 能跑。
 
-- 配对：同赛事、北京时间开球相差不超过 2 小时、双方英文名对得上（football-data 名字和别名、
-  Sportsmole 名字、已确认的 API 编号），比分已出的比分也要一样，两边都唯一才算。
+- 配对（D-032 放宽，见 pair）：同赛事、北京时间开球相差不超过 2 小时、两边都唯一；名字去掉俱乐部前后缀
+  再比（club_key），两队都对上，或一边对上、另一边编号没被占也算；只对上一边的，有比分时比分要一样。
 - 本机库：本机/api-football/接口.db。知识库.db 每天早上从零重建，API 的表放在这个常驻的库里，
   只用 CREATE TABLE IF NOT EXISTS，不动知识库.db 的表结构。
 - 9.1 的 API 赛果写进 本机/每日/<日期>/接口赛果.json，并当一个来源并进知识库.db 的 比赛来源；
@@ -76,6 +76,27 @@ def key(name):
     return re.sub(r'[\W_]', '', text.replace('ø', 'o').replace('ł', 'l').replace('æ', 'ae').replace('ß', 'ss'))
 
 
+AFFIX = {'fc', 'cf', 'afc', 'sc', 'ac', 'as', 'ss', 'ssc', 'kv', 'fa', 'cp', 'sk', 'bk', 'fk', 'if', 'sv'}
+
+
+def club_key(name):
+    """名字比较用（D-032）：去掉独立成词的俱乐部前后缀（FC、KV、AS 这类），Utd 当 United，再按 key 比。
+    去完什么都不剩的（比如队名就叫 AC），按原名比。"""
+    words = [key(w) for w in re.split(r'[\s.\-/]+', name or '')]
+    words = ['united' if w == 'utd' else w for w in words if w]
+    kept = [w for w in words if w not in AFFIX]
+    return ''.join(kept or words)
+
+
+def name_keys(names):
+    """一组名字 -> 比较用的键集合（原样的 key 和去前后缀的 club_key 都放）。"""
+    return {f(n) for n in names if n for f in (key, club_key) if f(n)}
+
+
+def same_name(api_name, keys):
+    return key(api_name) in keys or club_key(api_name) in keys
+
+
 def leagues(path=LEAGUE_FILE):
     rows = read(path)['赛事']
     return {r['API联赛编号']: r['简称'] for r in rows}
@@ -97,10 +118,10 @@ def team_book(roster=None, others=None):
         if row.get('API-Football状态') == '确认' and row.get('API-Football编号'):
             api = int(row['API-Football编号'])
             names.append(row.get('API-Football名字'))
-        book[row['体彩teamId']] = dict(names={key(n) for n in names if n and key(n)}, api=api)
+        book[row['体彩teamId']] = dict(names=name_keys(names), api=api)
     for row in others:
         names = [row.get('football-data名字'), *row.get('football-data别名', '').split('；')]
-        book.setdefault(row['本地编号'], dict(names={key(n) for n in names if n and key(n)}, api=None))
+        book.setdefault(row['本地编号'], dict(names=name_keys(names), api=None))
     return book
 
 
@@ -144,34 +165,57 @@ def fixture_rows(response, known):
 
 
 # ---------- 配对 ----------
+NAMED, FREE = 2, 1
+
+
 def side_ok(api_id, api_name, team, book, owners):
+    """一边能不能对上：NAMED＝按已确认编号或名字对上；FREE＝名字对不上，但编号没被别的已确认球队占着、
+    也和这队已确认的编号不矛盾（D-032，只能配另一边是 NAMED 的）；0＝对不上。"""
     info = book.get(team)
     if not info:
-        return False
+        return 0
     if info['api'] is not None:
-        return info['api'] == api_id
+        return NAMED if info['api'] == api_id else 0
     if owners.get(api_id, team) != team:
-        return False
-    return key(api_name) in info['names']
+        return 0
+    return NAMED if same_name(api_name, info['names']) else FREE
 
 
 def pair(fixtures, games, book, check_score=True):
-    """fixtures 是 fixture_rows 的结果；games 是库里的比赛：键、赛事、开球（datetime 或 None）、日期、
-    主队ID、客队ID、比分（元组或 None）。返回 (对上, 对不上的库内比赛, 比分不一致)。"""
-    owners = {v['api']: t for t, v in book.items() if v['api'] is not None}
+    """配对（D-032）。fixtures 是 fixture_rows 的结果；games 是库里或名单里的比赛：键、赛事、开球（datetime
+    或 None）、日期、主队ID、客队ID、比分（元组或 None）。book 是 team_book 的结果。
 
-    def fits(f, g):
+    同赛事、开球相差不超过 2 小时；两边都 NAMED，或一边 NAMED 一边 FREE；只有一边对上的，两边都有比分时
+    比分必须一样。两队都按名字对上的优先于只对上一边的；同一档里要唯一，一场 API 比赛也只能对一场。
+    返回 (对上 [(game, fixture)], 对不上的 game（带 原因）, 比分不一致 [game 带 API])。check_score 只管
+    两边都对上、比分不同的那种：True 列进比分不一致，False 照样算对上。"""
+    owners = {v['api']: t for t, v in book.items() if v['api'] is not None}
+    rejected = defaultdict(list)
+
+    def level(f, g):
         if f['league'] != g['赛事']:
-            return False
+            return 0
         if g.get('开球'):
             if abs(f['kick'] - g['开球']) > WINDOW:
-                return False
+                return 0
         elif str(f['kick'].date()) != str(g['日期']):
-            return False
-        return (side_ok(f['home_id'], f['home'], g['主队ID'], book, owners) and
-                side_ok(f['away_id'], f['away'], g['客队ID'], book, owners))
+            return 0
+        sides = (side_ok(f['home_id'], f['home'], g['主队ID'], book, owners),
+                 side_ok(f['away_id'], f['away'], g['客队ID'], book, owners))
+        if sides == (NAMED, NAMED):
+            return 2
+        if NAMED in sides and FREE in sides:
+            if g.get('比分') and f['score'] and tuple(g['比分']) != tuple(f['score']):
+                rejected[g['键']].append(f)
+                return 0
+            return 1
+        return 0
 
-    by_game = {g['键']: [f for f in fixtures if fits(f, g)] for g in games}
+    by_game = {}
+    for g in games:
+        ranked = [(level(f, g), f) for f in fixtures]
+        best = max([n for n, _ in ranked] or [0])
+        by_game[g['键']] = [f for n, f in ranked if best and n == best]
     by_fixture = defaultdict(list)
     for g in games:
         for f in by_game[g['键']]:
@@ -180,7 +224,13 @@ def pair(fixtures, games, book, check_score=True):
     for g in games:
         found = by_game[g['键']]
         if len(found) != 1 or len(by_fixture[found[0]['id']]) != 1:
-            missing.append(dict(g, 原因='API 没有同场' if not found else 'API 同场不唯一'))
+            if found:
+                why = 'API 同场不唯一'
+            elif rejected[g['键']]:
+                why = '一边对上，比分不同（API %d:%d）' % rejected[g['键']][0]['score']
+            else:
+                why = 'API 没有同场'
+            missing.append(dict(g, 原因=why))
             continue
         f = found[0]
         if check_score and g.get('比分') and f['score'] and tuple(g['比分']) != tuple(f['score']):

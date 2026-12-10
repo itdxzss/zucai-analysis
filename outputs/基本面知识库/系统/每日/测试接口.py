@@ -89,8 +89,9 @@ class PairTest(unittest.TestCase):
         games = [game('a', '英超', '2026-12-09T20:00:00+08:00', '1', '2', (2, 0)),
                  game('b', '英冠', '2026-12-09T20:00:00+08:00', '3', '4', (1, 0))]
         matched, missing, differ = J.pair(f, games, BOOK)
-        self.assertEqual([('a', 1)], [(g['键'], x['id']) for g, x in matched])
-        self.assertEqual([('b', 'API 没有同场')], [(g['键'], g['原因']) for g in missing])  # Hull City 不在名字里
+        # Hull City 不在名字里，但 Leeds 对上、编号 64 没被占、比分一样，D-032 起也算对上
+        self.assertEqual([('a', 1), ('b', 2)], [(g['键'], x['id']) for g, x in matched])
+        self.assertEqual([], missing)
         far = [game('a', '英超', '2026-12-09T23:31:00+08:00', '1', '2')]
         self.assertEqual(1, len(J.pair(f, far, BOOK)[1]))  # 超过 2 小时
 
@@ -114,6 +115,65 @@ class PairTest(unittest.TestCase):
         book['3'] = dict(names={J.key('Gunners')}, api=None)
         f = J.fixture_rows([fx(1, 40, '2026-12-09T20:00:00+08:00', (42, 'Gunners'), (64, 'Hull'), (0, 0))], KNOWN)
         self.assertEqual([], J.pair(f, [game('b', '英冠', '2026-12-09T20:00:00+08:00', '3', '4')], book)[0])
+
+
+class LooserPairTest(unittest.TestCase):
+    """D-032：试跑里没配上的真名字。"""
+    LEAGUES = {2: '欧冠', 3: '欧罗巴', 848: '欧协联', 40: '英冠'}
+    BOOK = {t: dict(names=J.name_keys(n), api=None) for t, n in (
+        ('aek', ['AEK Athens']), ('gal', ['Galatasaray']), ('nap', ['Napoli']), ('bru', ['Club Brugge']),
+        ('bay', ['Bayern Munich']), ('sla', ['Slavia Prague']), ('rom', ['Roma']),
+        ('spo', ['Sporting Lisbon', 'Sp Lisbon']), ('vil', ['Villarreal']), ('sab', ['Sabah']),
+        ('mil', ['Millwall']), ('she', ['Sheffield United']))}
+
+    def test_club_key(self):
+        for a, b in (('AEK Athens FC', 'AEK Athens'), ('Club Brugge KV', 'Club Brugge'), ('AS Roma', 'Roma'),
+                     ('Sabah FA', 'Sabah'), ('Sheffield Utd', 'Sheffield United'), ('Sporting CP', 'Sporting')):
+            self.assertEqual(J.club_key(a), J.club_key(b), a)
+        self.assertNotEqual(J.club_key('Bayern München'), J.club_key('Bayern Munich'))
+        self.assertEqual('ac', J.club_key('AC'))  # 去完不剩就按原名
+
+    def test_trial_names(self):
+        rows = [
+            (101, 2, (1001, 'AEK Athens FC'), (1002, 'Galatasaray'), (2, 2), ('aek', 'gal')),
+            (102, 2, (1003, 'Napoli'), (1004, 'Club Brugge KV'), (1, 0), ('nap', 'bru')),
+            (103, 2, (1005, 'Bayern München'), (1006, 'Slavia Praha'), (3, 0), ('bay', 'sla')),
+            (104, 3, (1007, 'AS Roma'), (1008, 'Sporting CP'), (1, 1), ('rom', 'spo')),
+            (105, 848, (1009, 'Villarreal'), (1010, 'Sabah FA'), (4, 1), ('vil', 'sab')),
+            (106, 40, (1011, 'Millwall'), (1012, 'Sheffield Utd'), (0, 2), ('mil', 'she')),
+        ]
+        f = J.fixture_rows([fx(i, lid, '2026-12-09T04:00:00+08:00', h, a, sc) for i, lid, h, a, sc, _ in rows],
+                           self.LEAGUES)
+        games = [game('g%d' % i, self.LEAGUES[lid], '2026-12-09T04:00:00+08:00', t[0], t[1], sc)
+                 for i, lid, _, _, sc, t in rows]
+        matched, missing, differ = J.pair(f, games, self.BOOK)
+        self.assertEqual(['g101', 'g102', 'g104', 'g105', 'g106'], [g['键'] for g, _ in matched])
+        self.assertEqual([('g103', 'API 没有同场')], [(g['键'], g['原因']) for g in missing])
+        self.assertEqual([], differ)
+
+    def test_one_side_needs_same_score_and_free_id(self):
+        f = J.fixture_rows([fx(201, 40, '2026-12-09T23:00:00+08:00', (1011, 'Millwall'), (1012, 'Sheffield Wed'),
+                               (1, 0))], self.LEAGUES)
+        g = [game('x', '英冠', '2026-12-09T23:00:00+08:00', 'mil', 'she', (2, 1))]
+        matched, missing, _ = J.pair(f, g, self.BOOK, check_score=False)
+        self.assertEqual([], matched)
+        self.assertEqual('一边对上，比分不同（API 1:0）', missing[0]['原因'])
+        # 没比分的（名单）不比比分；另一边的编号被别的已确认球队占着就不配
+        g = [game('y', '英冠', '2026-12-09T23:00:00+08:00', 'mil', 'she')]
+        self.assertEqual(1, len(J.pair(f, g, self.BOOK)[0]))
+        book = dict(self.BOOK, other=dict(names=set(), api=1012))
+        self.assertEqual([], J.pair(f, g, book)[0])
+        # 这队自己已确认了别的编号，也不配
+        book = dict(self.BOOK, she=dict(names=J.name_keys(['Sheffield United']), api=77))
+        self.assertEqual([], J.pair(f, g, book)[0])
+
+    def test_two_names_beat_one_side(self):
+        f = J.fixture_rows([
+            fx(301, 40, '2026-12-09T23:00:00+08:00', (1011, 'Millwall'), (1012, 'Sheffield Utd')),
+            fx(302, 40, '2026-12-09T23:30:00+08:00', (1011, 'Millwall'), (1099, 'Someone')),
+        ], self.LEAGUES)
+        g = [game('z', '英冠', '2026-12-09T23:00:00+08:00', 'mil', 'she')]
+        self.assertEqual([301], [x['id'] for _, x in J.pair(f, g, self.BOOK)[0]])
 
 
 class StoreTest(unittest.TestCase):
