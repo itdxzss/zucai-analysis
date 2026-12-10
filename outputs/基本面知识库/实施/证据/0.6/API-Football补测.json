@@ -1,0 +1,150 @@
+{
+ "说明": "0.6 补测（Claude 在本机 Mac 跑，用 系统/接口/api_football.py）：本赛季单场接口、单个 id、赔率、未来日期赛程。只有汇总。",
+ "选中比赛": {
+  "欧冠已赛": {
+   "编号": 1635744,
+   "日期UTC": "2026-12-09T01:45:00+08:00",
+   "赛季": 2026,
+   "对阵": "Viking - Feyenoord",
+   "状态": "FT"
+  },
+  "英冠已赛": {
+   "编号": 1563312,
+   "日期UTC": "2026-12-09T03:45:00+08:00",
+   "赛季": 2026,
+   "对阵": "Blackburn - Norwich",
+   "状态": "FT"
+  },
+  "欧冠未赛": null
+ },
+ "结果": [
+  {
+   "项": "单个id",
+   "端点": "/fixtures",
+   "参数": {
+    "id": 1635744
+   },
+   "能查": true,
+   "条数": 1,
+   "errors": null,
+   "带的内容": {
+    "events": 19,
+    "lineups": 2,
+    "statistics": 2,
+    "players": 2
+   }
+  },
+  {
+   "项": "首发",
+   "端点": "/fixtures/lineups",
+   "参数": {
+    "fixture": 1635744
+   },
+   "能查": true,
+   "条数": 2,
+   "errors": null,
+   "首发人数": [
+    11,
+    11
+   ]
+  },
+  {
+   "项": "统计",
+   "端点": "/fixtures/statistics",
+   "参数": {
+    "fixture": 1635744
+   },
+   "能查": true,
+   "条数": 2,
+   "errors": null
+  },
+  {
+   "项": "事件",
+   "端点": "/fixtures/events",
+   "参数": {
+    "fixture": 1635744
+   },
+   "能查": true,
+   "条数": 19,
+   "errors": null
+  },
+  {
+   "项": "球员",
+   "端点": "/fixtures/players",
+   "参数": {
+    "fixture": 1635744
+   },
+   "能查": true,
+   "条数": 2,
+   "errors": null
+  },
+  {
+   "项": "伤停",
+   "端点": "/injuries",
+   "参数": {
+    "fixture": 1635744
+   },
+   "能查": true,
+   "条数": 12,
+   "errors": null
+  },
+  {
+   "项": "英冠首发",
+   "端点": "/fixtures/lineups",
+   "参数": {
+    "fixture": 1563312
+   },
+   "能查": true,
+   "条数": 2,
+   "errors": null,
+   "首发人数": [
+    11,
+    11
+   ]
+  },
+  {
+   "项": "当天赔率",
+   "端点": "/odds",
+   "参数": {
+    "date": "2026-12-10"
+   },
+   "能查": true,
+   "条数": 10,
+   "errors": null,
+   "公司数": 10,
+   "有Pinnacle": true,
+   "有Betfair": true,
+   "公司": [
+    "1xBet",
+    "Bet365",
+    "BetVictor",
+    "Betano",
+    "Betfair",
+    "Dafabet",
+    "Marathonbet",
+    "Pinnacle",
+    "SBO",
+    "William Hill"
+   ],
+   "翻页": {
+    "current": 1,
+    "total": 11
+   }
+  },
+  {
+   "项": "一周后赛程",
+   "端点": "/fixtures",
+   "参数": {
+    "date": "2026-12-17",
+    "timezone": "Asia/Shanghai"
+   },
+   "能查": false,
+   "条数": 0,
+   "errors": {
+    "plan": "Free plans do not have access to this date, try from 2026-12-09 to 2026-12-11."
+   },
+   "部分赛事场数": {}
+  }
+ ],
+ "今天已用": 42
+}

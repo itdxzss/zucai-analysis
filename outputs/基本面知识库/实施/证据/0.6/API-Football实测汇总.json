@@ -1,0 +1,2050 @@
+{
+ "说明": "0.6 API-Football 实测汇总（任务书 0.6、D-028）。只有汇总，没有 key、账号信息和整批原始数据；原始响应在本机 本机/api-football/原始/。",
+ "生成时间": "2026-12-10T12:47:53+08:00",
+ "北京日期": {
+  "昨天": "2026-12-09",
+  "今天": "2026-12-10"
+ },
+ "账号": {
+  "套餐": "Free",
+  "到期日": "2027-12-10T00:00:00+00:00",
+  "是否有效": true,
+  "每天额度": 100,
+  "已用次数": 0
+ },
+ "请求总数": 34,
+ "计额度请求数": 33,
+ "最后一次响应头报的当日剩余": "73",
+ "中途停下": null,
+ "赛事对照": {
+  "API返回联赛数": 1254,
+  "对上": 23,
+  "对不上": 0,
+  "明细": [
+   {
+    "简称": "英超",
+    "体彩leagueId": 25,
+    "对照规则": "type=League，国家是 England，名字是 Premier League",
+    "联赛编号": 39,
+    "API名称": "Premier League",
+    "类型": "League",
+    "国家": "England",
+    "本赛季": 2026,
+    "本赛季起止": [
+     "2026-08-21",
+     "2027-05-30"
+    ],
+    "coverage": {
+     "fixtures": {
+      "events": true,
+      "lineups": true,
+      "statistics_fixtures": true,
+      "statistics_players": true
+     },
+     "standings": true,
+     "players": true,
+     "top_scorers": true,
+     "top_assists": true,
+     "top_cards": true,
+     "injuries": true,
+     "predictions": true,
+     "odds": true
+    },
+    "可查赛季": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   },
+   {
+    "简称": "西甲",
+    "体彩leagueId": 62,
+    "对照规则": "type=League，国家是 Spain，名字是 La Liga",
+    "联赛编号": 140,
+    "API名称": "La Liga",
+    "类型": "League",
+    "国家": "Spain",
+    "本赛季": 2026,
+    "本赛季起止": [
+     "2026-08-15",
+     "2027-05-30"
+    ],
+    "coverage": {
+     "fixtures": {
+      "events": true,
+      "lineups": true,
+      "statistics_fixtures": true,
+      "statistics_players": true
+     },
+     "standings": true,
+     "players": true,
+     "top_scorers": true,
+     "top_assists": true,
+     "top_cards": true,
+     "injuries": true,
+     "predictions": true,
+     "odds": true
+    },
+    "可查赛季": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   },
+   {
+    "简称": "意甲",
+    "体彩leagueId": 40,
+    "对照规则": "type=League，国家是 Italy，名字是 Serie A",
+    "联赛编号": 135,
+    "API名称": "Serie A",
+    "类型": "League",
+    "国家": "Italy",
+    "本赛季": 2026,
+    "本赛季起止": [
+     "2026-08-22",
+     "2027-05-30"
+    ],
+    "coverage": {
+     "fixtures": {
+      "events": true,
+      "lineups": true,
+      "statistics_fixtures": true,
+      "statistics_players": true
+     },
+     "standings": true,
+     "players": true,
+     "top_scorers": true,
+     "top_assists": true,
+     "top_cards": true,
+     "injuries": true,
+     "predictions": true,
+     "odds": true
+    },
+    "可查赛季": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   },
+   {
+    "简称": "德甲",
+    "体彩leagueId": 37,
+    "对照规则": "type=League，国家是 Germany，名字是 Bundesliga 或 Bundesliga 1",
+    "联赛编号": 78,
+    "API名称": "Bundesliga",
+    "类型": "League",
+    "国家": "Germany",
+    "本赛季": 2026,
+    "本赛季起止": [
+     "2026-08-28",
+     "2027-05-22"
+    ],
+    "coverage": {
+     "fixtures": {
+      "events": true,
+      "lineups": true,
+      "statistics_fixtures": true,
+      "statistics_players": true
+     },
+     "standings": true,
+     "players": true,
+     "top_scorers": true,
+     "top_assists": true,
+     "top_cards": true,
+     "injuries": true,
+     "predictions": true,
+     "odds": true
+    },
+    "可查赛季": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   },
+   {
+    "简称": "法甲",
+    "体彩leagueId": 32,
+    "对照规则": "type=League，国家是 France，名字是 Ligue 1",
+    "联赛编号": 61,
+    "API名称": "Ligue 1",
+    "类型": "League",
+    "国家": "France",
+    "本赛季": 2026,
+    "本赛季起止": [
+     "2026-08-21",
+     "2027-05-29"
+    ],
+    "coverage": {
+     "fixtures": {
+      "events": true,
+      "lineups": true,
+      "statistics_fixtures": true,
+      "statistics_players": true
+     },
+     "standings": true,
+     "players": true,
+     "top_scorers": true,
+     "top_assists": true,
+     "top_cards": true,
+     "injuries": true,
+     "predictions": true,
+     "odds": true
+    },
+    "可查赛季": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   },
+   {
+    "简称": "欧冠",
+    "体彩leagueId": 69,
+    "对照规则": "type=Cup，名字是 UEFA Champions League",
+    "联赛编号": 2,
+    "API名称": "UEFA Champions League",
+    "类型": "Cup",
+    "国家": "World",
+    "本赛季": 2026,
+    "本赛季起止": [
+     "2026-07-07",
+     "2027-01-27"
+    ],
+    "coverage": {
+     "fixtures": {
+      "events": true,
+      "lineups": true,
+      "statistics_fixtures": true,
+      "statistics_players": true
+     },
+     "standings": true,
+     "players": true,
+     "top_scorers": true,
+     "top_assists": true,
+     "top_cards": true,
+     "injuries": true,
+     "predictions": true,
+     "odds": true
+    },
+    "可查赛季": [
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   },
+   {
+    "简称": "欧罗巴",
+    "体彩leagueId": 70,
+    "对照规则": "type=Cup，名字是 UEFA Europa League",
+    "联赛编号": 3,
+    "API名称": "UEFA Europa League",
+    "类型": "Cup",
+    "国家": "World",
+    "本赛季": 2026,
+    "本赛季起止": [
+     "2026-07-09",
+     "2027-01-28"
+    ],
+    "coverage": {
+     "fixtures": {
+      "events": true,
+      "lineups": true,
+      "statistics_fixtures": true,
+      "statistics_players": true
+     },
+     "standings": true,
+     "players": true,
+     "top_scorers": true,
+     "top_assists": true,
+     "top_cards": true,
+     "injuries": true,
+     "predictions": true,
+     "odds": true
+    },
+    "可查赛季": [
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   },
+   {
+    "简称": "欧协联",
+    "体彩leagueId": 1033103,
+    "对照规则": "type=Cup，名字是 UEFA Europa Conference League 或 UEFA Conference League",
+    "联赛编号": 848,
+    "API名称": "UEFA Europa Conference League",
+    "类型": "Cup",
+    "国家": "World",
+    "本赛季": 2026,
+    "本赛季起止": [
+     "2026-07-07",
+     "2026-12-17"
+    ],
+    "coverage": {
+     "fixtures": {
+      "events": true,
+      "lineups": true,
+      "statistics_fixtures": true,
+      "statistics_players": true
+     },
+     "standings": true,
+     "players": true,
+     "top_scorers": true,
+     "top_assists": true,
+     "top_cards": true,
+     "injuries": false,
+     "predictions": true,
+     "odds": true
+    },
+    "可查赛季": [
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   },
+   {
+    "简称": "英冠",
+    "体彩leagueId": 20,
+    "对照规则": "type=League，国家是 England，名字是 Championship",
+    "联赛编号": 40,
+    "API名称": "Championship",
+    "类型": "League",
+    "国家": "England",
+    "本赛季": 2026,
+    "本赛季起止": [
+     "2026-08-14",
+     "2027-05-01"
+    ],
+    "coverage": {
+     "fixtures": {
+      "events": true,
+      "lineups": true,
+      "statistics_fixtures": true,
+      "statistics_players": true
+     },
+     "standings": true,
+     "players": true,
+     "top_scorers": true,
+     "top_assists": true,
+     "top_cards": true,
+     "injuries": true,
+     "predictions": true,
+     "odds": true
+    },
+    "可查赛季": [
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   },
+   {
+    "简称": "荷甲",
+    "体彩leagueId": 17,
+    "对照规则": "type=League，国家是 Netherlands，名字是 Eredivisie",
+    "联赛编号": 88,
+    "API名称": "Eredivisie",
+    "类型": "League",
+    "国家": "Netherlands",
+    "本赛季": 2026,
+    "本赛季起止": [
+     "2026-08-07",
+     "2027-05-23"
+    ],
+    "coverage": {
+     "fixtures": {
+      "events": true,
+      "lineups": true,
+      "statistics_fixtures": true,
+      "statistics_players": true
+     },
+     "standings": true,
+     "players": true,
+     "top_scorers": true,
+     "top_assists": true,
+     "top_cards": true,
+     "injuries": true,
+     "predictions": true,
+     "odds": true
+    },
+    "可查赛季": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   },
+   {
+    "简称": "葡超",
+    "体彩leagueId": 55,
+    "对照规则": "type=League，国家是 Portugal，名字是 Primeira Liga 或 Liga Portugal",
+    "联赛编号": 94,
+    "API名称": "Primeira Liga",
+    "类型": "League",
+    "国家": "Portugal",
+    "本赛季": 2026,
+    "本赛季起止": [
+     "2026-08-07",
+     "2027-05-16"
+    ],
+    "coverage": {
+     "fixtures": {
+      "events": true,
+      "lineups": true,
+      "statistics_fixtures": true,
+      "statistics_players": true
+     },
+     "standings": true,
+     "players": true,
+     "top_scorers": true,
+     "top_assists": true,
+     "top_cards": true,
+     "injuries": false,
+     "predictions": true,
+     "odds": true
+    },
+    "可查赛季": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   },
+   {
+    "简称": "沙职",
+    "体彩leagueId": 2068446,
+    "对照规则": "type=League，国家是 Saudi-Arabia，名字是 Pro League 或 Saudi Pro League",
+    "联赛编号": 307,
+    "API名称": "Pro League",
+    "类型": "League",
+    "国家": "Saudi-Arabia",
+    "本赛季": 2026,
+    "本赛季起止": [
+     "2026-08-13",
+     "2027-05-29"
+    ],
+    "coverage": {
+     "fixtures": {
+      "events": true,
+      "lineups": true,
+      "statistics_fixtures": true,
+      "statistics_players": true
+     },
+     "standings": true,
+     "players": true,
+     "top_scorers": true,
+     "top_assists": true,
+     "top_cards": true,
+     "injuries": false,
+     "predictions": true,
+     "odds": true
+    },
+    "可查赛季": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   },
+   {
+    "简称": "德乙",
+    "体彩leagueId": 34,
+    "对照规则": "type=League，国家是 Germany，名字是 2. Bundesliga 或 Bundesliga 2",
+    "联赛编号": 79,
+    "API名称": "2. Bundesliga",
+    "类型": "League",
+    "国家": "Germany",
+    "本赛季": 2026,
+    "本赛季起止": [
+     "2026-08-07",
+     "2027-05-23"
+    ],
+    "coverage": {
+     "fixtures": {
+      "events": true,
+      "lineups": true,
+      "statistics_fixtures": true,
+      "statistics_players": true
+     },
+     "standings": true,
+     "players": true,
+     "top_scorers": true,
+     "top_assists": true,
+     "top_cards": true,
+     "injuries": false,
+     "predictions": true,
+     "odds": true
+    },
+    "可查赛季": [
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   },
+   {
+    "简称": "法乙",
+    "体彩leagueId": 81,
+    "对照规则": "type=League，国家是 France，名字是 Ligue 2",
+    "联赛编号": 62,
+    "API名称": "Ligue 2",
+    "类型": "League",
+    "国家": "France",
+    "本赛季": 2026,
+    "本赛季起止": [
+     "2026-08-08",
+     "2027-05-22"
+    ],
+    "coverage": {
+     "fixtures": {
+      "events": true,
+      "lineups": true,
+      "statistics_fixtures": true,
+      "statistics_players": true
+     },
+     "standings": true,
+     "players": true,
+     "top_scorers": true,
+     "top_assists": true,
+     "top_cards": true,
+     "injuries": false,
+     "predictions": true,
+     "odds": true
+    },
+    "可查赛季": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   },
+   {
+    "简称": "荷乙",
+    "体彩leagueId": 80,
+    "对照规则": "type=League，国家是 Netherlands，名字是 Eerste Divisie",
+    "联赛编号": 89,
+    "API名称": "Eerste Divisie",
+    "类型": "League",
+    "国家": "Netherlands",
+    "本赛季": 2026,
+    "本赛季起止": [
+     "2026-08-07",
+     "2027-05-14"
+    ],
+    "coverage": {
+     "fixtures": {
+      "events": true,
+      "lineups": true,
+      "statistics_fixtures": true,
+      "statistics_players": true
+     },
+     "standings": true,
+     "players": true,
+     "top_scorers": true,
+     "top_assists": true,
+     "top_cards": true,
+     "injuries": false,
+     "predictions": true,
+     "odds": true
+    },
+    "可查赛季": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   },
+   {
+    "简称": "瑞超",
+    "体彩leagueId": 58,
+    "对照规则": "type=League，国家是 Sweden，名字是 Allsvenskan",
+    "联赛编号": 113,
+    "API名称": "Allsvenskan",
+    "类型": "League",
+    "国家": "Sweden",
+    "本赛季": 2026,
+    "本赛季起止": [
+     "2026-04-04",
+     "2026-12-06"
+    ],
+    "coverage": {
+     "fixtures": {
+      "events": true,
+      "lineups": true,
+      "statistics_fixtures": true,
+      "statistics_players": true
+     },
+     "standings": true,
+     "players": true,
+     "top_scorers": true,
+     "top_assists": true,
+     "top_cards": true,
+     "injuries": true,
+     "predictions": true,
+     "odds": true
+    },
+    "可查赛季": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   },
+   {
+    "简称": "挪超",
+    "体彩leagueId": 51,
+    "对照规则": "type=League，国家是 Norway，名字是 Eliteserien",
+    "联赛编号": 103,
+    "API名称": "Eliteserien",
+    "类型": "League",
+    "国家": "Norway",
+    "本赛季": 2026,
+    "本赛季起止": [
+     "2026-03-14",
+     "2026-12-13"
+    ],
+    "coverage": {
+     "fixtures": {
+      "events": true,
+      "lineups": true,
+      "statistics_fixtures": true,
+      "statistics_players": true
+     },
+     "standings": true,
+     "players": true,
+     "top_scorers": true,
+     "top_assists": true,
+     "top_cards": true,
+     "injuries": true,
+     "predictions": true,
+     "odds": true
+    },
+    "可查赛季": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   },
+   {
+    "简称": "芬超",
+    "体彩leagueId": 2064839,
+    "对照规则": "type=League，国家是 Finland，名字是 Veikkausliiga",
+    "联赛编号": 244,
+    "API名称": "Veikkausliiga",
+    "类型": "League",
+    "国家": "Finland",
+    "本赛季": 2026,
+    "本赛季起止": [
+     "2026-04-04",
+     "2026-11-08"
+    ],
+    "coverage": {
+     "fixtures": {
+      "events": true,
+      "lineups": true,
+      "statistics_fixtures": true,
+      "statistics_players": true
+     },
+     "standings": true,
+     "players": true,
+     "top_scorers": true,
+     "top_assists": true,
+     "top_cards": true,
+     "injuries": false,
+     "predictions": true,
+     "odds": false
+    },
+    "可查赛季": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   },
+   {
+    "简称": "日职",
+    "体彩leagueId": 42,
+    "对照规则": "type=League，国家是 Japan，名字是 J1 League 或 J. League Div.1",
+    "联赛编号": 98,
+    "API名称": "J1 League",
+    "类型": "League",
+    "国家": "Japan",
+    "本赛季": 2027,
+    "本赛季起止": [
+     "2026-08-07",
+     "2027-06-06"
+    ],
+    "coverage": {
+     "fixtures": {
+      "events": true,
+      "lineups": true,
+      "statistics_fixtures": true,
+      "statistics_players": true
+     },
+     "standings": true,
+     "players": true,
+     "top_scorers": true,
+     "top_assists": true,
+     "top_cards": true,
+     "injuries": false,
+     "predictions": true,
+     "odds": true
+    },
+    "可查赛季": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026,
+     2027
+    ]
+   },
+   {
+    "简称": "韩职",
+    "体彩leagueId": 48,
+    "对照规则": "type=League，国家是 South-Korea，名字是 K League 1",
+    "联赛编号": 292,
+    "API名称": "K League 1",
+    "类型": "League",
+    "国家": "South-Korea",
+    "本赛季": 2026,
+    "本赛季起止": [
+     "2026-02-28",
+     "2026-12-12"
+    ],
+    "coverage": {
+     "fixtures": {
+      "events": true,
+      "lineups": true,
+      "statistics_fixtures": true,
+      "statistics_players": true
+     },
+     "standings": true,
+     "players": true,
+     "top_scorers": true,
+     "top_assists": true,
+     "top_cards": true,
+     "injuries": false,
+     "predictions": true,
+     "odds": true
+    },
+    "可查赛季": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   },
+   {
+    "简称": "澳超",
+    "体彩leagueId": 2,
+    "对照规则": "type=League，国家是 Australia，名字是 A-League 或 A-League Men",
+    "联赛编号": 188,
+    "API名称": "A-League",
+    "类型": "League",
+    "国家": "Australia",
+    "本赛季": 2026,
+    "本赛季起止": [
+     "2026-10-16",
+     "2027-05-09"
+    ],
+    "coverage": {
+     "fixtures": {
+      "events": true,
+      "lineups": true,
+      "statistics_fixtures": true,
+      "statistics_players": true
+     },
+     "standings": true,
+     "players": true,
+     "top_scorers": true,
+     "top_assists": true,
+     "top_cards": true,
+     "injuries": true,
+     "predictions": true,
+     "odds": true
+    },
+    "可查赛季": [
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   },
+   {
+    "简称": "美职",
+    "体彩leagueId": 50,
+    "对照规则": "type=League，国家是 USA，名字是 Major League Soccer",
+    "联赛编号": 253,
+    "API名称": "Major League Soccer",
+    "类型": "League",
+    "国家": "USA",
+    "本赛季": 2026,
+    "本赛季起止": [
+     "2026-02-21",
+     "2026-12-13"
+    ],
+    "coverage": {
+     "fixtures": {
+      "events": true,
+      "lineups": true,
+      "statistics_fixtures": true,
+      "statistics_players": true
+     },
+     "standings": true,
+     "players": true,
+     "top_scorers": true,
+     "top_assists": true,
+     "top_cards": true,
+     "injuries": true,
+     "predictions": true,
+     "odds": true
+    },
+    "可查赛季": [
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   },
+   {
+    "简称": "巴甲",
+    "体彩leagueId": 6,
+    "对照规则": "type=League，国家是 Brazil，名字是 Serie A",
+    "联赛编号": 71,
+    "API名称": "Serie A",
+    "类型": "League",
+    "国家": "Brazil",
+    "本赛季": 2026,
+    "本赛季起止": [
+     "2026-01-28",
+     "2026-12-03"
+    ],
+    "coverage": {
+     "fixtures": {
+      "events": true,
+      "lineups": true,
+      "statistics_fixtures": true,
+      "statistics_players": true
+     },
+     "standings": true,
+     "players": true,
+     "top_scorers": true,
+     "top_assists": true,
+     "top_cards": true,
+     "injuries": true,
+     "predictions": true,
+     "odds": true
+    },
+    "可查赛季": [
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  ],
+  "对不上明细": []
+ },
+ "测赛季": {
+  "积分榜": [
+   {
+    "赛事": "英超",
+    "联赛编号": 39,
+    "赛季": 2024,
+    "能查": true,
+    "积分榜球队数": 20,
+    "errors": null
+   },
+   {
+    "赛事": "英超",
+    "联赛编号": 39,
+    "赛季": 2025,
+    "能查": false,
+    "积分榜球队数": 0,
+    "errors": {
+     "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+    }
+   },
+   {
+    "赛事": "英超",
+    "联赛编号": 39,
+    "赛季": 2026,
+    "能查": false,
+    "积分榜球队数": 0,
+    "errors": {
+     "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+    }
+   },
+   {
+    "赛事": "韩职",
+    "联赛编号": 292,
+    "赛季": 2024,
+    "能查": true,
+    "积分榜球队数": 24,
+    "errors": null
+   },
+   {
+    "赛事": "韩职",
+    "联赛编号": 292,
+    "赛季": 2025,
+    "能查": false,
+    "积分榜球队数": 0,
+    "errors": {
+     "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+    }
+   },
+   {
+    "赛事": "韩职",
+    "联赛编号": 292,
+    "赛季": 2026,
+    "能查": false,
+    "积分榜球队数": 0,
+    "errors": {
+     "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+    }
+   }
+  ],
+  "按日期赛程": [
+   {
+    "北京日期": "2026-12-09",
+    "能查": true,
+    "全部场数": 221,
+    "附录A赛事场数": {
+     "荷乙": 1,
+     "欧冠": 9,
+     "英冠": 8,
+     "韩职": 1
+    },
+    "其中英超": 0,
+    "其中韩职": 1,
+    "errors": null
+   },
+   {
+    "北京日期": "2026-12-10",
+    "能查": true,
+    "全部场数": 159,
+    "附录A赛事场数": {
+     "欧冠": 9,
+     "西甲": 1,
+     "英冠": 4,
+     "沙职": 2,
+     "欧协联": 1
+    },
+    "其中英超": 0,
+    "其中韩职": 0,
+    "errors": null
+   }
+  ],
+  "查不了的赛季": [
+   2025,
+   2026
+  ]
+ },
+ "抽测比赛": {
+  "英超": {
+   "联赛编号": 39,
+   "试过的赛季": [
+    {
+     "赛季": 2024,
+     "能查": true,
+     "全部场数": 380,
+     "已完场": 380,
+     "errors": null
+    }
+   ],
+   "用的赛季": 2024,
+   "比赛编号": 1208402,
+   "日期UTC": "2025-05-25T15:00:00+00:00",
+   "主队": {
+    "id": 39,
+    "name": "Wolves",
+    "logo": "https://media.api-sports.io/football/teams/39.png",
+    "winner": null
+   },
+   "客队": {
+    "id": 55,
+    "name": "Brentford",
+    "logo": "https://media.api-sports.io/football/teams/55.png",
+    "winner": null
+   },
+   "比分": {
+    "home": 1,
+    "away": 1
+   },
+   "状态": "FT",
+   "各项": {
+    "首发": {
+     "端点": "/fixtures/lineups",
+     "有数据": true,
+     "条数": 2,
+     "errors": null,
+     "首发人数": [
+      11,
+      11
+     ]
+    },
+    "比赛统计": {
+     "端点": "/fixtures/statistics",
+     "有数据": true,
+     "条数": 2,
+     "errors": null,
+     "统计项数": [
+      18,
+      18
+     ]
+    },
+    "伤停": {
+     "端点": "/injuries",
+     "有数据": true,
+     "条数": 9,
+     "errors": null
+    },
+    "赔率": {
+     "端点": "/odds",
+     "有数据": false,
+     "条数": 0,
+     "errors": null,
+     "公司数": []
+    },
+    "球员统计": {
+     "端点": "/fixtures/players",
+     "有数据": true,
+     "条数": 2,
+     "errors": null,
+     "球员数": [
+      20,
+      20
+     ]
+    }
+   }
+  },
+  "日职": {
+   "联赛编号": 98,
+   "试过的赛季": [
+    {
+     "赛季": 2027,
+     "能查": false,
+     "全部场数": 0,
+     "已完场": 0,
+     "errors": {
+      "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+     }
+    },
+    {
+     "赛季": 2024,
+     "能查": true,
+     "全部场数": 380,
+     "已完场": 380,
+     "errors": null
+    }
+   ],
+   "用的赛季": 2024,
+   "比赛编号": 1166512,
+   "日期UTC": "2024-12-08T05:00:00+00:00",
+   "主队": {
+    "id": 295,
+    "name": "Sagan Tosu",
+    "logo": "https://media.api-sports.io/football/teams/295.png",
+    "winner": true
+   },
+   "客队": {
+    "id": 280,
+    "name": "Jubilo Iwata",
+    "logo": "https://media.api-sports.io/football/teams/280.png",
+    "winner": false
+   },
+   "比分": {
+    "home": 3,
+    "away": 0
+   },
+   "状态": "FT",
+   "各项": {
+    "首发": {
+     "端点": "/fixtures/lineups",
+     "有数据": true,
+     "条数": 2,
+     "errors": null,
+     "首发人数": [
+      11,
+      11
+     ]
+    },
+    "比赛统计": {
+     "端点": "/fixtures/statistics",
+     "有数据": true,
+     "条数": 2,
+     "errors": null,
+     "统计项数": [
+      18,
+      18
+     ]
+    },
+    "伤停": {
+     "端点": "/injuries",
+     "有数据": false,
+     "条数": 0,
+     "errors": null
+    },
+    "赔率": {
+     "端点": "/odds",
+     "有数据": false,
+     "条数": 0,
+     "errors": null,
+     "公司数": []
+    },
+    "球员统计": {
+     "端点": "/fixtures/players",
+     "有数据": true,
+     "条数": 2,
+     "errors": null,
+     "球员数": [
+      18,
+      18
+     ]
+    }
+   }
+  },
+  "荷乙": {
+   "联赛编号": 89,
+   "试过的赛季": [
+    {
+     "赛季": 2024,
+     "能查": true,
+     "全部场数": 380,
+     "已完场": 380,
+     "errors": null
+    }
+   ],
+   "用的赛季": 2024,
+   "比赛编号": 1210215,
+   "日期UTC": "2025-05-09T18:00:00+00:00",
+   "主队": {
+    "id": 204,
+    "name": "VVV Venlo",
+    "logo": "https://media.api-sports.io/football/teams/204.png",
+    "winner": false
+   },
+   "客队": {
+    "id": 198,
+    "name": "ADO Den Haag",
+    "logo": "https://media.api-sports.io/football/teams/198.png",
+    "winner": true
+   },
+   "比分": {
+    "home": 2,
+    "away": 7
+   },
+   "状态": "FT",
+   "各项": {
+    "首发": {
+     "端点": "/fixtures/lineups",
+     "有数据": true,
+     "条数": 2,
+     "errors": null,
+     "首发人数": [
+      11,
+      11
+     ]
+    },
+    "比赛统计": {
+     "端点": "/fixtures/statistics",
+     "有数据": true,
+     "条数": 2,
+     "errors": null,
+     "统计项数": [
+      18,
+      18
+     ]
+    },
+    "伤停": {
+     "端点": "/injuries",
+     "有数据": false,
+     "条数": 0,
+     "errors": null
+    },
+    "赔率": {
+     "端点": "/odds",
+     "有数据": false,
+     "条数": 0,
+     "errors": null,
+     "公司数": []
+    },
+    "球员统计": {
+     "端点": "/fixtures/players",
+     "有数据": true,
+     "条数": 2,
+     "errors": null,
+     "球员数": [
+      23,
+      22
+     ]
+    }
+   }
+  }
+ },
+ "批量取回": {
+  "比赛编号": [
+   1208402,
+   1166512,
+   1210215
+  ],
+  "能查": false,
+  "返回场数": 0,
+  "各场": [],
+  "都带首发事件统计": false,
+  "errors": {
+   "plan": "Free plans do not have access to the Ids parameter."
+  }
+ },
+ "不带赛季": {
+  "用的球队": {
+   "编号": 39,
+   "名字": "Wolves"
+  },
+  "阵容": {
+   "端点": "/players/squads",
+   "有数据": true,
+   "条数": 1,
+   "errors": null,
+   "球员数": [
+    31
+   ]
+  },
+  "教练": {
+   "端点": "/coachs",
+   "有数据": true,
+   "条数": 4,
+   "errors": null
+  },
+  "球队资料": {
+   "端点": "/teams",
+   "有数据": true,
+   "条数": 1,
+   "errors": null
+  },
+  "当天伤停": {
+   "端点": "/injuries",
+   "有数据": true,
+   "条数": 231,
+   "errors": null
+  }
+ },
+ "请求明细": [
+  {
+   "序号": 1,
+   "端点": "/status",
+   "参数": {},
+   "HTTP状态": 200,
+   "结果条数": 0,
+   "实际条数": 1,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "100"
+  },
+  {
+   "序号": 2,
+   "端点": "/leagues",
+   "参数": {},
+   "HTTP状态": 200,
+   "结果条数": 1254,
+   "实际条数": 1254,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "98"
+  },
+  {
+   "序号": 3,
+   "端点": "/standings",
+   "参数": {
+    "league": "39",
+    "season": "2024"
+   },
+   "HTTP状态": 200,
+   "结果条数": 1,
+   "实际条数": 1,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "97"
+  },
+  {
+   "序号": 4,
+   "端点": "/standings",
+   "参数": {
+    "league": "39",
+    "season": "2025"
+   },
+   "HTTP状态": 200,
+   "结果条数": 0,
+   "实际条数": 0,
+   "errors": {
+    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+   },
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": null
+  },
+  {
+   "序号": 5,
+   "端点": "/standings",
+   "参数": {
+    "league": "39",
+    "season": "2026"
+   },
+   "HTTP状态": 200,
+   "结果条数": 0,
+   "实际条数": 0,
+   "errors": {
+    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+   },
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": null
+  },
+  {
+   "序号": 6,
+   "端点": "/standings",
+   "参数": {
+    "league": "292",
+    "season": "2024"
+   },
+   "HTTP状态": 200,
+   "结果条数": 1,
+   "实际条数": 1,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "96"
+  },
+  {
+   "序号": 7,
+   "端点": "/standings",
+   "参数": {
+    "league": "292",
+    "season": "2025"
+   },
+   "HTTP状态": 200,
+   "结果条数": 0,
+   "实际条数": 0,
+   "errors": {
+    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+   },
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": null
+  },
+  {
+   "序号": 8,
+   "端点": "/standings",
+   "参数": {
+    "league": "292",
+    "season": "2026"
+   },
+   "HTTP状态": 200,
+   "结果条数": 0,
+   "实际条数": 0,
+   "errors": {
+    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+   },
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": null
+  },
+  {
+   "序号": 9,
+   "端点": "/fixtures",
+   "参数": {
+    "date": "2026-12-09",
+    "timezone": "Asia/Shanghai"
+   },
+   "HTTP状态": 200,
+   "结果条数": 221,
+   "实际条数": 221,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "99"
+  },
+  {
+   "序号": 10,
+   "端点": "/fixtures",
+   "参数": {
+    "date": "2026-12-10",
+    "timezone": "Asia/Shanghai"
+   },
+   "HTTP状态": 200,
+   "结果条数": 159,
+   "实际条数": 159,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "98"
+  },
+  {
+   "序号": 11,
+   "端点": "/fixtures",
+   "参数": {
+    "league": "39",
+    "season": "2024"
+   },
+   "HTTP状态": 200,
+   "结果条数": 380,
+   "实际条数": 380,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "97"
+  },
+  {
+   "序号": 12,
+   "端点": "/fixtures/lineups",
+   "参数": {
+    "fixture": "1208402"
+   },
+   "HTTP状态": 200,
+   "结果条数": 2,
+   "实际条数": 2,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "96"
+  },
+  {
+   "序号": 13,
+   "端点": "/fixtures/statistics",
+   "参数": {
+    "fixture": "1208402"
+   },
+   "HTTP状态": 200,
+   "结果条数": 2,
+   "实际条数": 2,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "95"
+  },
+  {
+   "序号": 14,
+   "端点": "/injuries",
+   "参数": {
+    "fixture": "1208402"
+   },
+   "HTTP状态": 200,
+   "结果条数": 9,
+   "实际条数": 9,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "99"
+  },
+  {
+   "序号": 15,
+   "端点": "/odds",
+   "参数": {
+    "fixture": "1208402"
+   },
+   "HTTP状态": 200,
+   "结果条数": 0,
+   "实际条数": 0,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "95"
+  },
+  {
+   "序号": 16,
+   "端点": "/fixtures/players",
+   "参数": {
+    "fixture": "1208402"
+   },
+   "HTTP状态": 200,
+   "结果条数": 2,
+   "实际条数": 2,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "94"
+  },
+  {
+   "序号": 17,
+   "端点": "/fixtures",
+   "参数": {
+    "league": "98",
+    "season": "2027"
+   },
+   "HTTP状态": 200,
+   "结果条数": 0,
+   "实际条数": 0,
+   "errors": {
+    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+   },
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": null
+  },
+  {
+   "序号": 18,
+   "端点": "/fixtures",
+   "参数": {
+    "league": "98",
+    "season": "2024"
+   },
+   "HTTP状态": 200,
+   "结果条数": 380,
+   "实际条数": 380,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "93"
+  },
+  {
+   "序号": 19,
+   "端点": "/fixtures/lineups",
+   "参数": {
+    "fixture": "1166512"
+   },
+   "HTTP状态": 200,
+   "结果条数": 2,
+   "实际条数": 2,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "92"
+  },
+  {
+   "序号": 20,
+   "端点": "/fixtures/statistics",
+   "参数": {
+    "fixture": "1166512"
+   },
+   "HTTP状态": 200,
+   "结果条数": 2,
+   "实际条数": 2,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "91"
+  },
+  {
+   "序号": 21,
+   "端点": "/injuries",
+   "参数": {
+    "fixture": "1166512"
+   },
+   "HTTP状态": 200,
+   "结果条数": 0,
+   "实际条数": 0,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "96"
+  },
+  {
+   "序号": 22,
+   "端点": "/odds",
+   "参数": {
+    "fixture": "1166512"
+   },
+   "HTTP状态": 200,
+   "结果条数": 0,
+   "实际条数": 0,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "90"
+  },
+  {
+   "序号": 23,
+   "端点": "/fixtures/players",
+   "参数": {
+    "fixture": "1166512"
+   },
+   "HTTP状态": 200,
+   "结果条数": 2,
+   "实际条数": 2,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "89"
+  },
+  {
+   "序号": 24,
+   "端点": "/fixtures",
+   "参数": {
+    "league": "89",
+    "season": "2024"
+   },
+   "HTTP状态": 200,
+   "结果条数": 380,
+   "实际条数": 380,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "88"
+  },
+  {
+   "序号": 25,
+   "端点": "/fixtures/lineups",
+   "参数": {
+    "fixture": "1210215"
+   },
+   "HTTP状态": 200,
+   "结果条数": 2,
+   "实际条数": 2,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "87"
+  },
+  {
+   "序号": 26,
+   "端点": "/fixtures/statistics",
+   "参数": {
+    "fixture": "1210215"
+   },
+   "HTTP状态": 200,
+   "结果条数": 2,
+   "实际条数": 2,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "86"
+  },
+  {
+   "序号": 27,
+   "端点": "/injuries",
+   "参数": {
+    "fixture": "1210215"
+   },
+   "HTTP状态": 200,
+   "结果条数": 0,
+   "实际条数": 0,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "85"
+  },
+  {
+   "序号": 28,
+   "端点": "/odds",
+   "参数": {
+    "fixture": "1210215"
+   },
+   "HTTP状态": 200,
+   "结果条数": 0,
+   "实际条数": 0,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "91"
+  },
+  {
+   "序号": 29,
+   "端点": "/fixtures/players",
+   "参数": {
+    "fixture": "1210215"
+   },
+   "HTTP状态": 200,
+   "结果条数": 2,
+   "实际条数": 2,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "90"
+  },
+  {
+   "序号": 30,
+   "端点": "/fixtures",
+   "参数": {
+    "ids": "1208402-1166512-1210215"
+   },
+   "HTTP状态": 200,
+   "结果条数": 0,
+   "实际条数": 0,
+   "errors": {
+    "plan": "Free plans do not have access to the Ids parameter."
+   },
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": null
+  },
+  {
+   "序号": 31,
+   "端点": "/players/squads",
+   "参数": {
+    "team": "39"
+   },
+   "HTTP状态": 200,
+   "结果条数": 1,
+   "实际条数": 1,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "76"
+  },
+  {
+   "序号": 32,
+   "端点": "/coachs",
+   "参数": {
+    "team": "39"
+   },
+   "HTTP状态": 200,
+   "结果条数": 4,
+   "实际条数": 4,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "75"
+  },
+  {
+   "序号": 33,
+   "端点": "/teams",
+   "参数": {
+    "id": "39"
+   },
+   "HTTP状态": 200,
+   "结果条数": 1,
+   "实际条数": 1,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "74"
+  },
+  {
+   "序号": 34,
+   "端点": "/injuries",
+   "参数": {
+    "date": "2026-12-10"
+   },
+   "HTTP状态": 200,
+   "结果条数": 231,
+   "实际条数": 231,
+   "errors": null,
+   "翻页": {
+    "current": 1,
+    "total": 1
+   },
+   "当日剩余": "73"
+  }
+ ]
+}
