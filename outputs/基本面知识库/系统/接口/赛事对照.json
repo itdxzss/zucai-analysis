@@ -1,0 +1,213 @@
+{
+ "说明": "23 个赛事的 API-Football 联赛编号（D-031 第 1 条），来自 实施/证据/0.6/API-Football实测汇总.json 的赛事对照；有伤停、有赔率取自同处 coverage。",
+ "来源": "实施/证据/0.6/API-Football实测汇总.json",
+ "赛事": [
+  {
+   "简称": "英超",
+   "体彩leagueId": 25,
+   "API联赛编号": 39,
+   "API名称": "Premier League",
+   "国家": "England",
+   "有伤停": true,
+   "有赔率": true
+  },
+  {
+   "简称": "西甲",
+   "体彩leagueId": 62,
+   "API联赛编号": 140,
+   "API名称": "La Liga",
+   "国家": "Spain",
+   "有伤停": true,
+   "有赔率": true
+  },
+  {
+   "简称": "意甲",
+   "体彩leagueId": 40,
+   "API联赛编号": 135,
+   "API名称": "Serie A",
+   "国家": "Italy",
+   "有伤停": true,
+   "有赔率": true
+  },
+  {
+   "简称": "德甲",
+   "体彩leagueId": 37,
+   "API联赛编号": 78,
+   "API名称": "Bundesliga",
+   "国家": "Germany",
+   "有伤停": true,
+   "有赔率": true
+  },
+  {
+   "简称": "法甲",
+   "体彩leagueId": 32,
+   "API联赛编号": 61,
+   "API名称": "Ligue 1",
+   "国家": "France",
+   "有伤停": true,
+   "有赔率": true
+  },
+  {
+   "简称": "欧冠",
+   "体彩leagueId": 69,
+   "API联赛编号": 2,
+   "API名称": "UEFA Champions League",
+   "国家": "World",
+   "有伤停": true,
+   "有赔率": true
+  },
+  {
+   "简称": "欧罗巴",
+   "体彩leagueId": 70,
+   "API联赛编号": 3,
+   "API名称": "UEFA Europa League",
+   "国家": "World",
+   "有伤停": true,
+   "有赔率": true
+  },
+  {
+   "简称": "欧协联",
+   "体彩leagueId": 1033103,
+   "API联赛编号": 848,
+   "API名称": "UEFA Europa Conference League",
+   "国家": "World",
+   "有伤停": false,
+   "有赔率": true
+  },
+  {
+   "简称": "英冠",
+   "体彩leagueId": 20,
+   "API联赛编号": 40,
+   "API名称": "Championship",
+   "国家": "England",
+   "有伤停": true,
+   "有赔率": true
+  },
+  {
+   "简称": "荷甲",
+   "体彩leagueId": 17,
+   "API联赛编号": 88,
+   "API名称": "Eredivisie",
+   "国家": "Netherlands",
+   "有伤停": true,
+   "有赔率": true
+  },
+  {
+   "简称": "葡超",
+   "体彩leagueId": 55,
+   "API联赛编号": 94,
+   "API名称": "Primeira Liga",
+   "国家": "Portugal",
+   "有伤停": false,
+   "有赔率": true
+  },
+  {
+   "简称": "沙职",
+   "体彩leagueId": 2068446,
+   "API联赛编号": 307,
+   "API名称": "Pro League",
+   "国家": "Saudi-Arabia",
+   "有伤停": false,
+   "有赔率": true
+  },
+  {
+   "简称": "德乙",
+   "体彩leagueId": 34,
+   "API联赛编号": 79,
+   "API名称": "2. Bundesliga",
+   "国家": "Germany",
+   "有伤停": false,
+   "有赔率": true
+  },
+  {
+   "简称": "法乙",
+   "体彩leagueId": 81,
+   "API联赛编号": 62,
+   "API名称": "Ligue 2",
+   "国家": "France",
+   "有伤停": false,
+   "有赔率": true
+  },
+  {
+   "简称": "荷乙",
+   "体彩leagueId": 80,
+   "API联赛编号": 89,
+   "API名称": "Eerste Divisie",
+   "国家": "Netherlands",
+   "有伤停": false,
+   "有赔率": true
+  },
+  {
+   "简称": "瑞超",
+   "体彩leagueId": 58,
+   "API联赛编号": 113,
+   "API名称": "Allsvenskan",
+   "国家": "Sweden",
+   "有伤停": true,
+   "有赔率": true
+  },
+  {
+   "简称": "挪超",
+   "体彩leagueId": 51,
+   "API联赛编号": 103,
+   "API名称": "Eliteserien",
+   "国家": "Norway",
+   "有伤停": true,
+   "有赔率": true
+  },
+  {
+   "简称": "芬超",
+   "体彩leagueId": 2064839,
+   "API联赛编号": 244,
+   "API名称": "Veikkausliiga",
+   "国家": "Finland",
+   "有伤停": false,
+   "有赔率": false
+  },
+  {
+   "简称": "日职",
+   "体彩leagueId": 42,
+   "API联赛编号": 98,
+   "API名称": "J1 League",
+   "国家": "Japan",
+   "有伤停": false,
+   "有赔率": true
+  },
+  {
+   "简称": "韩职",
+   "体彩leagueId": 48,
+   "API联赛编号": 292,
+   "API名称": "K League 1",
+   "国家": "South-Korea",
+   "有伤停": false,
+   "有赔率": true
+  },
+  {
+   "简称": "澳超",
+   "体彩leagueId": 2,
+   "API联赛编号": 188,
+   "API名称": "A-League",
+   "国家": "Australia",
+   "有伤停": true,
+   "有赔率": true
+  },
+  {
+   "简称": "美职",
+   "体彩leagueId": 50,
+   "API联赛编号": 253,
+   "API名称": "Major League Soccer",
+   "国家": "USA",
+   "有伤停": true,
+   "有赔率": true
+  },
+  {
+   "简称": "巴甲",
+   "体彩leagueId": 6,
+   "API联赛编号": 71,
+   "API名称": "Serie A",
+   "国家": "Brazil",
+   "有伤停": true,
+   "有赔率": true
+  }
+ ]
+}
