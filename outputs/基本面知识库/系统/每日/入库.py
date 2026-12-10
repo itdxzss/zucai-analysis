@@ -332,6 +332,37 @@ def stored_results(db, games):
     return stored
 
 
+def source_summary(after, batch):
+    """来源计数、双源一致、球探单源。process 和 recount 共用。"""
+    source_counts = Counter('体彩加球探' if TC in channels else
+                            '本机文件加球探' if FD in channels else
+                            'API加球探' if 'API-Football' in channels else PROVISIONAL
+                            for _,channels in after.values())
+    return dict(双源一致=len(after)-source_counts[PROVISIONAL],来源计数=dict(source_counts),
+                球探单源=[r for r in batch['球探单源'] if r['球探场次'] in after and len(after[r['球探场次']][1])==1])
+
+
+def recount(day, kb_path=None, folder=None):
+    """D-032：早上 API 赛果并进知识库.db 以后，重算 早更新.json 的 来源计数、双源一致、球探单源，
+    让日报 9.1 一节和 API 一节对得上。没有 早更新.json 或 入库批次.json 就不动，返回 None。"""
+    folder = Path(folder) if folder else local_day(day)
+    early_path, batch_path = folder/'早更新.json', folder/'入库批次.json'
+    if not early_path.is_file() or not batch_path.is_file():
+        return None
+    early, batch = read(early_path), read(batch_path)
+    kb_path = kb_path or ROOT/'知识库.db'
+    with sqlite3.connect('file:'+str(kb_path)+'?mode=ro',uri=True) as db:
+        after = stored_results(db,batch_games(batch))
+    new = source_summary(after,batch)
+    old = {k:early.get(k) for k in new}
+    if new != old:
+        early.update(new)
+        early['接口并入后重算'] = dict(原双源一致=old['双源一致'],原来源计数=old['来源计数'],
+                               原球探单源场数=len(old['球探单源'] or []))
+        save(early_path,early)
+    return dict(early_path=str(early_path),改动=new != old,**{k:new[k] for k in ('双源一致','来源计数')})
+
+
 def process(day, capture):
     from subprocess import run
     start = monotonic()
@@ -376,14 +407,8 @@ def process(day, capture):
                 if (dif:=json.loads(diff)):
                     row['差异行']+=1
                     mismatches.append(dict(赛事=league,球队=team,差异=dif,说明=reason))
-    source_counts = Counter('体彩加球探' if TC in channels else
-                            '本机文件加球探' if FD in channels else
-                            'API加球探' if 'API-Football' in channels else PROVISIONAL
-                            for _,channels in after.values())
-    result = dict(入库=len(after),双源一致=len(after)-source_counts[PROVISIONAL],
-                  来源计数=dict(source_counts),其中新增=len(after.keys()-before.keys()),已在库=len(before),
-                  体彩完场数=len(batch['体彩完场']),球探完场数=batch['球探完场'],体彩差异=batch['差异'],
-                  球探单源=[r for r in batch['球探单源'] if len(after[r['球探场次']][1])==1],
+    result = dict(入库=len(after),**source_summary(after,batch),其中新增=len(after.keys()-before.keys()),
+                  已在库=len(before),体彩完场数=len(batch['体彩完场']),球探完场数=batch['球探完场'],体彩差异=batch['差异'],
                   球探缺口=batch['球探缺口'],未赛场数=len(batch['未赛']),未赛公布截止=capture['球探']['未赛公布截止'],
                   比对覆盖={name:coverage[name] for name in NAMES},榜差异=mismatches,本机文件=fd,
                   重建=result.stdout.strip(),用时秒=round(monotonic()-start,2))

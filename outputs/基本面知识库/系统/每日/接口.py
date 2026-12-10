@@ -357,6 +357,23 @@ def load_api_results(db, local):
         merge_api(db, read(path)['入库'])
 
 
+def short_names(kb):
+    """球队ID -> 简称：先用库里的 球队资料.简称，没有的用对照表的简称、非体彩球队的名字。"""
+    names = {}
+    try:
+        names.update({t: n for t, n in kb.execute('SELECT 球队ID,简称 FROM 球队资料') if n})
+    except sqlite3.Error:
+        pass
+    try:
+        for row in read_csv(ROSTER_FILE):
+            names.setdefault(row['体彩teamId'], row.get('简称') or row['体彩teamId'])
+        for row in (read_csv(OTHER_FILE) if OTHER_FILE.is_file() else []):
+            names.setdefault(row['本地编号'], row.get('球探名字') or row.get('football-data名字') or row['本地编号'])
+    except (OSError, KeyError):
+        pass
+    return names
+
+
 def library_games(db, result_day):
     """库里赛果日前后一天的比赛，带各渠道比分。"""
     names = {lid: name for lid, name in db.execute('SELECT leagueId,中文名 FROM 赛事')}
@@ -444,7 +461,13 @@ def results_step(run, result_day, kb_path, known=None):
         out['对上'] = len(agreed)
         out['不一致'] += [dict(比赛ID=g['库比赛ID'], 赛事=g['赛事'], 日期=g['日期'], API比赛编号=g['API']['id'],
                              API='%d:%d' % g['API']['score'], 库内='%d:%d' % tuple(g['比分'])) for g in differ]
-        out['对不上'] = [dict(比赛ID=g['库比赛ID'], 赛事=g['赛事'], 日期=g['日期'], 原因=g['原因']) for g in missing]
+        names = short_names(kb)
+        out['对不上'] = [dict(比赛ID=g['库比赛ID'], 赛事=g['赛事'], 日期=g['日期'], 主队=names.get(g['主队ID'], g['主队ID']),
+                             客队=names.get(g['客队ID'], g['客队ID']), 原因=g['原因']) for g in missing]
+        by_id = {g['库比赛ID']: g for g in games}
+        for d in out['不一致']:
+            g = by_id[d['比赛ID']]
+            d['主队'], d['客队'] = names.get(g['主队ID'], g['主队ID']), names.get(g['客队ID'], g['客队ID'])
         out['升级'] = merge_api(kb, items)
     record_pairs(run.db, agreed, r)
     run.db.commit()
@@ -471,6 +494,11 @@ def morning(day, result_day, client=None, kb_path=None, local=None, budget=None)
     except Exception as exc:  # 不拖累别的步骤
         every = []
         out['失败'].append(dict(步骤='9.1 赛果', 原因=type(exc).__name__ + ': ' + str(exc)[:300]))
+    try:  # D-032：API 并完以后重算 早更新.json 的来源计数，9.1 和 API 两节数字一致
+        from 每日.入库 import recount
+        out['早更新重算'] = recount(day, kb_path or ROOT / '知识库.db', folder)
+    except Exception as exc:
+        out['失败'].append(dict(步骤='早更新重算', 原因=type(exc).__name__ + ': ' + str(exc)[:300]))
     try:
         prev = (Path(local) / str(result_day) if local else local_day(result_day)) / '今日名单.json'
         out['9.4'] = lineups_step(run, result_day, every, prev, leagues(), today=day)

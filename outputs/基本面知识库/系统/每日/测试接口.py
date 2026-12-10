@@ -471,6 +471,55 @@ class OddsTest(unittest.TestCase):
             db.close()
 
 
+class ConsistentReportTest(unittest.TestCase):
+    """D-032 第 3 条：API 并完以后重算 早更新.json；对不上的写两队简称。"""
+
+    def test_recount_after_api(self):
+        import json
+        from unittest.mock import patch
+        from 每日 import 入库
+        with TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            sqlite3.connect(tmp / '知识库.db').close()
+            singles = [dict(球探场次='q1', 赛事='英冠'), dict(球探场次='q2', 赛事='英冠')]
+            (tmp / '入库批次.json').write_text(json.dumps(dict(双源=[], 单源入库=[], 球探单源=singles)))
+            early = dict(入库=3, 双源一致=1, 来源计数={'体彩加球探': 1, J.PROVISIONAL: 2}, 球探单源=singles, 其中新增=3)
+            (tmp / '早更新.json').write_text(json.dumps(early, ensure_ascii=False))
+            after = {'t1': ('M1', [J.TC, J.QT]), 'q1': ('M2', [J.QT, J.API]), 'q2': ('M3', [J.QT])}
+            with patch.object(入库, 'stored_results', lambda db, games: after):
+                out = 入库.recount(date(2026, 12, 10), tmp / '知识库.db', tmp)
+            new = read(tmp / '早更新.json')
+            self.assertTrue(out['改动'])
+            self.assertEqual(2, new['双源一致'])
+            self.assertEqual({'体彩加球探': 1, 'API加球探': 1, J.PROVISIONAL: 1}, new['来源计数'])
+            self.assertEqual(['q2'], [r['球探场次'] for r in new['球探单源']])
+            self.assertEqual(1, new['接口并入后重算']['原双源一致'])
+            self.assertEqual(3, new['其中新增'])  # 别的字段不动
+            self.assertIsNone(入库.recount(date(2026, 12, 10), tmp / '知识库.db', tmp / '没有'))
+
+    def test_results_missing_have_short_names(self):
+        with TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            db = kb(tmp / '知识库.db')
+            db.execute('CREATE TABLE 球队资料 (球队ID TEXT, 简称 TEXT)')
+            db.executemany('INSERT INTO 球队资料 VALUES (?,?)', [('1', '阿森纳'), ('3', '利兹')])
+            add_game(db, 'M9', 25, '2026-12-09', '2026-12-09T20:00:00+08:00', '1', '3', [(J.QT, '1:0', J.PROVISIONAL, None)])
+            db.commit()
+            db.close()
+            client = FakeClient({('/fixtures', (('date', '2026-12-09'), ('timezone', J.TZ))): dict(response=[])})
+            run = J.Run(client, J.open_db(tmp / '接口.db'))
+            orig = J.team_book
+            J.team_book = lambda: BOOK
+            try:
+                out, _, _ = J.results_step(run, date(2026, 12, 9), tmp / '知识库.db', KNOWN)
+            finally:
+                J.team_book = orig
+            self.assertEqual([('M9', '阿森纳', '利兹')], [(d['比赛ID'], d['主队'], d['客队']) for d in out['对不上']])
+            from 每日.日报 import api_section
+            text = '\n'.join(api_section(dict(请求数=1, 失败=[], **{'9.1': out}), None))
+            self.assertIn('阿森纳－利兹', text)
+
+
 class ReportTest(unittest.TestCase):
     def test_report_has_failures_and_no_odds(self):
         from 每日.日报 import api_section
@@ -481,7 +530,16 @@ class ReportTest(unittest.TestCase):
         self.assertIn('共请求 3 次', text)
         self.assertIn('### 失败', text)
         self.assertIn('到上限', text)
-        self.assertIn('6001', text)
+        self.assertIn('6001', text)  # 名单里没写主客队时才退回编号
+        text = '\n'.join(api_section(None, dict(请求数=1, 名单场数=1, 对上=0, 伤停条数=0, 赔率场数=0, 赔率跳过=0, 失败=[],
+                                                对不上=[dict(比赛='6001', 赛事='英超', 主队='阿森纳', 客队='曼联', 原因='x')])))
+        self.assertIn('英超 阿森纳－曼联（x）', text)
+        text = '\n'.join(api_section(dict(请求数=1, 失败=[], **{'9.4': dict(
+            名单场数=2, 有编号=1, 有首发=0, 补今天赛程=1, 对不上=[],
+            未完场=[dict(比赛='a', 赛事='英超', 主队='阿森纳', 客队='曼联', 开球='2026-12-10T08:00+08:00')],
+            未打完=[dict(比赛='b', 赛事='英冠', 主队='利兹', 客队='赫尔', 状态='PST')])}), None))
+        self.assertIn('未完场：英超 阿森纳－曼联', text)
+        self.assertIn('未打完：英冠 利兹－赫尔，状态 PST', text)
 
 
 if __name__ == '__main__':

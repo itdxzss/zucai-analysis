@@ -33,7 +33,12 @@ def old_metrics(folder):
 
 
 def api_section(early, noon):
-    """D-031：只写请求数、对上多少场、对不上的场次和失败。赔率和名单不进仓库。"""
+    """D-031：只写请求数、对上多少场、对不上的场次和失败。赔率和名单不进仓库。
+    对不上的场次写两队简称（D-032），没有简称的才退回编号。"""
+    def vs(d):
+        if d.get('主队') and d.get('客队'):
+            return f"{d['主队']}－{d['客队']}"
+        return f"体彩 {d['比赛']}" if d.get('比赛') else str(d.get('比赛ID'))
     if not early and not noon:
         return []
     r=['','## API-Football（D-031）','']
@@ -46,19 +51,24 @@ def api_section(early, noon):
                  f"库里配不上 {len(a['对不上'])} 场。")
         for d in a['不一致']:
             others='、'.join(f'{k} {v}' for k,v in d.items() if k in ('体彩官网','球探','库内'))
-            r.append(f"  - 不一致：{d['赛事']} {d['日期']} {d['比赛ID']}，API {d['API']}，{others}。结算以体彩为准。")
+            r.append(f"  - 不一致：{d['赛事']} {d['日期']} {vs(d)}，API {d['API']}，{others}。结算以体彩为准。")
         for d in a['对不上']:
-            r.append(f"  - 配不上：{d['赛事']} {d['日期']} {d['比赛ID']}（{d['原因']}）。")
+            r.append(f"  - 配不上：{d['赛事']} {d['日期']} {vs(d)}（{d['原因']}）。")
     b=(early or {}).get('9.4')
     if b:
-        r.append(f"- 9.4 首发：昨天今日名单 {b['名单场数']} 场，有 API 编号 {b['有编号']} 场，拿到首发 {b['有首发']} 场。")
+        r.append(f"- 9.4 首发：昨天今日名单 {b['名单场数']} 场，有 API 编号 {b['有编号']} 场，拿到首发 {b['有首发']} 场"
+                 + (f"；补请求今天的赛程 {b['补今天赛程']} 次" if b.get('补今天赛程') else '') + '。')
         for d in b['对不上']:
-            r.append(f"  - 配不上：{d['赛事']} 体彩 {d['比赛']}（{d['原因']}）。")
+            r.append(f"  - 配不上：{d['赛事']} {vs(d)}（{d['原因']}）。")
+        for d in b.get('未完场',[]):
+            r.append(f"  - 未完场：{d['赛事']} {vs(d)}，{d['开球']} 开球，不到 150 分钟，没请求。")
+        for d in b.get('未打完',[]):
+            r.append(f"  - 未打完：{d['赛事']} {vs(d)}，状态 {d['状态']}，不存首发。")
     if noon:
         r.append(f"- 9.2：今日名单 {noon['名单场数']} 场，对上编号 {noon['对上']} 场；伤停 {noon['伤停条数']} 条；"
                  f"赔率存了 {noon['赔率场数']} 场" + (f"，额度不够跳过 {noon['赔率跳过']} 场" if noon['赔率跳过'] else '') + '。')
         for d in noon['对不上']:
-            r.append(f"  - 配不上：{d['赛事']} 体彩 {d['比赛']}（{d['原因']}）。")
+            r.append(f"  - 配不上：{d['赛事']} {vs(d)}（{d['原因']}）。")
     t=(early or {}).get('对照表')
     if t:
         r.append(f"- 球队对照表 API 三列改了 {t['改动行']} 行，冲突 {len(t['冲突'])} 队。")
