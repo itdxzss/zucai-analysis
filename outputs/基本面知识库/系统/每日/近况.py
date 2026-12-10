@@ -7,7 +7,7 @@ import shlex
 import signal
 import sys
 import sqlite3
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 from subprocess import PIPE, Popen, TimeoutExpired
 from time import monotonic
@@ -17,6 +17,7 @@ from 每日.通用 import ARCHIVE, ROOT, Blocker, Client, Unavailable, batch_nam
 from 每日.轻量护栏 import LIMITS, read_command, reserve
 from 近况外链自查 import links, urlkey, visit_index
 from 近况走势 import domestic
+from 每日.接口 import injury_table
 from 存量赛程 import csv_rows
 
 SECTIONS = ('本季走势','教练','阵容变化','长期伤停','场外')
@@ -332,7 +333,10 @@ def build_prompt(game, teams, work, pointers):
         payload['球队'].append({
             'ID':team['ID'],'中文名':team['中文名'],'英文名':team['英文名'],'国内联赛':team['国内联赛'],
             '新闻列表候选':pointers.get('新闻列表',{}).get(team['ID']),
-            '库内摘要走势':team['摘要走势'],'库内走势已变':changed,'现页':body})
+            '库内摘要走势':team['摘要走势'],'库内走势已变':changed,
+            # D-031：API-Football 伤停短表，当一个来源核对，不另花检索。
+            'API伤停':injury_table(team['ID'],date.fromisoformat(game['开球'][:10]) if game.get('开球') else now().date()),
+            '现页':body})
     return json.dumps(payload,ensure_ascii=False)
 
 

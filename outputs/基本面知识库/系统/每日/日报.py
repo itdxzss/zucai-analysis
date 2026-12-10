@@ -31,6 +31,44 @@ def old_metrics(folder):
     return stats
 
 
+def api_section(early, noon):
+    """D-031：只写请求数、对上多少场、对不上的场次和失败。赔率和名单不进仓库。"""
+    if not early and not noon:
+        return []
+    r=['','## API-Football（D-031）','']
+    total=(early or {}).get('请求数',0)+(noon or {}).get('请求数',0)
+    r.append(f'今天共请求 {total} 次（早 {(early or {}).get("请求数","未运行")}，午 {(noon or {}).get("请求数","未运行")}）。')
+    a=(early or {}).get('9.1')
+    if a:
+        r.append(f"- 9.1 赛果：API 完场 {a['API完场']} 场，对上 {a['对上']} 场（三家一致 {a['三家一致']}、"
+                 f"两家一致 {a['两家一致']}），「单源（待核）」升级 {a['升级']} 场；比分不一致 {len(a['不一致'])} 场，"
+                 f"库里配不上 {len(a['对不上'])} 场。")
+        for d in a['不一致']:
+            others='、'.join(f'{k} {v}' for k,v in d.items() if k in ('体彩官网','球探','库内'))
+            r.append(f"  - 不一致：{d['赛事']} {d['日期']} {d['比赛ID']}，API {d['API']}，{others}。结算以体彩为准。")
+        for d in a['对不上']:
+            r.append(f"  - 配不上：{d['赛事']} {d['日期']} {d['比赛ID']}（{d['原因']}）。")
+    b=(early or {}).get('9.4')
+    if b:
+        r.append(f"- 9.4 首发：昨天今日名单 {b['名单场数']} 场，有 API 编号 {b['有编号']} 场，拿到首发 {b['有首发']} 场。")
+        for d in b['对不上']:
+            r.append(f"  - 配不上：{d['赛事']} 体彩 {d['比赛']}（{d['原因']}）。")
+    if noon:
+        r.append(f"- 9.2：今日名单 {noon['名单场数']} 场，对上编号 {noon['对上']} 场；伤停 {noon['伤停条数']} 条；"
+                 f"赔率存了 {noon['赔率场数']} 场" + (f"，额度不够跳过 {noon['赔率跳过']} 场" if noon['赔率跳过'] else '') + '。')
+        for d in noon['对不上']:
+            r.append(f"  - 配不上：{d['赛事']} 体彩 {d['比赛']}（{d['原因']}）。")
+    t=(early or {}).get('对照表')
+    if t:
+        r.append(f"- 球队对照表 API 三列改了 {t['改动行']} 行，冲突 {len(t['冲突'])} 队。")
+        for c in t['冲突']:
+            r.append(f"  - 冲突：{c['球队']}（{c['球队ID']}），原编号 {c['原编号'] or '无'}，新编号 {c['新编号']}。")
+    fails=[*(early or {}).get('失败',[]),*(noon or {}).get('失败',[])]
+    r.extend(['','### 失败',''])
+    r.extend([f"- {f['步骤']}：{f.get('请求','')} {f['原因']}".replace('  ',' ') for f in fails] or ['- 无。'])
+    return r
+
+
 def report(day):
     folder=local_day(day)
     def file(name):
@@ -149,6 +187,7 @@ def report(day):
         r.extend(['',f"{scope}原站请求 {access['总请求']} 次（含 robots.txt），"
                      f"最短同站间隔 {access['最短同站间隔']} 秒，北京时间当日单站最高 {access['北京日单站最高']} 次。"
                      f"日更 {audit['外链数']} 个外链逐个核对。[引用和访问自查](../../实施/证据/阶段5/{day}-引用自查.json)"])
+    r.extend(api_section(file('接口早'),file('接口午')))
     previous_update = folder/'第二次试跑/近况刷新.json'
     previous = read(previous_update) if previous_update.is_file() else None
     r.extend(['','## 9.3 模型用量与周额度','',*usage_report(update,previous),

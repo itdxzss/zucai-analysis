@@ -30,6 +30,8 @@ ROSTER_FILE = ROOT / '数据/球队对照表.csv'
 OTHER_FILE = ROOT / '数据/非体彩球队.csv'
 WINDOW = timedelta(hours=2)
 DAY = timedelta(days=1)
+API_BASE = 'https://v3.football.api-sports.io/'
+FIXTURE_URL = API_BASE + 'fixtures?id=%d'
 TZ = 'Asia/Shanghai'
 DONE = {'FT', 'AET', 'PEN'}
 # 免费档一场一次，按 D-031 第 6 条的顺序保额度。
@@ -284,7 +286,7 @@ def merge_api(db, items):
         if db.execute('SELECT 1 FROM 来源 WHERE 渠道=? AND 定位=?', (API, str(item['API比赛编号']))).fetchone():
             continue
         sid = db.execute('INSERT INTO 来源(渠道,原始链接,获取时间,定位) VALUES (?,?,?,?)',
-                         (API, 'https://v3.football.api-sports.io/fixtures?id=%d' % item['API比赛编号'],
+                         (API, FIXTURE_URL % item['API比赛编号'],
                           item['获取时间'], str(item['API比赛编号']))).lastrowid
         db.execute('INSERT INTO 比赛来源 VALUES (?,?,?,?,?,?,?,?,?,?,?,?)',
                    (mid, sid, API, item['日期'], item['开球'], season, item['API赛事'], item['主队API名'],
@@ -365,8 +367,9 @@ def results_step(run, result_day, kb_path, known=None):
     r = run.call('9.1 赛果', '/fixtures', {'date': str(result_day), 'timezone': TZ})
     out['请求数'] = run.requests - before
     if r is None:
-        return out, []
-    fixtures = [f for f in fixture_rows(r['response'], known) if f['score']]
+        return out, [], []
+    every = fixture_rows(r['response'], known)
+    fixtures = [f for f in every if f['score']]
     out['API完场'] = len(fixtures)
     with sqlite3.connect(str(kb_path)) as kb:
         games = [g for g in library_games(kb, result_day) if g['比分'] and g['日期'] == str(result_day)]
@@ -394,7 +397,7 @@ def results_step(run, result_day, kb_path, known=None):
         out['升级'] = merge_api(kb, items)
     record_pairs(run.db, agreed, r)
     run.db.commit()
-    return out, items
+    return out, items, every
 
 
 def morning(day, result_day, client=None, kb_path=None, local=None, budget=None):
@@ -411,16 +414,310 @@ def morning(day, result_day, client=None, kb_path=None, local=None, budget=None)
     db = open_db() if local is None else open_db(Path(local) / '接口.db')
     run = Run(client, db, budget)
     try:
-        res, items = results_step(run, result_day, kb_path or ROOT / '知识库.db')
+        res, items, every = results_step(run, result_day, kb_path or ROOT / '知识库.db')
         out['9.1'] = res
         save(folder / '接口赛果.json', dict(赛果日=str(result_day), 入库=items))
+    except Exception as exc:  # 不拖累别的步骤
+        every = []
+        out['失败'].append(dict(步骤='9.1 赛果', 原因=type(exc).__name__ + ': ' + str(exc)[:300]))
+    try:
+        prev = (Path(local) / str(result_day) if local else local_day(result_day)) / '今日名单.json'
+        out['9.4'] = lineups_step(run, result_day, every, prev, leagues())
+    except Exception as exc:
+        out['失败'].append(dict(步骤='9.4 首发', 原因=type(exc).__name__ + ': ' + str(exc)[:300]))
+    try:
         changed, conflicts = write_roster(team_status(db)) if local is None else (0, [])
         out['对照表'] = dict(改动行=changed, 冲突=conflicts)
-    except Exception as exc:  # 不拖累别的步骤
-        out['失败'].append(dict(步骤='9.1 赛果', 原因=type(exc).__name__ + ': ' + str(exc)[:300]))
+    except Exception as exc:
+        out['失败'].append(dict(步骤='对照表', 原因=type(exc).__name__ + ': ' + str(exc)[:300]))
     finally:
         db.close()
     out['失败'] += run.failures
     out['请求数'] = run.requests
     save(folder / '接口早.json', out)
     return out
+
+
+# ---------- 9.4 实际首发 ----------
+def store_fixture(db, item, result):
+    """一场 /fixtures?id= 的首发、事件、统计进本机库。"""
+    fid, got, src = int(item['fixture']['id']), fetched(result), origin(result)
+    for table in ('首发', '事件', '比赛统计'):
+        db.execute(f'DELETE FROM {table} WHERE API比赛编号=?', (fid,))
+    for team in item.get('lineups') or []:
+        tid, tname = team['team']['id'], team['team']['name']
+        for role, part in (('首发', 'startXI'), ('替补', 'substitutes')):
+            for p in team.get(part) or []:
+                p = p.get('player') or {}
+                if p.get('name'):
+                    db.execute('INSERT OR REPLACE INTO 首发 VALUES (?,?,?,?,?,?,?,?,?,?)',
+                               (fid, tid, tname, role, p.get('id'), p['name'], p.get('number'), p.get('pos'), src, got))
+    for n, e in enumerate(item.get('events') or []):
+        t, pl, ast = e.get('time') or {}, e.get('player') or {}, e.get('assist') or {}
+        db.execute('INSERT INTO 事件 VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',
+                   (fid, n, t.get('elapsed'), t.get('extra'), (e.get('team') or {}).get('id'),
+                    (e.get('team') or {}).get('name'), pl.get('id'), pl.get('name'), ast.get('id'), ast.get('name'),
+                    e.get('type'), e.get('detail'), e.get('comments'), src, got))
+    for team in item.get('statistics') or []:
+        for s in team.get('statistics') or []:
+            db.execute('INSERT OR REPLACE INTO 比赛统计 VALUES (?,?,?,?,?,?,?)',
+                       (fid, team['team']['id'], team['team']['name'], s.get('type'),
+                        None if s.get('value') is None else str(s['value']), src, got))
+    # 球员统计里上场分钟数大于 0 的替补也算登场，记成一条事件以外的补充（类型"出场"）。
+    n = len(item.get('events') or [])
+    for team in item.get('players') or []:
+        for p in team.get('players') or []:
+            games = ((p.get('statistics') or [{}])[0] or {}).get('games') or {}
+            if games.get('substitute') and (games.get('minutes') or 0) > 0:
+                db.execute('INSERT INTO 事件 VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',
+                           (fid, n, None, None, team['team']['id'], team['team']['name'], p['player'].get('id'),
+                            p['player'].get('name'), None, None, '出场', '球员统计', str(games.get('minutes')), src, got))
+                n += 1
+
+
+def lineup(db, fid, home_api, away_api):
+    """赛后核对用的实际名单：{主/客: 首发、替补、替补登场、完整}；没有首发返回 None。"""
+    out = {}
+    for side, tid in (('主', home_api), ('客', away_api)):
+        rows = db.execute('SELECT 身份,球员 FROM 首发 WHERE API比赛编号=? AND API队编号=?', (fid, tid)).fetchall()
+        start = [p for r, p in rows if r == '首发']
+        bench = [p for r, p in rows if r == '替补']
+        if len(start) != 11:
+            return None
+        moved = {p for (p,) in db.execute(
+            "SELECT 球员 FROM 事件 WHERE API比赛编号=? AND API队编号=? AND 类型 IN ('subst','出场') "
+            "UNION SELECT 关联球员 FROM 事件 WHERE API比赛编号=? AND API队编号=? AND 类型='subst'",
+            (fid, tid, fid, tid)) if p}
+        has_events = db.execute('SELECT 1 FROM 事件 WHERE API比赛编号=?', (fid,)).fetchone()
+        out[side] = dict(首发=start, 替补=bench, 替补登场=[p for p in bench if p in moved],
+                         完整=bool(bench) and bool(has_events))
+    return out
+
+
+def surname(name):
+    words = [w for w in re.split(r'[\s.]+', name or '') if w]
+    full = [w for w in words if len(key(w)) > 1]
+    return key(full[-1]) if full else key(name), key(words[0])[:1] if words else ''
+
+
+def score_api(variants, actual):
+    """同队按姓氏比。姓氏唯一且首字母不矛盾才算同一人；拿不准记"未核"。"""
+    if not actual:
+        return '未核', '未见同场已核实际名单'
+    pool = actual['首发'] + actual['替补']
+    found = set()
+    for v in variants:
+        last, first = surname(v)
+        for p in pool:
+            p_last, p_first = surname(p)
+            if p_last == last and (not p_first or not first or p_first == first or
+                                   len(re.split(r'[\s.]+', p.strip())) < 2):
+                found.add(p)
+    if len(found) > 1:
+        return '未核', '姓氏重名，未能唯一确认'
+    player = found.pop() if found else None
+    if player in actual['首发']:
+        return '错', '实际首发（API-Football）'
+    if player in actual['替补登场']:
+        return '错', '实际替补登场（API-Football）'
+    if player and not actual['完整']:
+        return '未核', '列于替补，缺换人事件'
+    if player is None:
+        if not actual['完整']:
+            return '未核', '有首发、缺完整替补及上场资料'
+        lasts = {surname(v)[0] for v in variants}
+        words = {key(w) for v in variants for w in re.split(r'[\s.]+', v) if len(key(w)) > 2}
+        if any(a in surname(p)[0] or surname(p)[0] in a for a in lasts for p in pool if len(a) > 2) or any(
+                key(w) in words for p in pool for w in re.split(r'[\s.]+', p)):
+            return '未核', '姓名写法不同，未能唯一确认'
+    return '对', '未上场（API-Football）' if player else '同场名单无此人（API-Football）'
+
+
+def api_actual(game, path=API_DB):
+    """给 赛后.postmatch 用：按体彩比赛号找 API 首发。返回 (meta, actual) 或 (None, None)。"""
+    if not Path(path).is_file():
+        return None, None
+    db = sqlite3.connect(str(path))
+    try:
+        row = db.execute('SELECT API比赛编号,主队API编号,客队API编号 FROM 比赛对照 WHERE 体彩matchId=?',
+                         (str(game['比赛']),)).fetchone()
+        if not row:
+            return None, None
+        got = db.execute('SELECT 获取时间 FROM 首发 WHERE API比赛编号=? LIMIT 1', (row[0],)).fetchone()
+        actual = lineup(db, *row) if got else None
+        if not actual:
+            return None, None
+        return dict(url=FIXTURE_URL % row[0], checked=got[0], channel=API), actual
+    finally:
+        db.close()
+
+
+
+
+def list_games(path, known_names):
+    """今日名单 → 配对用的比赛。键用体彩比赛号。"""
+    if not Path(path).is_file():
+        return []
+    games = []
+    for r in read(path)['场次']:
+        if r['赛事'] not in known_names:
+            continue
+        kick = datetime.fromisoformat(r['开球'])
+        games.append(dict(键=r['比赛'], 体彩matchId=r['比赛'], 赛事=r['赛事'], 开球=kick, 日期=str(kick.date()),
+                          主队ID=r['主队ID'], 客队ID=r['客队ID'], 比分=None, 主队=r.get('主队'), 客队=r.get('客队')))
+    return games
+
+
+def lineups_step(run, result_day, fixtures, list_path, known):
+    """9.4：昨天今日名单里打完的比赛，逐场 /fixtures?id=。"""
+    out = dict(请求数=0, 名单场数=0, 有编号=0, 有首发=0, 对不上=[])
+    games = list_games(list_path, set(known.values()))
+    out['名单场数'] = len(games)
+    ids = {}
+    for g in games:
+        row = run.db.execute('SELECT API比赛编号 FROM 比赛对照 WHERE 体彩matchId=?', (g['键'],)).fetchone()
+        if row:
+            ids[g['键']] = row[0]
+    rest = [g for g in games if g['键'] not in ids]
+    if rest and fixtures:
+        matched, missing, _ = pair(fixtures, rest, team_book(), check_score=False)
+        for g, f in matched:
+            ids[g['键']] = f['id']
+        out['对不上'] = [dict(比赛=g['键'], 赛事=g['赛事'], 原因=g['原因']) for g in missing]
+    elif rest:
+        out['对不上'] = [dict(比赛=g['键'], 赛事=g['赛事'], 原因='没有可配对的 API 赛程') for g in rest]
+    out['有编号'] = len(ids)
+    before = run.requests
+    for g in games:
+        fid = ids.get(g['键'])
+        if fid is None:
+            continue
+        r = run.call('9.4 首发', '/fixtures', {'id': fid, 'timezone': TZ})
+        if r is None:
+            continue
+        items = r['response'] or []
+        if not items:
+            continue
+        item = items[0]
+        f = fixture_rows([item], known)
+        if f:
+            record_pairs(run.db, [(dict(g, 库比赛ID=None), f[0])], r)
+        store_fixture(run.db, item, r)
+        out['有首发'] += bool(item.get('lineups'))
+    run.db.commit()
+    out['请求数'] = run.requests - before
+    return out
+
+
+# ---------- 9.2 编号、伤停、赔率 ----------
+def store_injuries(db, day, response, teams, result):
+    """只留今日名单的队。teams：API 队编号 -> 球队ID。返回存了几条。"""
+    got, src, n = fetched(result), origin(result), 0
+    for item in response or []:
+        try:
+            tid = int(item['team']['id'])
+            if tid not in teams:
+                continue
+            p = item['player']
+            db.execute('INSERT OR REPLACE INTO 伤停 VALUES (?,?,?,?,?,?,?,?,?,?,?,?)',
+                       (str(day), int(item['fixture']['id']), (item.get('league') or {}).get('id'), tid,
+                        item['team'].get('name'), teams[tid], p.get('id'), p['name'], p.get('type'),
+                        p.get('reason'), src, got))
+            n += 1
+        except (KeyError, TypeError, ValueError):
+            continue
+    return n
+
+
+def store_odds(db, response, result):
+    got, src, n = fetched(result), origin(result), 0
+    for item in response or []:
+        fid = int(item['fixture']['id'])
+        for bm in item.get('bookmakers') or []:
+            for bet in bm.get('bets') or []:
+                for v in bet.get('values') or []:
+                    db.execute('INSERT OR REPLACE INTO 赔率 VALUES (?,?,?,?,?,?,?,?,?,?)',
+                               (fid, bm['id'], bm.get('name'), bet['id'], bet.get('name'), str(v.get('value')),
+                                None if v.get('odd') is None else str(v['odd']), item.get('update'), src, got))
+                    n += 1
+    return n
+
+
+def remaining(client):
+    try:
+        return client.daily_limit - client.used_today()
+    except AttributeError:
+        return None
+
+
+def midday(day, client=None, local=None):
+    """9.2 的接口部分：今天、明天的赛程对编号，伤停，今日名单逐场赔率。存 接口午.json。"""
+    from 接口 import api_football as af
+    folder = Path(local) / str(day) if local else local_day(day)
+    out = dict(日期=str(day), 失败=[], 名单场数=0, 对上=0, 对不上=[], 伤停条数=0, 赔率场数=0, 赔率跳过=0)
+    try:
+        client = client or af.Client()
+    except af.ApiError as exc:
+        out['失败'].append(dict(步骤='全部', 原因=str(exc)))
+        save(folder / '接口午.json', out)
+        return out
+    db = open_db() if local is None else open_db(Path(local) / '接口.db')
+    run = Run(client, db)
+    try:
+        known = leagues()
+        games = list_games(folder / '今日名单.json', set(known.values()))
+        out['名单场数'] = len(games)
+        fixtures = []
+        for d in (day, day + DAY):
+            r = run.call('9.2 编号', '/fixtures', {'date': str(d), 'timezone': TZ})
+            if r:
+                rows = fixture_rows(r['response'], known)
+                fixtures += rows
+                matched, _, _ = pair(rows, games, team_book(), check_score=False)
+                record_pairs(db, matched, r)
+        matched, missing, _ = pair(fixtures, games, team_book(), check_score=False)
+        out['对上'] = len(matched)
+        out['对不上'] = [dict(比赛=g['键'], 赛事=g['赛事'], 主队=g.get('主队'), 客队=g.get('客队'), 原因=g['原因'])
+                       for g in missing]
+        teams = {}
+        for g, f in matched:
+            teams[f['home_id']], teams[f['away_id']] = g['主队ID'], g['客队ID']
+        for d in (day, day + DAY):
+            r = run.call('9.2 伤停', '/injuries', {'date': str(d), 'timezone': TZ})
+            if r:
+                out['伤停条数'] += store_injuries(db, d, r['response'], teams, r)
+        db.commit()
+        left = remaining(client)
+        for n, (g, f) in enumerate(matched):
+            if left is not None and n >= left:
+                out['赔率跳过'] = len(matched) - n
+                out['失败'].append(dict(步骤='赔率', 原因='额度不够，跳过 %d 场' % out['赔率跳过']))
+                break
+            r = run.call('赔率', '/odds', {'fixture': f['id']})
+            if r and store_odds(db, r['response'], r):
+                out['赔率场数'] += 1
+        db.commit()
+    except Exception as exc:
+        out['失败'].append(dict(步骤='9.2', 原因=type(exc).__name__ + ': ' + str(exc)[:300]))
+    finally:
+        db.close()
+    out['失败'] += run.failures
+    out['请求数'] = run.requests
+    save(folder / '接口午.json', out)
+    return out
+
+
+# ---------- 9.3 伤停短表 ----------
+def injury_table(team_id, day, path=API_DB):
+    """两队的 API 伤停短表（球员、类型、原因），给 9.3 的上下文。"""
+    if not Path(path).is_file():
+        return []
+    db = sqlite3.connect(str(path))
+    try:
+        rows = db.execute('SELECT DISTINCT 球员,类型,原因 FROM 伤停 WHERE 球队ID=? AND 查询日期 IN (?,?) '
+                          'ORDER BY 球员', (team_id, str(day), str(day + DAY))).fetchall()
+    except sqlite3.Error:
+        return []
+    finally:
+        db.close()
+    return [dict(球员=p, 类型=t, 原因=r) for p, t, r in rows]

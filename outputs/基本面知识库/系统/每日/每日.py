@@ -57,6 +57,7 @@ def main():
     parser.add_argument('--赛果日',type=date.fromisoformat,help='默认报告日的前一天')
     parser.add_argument('--上限',type=int,default=40,help='当日近况最多球队数，试跑不得超过 40')
     parser.add_argument('--用现有采集',action='store_true',help='使用本机同日快照，避免重复请求或改变试跑口径')
+    parser.add_argument('--不跑接口',action='store_true',help='早、午不调 API-Football（D-031）')
     parser.add_argument('--试跑',action='store_true',help='赛后核指定日体彩完场，不要求历史午档')
     parser.add_argument('--来源定位',type=Path,help='额外的本机逐场赛前稿核句及实际名单网址')
     parser.add_argument('--工作目录',type=Path,help='9.3 的核读工作目录')
@@ -69,10 +70,10 @@ def main():
         # 只跑 API-Football 的部分（D-031），给试跑用：每日.py 接口 早｜午 --日期 … [--赛果日 …]
         from 每日 import 接口
         part=args.网址[0] if args.网址 else ''
-        if part not in ('早',):
-            parser.error('接口后面跟 早（9.1）')
+        if part not in ('早','午'):
+            parser.error('接口后面跟 早（9.1 赛果和 9.4 首发）或 午（9.2 编号、伤停、赔率）')
         day=args.日期; result_day=args.赛果日 or day-DAY
-        r=接口.morning(day,result_day)
+        r=接口.morning(day,result_day) if part=='早' else 接口.midday(day)
         print(json.dumps(r,ensure_ascii=False,indent=1))
         return 0 if not r['失败'] else 4
     if args.步骤=='核读':
@@ -111,10 +112,18 @@ def main():
         r=process(day,capture)
         print('9.1 入库',r['入库'],'双源一致',r['双源一致'],'新增',r['其中新增'],
               '未来赛程',r['未赛场数'],flush=True)
+        if not args.不跑接口:
+            from 每日 import 接口
+            a=接口.morning(day,result_day)
+            print('9.1/9.4 API-Football 请求',a.get('请求数',0),'失败',len(a['失败']),flush=True)
     if step in ('午','全部'):
         left()
         r=read(folder/'今日名单.json') if args.用现有采集 else midday(day)
         print('9.2 场次',len(r['场次']),'球队',len(r['球队']),flush=True)
+        if not args.不跑接口:
+            from 每日 import 接口
+            a=接口.midday(day)
+            print('9.2 API-Football 请求',a.get('请求数',0),'对上',a['对上'],'失败',len(a['失败']),flush=True)
     if step in ('近况','全部'):
         catalog=folder/'今日名单.json'
         if not catalog.is_file():

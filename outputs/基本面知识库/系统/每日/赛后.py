@@ -16,6 +16,7 @@ from 每日.欧足联赛报 import parse as uefa_pdf, played_time
 from 每日.采集 import result_rows
 from 存量赛程 import csv_rows
 from 同场核名 import score_pair
+from 每日.接口 import API_BASE, api_actual, score_api
 
 ROSTER = {r['体彩teamId']:r for r in csv_rows('球队对照表.csv')}
 LEAGUES = {r['中文名']:r['Sportsmole代码'] for r in csv_rows('赛事.csv')}
@@ -378,7 +379,11 @@ def postmatch(day, previous_day, batch, trial=False, locate=None):
                 skip['原文核句或球队身份未证实']+=1
                 continue
             valid.append((c,m))
-        actual_meta,actual=find_actual(source,game,loc,[c['网址'] for c in claims],sports_cache)
+        # D-031：API-Football 有首发的以它为准，Sportsmole 和官网退为第二家。
+        actual_meta,actual=api_actual(game)
+        scorer=score_api if actual else score_one
+        if not actual:
+            actual_meta,actual=find_actual(source,game,loc,[c['网址'] for c in claims],sports_cache)
         notices.append(dict(比赛=gid,赛事=game['赛事'],主队=game['主队'],客队=game['客队'],
                             已核声明=len(valid),忽略字句=dict(skip),实际=actual_meta['url'] if actual else None))
         groups={}
@@ -387,9 +392,9 @@ def postmatch(day, previous_day, batch, trial=False, locate=None):
         for c,m in valid:
             side='主' if c['球队ID']==game['主队ID'] else '客'
             variants=[c['球员'],*c.get('别名',[])]
-            result, note=score_one(variants,actual.get(side) if actual else None)
+            result, note=scorer(variants,actual.get(side) if actual else None)
             scoring_meta=actual_meta
-            if result=='未核' and actual and note.startswith('列于替补'):
+            if result=='未核' and actual and note.startswith('列于替补') and scorer is score_one:
                 if not checked_minutes:
                     supplemental=official_minutes(source,game,actual_meta,actual,loc)
                     checked_minutes=True
@@ -413,7 +418,8 @@ def postmatch(day, previous_day, batch, trial=False, locate=None):
                     actual_meta['checked'] if actual else ''])))
         else:
             rows.extend(groups.values())
-    urls={r[k] for r in rows for k in ('声明来源','实际来源') if r[k]}
+    # API-Football 不经网页访问流水，不进外链自查。
+    urls={r[k] for r in rows for k in ('声明来源','实际来源') if r[k] and not r[k].startswith(API_BASE)}
     proofs = visit_index(urls)
     if urls!=proofs.keys():
         raise Blocker('赛后来源外链自查缺记录：'+', '.join(sorted(urls-proofs.keys())))

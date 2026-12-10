@@ -376,7 +376,8 @@ def process(day, capture):
                     row['差异行']+=1
                     mismatches.append(dict(赛事=league,球队=team,差异=dif,说明=reason))
     source_counts = Counter('体彩加球探' if TC in channels else
-                            '本机文件加球探' if FD in channels else PROVISIONAL
+                            '本机文件加球探' if FD in channels else
+                            'API加球探' if 'API-Football' in channels else PROVISIONAL
                             for _,channels in after.values())
     result = dict(入库=len(after),双源一致=len(after)-source_counts[PROVISIONAL],
                   来源计数=dict(source_counts),其中新增=len(after.keys()-before.keys()),已在库=len(before),

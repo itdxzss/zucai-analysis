@@ -41,6 +41,7 @@ class FakeClient:
         self.answers, self.stopped, self.calls = answers, None, []
 
     def request(self, endpoint, params):
+        params = {k: str(v) for k, v in params.items()}  # 和真客户端一样
         self.calls.append((endpoint, params))
         body = self.answers[(endpoint, tuple(sorted(params.items())))]
         return dict(ok=not body.get('errors'), errors=body.get('errors') or [], response=body.get('response'),
@@ -168,8 +169,8 @@ class MorningTest(unittest.TestCase):
             orig = J.team_book
             J.team_book = lambda: BOOK
             try:
-                out, items = J.results_step(run, date(2026, 12, 9), tmp / '知识库.db', KNOWN)
-                again, _ = J.results_step(run, date(2026, 12, 9), tmp / '知识库.db', KNOWN)
+                out, items, _ = J.results_step(run, date(2026, 12, 9), tmp / '知识库.db', KNOWN)
+                again, _, _ = J.results_step(run, date(2026, 12, 9), tmp / '知识库.db', KNOWN)
             finally:
                 J.team_book = orig
             self.assertEqual((1, 1, 1, 2), (out['三家一致'], out['两家一致'], out['升级'], out['对上']))
@@ -208,6 +209,143 @@ class MorningTest(unittest.TestCase):
         run = J.Run(FakeClient({}), None, budget=0)
         self.assertIsNone(run.call('赔率', '/odds', {'fixture': 1}))
         self.assertIn('跳过', run.failures[0]['原因'])
+
+
+def detail(fid, home=(42, 'Arsenal'), away=(33, 'Manchester United')):
+    """造一条 /fixtures?id= 的 response 元素：首发、替补、换人事件、统计、球员。"""
+    item = fx(fid, 39, '2026-12-09T20:00:00+08:00', home, away, (1, 0))
+    def team(t, prefix):
+        start = [dict(player=dict(id=i, name='%s. Start%d' % (prefix, i), number=i, pos='M')) for i in range(1, 12)]
+        bench = [dict(player=dict(id=100 + i, name='%s. Bench%d' % (prefix, i), number=20 + i, pos='F')) for i in range(1, 4)]
+        return dict(team=dict(id=t[0], name=t[1]), startXI=start, substitutes=bench)
+    item['lineups'] = [team(home, 'A'), team(away, 'B')]
+    item['lineups'][0]['startXI'][0]['player']['name'] = 'B. Saka'
+    item['lineups'][0]['substitutes'][0]['player']['name'] = 'G. Jesus'
+    item['events'] = [dict(time=dict(elapsed=60, extra=None), team=dict(id=42, name='Arsenal'),
+                           player=dict(id=1, name='B. Saka'), assist=dict(id=101, name='G. Jesus'),
+                           type='subst', detail='Substitution 1', comments=None)]
+    item['statistics'] = [dict(team=dict(id=42, name='Arsenal'), statistics=[dict(type='expected_goals', value='1.20')])]
+    item['players'] = [dict(team=dict(id=33, name='Manchester United'), players=[
+        dict(player=dict(id=102, name='B. Bench2'), statistics=[dict(games=dict(minutes=5, substitute=True))])])]
+    return item
+
+
+class LineupTest(unittest.TestCase):
+    def actual(self, tmp):
+        db = J.open_db(Path(tmp) / '接口.db')
+        J.store_fixture(db, detail(77), dict(时间UTC='2026-12-10T01:00:00+00:00', 端点='/fixtures'))
+        J.store_fixture(db, detail(77), dict(时间UTC='2026-12-10T01:00:00+00:00', 端点='/fixtures'))  # 重跑不重复
+        db.execute("INSERT INTO 比赛对照(API比赛编号,赛事,API联赛编号,主队API编号,客队API编号,体彩matchId,来源,获取时间) "
+                   "VALUES (77,'英超',39,42,33,'5001','t','2026-12-10T09:00:00+08:00')")
+        db.commit()
+        self.assertEqual(1, db.execute("SELECT COUNT(*) FROM 事件 WHERE 类型='subst'").fetchone()[0])
+        self.assertEqual(('1.20',), db.execute("SELECT 数值 FROM 比赛统计 WHERE 项目='expected_goals'").fetchone())
+        db.close()
+        return J.api_actual(dict(比赛='5001'), Path(tmp) / '接口.db')
+
+    def test_lineup_and_subs(self):
+        with TemporaryDirectory() as tmp:
+            meta, actual = self.actual(tmp)
+            self.assertEqual('https://v3.football.api-sports.io/fixtures?id=77', meta['url'])
+            self.assertEqual(11, len(actual['主']['首发']))
+            self.assertEqual(['G. Jesus'], actual['主']['替补登场'])  # 换人事件
+            self.assertEqual(['B. Bench2'], actual['客']['替补登场'])  # 球员统计有分钟
+            self.assertTrue(actual['主']['完整'])
+            self.assertEqual((None, None), J.api_actual(dict(比赛='9999'), Path(tmp) / '接口.db'))
+
+    def test_score_by_surname(self):
+        with TemporaryDirectory() as tmp:
+            _, actual = self.actual(tmp)
+            home = actual['主']
+            self.assertEqual('错', J.score_api(['Bukayo Saka'], home)[0])  # 首发
+            self.assertEqual('错', J.score_api(['Gabriel Jesus'], home)[0])  # 替补登场
+            self.assertEqual('对', J.score_api(['A. Bench2'], home)[0])  # 替补没上
+            self.assertEqual('对', J.score_api(['Martin Odegaard'], home)[0])  # 名单里没有
+            self.assertEqual('未核', J.score_api(['Bob Sakamoto'], home)[0])  # 写法相近，拿不准
+            mono = dict(home, 首发=home['首发'][1:] + ['Rodrygo'])
+            self.assertEqual('错', J.score_api(['Rodrygo'], mono)[0])
+            self.assertEqual('未核', J.score_api(['Rodrygo Goes'], mono)[0])  # 只有一个名字，拿不准
+            self.assertEqual('未核', J.score_api(['Saka'], None)[0])
+            twins = dict(home, 首发=home['首发'] + ['K. Saka'])
+            self.assertEqual('未核', J.score_api(['Saka'], twins)[0])  # 同姓两人
+            self.assertEqual('错', J.score_api(['Bukayo Saka'], twins)[0])  # 首字母分得开
+
+    def test_lineups_step_pairs_from_date_response(self):
+        with TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            (tmp / 'list.json').write_text(__import__('json').dumps(dict(场次=[
+                dict(比赛='5001', 赛事='英超', 开球='2026-12-09T20:00:00+08:00', 主队ID='1', 客队ID='2'),
+                dict(比赛='5002', 赛事='英超', 开球='2026-12-09T20:00:00+08:00', 主队ID='3', 客队ID='4')])))
+            client = FakeClient({('/fixtures', (('id', '77'), ('timezone', J.TZ))): dict(response=[detail(77)])})
+            run = J.Run(client, J.open_db(tmp / '接口.db'))
+            fixtures = J.fixture_rows([detail(77)], KNOWN)
+            orig = J.team_book
+            J.team_book = lambda: BOOK
+            try:
+                out = J.lineups_step(run, date(2026, 12, 9), fixtures, tmp / 'list.json', KNOWN)
+            finally:
+                J.team_book = orig
+            self.assertEqual((2, 1, 1, 1), (out['名单场数'], out['有编号'], out['有首发'], out['请求数']))
+            self.assertEqual(['5002'], [m['比赛'] for m in out['对不上']])
+            self.assertEqual(('5001',), run.db.execute('SELECT 体彩matchId FROM 比赛对照 WHERE API比赛编号=77').fetchone())
+
+
+class MiddayTest(unittest.TestCase):
+    def test_ids_injuries_odds_and_quota_order(self):
+        with TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            (tmp / '2026-12-10').mkdir()
+            (tmp / '2026-12-10/今日名单.json').write_text(__import__('json').dumps(dict(场次=[
+                dict(比赛='6001', 赛事='英超', 开球='2026-12-10T20:00:00+08:00', 主队ID='1', 客队ID='2'),
+                dict(比赛='6002', 赛事='英冠', 开球='2026-12-11T03:00:00+08:00', 主队ID='3', 客队ID='4')])))
+            today = [fx(81, 39, '2026-12-10T20:00:00+08:00', (42, 'Arsenal'), (33, 'Man United'))]
+            tomorrow = [fx(82, 40, '2026-12-11T03:00:00+08:00', (63, 'Leeds'), (64, 'Hull'))]
+            inj = [dict(player=dict(id=5, name='B. Saka', type='Missing Fixture', reason='Knee Injury'),
+                        team=dict(id=42, name='Arsenal'), fixture=dict(id=81), league=dict(id=39)),
+                   dict(player=dict(id=6, name='X. Other', type='Questionable', reason='Illness'),
+                        team=dict(id=999, name='Other'), fixture=dict(id=90), league=dict(id=39))]
+            odds = [dict(fixture=dict(id=81), update='2026-12-10T03:00:00+00:00', bookmakers=[
+                dict(id=4, name='Pinnacle', bets=[dict(id=1, name='Match Winner', values=[
+                    dict(value='Home', odd='1.80'), dict(value='Draw', odd='3.60'), dict(value='Away', odd='4.50')])])])]
+            P = lambda **k: tuple(sorted((a, str(b)) for a, b in k.items()))
+            client = FakeClient({
+                ('/fixtures', P(date='2026-12-10', timezone=J.TZ)): dict(response=today),
+                ('/fixtures', P(date='2026-12-11', timezone=J.TZ)): dict(response=tomorrow),
+                ('/injuries', P(date='2026-12-10', timezone=J.TZ)): dict(response=inj),
+                ('/injuries', P(date='2026-12-11', timezone=J.TZ)): dict(response=[]),
+                ('/odds', P(fixture=81)): dict(response=odds),
+                ('/odds', P(fixture=82)): dict(response=[]),
+            })
+            client.daily_limit, client.used_today = 90, lambda: 89  # 只剩 1 次：赔率只跑 1 场
+            orig = J.team_book
+            J.team_book = lambda: BOOK
+            try:
+                out = J.midday(date(2026, 12, 10), client, tmp)
+            finally:
+                J.team_book = orig
+            self.assertEqual((2, 2, 1, 1, 1), (out['名单场数'], out['对上'], out['伤停条数'], out['赔率场数'], out['赔率跳过']))
+            self.assertEqual('赔率', out['失败'][0]['步骤'])
+            self.assertEqual(5, out['请求数'])
+            db = sqlite3.connect(tmp / '接口.db')
+            self.assertEqual(3, db.execute('SELECT COUNT(*) FROM 赔率').fetchone()[0])
+            self.assertEqual({('6001',), ('6002',)}, set(db.execute('SELECT 体彩matchId FROM 比赛对照')))
+            db.close()
+            short = J.injury_table('1', date(2026, 12, 10), tmp / '接口.db')
+            self.assertEqual([dict(球员='B. Saka', 类型='Missing Fixture', 原因='Knee Injury')], short)
+            self.assertEqual([], J.injury_table('2', date(2026, 12, 10), tmp / '接口.db'))
+
+
+class ReportTest(unittest.TestCase):
+    def test_report_has_failures_and_no_odds(self):
+        from 每日.日报 import api_section
+        self.assertEqual([], api_section(None, None))
+        text = '\n'.join(api_section(dict(请求数=1, 失败=[dict(步骤='9.1 赛果', 请求='/fixtures', 原因='到上限')]),
+                                      dict(请求数=2, 名单场数=1, 对上=0, 伤停条数=0, 赔率场数=0, 赔率跳过=0,
+                                           对不上=[dict(比赛='6001', 赛事='英超', 原因='API 没有同场')], 失败=[])))
+        self.assertIn('共请求 3 次', text)
+        self.assertIn('### 失败', text)
+        self.assertIn('到上限', text)
+        self.assertIn('6001', text)
 
 
 if __name__ == '__main__':
