@@ -1,0 +1,61 @@
+{
+  "image": {
+    "id": "280343300_05",
+    "group": "相遇",
+    "series": "进球",
+    "path": "原图/2026-11-20/280343300_05.jpg",
+    "title": "五月花 稳中求胜 相遇",
+    "post_id": "280343300",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "793884a7389b3151296ba6ebf4b467c56fa625f56d5032fc0d882e174c1eaa36",
+    "duplicate_of": null,
+    "header": "相遇 单吊",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "相遇 单吊",
+    "today": [
+      "11.20. | 008 | 2球 | 1000 | 3450 | 相遇"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "793884a7389b3151296ba6ebf4b467c56fa625f56d5032fc0d882e174c1eaa36",
+    "plans": [
+      {
+        "group": "相遇",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "008 2球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3450,
+        "odds": null,
+        "note": "本图题头相遇单吊。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280413780_05"
+}

@@ -1,0 +1,77 @@
+{
+  "image": {
+    "id": "280276119_02",
+    "group": "天赋吉运",
+    "series": "2.0",
+    "path": "原图/2026-11-20/280276119_02.png",
+    "title": "老湾吉运，其他休息",
+    "post_id": "280276119",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "a6cad7d43f263d2a6871cc77d40072d887710fde2fa2692c7087a4f05321d3a9",
+    "duplicate_of": null,
+    "header": "Bakshal",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "Bakshal",
+    "today": [
+      "11月20日 | 5006胜胜+5008（2/3球） | 1000 | 2000 | 吉运来"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a6cad7d43f263d2a6871cc77d40072d887710fde2fa2692c7087a4f05321d3a9",
+    "plans": [
+      {
+        "group": "天赋吉运",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "006 胜胜 + 008 2、3球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2000,
+        "odds": null,
+        "note": "表中5006和5008首位5为周五，选号与实票对应。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280413784_02"
+}

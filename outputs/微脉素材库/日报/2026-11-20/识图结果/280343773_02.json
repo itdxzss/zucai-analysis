@@ -1,0 +1,117 @@
+{
+  "image": {
+    "id": "280343773_02",
+    "group": "豫北老弟",
+    "series": "20.0赔率",
+    "path": "原图/2026-11-20/280343773_02.jpg",
+    "title": "豫北小老弟",
+    "post_id": "280343773",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "f7861ca142b24137cc371b437e3eba03ec48ffa73b1e721994c8357b8f789141",
+    "duplicate_of": null,
+    "header": "豫北小老弟聊球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "豫北老弟",
+      "series": "20.0赔率",
+      "sport": "足球",
+      "raw": "007 平平 + 008 平胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "平平",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "平胜",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 19400,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280343773_02",
+      "images": [
+        "280343773_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "豫北小老弟聊球",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f7861ca142b24137cc371b437e3eba03ec48ffa73b1e721994c8357b8f789141",
+    "plans": [
+      {
+        "group": "豫北老弟",
+        "series": "20.0赔率",
+        "sport": "足球",
+        "raw": "007 平平 + 008 平胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "平平",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 19400,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

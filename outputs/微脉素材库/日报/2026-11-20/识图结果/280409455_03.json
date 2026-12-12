@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280409455_03",
+    "group": "杰哥球探",
+    "series": "精选进球",
+    "path": "原图/2026-11-20/280409455_03.jpg",
+    "title": "武杰",
+    "post_id": "280409455",
+    "received": null,
+    "published": "2026-11-20 12:50",
+    "sha256": "812b1d9c54ff1117633b009f0af2e87677961080655002f547543a6e0cf8d33f",
+    "duplicate_of": null,
+    "header": "精选进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "杰哥球探",
+      "series": "精选进球",
+      "sport": "足球",
+      "raw": "008 2、3球",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1725,
+      "odds": null,
+      "note": "微脉发帖名武杰，四张图上方均明印杰哥球探，按表头和各自系列列账。",
+      "printed": null,
+      "unclear": [],
+      "id": "280409455_03",
+      "images": [
+        "280409455_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 12:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "精选进球",
+    "today": [
+      "11月20号 | 008 二三球 | 1000 | 1725 | 祝红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "812b1d9c54ff1117633b009f0af2e87677961080655002f547543a6e0cf8d33f",
+    "plans": [
+      {
+        "group": "杰哥球探",
+        "series": "精选进球",
+        "sport": "足球",
+        "raw": "008 2、3球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1725,
+        "odds": null,
+        "note": "微脉发帖名武杰，四张图上方均明印杰哥球探，按表头和各自系列列账。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

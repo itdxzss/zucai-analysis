@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280343780_03",
+    "group": "小闫甄选",
+    "series": "足球3.0",
+    "path": "原图/2026-11-20/280343780_03.jpg",
+    "title": "小闫甄选",
+    "post_id": "280343780",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "ca26aa2260b88648aa14fe8974e343f826b269e143b4454bc670d01f807d80d6",
+    "duplicate_of": null,
+    "header": "鹽期",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小闫甄选",
+      "series": "足球3.0",
+      "sport": "足球",
+      "raw": "004 让负 + 006 让负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3745,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280343780_03",
+      "images": [
+        "280343780_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "鹽期",
+    "today": [
+      "11.20 | 5004让负5006让负 | 1000 | 3745 | 小闫"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "5004让负5006让负",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "006",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3745.0,
+      "odds": null,
+      "printed": "小闫",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "ca26aa2260b88648aa14fe8974e343f826b269e143b4454bc670d01f807d80d6",
+    "plans": [
+      {
+        "group": "小闫甄选",
+        "series": "足球3.0",
+        "sport": "足球",
+        "raw": "004 让负 + 006 让负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3745,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

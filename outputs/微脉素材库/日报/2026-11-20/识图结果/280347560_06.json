@@ -1,0 +1,160 @@
+{
+  "image": {
+    "id": "280347560_06",
+    "group": "辰彩",
+    "series": "2.0",
+    "path": "原图/2026-11-20/280347560_06.jpg",
+    "title": "辰彩",
+    "post_id": "280347560",
+    "received": null,
+    "published": "2026-11-20 20:06",
+    "sha256": "4b618423d5b04a1d57ff5a1c15223e7ace014dcbf84558a2ceacc3f15d9ba9f0",
+    "duplicate_of": null,
+    "header": "辰彩足球 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "辰彩",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "005 让负 + 008 胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1975,
+      "odds": null,
+      "note": "晚场新增，以晚图时间登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280347560_06-2",
+      "images": [
+        "280347560_06"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:06",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "辰彩足球 2.0",
+    "today": [
+      "11月20日 | 001胜003胜 | 1000 | 1875 | 期待",
+      "11月20日 | 005让负008胜 | 1000 | 1975 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4b618423d5b04a1d57ff5a1c15223e7ace014dcbf84558a2ceacc3f15d9ba9f0",
+    "plans": [
+      {
+        "group": "辰彩",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "001 胜 + 003 胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1875,
+        "odds": null,
+        "note": "早场重发，同日早图已有原单。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "辰彩",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "005 让负 + 008 胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1975,
+        "odds": null,
+        "note": "晚场新增，以晚图时间登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280412533_04"
+}

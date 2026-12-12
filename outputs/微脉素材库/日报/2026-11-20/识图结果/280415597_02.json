@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280415597_02",
+    "group": "帽子戏法",
+    "series": "3.0",
+    "path": "原图/2026-11-20/280415597_02.jpg",
+    "title": "帽子戏法",
+    "post_id": "280415597",
+    "received": null,
+    "published": "2026-11-20 16:42",
+    "sha256": "7eca7b8e1a32a26d4869c6b6843b6e45d70f24f98633800888b716c8816a35e6",
+    "duplicate_of": null,
+    "header": "帽子戏法3.D | 祝启",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "帽子戏法",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "007 双平 + 008 胜胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3100,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280415597_02",
+      "images": [
+        "280415597_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 16:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "帽子戏法3.D | 祝启",
+    "today": [
+      "11.20 | 007双平 | 008胜胜 | 1000 | 3100 | 祝红"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007双平 | 008胜胜",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3100.0,
+      "odds": null,
+      "printed": "祝红",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "7eca7b8e1a32a26d4869c6b6843b6e45d70f24f98633800888b716c8816a35e6",
+    "plans": [
+      {
+        "group": "帽子戏法",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "007 双平 + 008 胜胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3100,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

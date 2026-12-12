@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280422315_04",
+    "group": "课代表",
+    "series": "进球",
+    "path": "原图/2026-11-20/280422315_04.jpg",
+    "title": "课代表",
+    "post_id": "280422315",
+    "received": null,
+    "published": "2026-11-20 20:06",
+    "sha256": "5a280a4324200f33fbb853bafce90efca8c942a898500e54289b80c8e29b63e1",
+    "duplicate_of": null,
+    "header": "课代表进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "课代表",
+      "series": "进球",
+      "sport": "足球",
+      "raw": "008 3、4球",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 200,
+      "odds": null,
+      "note": "按表头百元或千元SP记录报价基数，非实投。",
+      "printed": null,
+      "unclear": [],
+      "id": "280422315_04",
+      "images": [
+        "280422315_04"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:06",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "课代表进球",
+    "today": [
+      "11月20日 | 008 3.4球 | 200 | 课代表红单"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "5a280a4324200f33fbb853bafce90efca8c942a898500e54289b80c8e29b63e1",
+    "plans": [
+      {
+        "group": "课代表",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "008 3、4球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 200,
+        "odds": null,
+        "note": "按表头百元或千元SP记录报价基数，非实投。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

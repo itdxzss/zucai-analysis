@@ -1,0 +1,93 @@
+{
+  "image": {
+    "id": "280276121_04",
+    "group": "百灵鸟",
+    "series": "双球",
+    "path": "原图/2026-11-20/280276121_04.jpg",
+    "title": "胜利，百灵鸟",
+    "post_id": "280276121",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "360402a08f2d5ffa654c4886cbccbf9673d7f3713b746113f610f0d879583b8c",
+    "duplicate_of": null,
+    "header": "百灵鸟双球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "百灵鸟双球",
+    "today": [
+      "11月20日 | 005/34球 | 1000 | 1887"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005/34球",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "34球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1887.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "360402a08f2d5ffa654c4886cbccbf9673d7f3713b746113f610f0d879583b8c",
+    "plans": [
+      {
+        "group": "百灵鸟",
+        "series": "双球",
+        "sport": "足球",
+        "raw": "005 3、4球",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1887,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280413785_04"
+}

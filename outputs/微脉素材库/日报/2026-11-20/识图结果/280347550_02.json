@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280347550_02",
+    "group": "上岸",
+    "series": "二串一",
+    "path": "原图/2026-11-20/280347550_02.jpg",
+    "title": "上岸",
+    "post_id": "280347550",
+    "received": null,
+    "published": "2026-11-20 20:06",
+    "sha256": "57ea4268ab472f519aa01d456b03cdd6a2c929df4ad7667a21e1806dd49d4642",
+    "duplicate_of": null,
+    "header": "上岸",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "上岸",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "005 让负 + 006 让负",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 35800,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280347550_02",
+      "images": [
+        "280347550_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:06",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "上岸",
+    "today": [
+      "11月20日 | 005让负 006让负 | 10000 | 35800"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005让负006让负",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "006",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 35800.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "57ea4268ab472f519aa01d456b03cdd6a2c929df4ad7667a21e1806dd49d4642",
+    "plans": [
+      {
+        "group": "上岸",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "005 让负 + 006 让负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 35800,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

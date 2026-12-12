@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280419371_03",
+    "group": "阳光里",
+    "series": "让平二串",
+    "path": "原图/2026-11-20/280419371_03.jpg",
+    "title": "阳光里",
+    "post_id": "280419371",
+    "received": null,
+    "published": "2026-11-20 18:38",
+    "sha256": "4b615017c901a5253b7cb835cdc6a7d6c290a4a92d8de1f582d9e836a11f86fa",
+    "duplicate_of": null,
+    "header": "06月23日 | 047让平048让平 | 1000 | 11170 | 阳光里",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "阳光里",
+      "series": "让平二串",
+      "sport": "足球",
+      "raw": "005 平 + 008 让平",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 11390,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280419371_03",
+      "images": [
+        "280419371_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:38",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "06月23日 | 047让平048让平 | 1000 | 11170 | 阳光里",
+    "today": [
+      "11月20日 | 005平008让平 | 1000 | 11390"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005平008让平",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 11390.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "4b615017c901a5253b7cb835cdc6a7d6c290a4a92d8de1f582d9e836a11f86fa",
+    "plans": [
+      {
+        "group": "阳光里",
+        "series": "让平二串",
+        "sport": "足球",
+        "raw": "005 平 + 008 让平",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 11390,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

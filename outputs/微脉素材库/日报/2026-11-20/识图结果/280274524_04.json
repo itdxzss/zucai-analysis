@@ -1,0 +1,120 @@
+{
+  "image": {
+    "id": "280274524_04",
+    "group": "福地",
+    "series": "比分",
+    "path": "原图/2026-11-20/280274524_04.jpg",
+    "title": "福地",
+    "post_id": "280274524",
+    "received": null,
+    "published": "2026-11-20 16:42",
+    "sha256": "d99d7699ddffe9ad482a203de2d69b36647abaa7c759d29d779db35430d53180",
+    "duplicate_of": null,
+    "header": "福地比分",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "福地",
+      "series": "比分",
+      "sport": "足球",
+      "raw": "003 2:0/0:0",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "2:0/0:0",
+          "main": [
+            [
+              "CRS",
+              "2:0"
+            ],
+            [
+              "CRS",
+              "0:0"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4815,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280274524_04",
+      "images": [
+        "280274524_04",
+        "280276140_04"
+      ],
+      "received": null,
+      "published": "2026-11-20 16:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280274524_04",
+          "published": "2026-11-20 16:42",
+          "shown_stake": 1000,
+          "shown_amount": 4815,
+          "odds": null
+        },
+        {
+          "id": "280276140_04",
+          "published": "2026-11-20 17:43",
+          "shown_stake": 1000,
+          "shown_amount": 4815,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "福地比分",
+    "today": [
+      "11月20日 | 003鹿岛鹿角TS清水鼓动 | 2比o和0比0 | 1000 | 4815"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d99d7699ddffe9ad482a203de2d69b36647abaa7c759d29d779db35430d53180",
+    "plans": [
+      {
+        "group": "福地",
+        "series": "比分",
+        "sport": "足球",
+        "raw": "003 2:0/0:0",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "2:0/0:0",
+            "main": [
+              [
+                "CRS",
+                "2:0"
+              ],
+              [
+                "CRS",
+                "0:0"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4815,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

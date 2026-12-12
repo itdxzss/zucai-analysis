@@ -1,0 +1,66 @@
+{
+  "image": {
+    "id": "280347778_01",
+    "group": "狼图腾",
+    "series": "总进0",
+    "path": "原图/2026-11-20/280347778_01.jpg",
+    "title": "狼图腾",
+    "post_id": "280347778",
+    "received": null,
+    "published": "2026-11-20 20:14",
+    "sha256": "e2b5c646775b334d0f4d92220cf4035a04c533ef7f14494dd1b5922ac1766930",
+    "duplicate_of": null,
+    "header": "狠图腾",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "狠图腾",
+    "today": [
+      "11.20 | 003 | 2.3球 | 1000 | 1760 | 狼图腾"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e2b5c646775b334d0f4d92220cf4035a04c533ef7f14494dd1b5922ac1766930",
+    "plans": [
+      {
+        "group": "狼图腾",
+        "series": "总进0",
+        "sport": "足球",
+        "raw": "003 2、3球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1760,
+        "odds": null,
+        "note": "原图早场栏，按早发同选查重。末行另标11.21 005 2、3球 1000/2160，留原文，不补入本日。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280270482_03"
+}

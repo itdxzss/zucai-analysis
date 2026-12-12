@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280274531_02",
+    "group": "花园",
+    "series": "足球半全场",
+    "path": "原图/2026-11-20/280274531_02.jpg",
+    "title": "花园系列",
+    "post_id": "280274531",
+    "received": null,
+    "published": "2026-11-20 16:42",
+    "sha256": "2a90e7a12537902de0155cd769487e373906511a3d6fbc5382e788811b9fbb46",
+    "duplicate_of": null,
+    "header": "花园",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "花园",
+      "series": "足球半全场",
+      "sport": "足球",
+      "raw": "008 胜胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1820,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280274531_02",
+      "images": [
+        "280274531_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 16:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "花园",
+    "today": [
+      "11月20 | 5008胜胜 | 1000 | 1820 | 待中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "5008胜胜",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1820.0,
+      "odds": null,
+      "printed": "待中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "2a90e7a12537902de0155cd769487e373906511a3d6fbc5382e788811b9fbb46",
+    "plans": [
+      {
+        "group": "花园",
+        "series": "足球半全场",
+        "sport": "足球",
+        "raw": "008 胜胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1820,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

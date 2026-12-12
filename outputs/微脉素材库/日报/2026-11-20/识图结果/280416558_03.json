@@ -1,0 +1,81 @@
+{
+  "image": {
+    "id": "280416558_03",
+    "group": "浩哥",
+    "series": "自购",
+    "path": "原图/2026-11-20/280416558_03.jpg",
+    "title": "颖宝，浩哥，传奇篮球",
+    "post_id": "280416558",
+    "received": null,
+    "published": "2026-11-20 17:11",
+    "sha256": "10e00634439343dbe18b93949d7e4bd96f16b9906a5be3c61fc826934bf3cd74",
+    "duplicate_of": null,
+    "header": "休型 | 舒行",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "休型 | 舒行",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "10e00634439343dbe18b93949d7e4bd96f16b9906a5be3c61fc826934bf3cd74",
+    "plans": [
+      {
+        "group": "浩哥",
+        "series": "自购",
+        "sport": "足球",
+        "raw": "002 胜 + 007 双平",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": null,
+        "odds": null,
+        "note": "同图两票均002胜，007平52元返216.32元、007主让一平48元返215.04元，合为双平。",
+        "shown_amount_text": "215.04-216.32",
+        "ticket_of": "280416558_02",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "280416558_02",
+    "prior_reason": "票面与原表查重"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ],
+  "reference": "280416558_02"
+}

@@ -1,0 +1,75 @@
+{
+  "image": {
+    "id": "280271665_05",
+    "group": "追梦",
+    "series": "3.0",
+    "path": "原图/2026-11-20/280271665_05.jpg",
+    "title": "木鱼石，追梦",
+    "post_id": "280271665",
+    "received": null,
+    "published": "2026-11-20 14:15",
+    "sha256": "7ab3c18e8ebab589eeb610dbb613a967b5c605844a15fec275cc309f93ff3475",
+    "duplicate_of": null,
+    "header": "追梦",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "无当日方案",
+  "vision": {
+    "header": "追梦",
+    "today": [
+      "11.20 | 本71900 近7100 | 1000 | 3740"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7ab3c18e8ebab589eeb610dbb613a967b5c605844a15fec275cc309f93ff3475",
+    "plans": [],
+    "superseded_by": "280412538_01",
+    "superseded_choices": [
+      {
+        "group": "追梦",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "00让负006让平",
+        "legs": [
+          {
+            "number": "00",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3740,
+        "odds": null,
+        "note": "原图首场只印00。后帖更正。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "no_plan_reason": "追梦首版00让负、006让平，15:26发帖以此为准，改为004让负、006让负。",
+    "prior_reason": "逐图核对"
+  }
+}

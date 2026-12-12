@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "280413789_01",
+    "group": "奥力给",
+    "series": "稳胆",
+    "path": "原图/2026-11-20/280413789_01.jpg",
+    "title": "奥力给",
+    "post_id": "280413789",
+    "received": null,
+    "published": "2026-11-20 15:57",
+    "sha256": "6d861a5a03a15c7b7507fc827c82e02784c25b5e2d217f39a54f01e0e417f1a3",
+    "duplicate_of": null,
+    "header": "奥力给稳胆 | 仅供参考",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "奥力给",
+      "series": "稳胆",
+      "sport": "足球",
+      "raw": "008 胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1388,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280413789_01",
+      "images": [
+        "280413789_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 15:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "奥力给稳胆 | 仅供参考",
+    "today": [
+      "11月20日 | 008 | 主胜 | 1000 | 1388 | 奥力给球球"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "6d861a5a03a15c7b7507fc827c82e02784c25b5e2d217f39a54f01e0e417f1a3",
+    "plans": [
+      {
+        "group": "奥力给",
+        "series": "稳胆",
+        "sport": "足球",
+        "raw": "008 胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1388,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

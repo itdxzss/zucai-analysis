@@ -1,0 +1,120 @@
+{
+  "image": {
+    "id": "280420595_01",
+    "group": "超级狐狸",
+    "series": "超级狐狸",
+    "path": "原图/2026-11-20/280420595_01.jpg",
+    "title": "半只狐狸",
+    "post_id": "280420595",
+    "received": null,
+    "published": "2026-11-20 19:11",
+    "sha256": "3026355a1878996e783f4c928857f7f1691046394f82c8f9c56b01f1d0e8a26f",
+    "duplicate_of": null,
+    "header": "超级狐狸",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "超级狐狸",
+      "series": "超级狐狸",
+      "sport": "足球",
+      "raw": "007 平 + 008 让平",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 9680,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280420595_01",
+      "images": [
+        "280420595_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 19:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "超级狐狸",
+    "today": [
+      "11月20日 | 001平 | 003让平 | 1000 | 10240 | 19",
+      "11月20日 | 007平008让平 | 1000 | 9680 | 直接打"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3026355a1878996e783f4c928857f7f1691046394f82c8f9c56b01f1d0e8a26f",
+    "plans": [
+      {
+        "group": "超级狐狸",
+        "series": "超级狐狸",
+        "sport": "足球",
+        "raw": "007 平 + 008 让平",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 9680,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

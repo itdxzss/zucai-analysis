@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280418731_05",
+    "group": "任姓小姐姐",
+    "series": "10.0抄底",
+    "path": "原图/2026-11-20/280418731_05.jpg",
+    "title": "任姓小姐姐",
+    "post_id": "280418731",
+    "received": null,
+    "published": "2026-11-20 18:10",
+    "sha256": "85836c86fa25eb72a10d670c301e5ed7c3d6997302ada6a6556d3c2c6e7bfab7",
+    "duplicate_of": null,
+    "header": "千",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "任姓小姐姐",
+      "series": "10.0抄底",
+      "sport": "足球",
+      "raw": "007 平 + 008 平胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "平胜",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 13000,
+      "odds": null,
+      "note": "官方千元SP报价。",
+      "printed": null,
+      "unclear": [],
+      "id": "280418731_05",
+      "images": [
+        "280418731_05"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "千",
+    "today": [
+      "11月20日 | 007平008平胜 | 13000 | 原单间隔28期"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "85836c86fa25eb72a10d670c301e5ed7c3d6997302ada6a6556d3c2c6e7bfab7",
+    "plans": [
+      {
+        "group": "任姓小姐姐",
+        "series": "10.0抄底",
+        "sport": "足球",
+        "raw": "007 平 + 008 平胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 13000,
+        "odds": null,
+        "note": "官方千元SP报价。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

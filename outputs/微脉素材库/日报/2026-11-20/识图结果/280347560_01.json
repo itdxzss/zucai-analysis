@@ -1,0 +1,136 @@
+{
+  "image": {
+    "id": "280347560_01",
+    "group": "辰彩",
+    "series": "二三球",
+    "path": "原图/2026-11-20/280347560_01.jpg",
+    "title": "辰彩",
+    "post_id": "280347560",
+    "received": null,
+    "published": "2026-11-20 20:06",
+    "sha256": "817ce3b6563fc7471c901f2e3eae685237fd060c03d45f512a308937d4385e85",
+    "duplicate_of": null,
+    "header": "辰彩足球 二三球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "辰彩",
+      "series": "二三球",
+      "sport": "足球",
+      "raw": "007 2、3球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1650,
+      "odds": null,
+      "note": "晚场新增，以晚图时间登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280347560_01-2",
+      "images": [
+        "280347560_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:06",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "辰彩足球 二三球",
+    "today": [
+      "11月20日 | 003 二三球 | 1000 | 1825 | 期待",
+      "11月20日 | 007 二三球 | 1000 | 1650 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "817ce3b6563fc7471c901f2e3eae685237fd060c03d45f512a308937d4385e85",
+    "plans": [
+      {
+        "group": "辰彩",
+        "series": "二三球",
+        "sport": "足球",
+        "raw": "003 2、3球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1825,
+        "odds": null,
+        "note": "早场重发，同日早图已有原单。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "辰彩",
+        "series": "二三球",
+        "sport": "足球",
+        "raw": "007 2、3球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1650,
+        "odds": null,
+        "note": "晚场新增，以晚图时间登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280412533_01"
+}

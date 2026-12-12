@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280416558_01",
+    "group": "颖宝",
+    "series": "半全场",
+    "path": "原图/2026-11-20/280416558_01.jpg",
+    "title": "颖宝，浩哥，传奇篮球",
+    "post_id": "280416558",
+    "received": null,
+    "published": "2026-11-20 17:11",
+    "sha256": "388ea8b7cd581504557a62ea360e97a0517a2d2b31523ec77eecf0ec809bf495",
+    "duplicate_of": null,
+    "header": "颖宾半全场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "颖宝",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "002 胜胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280416558_01",
+      "images": [
+        "280416558_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 17:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "颖宾半全场",
+    "today": [
+      "11.20 | 002胜胜 | 1000 | 2000 | 颖宝半全场"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002胜胜",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000.0,
+      "odds": null,
+      "printed": "颖宝半全场",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "388ea8b7cd581504557a62ea360e97a0517a2d2b31523ec77eecf0ec809bf495",
+    "plans": [
+      {
+        "group": "颖宝",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "002 胜胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

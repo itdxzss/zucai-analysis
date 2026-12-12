@@ -1,0 +1,110 @@
+{
+  "image": {
+    "id": "280345769_01",
+    "group": "扫地僧",
+    "series": "足球",
+    "path": "原图/2026-11-20/280345769_01.jpg",
+    "title": "扫地僧",
+    "post_id": "280345769",
+    "received": null,
+    "published": "2026-11-20 19:17",
+    "sha256": "d3d2edfcbe217fabc70f55d9270cc5253f5b2ca2021065aab9e510c21b058968",
+    "duplicate_of": null,
+    "header": "扫地僧 | 足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "扫地僧 | 足球",
+    "today": [
+      "11月20日 | 003让负 008胜 | 1000 | 3065 | 收米"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003让负008胜",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3065.0,
+      "odds": null,
+      "printed": "收米",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "d3d2edfcbe217fabc70f55d9270cc5253f5b2ca2021065aab9e510c21b058968",
+    "plans": [
+      {
+        "group": "扫地僧",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "003 让负 + 008 胜",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3065,
+        "odds": null,
+        "note": "按历史原帖归档，发帖时间晚于003开赛。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280343311_02"
+}

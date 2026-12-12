@@ -1,0 +1,73 @@
+{
+  "image": {
+    "id": "280341618_03",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-20/280341618_03.jpg",
+    "title": "拾利",
+    "post_id": "280341618",
+    "received": null,
+    "published": "2026-11-20 15:26",
+    "sha256": "db429d1947244abe6e777ba5396d19cbe5097e502c8d63b5a08eb3d922eb017e",
+    "duplicate_of": null,
+    "header": "拾利30",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "无当日方案",
+  "vision": {
+    "header": "拾利30",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "db429d1947244abe6e777ba5396d19cbe5097e502c8d63b5a08eb3d922eb017e",
+    "plans": [],
+    "superseded_by": "280412551_01",
+    "superseded_choices": [
+      {
+        "group": "拾利",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "003 让胜 + 005 负",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3300,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "no_plan_reason": "原图末行日期11月18日，003让胜、005负，15:26同分钟发帖以此为准，改为11月20日003让胜、005让负。",
+    "prior_reason": "逐图核对"
+  }
+}

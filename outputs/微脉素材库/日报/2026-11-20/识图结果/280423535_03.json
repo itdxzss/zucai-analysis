@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280423535_03",
+    "group": "雷神",
+    "series": "单关",
+    "path": "原图/2026-11-20/280423535_03.jpg",
+    "title": "雷神",
+    "post_id": "280423535",
+    "received": null,
+    "published": "2026-11-20 20:57",
+    "sha256": "fc4619f094c5a55d9b71b1a6b22790f0b90cfc8c0fd2056ce0ce9397ecdab309",
+    "duplicate_of": null,
+    "header": "雷神单关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "雷神",
+      "series": "单关",
+      "sport": "足球",
+      "raw": "007 平平/平胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "平平/平胜",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2174,
+      "odds": null,
+      "note": "晚场新增，按本帖时间记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280423535_03-2",
+      "images": [
+        "280423535_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "雷神单关",
+    "today": [
+      "11月20日 | 早5002胜往 | 18:00 | 1000 | 1950 | 2"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "fc4619f094c5a55d9b71b1a6b22790f0b90cfc8c0fd2056ce0ce9397ecdab309",
+    "plans": [
+      {
+        "group": "雷神",
+        "series": "单关",
+        "sport": "足球",
+        "raw": "002 胜胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1950,
+        "odds": null,
+        "note": "原图早场栏，按早发同选查重。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "雷神",
+        "series": "单关",
+        "sport": "足球",
+        "raw": "007 平平/平胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2174,
+        "odds": null,
+        "note": "晚场新增，按本帖时间记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280271666_06"
+}

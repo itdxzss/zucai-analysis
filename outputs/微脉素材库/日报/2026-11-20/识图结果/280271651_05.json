@@ -1,0 +1,86 @@
+{
+  "image": {
+    "id": "280271651_05",
+    "group": "猴子俱乐部",
+    "series": "篮球",
+    "path": "原图/2026-11-20/280271651_05.jpg",
+    "title": "猴子",
+    "post_id": "280271651",
+    "received": null,
+    "published": "2026-11-20 14:15",
+    "sha256": "36d4ff3d96a09e2f6ae4a14044d1941566dd521816a4f6d67550339c4393ee80",
+    "duplicate_of": null,
+    "header": "猴子俱乐部 | （篮球单关）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "猴子俱乐部 | （篮球单关）",
+    "today": [
+      "11月20 | 五 | 315 火箭vs掘金+全包 | 223.5 | 大 | 1000 | 1377 猴子足球篮球"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "36d4ff3d96a09e2f6ae4a14044d1941566dd521816a4f6d67550339c4393ee80",
+    "plans": [],
+    "basketball": {
+      "group": "猴子俱乐部",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "315 大223.5",
+      "legs": [
+        {
+          "number": "315",
+          "selection": "大223.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1377,
+      "odds": null,
+      "note": "原文315火箭vs掘金+全包，223.5大，1000返1377。",
+      "subseries": "单关"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "猴子俱乐部",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "315 大223.5",
+    "legs": [
+      {
+        "number": "315",
+        "selection": "大223.5",
+        "mid": 2042901,
+        "score": "124:133",
+        "checked_lines": [
+          223.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 1377,
+    "odds": null,
+    "note": "原文315火箭vs掘金+全包，223.5大，1000返1377。",
+    "subseries": "单关",
+    "id": "basket-280271651_05",
+    "image_id": "280271651_05",
+    "images": [
+      "280271651_05"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-20",
+    "published": "2026-11-20 14:15",
+    "first_kickoff": "2026-11-21 11:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "命中"
+  }
+}

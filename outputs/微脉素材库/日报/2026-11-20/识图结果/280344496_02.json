@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280344496_02",
+    "group": "小姐姐",
+    "series": "自购",
+    "path": "原图/2026-11-20/280344496_02.jpg",
+    "title": "小姐姐",
+    "post_id": "280344496",
+    "received": null,
+    "published": "2026-11-20 18:38",
+    "sha256": "dc1d387bc8c1abe66c0e9783b9a4de5280936f0aaf18f097a26cb518e38a72c8",
+    "duplicate_of": null,
+    "header": "小姐姐目购",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小姐姐",
+      "series": "自购",
+      "sport": "足球",
+      "raw": "005 让负 + 006 让平/让负",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "让平/让负",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": null,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "shown_amount_text": "1068-3260",
+      "printed": null,
+      "unclear": [],
+      "id": "280344496_02",
+      "images": [
+        "280344496_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:38",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "小姐姐目购",
+    "today": [
+      "11月20日 | 005让负 006让平负 | 1000 | 1068-3260 | 博热优化"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "dc1d387bc8c1abe66c0e9783b9a4de5280936f0aaf18f097a26cb518e38a72c8",
+    "plans": [
+      {
+        "group": "小姐姐",
+        "series": "自购",
+        "sport": "足球",
+        "raw": "005 让负 + 006 让平/让负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "让平/让负",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": null,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "shown_amount_text": "1068-3260",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ]
+}

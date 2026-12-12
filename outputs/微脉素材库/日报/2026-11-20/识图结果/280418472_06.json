@@ -1,0 +1,55 @@
+{
+  "image": {
+    "id": "280418472_06",
+    "group": "竞胜",
+    "series": "篮球",
+    "path": "原图/2026-11-20/280418472_06.jpg",
+    "title": "竞胜",
+    "post_id": "280418472",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "ff6e2cf31ab5696284b303c187d87059b8674d1757e855873c574debf1dd12fd",
+    "duplicate_of": null,
+    "header": "周五 302 阿斯维尔VS伊斯坦布尔埃菲斯",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球重复",
+  "vision": {
+    "header": "周五 302 阿斯维尔VS伊斯坦布尔埃菲斯",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ff6e2cf31ab5696284b303c187d87059b8674d1757e855873c574debf1dd12fd",
+    "plans": [],
+    "prior_reason": "票面与原表查重",
+    "ticket_of": "280418472_05",
+    "basketball": {
+      "group": "竞胜",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "302 让负-7.5 + 305 让负-3.5",
+      "legs": [
+        {
+          "number": "302",
+          "selection": "让负-7.5"
+        },
+        {
+          "number": "305",
+          "selection": "让负-3.5"
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 297.5,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "ticket_of": "280418472_05",
+      "subseries": "3.0"
+    }
+  },
+  "reference": "280418472_05"
+}

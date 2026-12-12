@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280418475_03",
+    "group": "Miss张",
+    "series": "心水单",
+    "path": "原图/2026-11-20/280418475_03.jpg",
+    "title": "Miss张",
+    "post_id": "280418475",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "1169efed57200fc6efe1915bc9a9dda99a67065448208bcd8aaa3f1bc461abfa",
+    "duplicate_of": null,
+    "header": "Miss张 | 心水单",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "Miss张",
+      "series": "心水单",
+      "sport": "足球",
+      "raw": "004 胜 + 005 让负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3210,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280418475_03",
+      "images": [
+        "280418475_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "Miss张 | 心水单",
+    "today": [
+      "11月20日 | 004胜十005让负 | 1000 | 3210 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "1169efed57200fc6efe1915bc9a9dda99a67065448208bcd8aaa3f1bc461abfa",
+    "plans": [
+      {
+        "group": "Miss张",
+        "series": "心水单",
+        "sport": "足球",
+        "raw": "004 胜 + 005 让负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3210,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

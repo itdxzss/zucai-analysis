@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280418471_02",
+    "group": "名仕",
+    "series": "内部3.0",
+    "path": "原图/2026-11-20/280418471_02.jpg",
+    "title": "名仕，牛牛",
+    "post_id": "280418471",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "9a99264ca1b4670b33ac92cc16feb0fa3f2af66f8d6e36ac5f1f5c3257923383",
+    "duplicate_of": null,
+    "header": "名仕 | 内部3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "名仕",
+      "series": "内部3.0",
+      "sport": "足球",
+      "raw": "005 胜 + 007 让负",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 3120,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280418471_02",
+      "images": [
+        "280418471_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "名仕 | 内部3.0",
+    "today": [
+      "11月20号 | 周五 | 005胜 007让负 | 3120 | 二连红继续"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "9a99264ca1b4670b33ac92cc16feb0fa3f2af66f8d6e36ac5f1f5c3257923383",
+    "plans": [
+      {
+        "group": "名仕",
+        "series": "内部3.0",
+        "sport": "足球",
+        "raw": "005 胜 + 007 让负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 3120,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

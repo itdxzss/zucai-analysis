@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280276816_01",
+    "group": "飞龙在天",
+    "series": "专家精选",
+    "path": "原图/2026-11-20/280276816_01.jpg",
+    "title": "飞龙在天，喜盈盈",
+    "post_id": "280276816",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "e6e106a677bbd717966d3137085c5f69e33bdf12b90eb3c6f5e77055c58caf63",
+    "duplicate_of": null,
+    "header": "飞龙在关 | 龍",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "飞龙在天",
+      "series": "专家精选",
+      "sport": "足球",
+      "raw": "005 让负 + 006 让胜/让平",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "让胜/让平",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2280,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280276816_01",
+      "images": [
+        "280276816_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "飞龙在关 | 龍",
+    "today": [
+      "11月20日 | 005让负006让胜+让平 | 1000 | 2280 | 中奖 | 飞龙在天"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e6e106a677bbd717966d3137085c5f69e33bdf12b90eb3c6f5e77055c58caf63",
+    "plans": [
+      {
+        "group": "飞龙在天",
+        "series": "专家精选",
+        "sport": "足球",
+        "raw": "005 让负 + 006 让胜/让平",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "让胜/让平",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2280,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

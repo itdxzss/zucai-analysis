@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280276807_01",
+    "group": "高总爱足球",
+    "series": "二串一",
+    "path": "原图/2026-11-20/280276807_01.jpg",
+    "title": "高总",
+    "post_id": "280276807",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "d3342f5dd5aac6aaa648892173e8655a00a4cf64ed63fc2ecb23a432c40afa43",
+    "duplicate_of": null,
+    "header": "高总爱足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "高总爱足球",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "004 胜 + 007 胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3700,
+      "odds": null,
+      "note": "本图题头高总爱足球3.0出品。",
+      "printed": null,
+      "unclear": [],
+      "id": "280276807_01",
+      "images": [
+        "280276807_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "高总爱足球",
+    "today": [
+      "11月20日 | 004胜 | 007胜 | 1000 | 3700 | 高总爱足球"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004胜 | 007胜",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3700.0,
+      "odds": null,
+      "printed": "高总爱足球",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "d3342f5dd5aac6aaa648892173e8655a00a4cf64ed63fc2ecb23a432c40afa43",
+    "plans": [
+      {
+        "group": "高总爱足球",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "004 胜 + 007 胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3700,
+        "odds": null,
+        "note": "本图题头高总爱足球3.0出品。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

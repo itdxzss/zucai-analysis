@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280420017_01",
+    "group": "红警",
+    "series": "足球3.0",
+    "path": "原图/2026-11-20/280420017_01.jpg",
+    "title": "红警",
+    "post_id": "280420017",
+    "received": null,
+    "published": "2026-11-20 18:56",
+    "sha256": "30244553ef76d6d9327533e2940e8704aa2e4ffffdb5a9a2618649d2ae8b3df9",
+    "duplicate_of": null,
+    "header": "红警足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红警",
+      "series": "足球3.0",
+      "sport": "足球",
+      "raw": "004 让负 + 006 让胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3200,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280420017_01",
+      "images": [
+        "280420017_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:56",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红警足球",
+    "today": [
+      "11月20日 | 004让负006让胜 | 1000 | 3200 | 红警"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004让负006让胜",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "006",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3200.0,
+      "odds": null,
+      "printed": "红警",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "30244553ef76d6d9327533e2940e8704aa2e4ffffdb5a9a2618649d2ae8b3df9",
+    "plans": [
+      {
+        "group": "红警",
+        "series": "足球3.0",
+        "sport": "足球",
+        "raw": "004 让负 + 006 让胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3200,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

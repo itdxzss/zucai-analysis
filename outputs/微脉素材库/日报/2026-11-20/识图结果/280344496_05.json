@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280344496_05",
+    "group": "小姐姐",
+    "series": "随机2.0",
+    "path": "原图/2026-11-20/280344496_05.jpg",
+    "title": "小姐姐",
+    "post_id": "280344496",
+    "received": null,
+    "published": "2026-11-20 18:38",
+    "sha256": "e4cc4171d6df4a9d39c3328cf8b3e3bef990b10f833b968e580ecfbec2cd4554",
+    "duplicate_of": null,
+    "header": "小姐姐随机20",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小姐姐",
+      "series": "随机2.0",
+      "sport": "足球",
+      "raw": "007 让负 + 008 2、3球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2740,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280344496_05",
+      "images": [
+        "280344496_05"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:38",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "小姐姐随机20",
+    "today": [
+      "11月20日 007让负008（2+3） | 1000 | 2740"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e4cc4171d6df4a9d39c3328cf8b3e3bef990b10f833b968e580ecfbec2cd4554",
+    "plans": [
+      {
+        "group": "小姐姐",
+        "series": "随机2.0",
+        "sport": "足球",
+        "raw": "007 让负 + 008 2、3球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2740,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

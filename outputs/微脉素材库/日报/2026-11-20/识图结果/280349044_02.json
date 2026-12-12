@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280349044_02",
+    "group": "神兽姐",
+    "series": "青龙",
+    "path": "原图/2026-11-20/280349044_02.jpg",
+    "title": "神兽",
+    "post_id": "280349044",
+    "received": null,
+    "published": "2026-11-20 20:57",
+    "sha256": "265b9e81f1cec65e32168094d473e3f81e71c44238a440141f10f0f25e92a2d3",
+    "duplicate_of": null,
+    "header": "9月6日 | 184 | 100 | 110 | 神兽姐",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "神兽姐",
+      "series": "青龙",
+      "sport": "足球",
+      "raw": "007 双平 + 008 胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2200,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280349044_02",
+      "images": [
+        "280349044_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "9月6日 | 184 | 100 | 110 | 神兽姐",
+    "today": [
+      "11月20日 | 五 | 007平/让平、008胜 | 1000 | 2200 | 盼红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "265b9e81f1cec65e32168094d473e3f81e71c44238a440141f10f0f25e92a2d3",
+    "plans": [
+      {
+        "group": "神兽姐",
+        "series": "青龙",
+        "sport": "足球",
+        "raw": "007 双平 + 008 胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2200,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

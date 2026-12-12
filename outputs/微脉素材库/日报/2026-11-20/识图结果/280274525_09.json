@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280274525_09",
+    "group": "米兰",
+    "series": "篮球",
+    "path": "原图/2026-11-20/280274525_09.jpg",
+    "title": "米兰",
+    "post_id": "280274525",
+    "received": null,
+    "published": "2026-11-20 16:42",
+    "sha256": "9cbb63393c160b014cb56146f2a7f550cc244bbd7348b5ee0d4254d05f0fcb31",
+    "duplicate_of": null,
+    "header": "米兰篮球心抄底2.0/3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "米兰篮球心抄底2.0/3.0",
+    "today": [
+      "11月20日 | 311让胜（-2.5）315让胜（-1.5） | 2986 | 原单黑22 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "9cbb63393c160b014cb56146f2a7f550cc244bbd7348b5ee0d4254d05f0fcb31",
+    "plans": [],
+    "basketball": {
+      "group": "米兰",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "311 让胜-2.5 + 315 让胜-1.5",
+      "legs": [
+        {
+          "number": "311",
+          "selection": "让胜-2.5"
+        },
+        {
+          "number": "315",
+          "selection": "让胜-1.5"
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 2986,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "抄底2.0/3.0"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "米兰",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "311 让胜-2.5 + 315 让胜-1.5",
+    "legs": [
+      {
+        "number": "311",
+        "selection": "让胜-2.5",
+        "mid": 2042897,
+        "score": "98:94",
+        "checked_lines": [
+          -2.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "315",
+        "selection": "让胜-1.5",
+        "mid": 2042901,
+        "score": "124:133",
+        "checked_lines": [
+          -1.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": null,
+    "shown_amount": 2986,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "抄底2.0/3.0",
+    "id": "basket-280274525_09",
+    "image_id": "280274525_09",
+    "images": [
+      "280274525_09"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-20",
+    "published": "2026-11-20 16:42",
+    "first_kickoff": "2026-11-21 09:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

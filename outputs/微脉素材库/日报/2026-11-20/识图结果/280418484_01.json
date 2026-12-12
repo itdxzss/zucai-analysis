@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280418484_01",
+    "group": "和信大帝",
+    "series": "5.0",
+    "path": "原图/2026-11-20/280418484_01.jpg",
+    "title": "和信",
+    "post_id": "280418484",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "2257f4879ad0883aa24424f99931fe95f0b7a599a438a9a415bb4be718e28a3d",
+    "duplicate_of": null,
+    "header": "和信大帝（5.0）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "和信大帝",
+      "series": "5.0",
+      "sport": "足球",
+      "raw": "007 让平 + 008 2、3球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5852,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280418484_01",
+      "images": [
+        "280418484_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "和信大帝（5.0）",
+    "today": [
+      "11月20日 | 007让平/008（2球3球） | 1000 | 5852 | 阶红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2257f4879ad0883aa24424f99931fe95f0b7a599a438a9a415bb4be718e28a3d",
+    "plans": [
+      {
+        "group": "和信大帝",
+        "series": "5.0",
+        "sport": "足球",
+        "raw": "007 让平 + 008 2、3球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5852,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

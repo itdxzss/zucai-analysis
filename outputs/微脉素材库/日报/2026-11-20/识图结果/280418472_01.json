@@ -1,0 +1,140 @@
+{
+  "image": {
+    "id": "280418472_01",
+    "group": "竞胜",
+    "series": "总进球",
+    "path": "原图/2026-11-20/280418472_01.jpg",
+    "title": "竞胜",
+    "post_id": "280418472",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "0fdeb66eb1e542d57e140bf4e64fd1567bc4fc158f7dc0ffd831377e03bac71e",
+    "duplicate_of": null,
+    "header": "竟胜总进球 | 体花 北城",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "竞胜",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "003 3、4球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 210,
+      "odds": null,
+      "note": "据原图当期行核对。该图时间已到首场开球或更晚。按最早原单查重，迟到不计赛前。",
+      "printed": null,
+      "unclear": [],
+      "id": "280418472_01",
+      "images": [
+        "280418472_01",
+        "280418472_02",
+        "280423533_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "timing_notes": [
+        "003 发布时间未早于开球"
+      ],
+      "quotes": [
+        {
+          "id": "280418472_01",
+          "published": "2026-11-20 18:03",
+          "shown_stake": null,
+          "shown_amount": 210,
+          "odds": null
+        },
+        {
+          "id": "280418472_02",
+          "published": "2026-11-20 18:03",
+          "shown_stake": 200,
+          "shown_amount": 530,
+          "odds": null
+        },
+        {
+          "id": "280423533_01-1",
+          "published": "2026-11-20 20:57",
+          "shown_stake": null,
+          "shown_amount": 210,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "竟胜总进球 | 体花 北城",
+    "today": [
+      "11月20日 | 周五003鹿岛鹿角3.4球 | 210 | 18:00截止"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0fdeb66eb1e542d57e140bf4e64fd1567bc4fc158f7dc0ffd831377e03bac71e",
+    "plans": [
+      {
+        "group": "竞胜",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "003 3、4球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 210,
+        "odds": null,
+        "note": "据原图当期行核对。该图时间已到首场开球或更晚。按最早原单查重，迟到不计赛前。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

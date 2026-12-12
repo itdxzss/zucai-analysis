@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280344498_04",
+    "group": "队长",
+    "series": "半全场",
+    "path": "原图/2026-11-20/280344498_04.jpg",
+    "title": "队长",
+    "post_id": "280344498",
+    "received": null,
+    "published": "2026-11-20 18:38",
+    "sha256": "ac8732ccb5a6e44817827a0ea26e6e371926bfb47d08a5578b0b6e6fa01914c8",
+    "duplicate_of": null,
+    "header": "队长足球方案",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "队长",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "008 胜胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1820,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280344498_04",
+      "images": [
+        "280344498_04"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:38",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "队长足球方案",
+    "today": [
+      "11.20 | 5008胜胜 | 1000 | 1820 | 队长"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "5008胜胜",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1820.0,
+      "odds": null,
+      "printed": "队长",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "ac8732ccb5a6e44817827a0ea26e6e371926bfb47d08a5578b0b6e6fa01914c8",
+    "plans": [
+      {
+        "group": "队长",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "008 胜胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1820,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

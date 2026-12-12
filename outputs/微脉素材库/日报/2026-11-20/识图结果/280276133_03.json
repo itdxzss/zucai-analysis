@@ -1,0 +1,85 @@
+{
+  "image": {
+    "id": "280276133_03",
+    "group": "启航",
+    "series": "2.0",
+    "path": "原图/2026-11-20/280276133_03.jpg",
+    "title": "启航",
+    "post_id": "280276133",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "b62afc1adfbcb7ded20d6a1d490be6a65783191b14468048afeafc76eba0bcae",
+    "duplicate_of": null,
+    "header": "航",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "航",
+    "today": [
+      "11.20 | 008胜胜 | 1000 | 1950 | 启航"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "008胜胜",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1950.0,
+      "odds": null,
+      "printed": "启航",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "b62afc1adfbcb7ded20d6a1d490be6a65783191b14468048afeafc76eba0bcae",
+    "plans": [
+      {
+        "group": "启航",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "008 胜胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1950,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280415594_02"
+}

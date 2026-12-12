@@ -1,0 +1,142 @@
+{
+  "image": {
+    "id": "280416558_02",
+    "group": "浩哥",
+    "series": "自购",
+    "path": "原图/2026-11-20/280416558_02.jpg",
+    "title": "颖宝，浩哥，传奇篮球",
+    "post_id": "280416558",
+    "received": null,
+    "published": "2026-11-20 17:11",
+    "sha256": "7589c9b661be71713595c59f1f62a705f3fb478f16ce8006aecada2f1fa6bc7e",
+    "duplicate_of": null,
+    "header": "浩哥自购",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "浩哥",
+      "series": "自购",
+      "sport": "足球",
+      "raw": "002 胜 + 007 双平",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 22000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280416558_02",
+      "images": [
+        "280416558_02",
+        "280416558_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 17:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280416558_02",
+          "published": "2026-11-20 17:11",
+          "shown_stake": 10000,
+          "shown_amount": 22000,
+          "odds": null
+        },
+        {
+          "id": "280416558_03",
+          "published": "2026-11-20 17:11",
+          "shown_stake": 100,
+          "shown_amount": null,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "浩哥自购",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7589c9b661be71713595c59f1f62a705f3fb478f16ce8006aecada2f1fa6bc7e",
+    "plans": [
+      {
+        "group": "浩哥",
+        "series": "自购",
+        "sport": "足球",
+        "raw": "002 胜 + 007 双平",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 22000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

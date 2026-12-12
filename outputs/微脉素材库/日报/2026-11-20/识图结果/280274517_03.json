@@ -1,0 +1,73 @@
+{
+  "image": {
+    "id": "280274517_03",
+    "group": "任性小小余",
+    "series": "低赔",
+    "path": "原图/2026-11-20/280274517_03.jpg",
+    "title": "任性小小余",
+    "post_id": "280274517",
+    "received": null,
+    "published": "2026-11-20 16:42",
+    "sha256": "ba6614382ae8487d78991d897cfca12a61e31e8c6cab0530a6775e6e47eace1d",
+    "duplicate_of": null,
+    "header": "体彩",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "体彩",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ba6614382ae8487d78991d897cfca12a61e31e8c6cab0530a6775e6e47eace1d",
+    "plans": [
+      {
+        "group": "任性小小余",
+        "series": "低赔",
+        "sport": "足球",
+        "raw": "005 让负 + 008 胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 228,
+        "odds": null,
+        "note": "低赔实票与同帖表一致。",
+        "ticket_of": "280274517_09",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "280274517_09",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "280274517_09"
+}

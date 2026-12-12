@@ -1,0 +1,140 @@
+{
+  "image": {
+    "id": "280347560_03",
+    "group": "辰彩",
+    "series": "半全场",
+    "path": "原图/2026-11-20/280347560_03.jpg",
+    "title": "辰彩",
+    "post_id": "280347560",
+    "received": null,
+    "published": "2026-11-20 20:06",
+    "sha256": "d02dca0fc4695f6fbd937c32174b01001c150dc4a8c47a98cc3e5b5b39f2b015",
+    "duplicate_of": null,
+    "header": "辰彩足球 半全场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "辰彩",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "007 平胜/平平/平负",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "平胜/平平/平负",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1755,
+      "odds": null,
+      "note": "晚场新增，以晚图时间登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280347560_03-2",
+      "images": [
+        "280347560_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:06",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "辰彩足球 半全场",
+    "today": [
+      "11月20日 | 003胜胜 | 1000 | 1930 | 1",
+      "11月20日 | 007平胜 平平 平负 | 1000 | 1755 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d02dca0fc4695f6fbd937c32174b01001c150dc4a8c47a98cc3e5b5b39f2b015",
+    "plans": [
+      {
+        "group": "辰彩",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "003 胜胜",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1930,
+        "odds": null,
+        "note": "早场重发，同日早图已有原单。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "辰彩",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "007 平胜/平平/平负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "平胜/平平/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1755,
+        "odds": null,
+        "note": "晚场新增，以晚图时间登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280412533_03"
+}

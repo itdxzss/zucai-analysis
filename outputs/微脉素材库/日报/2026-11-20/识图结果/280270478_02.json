@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280270478_02",
+    "group": "光明鼎",
+    "series": "3.0",
+    "path": "原图/2026-11-20/280270478_02.jpg",
+    "title": "光明鼎",
+    "post_id": "280270478",
+    "received": null,
+    "published": "2026-11-20 12:50",
+    "sha256": "2cfe7cf57082a3f4f3131be5cbe45c1756e2fc416653a78a9b76c18f81314d19",
+    "duplicate_of": null,
+    "header": "•財",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "光明鼎",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "004 平胜/平负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "平胜/平负",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3030,
+      "odds": null,
+      "note": "图中19日写1000、3000，与昨日首发金额不一致，选择相同。",
+      "printed": null,
+      "unclear": [],
+      "id": "280270478_02",
+      "images": [
+        "280270478_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 12:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "•財",
+    "today": [
+      "11.20 | 004平胜平資 | 1000 | 3030 | 光明鼎"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2cfe7cf57082a3f4f3131be5cbe45c1756e2fc416653a78a9b76c18f81314d19",
+    "plans": [
+      {
+        "group": "光明鼎",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "004 平胜/平负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3030,
+        "odds": null,
+        "note": "图中19日写1000、3000，与昨日首发金额不一致，选择相同。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

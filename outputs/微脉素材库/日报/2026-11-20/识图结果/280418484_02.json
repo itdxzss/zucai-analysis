@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280418484_02",
+    "group": "和信大帝",
+    "series": "总进球",
+    "path": "原图/2026-11-20/280418484_02.jpg",
+    "title": "和信",
+    "post_id": "280418484",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "0c3b37a3fd2a2539884c1f38c34c472f68136b3960f3c4b12b5c150366786533",
+    "duplicate_of": null,
+    "header": "和信大帝（总进球）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "和信大帝",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "008 2、3球",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1700,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280418484_02",
+      "images": [
+        "280418484_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "和信大帝（总进球）",
+    "today": [
+      "11月20日 | 008（2球3球） | 1000 | 1700 | 和信大帝"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0c3b37a3fd2a2539884c1f38c34c472f68136b3960f3c4b12b5c150366786533",
+    "plans": [
+      {
+        "group": "和信大帝",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "008 2、3球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1700,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

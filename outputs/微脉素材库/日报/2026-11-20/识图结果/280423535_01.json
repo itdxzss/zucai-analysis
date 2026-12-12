@@ -1,0 +1,171 @@
+{
+  "image": {
+    "id": "280423535_01",
+    "group": "雷神",
+    "series": "二串一",
+    "path": "原图/2026-11-20/280423535_01.jpg",
+    "title": "雷神",
+    "post_id": "280423535",
+    "received": null,
+    "published": "2026-11-20 20:57",
+    "sha256": "ce74fce2add0c861ed76314817069566ed87617f2cb6b7207ae6256f6c1ca5cd",
+    "duplicate_of": null,
+    "header": "雷神3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "雷神",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "004 平平/平胜 + 005 让负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "平平/平胜",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 200,
+      "shown_amount": 918,
+      "odds": null,
+      "note": "晚场新增，按本帖时间记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280423535_01-2",
+      "images": [
+        "280423535_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "雷神3.0",
+    "today": [
+      "11月20日 | 早5002三四 5003胜 | 18:00 | 200 | 878 | 2"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ce74fce2add0c861ed76314817069566ed87617f2cb6b7207ae6256f6c1ca5cd",
+    "plans": [
+      {
+        "group": "雷神",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "002 3、4球 + 003 胜胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 200,
+        "shown_amount": 878,
+        "odds": null,
+        "note": "原图早场栏，按早发同选查重。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "雷神",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "004 平平/平胜 + 005 让负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 200,
+        "shown_amount": 918,
+        "odds": null,
+        "note": "晚场新增，按本帖时间记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280271666_05"
+}

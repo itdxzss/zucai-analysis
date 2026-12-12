@@ -1,0 +1,61 @@
+{
+  "image": {
+    "id": "280343309_07",
+    "group": "光明",
+    "series": "单关球",
+    "path": "原图/2026-11-20/280343309_07.jpg",
+    "title": "光明系列部分早场",
+    "post_id": "280343309",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "793f4d96d8f434d573ccc30261777b49411d16e6ac58028848a8f42545c49b84",
+    "duplicate_of": null,
+    "header": "单关球2.3",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "单关球2.3",
+    "today": [
+      "11月20日 | 003 | 3球 | 1000 | 3500 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "793f4d96d8f434d573ccc30261777b49411d16e6ac58028848a8f42545c49b84",
+    "plans": [
+      {
+        "group": "光明",
+        "series": "单关球",
+        "sport": "足球",
+        "raw": "003 3球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3500,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280415602_07"
+}

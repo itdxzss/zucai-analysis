@@ -1,0 +1,120 @@
+{
+  "image": {
+    "id": "280270484_03",
+    "group": "首发十四场",
+    "series": "二串一",
+    "path": "原图/2026-11-20/280270484_03.jpg",
+    "title": "首发十四场",
+    "post_id": "280270484",
+    "received": null,
+    "published": "2026-11-20 12:50",
+    "sha256": "0ec3d60142e4101bc73a006038ac466e1dd82494fda1e978f135c43f2cddcc18",
+    "duplicate_of": null,
+    "header": "首发十四场二串",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "首发十四场",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "001 胜胜/负负",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "胜胜/负负",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ],
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1760,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280270484_03",
+      "images": [
+        "280270484_03",
+        "280349046_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 12:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280270484_03",
+          "published": "2026-11-20 12:50",
+          "shown_stake": 1000,
+          "shown_amount": 1760,
+          "odds": null
+        },
+        {
+          "id": "280349046_01-1",
+          "published": "2026-11-20 20:57",
+          "shown_stake": 1000,
+          "shown_amount": 1760,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "首发十四场二串",
+    "today": [
+      "11月20日 | 001胜胜，负负 | 1000 | 1760"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0ec3d60142e4101bc73a006038ac466e1dd82494fda1e978f135c43f2cddcc18",
+    "plans": [
+      {
+        "group": "首发十四场",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "001 胜胜/负负",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "胜胜/负负",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ],
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1760,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

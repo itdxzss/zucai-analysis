@@ -1,0 +1,124 @@
+{
+  "image": {
+    "id": "280349048_03",
+    "group": "红冠",
+    "series": "半全场",
+    "path": "原图/2026-11-20/280349048_03.jpg",
+    "title": "星光，红冠",
+    "post_id": "280349048",
+    "received": null,
+    "published": "2026-11-20 20:57",
+    "sha256": "4890999d5581c622a332844776c6f3a3fc351e79af93322b35a5613221c3b444",
+    "duplicate_of": null,
+    "header": "红冠",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红冠",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "008 胜胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000,
+      "odds": null,
+      "note": "晚场新增，按本帖时间记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280349048_03-2",
+      "images": [
+        "280349048_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红冠",
+    "today": [
+      "11月20日 | 5002胜胜 | 1000 | 1950 | 1",
+      "11月20日 | 5008胜胜 | 1000 | 2000"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4890999d5581c622a332844776c6f3a3fc351e79af93322b35a5613221c3b444",
+    "plans": [
+      {
+        "group": "红冠",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "002 胜胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1950,
+        "odds": null,
+        "note": "原图早场栏，按早发同选查重。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "红冠",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "008 胜胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2000,
+        "odds": null,
+        "note": "晚场新增，按本帖时间记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280412557_03"
+}

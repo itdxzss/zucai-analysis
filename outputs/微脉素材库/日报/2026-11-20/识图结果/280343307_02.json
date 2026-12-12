@@ -1,0 +1,85 @@
+{
+  "image": {
+    "id": "280343307_02",
+    "group": "王老五",
+    "series": "4.0",
+    "path": "原图/2026-11-20/280343307_02.jpg",
+    "title": "王老五",
+    "post_id": "280343307",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "0493230f042dc2902b1cf138654e79c9e4b8240d6d1262a0f3957c9ac76ab017",
+    "duplicate_of": null,
+    "header": "岐值得您信換的",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "岐值得您信換的",
+    "today": [
+      "11.20 | 007平胜 | 1000 | 4600 | 要中奖"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007平胜",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4600.0,
+      "odds": null,
+      "printed": "要中奖",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "0493230f042dc2902b1cf138654e79c9e4b8240d6d1262a0f3957c9ac76ab017",
+    "plans": [
+      {
+        "group": "王老五",
+        "series": "4.0",
+        "sport": "足球",
+        "raw": "007 平胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4600,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280415595_01"
+}

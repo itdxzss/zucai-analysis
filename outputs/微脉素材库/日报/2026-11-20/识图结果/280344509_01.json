@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280344509_01",
+    "group": "夜战八方",
+    "series": "足球3.0",
+    "path": "原图/2026-11-20/280344509_01.jpg",
+    "title": "八方",
+    "post_id": "280344509",
+    "received": null,
+    "published": "2026-11-20 18:38",
+    "sha256": "7fc62cca0a4ab46d2d9463629eca8df450fadd880464eb37846a2d05d78b301f",
+    "duplicate_of": null,
+    "header": "夜战八方",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "夜战八方",
+      "series": "足球3.0",
+      "sport": "足球",
+      "raw": "004 让负 + 005 胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3200,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280344509_01",
+      "images": [
+        "280344509_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:38",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "夜战八方",
+    "today": [
+      "11.20 | 004让负*005胜 | 1000 | 3200 | 八方"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7fc62cca0a4ab46d2d9463629eca8df450fadd880464eb37846a2d05d78b301f",
+    "plans": [
+      {
+        "group": "夜战八方",
+        "series": "足球3.0",
+        "sport": "足球",
+        "raw": "004 让负 + 005 胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3200,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

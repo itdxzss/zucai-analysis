@@ -1,0 +1,65 @@
+{
+  "image": {
+    "id": "280343309_04",
+    "group": "光明",
+    "series": "比分4.0",
+    "path": "原图/2026-11-20/280343309_04.jpg",
+    "title": "光明系列部分早场",
+    "post_id": "280343309",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "d651fc870071c455860641f46f5d63aaf0d2c41327b6903463798f6c7e58f13b",
+    "duplicate_of": null,
+    "header": "比分4.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "比分4.0",
+    "today": [
+      "11.20 | 002 | 1.1....2.2 | 1000 | 4630 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d651fc870071c455860641f46f5d63aaf0d2c41327b6903463798f6c7e58f13b",
+    "plans": [
+      {
+        "group": "光明",
+        "series": "比分4.0",
+        "sport": "足球",
+        "raw": "002 1:1/2:2",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "1:1/2:2",
+            "main": [
+              [
+                "CRS",
+                "1:1"
+              ],
+              [
+                "CRS",
+                "2:2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4630,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280415602_04"
+}

@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280271661_01",
+    "group": "人工智能",
+    "series": "2.0",
+    "path": "原图/2026-11-20/280271661_01.jpg",
+    "title": "人工智能",
+    "post_id": "280271661",
+    "received": null,
+    "published": "2026-11-20 14:15",
+    "sha256": "367ee607b9e0e93d54ddc725136b5614c70915955135ef9459e2d53c552acd64",
+    "duplicate_of": null,
+    "header": "人工智能",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "人工智能",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "006 胜胜 + 008 让平/2球",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让平/2球",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ],
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1920,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280271661_01",
+      "images": [
+        "280271661_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 14:15",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "人工智能",
+    "today": [
+      "11月20日 | 006胜胜 | 008让平/2球 | 1000 | 1920 | 平均优化"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "367ee607b9e0e93d54ddc725136b5614c70915955135ef9459e2d53c552acd64",
+    "plans": [
+      {
+        "group": "人工智能",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "006 胜胜 + 008 让平/2球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让平/2球",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1920,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

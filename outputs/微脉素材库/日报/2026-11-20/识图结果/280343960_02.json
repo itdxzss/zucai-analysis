@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280343960_02",
+    "group": "廊坊李姑娘",
+    "series": "2.0",
+    "path": "原图/2026-11-20/280343960_02.jpg",
+    "title": "廊坊李姑娘",
+    "post_id": "280343960",
+    "received": null,
+    "published": "2026-11-20 18:10",
+    "sha256": "5d464c0ffbd4f1ec677ff5337f3ba593e0d136db49df7fed92070cb0601279cd",
+    "duplicate_of": null,
+    "header": "欢迎关注与咨询",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "廊坊李姑娘",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "007 2、3球 + 008 胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2170,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280343960_02",
+      "images": [
+        "280343960_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "欢迎关注与咨询",
+    "today": [
+      "11.20日 | 5007场2.3球5008胜 | 1000 | 2170 | 李姑娘"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "5007场2.3球5008胜",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2.3球",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2170.0,
+      "odds": null,
+      "printed": "李姑娘",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "5d464c0ffbd4f1ec677ff5337f3ba593e0d136db49df7fed92070cb0601279cd",
+    "plans": [
+      {
+        "group": "廊坊李姑娘",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "007 2、3球 + 008 胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2170,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

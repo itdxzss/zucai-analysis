@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280271665_02",
+    "group": "木鱼石",
+    "series": "单关",
+    "path": "原图/2026-11-20/280271665_02.jpg",
+    "title": "木鱼石，追梦",
+    "post_id": "280271665",
+    "received": null,
+    "published": "2026-11-20 14:15",
+    "sha256": "1c46eb24db672dff20bf3fd621795d46063a727ec05abedd18a999f8ce463ab2",
+    "duplicate_of": null,
+    "header": "木鱼石 | 单关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "木鱼石",
+      "series": "单关",
+      "sport": "足球",
+      "raw": "005 平胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "平胜",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5500,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280271665_02",
+      "images": [
+        "280271665_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 14:15",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "木鱼石 | 单关",
+    "today": [
+      "11.20 | 005 平胜 | 1000 | 5500"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005平胜",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5500.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "1c46eb24db672dff20bf3fd621795d46063a727ec05abedd18a999f8ce463ab2",
+    "plans": [
+      {
+        "group": "木鱼石",
+        "series": "单关",
+        "sport": "足球",
+        "raw": "005 平胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5500,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

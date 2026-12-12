@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280347555_02",
+    "group": "禧悦",
+    "series": "总进球",
+    "path": "原图/2026-11-20/280347555_02.jpg",
+    "title": "胖哥，禧悦",
+    "post_id": "280347555",
+    "received": null,
+    "published": "2026-11-20 20:06",
+    "sha256": "4d03355144cb6541dc372cb9ff35201fd7509143ae22d872d930abf2c6bb4704",
+    "duplicate_of": null,
+    "header": "禧悦总进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "禧悦",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "008 3、4球",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1993,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280347555_02",
+      "images": [
+        "280347555_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:06",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "禧悦总进球",
+    "today": [
+      "11月20日 | 008 34球 | 1000 | 1993 | 禧悦"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4d03355144cb6541dc372cb9ff35201fd7509143ae22d872d930abf2c6bb4704",
+    "plans": [
+      {
+        "group": "禧悦",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "008 3、4球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1993,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

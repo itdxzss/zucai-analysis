@@ -1,0 +1,148 @@
+{
+  "image": {
+    "id": "280418472_03",
+    "group": "竞胜",
+    "series": "体育3.0分析",
+    "path": "原图/2026-11-20/280418472_03.jpg",
+    "title": "竞胜",
+    "post_id": "280418472",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "34e9f489b9fd87973862670b3cb8caec8c5afc07cf0ab10e19059c0451e15569",
+    "duplicate_of": null,
+    "header": "竟胜件育3.0分析 | 北餅",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "竞胜",
+      "series": "体育3.0分析",
+      "sport": "足球",
+      "raw": "003 让胜 + 004 胜",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 386,
+      "odds": null,
+      "note": "据原图当期行核对。该图时间已到首场开球或更晚。按最早原单查重，迟到不计赛前。",
+      "printed": null,
+      "unclear": [],
+      "id": "280418472_03",
+      "images": [
+        "280418472_03",
+        "280418472_04"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "timing_notes": [
+        "003 发布时间未早于开球"
+      ],
+      "quotes": [
+        {
+          "id": "280418472_03",
+          "published": "2026-11-20 18:03",
+          "shown_stake": null,
+          "shown_amount": 386,
+          "odds": null
+        },
+        {
+          "id": "280418472_04",
+          "published": "2026-11-20 18:03",
+          "shown_stake": 100,
+          "shown_amount": 386,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "竟胜件育3.0分析 | 北餅",
+    "today": [
+      "11月20日 | 周五003让胜，004胜 | 386 | 18:00截止"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "34e9f489b9fd87973862670b3cb8caec8c5afc07cf0ab10e19059c0451e15569",
+    "plans": [
+      {
+        "group": "竞胜",
+        "series": "体育3.0分析",
+        "sport": "足球",
+        "raw": "003 让胜 + 004 胜",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 386,
+        "odds": null,
+        "note": "据原图当期行核对。该图时间已到首场开球或更晚。按最早原单查重，迟到不计赛前。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

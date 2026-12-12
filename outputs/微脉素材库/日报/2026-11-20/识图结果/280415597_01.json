@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280415597_01",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-20/280415597_01.jpg",
+    "title": "帽子戏法",
+    "post_id": "280415597",
+    "received": null,
+    "published": "2026-11-20 16:42",
+    "sha256": "06c7751717ed101e205b20630f6a40bc2c62036ddc7b120ee7cc591911209485",
+    "duplicate_of": null,
+    "header": "帽子 法 | 今日",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "扫盘留档",
+  "vision": {
+    "header": "帽子 法 | 今日",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "06c7751717ed101e205b20630f6a40bc2c62036ddc7b120ee7cc591911209485",
+    "plans": [],
+    "also_shown": [
+      "280415597_02",
+      "280415597_03"
+    ],
+    "summary": [
+      {
+        "name": "帽子戏法",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "008 3、4球"
+      },
+      {
+        "name": "帽子戏法",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "007 双平 + 008 胜胜"
+      }
+    ],
+    "sweep": {
+      "group": "帽子戏法",
+      "sport": "足球",
+      "items": {
+        "001": "胜",
+        "002": "胜",
+        "003": "胜",
+        "004": "让负",
+        "005": "让负",
+        "006": "让胜/让平",
+        "007": "胜/平",
+        "008": "胜"
+      },
+      "note": "逐场方向归档。001至008附球数及比分依次为23球20/21、34球21/31、23球20/21、23球11/12、23球11/12、34球30/40、23球11/21、34球21/31。"
+    },
+    "prior_reason": "须核整页"
+  },
+  "summary_check": {
+    "同家选号相同": 2
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "image": {
+    "id": "280276122_01",
+    "group": "财道",
+    "series": "2.0",
+    "path": "原图/2026-11-20/280276122_01.jpg",
+    "title": "金项链，财道",
+    "post_id": "280276122",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "3987c9d2b8fa0b88d8e7ae799eb735d1b12eeca14be9dd93dbfac314f72cae32",
+    "duplicate_of": null,
+    "header": "财 | 道",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "财 | 道",
+    "today": [
+      "11.20 | 005胜 | 006胜胜 | 1000 | 2181 | 财 | 道"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005胜 | 006胜胜",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2181.0,
+      "odds": null,
+      "printed": "财道",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "3987c9d2b8fa0b88d8e7ae799eb735d1b12eeca14be9dd93dbfac314f72cae32",
+    "plans": [
+      {
+        "group": "财道",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "005 胜 + 006 胜胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2181,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280342040_03"
+}

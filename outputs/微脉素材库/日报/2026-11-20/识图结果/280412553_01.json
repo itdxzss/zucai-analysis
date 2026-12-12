@@ -1,0 +1,144 @@
+{
+  "image": {
+    "id": "280412553_01",
+    "group": "桂花酿",
+    "series": "稳2倍",
+    "path": "原图/2026-11-20/280412553_01.jpg",
+    "title": "桂花酿",
+    "post_id": "280412553",
+    "received": null,
+    "published": "2026-11-20 15:26",
+    "sha256": "d92597b82eb6885121108c230fa554075e3ef70448cefef67c538f2fea3a76cb",
+    "duplicate_of": null,
+    "header": "桂花酿 | 稳2倍",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "桂花酿",
+      "series": "稳2倍",
+      "sport": "足球",
+      "raw": "001 胜 + 003 让平/让负",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "让平/让负",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2430,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280412553_01",
+      "images": [
+        "280412553_01",
+        "280347781_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 15:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280412553_01",
+          "published": "2026-11-20 15:26",
+          "shown_stake": 1000,
+          "shown_amount": 2430,
+          "odds": null
+        },
+        {
+          "id": "280347781_02-1",
+          "published": "2026-11-20 20:14",
+          "shown_stake": 1000,
+          "shown_amount": 2430,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "桂花酿 | 稳2倍",
+    "today": [
+      "11月20日 | 001胜003让平让負 | 1000 | 2430 | 桂花稳单"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d92597b82eb6885121108c230fa554075e3ef70448cefef67c538f2fea3a76cb",
+    "plans": [
+      {
+        "group": "桂花酿",
+        "series": "稳2倍",
+        "sport": "足球",
+        "raw": "001 胜 + 003 让平/让负",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "让平/让负",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2430,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

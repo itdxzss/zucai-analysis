@@ -1,0 +1,120 @@
+{
+  "image": {
+    "id": "280412533_02",
+    "group": "辰彩",
+    "series": "三四球",
+    "path": "原图/2026-11-20/280412533_02.jpg",
+    "title": "辰彩",
+    "post_id": "280412533",
+    "received": null,
+    "published": "2026-11-20 15:26",
+    "sha256": "19f5022c8a30346c73bbf2c3d8a9aa303a53972d4bff3f996e8a12d356e55721",
+    "duplicate_of": null,
+    "header": "辰彩足球 三四球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "辰彩",
+      "series": "三四球",
+      "sport": "足球",
+      "raw": "002 3、4球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2275,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280412533_02",
+      "images": [
+        "280412533_02",
+        "280347560_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 15:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280412533_02",
+          "published": "2026-11-20 15:26",
+          "shown_stake": 1000,
+          "shown_amount": 2275,
+          "odds": null
+        },
+        {
+          "id": "280347560_02-1",
+          "published": "2026-11-20 20:06",
+          "shown_stake": 1000,
+          "shown_amount": 2275,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "辰彩足球 三四球",
+    "today": [
+      "11月20日 | 002 三四球 | 1000 | 2275 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "19f5022c8a30346c73bbf2c3d8a9aa303a53972d4bff3f996e8a12d356e55721",
+    "plans": [
+      {
+        "group": "辰彩",
+        "series": "三四球",
+        "sport": "足球",
+        "raw": "002 3、4球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2275,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

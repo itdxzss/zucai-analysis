@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280345765_01",
+    "group": "红警",
+    "series": "进球数",
+    "path": "原图/2026-11-20/280345765_01.jpg",
+    "title": "红警",
+    "post_id": "280345765",
+    "received": null,
+    "published": "2026-11-20 19:17",
+    "sha256": "a5995676fca70fb1a01233c3238a3225bf1062b8eed37878e2d8c0d5f27869ff",
+    "duplicate_of": null,
+    "header": "警 | 足球 | 进球数",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红警",
+      "series": "进球数",
+      "sport": "足球",
+      "raw": "008 2、3球",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": null,
+      "odds": null,
+      "note": "原图返还栏为125，明显异常，原文保留，不纳入模拟。",
+      "printed": null,
+      "unclear": [],
+      "shown_amount_text": "125（原图如此，异常不计）",
+      "id": "280345765_01",
+      "images": [
+        "280345765_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 19:17",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "警 | 足球 | 进球数",
+    "today": [
+      "11月20日 | 008 2/3球"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a5995676fca70fb1a01233c3238a3225bf1062b8eed37878e2d8c0d5f27869ff",
+    "plans": [
+      {
+        "group": "红警",
+        "series": "进球数",
+        "sport": "足球",
+        "raw": "008 2、3球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": null,
+        "odds": null,
+        "note": "原图返还栏为125，明显异常，原文保留，不纳入模拟。",
+        "printed": null,
+        "unclear": [],
+        "shown_amount_text": "125（原图如此，异常不计）"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280415612_04",
+    "group": "小牛",
+    "series": "胜平负二串",
+    "path": "原图/2026-11-20/280415612_04.jpg",
+    "title": "小牛",
+    "post_id": "280415612",
+    "received": null,
+    "published": "2026-11-20 16:42",
+    "sha256": "f389f20f4443b2caa0dc6c6726844d667e5179b655fedc04904488f24d45e531",
+    "duplicate_of": null,
+    "header": "LUJIA | U JT | CUA U",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小牛",
+      "series": "胜平负二串",
+      "sport": "足球",
+      "raw": "006 让胜 + 005 让负",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 33000,
+      "odds": null,
+      "note": "小牛遗漏表，原列遗漏8，独立于本帖抄底表。",
+      "printed": null,
+      "unclear": [],
+      "id": "280415612_04",
+      "images": [
+        "280415612_04"
+      ],
+      "received": null,
+      "published": "2026-11-20 16:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "LUJIA | U JT | CUA U",
+    "today": [
+      "11月20日 | 006让胜 | 005让负 | 遗漏8 | 33000"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f389f20f4443b2caa0dc6c6726844d667e5179b655fedc04904488f24d45e531",
+    "plans": [
+      {
+        "group": "小牛",
+        "series": "胜平负二串",
+        "sport": "足球",
+        "raw": "006 让胜 + 005 让负",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 33000,
+        "odds": null,
+        "note": "小牛遗漏表，原列遗漏8，独立于本帖抄底表。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

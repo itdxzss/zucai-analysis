@@ -1,0 +1,117 @@
+{
+  "image": {
+    "id": "280343773_04",
+    "group": "豫北老弟",
+    "series": "让平二串",
+    "path": "原图/2026-11-20/280343773_04.jpg",
+    "title": "豫北小老弟",
+    "post_id": "280343773",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "de3b56c2cedcde49face9894a0ae085af4f3ffc3772f17780ee9508458d3d3da",
+    "duplicate_of": null,
+    "header": "豫北小老弟聊球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "豫北老弟",
+      "series": "让平二串",
+      "sport": "足球",
+      "raw": "008 让平 + 007 平",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 10000,
+      "odds": null,
+      "note": "旧表延续，落款10.0赔率。",
+      "printed": null,
+      "unclear": [],
+      "id": "280343773_04",
+      "images": [
+        "280343773_04"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "豫北小老弟聊球",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "de3b56c2cedcde49face9894a0ae085af4f3ffc3772f17780ee9508458d3d3da",
+    "plans": [
+      {
+        "group": "豫北老弟",
+        "series": "让平二串",
+        "sport": "足球",
+        "raw": "008 让平 + 007 平",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 10000,
+        "odds": null,
+        "note": "旧表延续，落款10.0赔率。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

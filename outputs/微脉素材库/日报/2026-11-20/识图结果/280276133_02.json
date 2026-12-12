@@ -1,0 +1,109 @@
+{
+  "image": {
+    "id": "280276133_02",
+    "group": "启航",
+    "series": "3.0",
+    "path": "原图/2026-11-20/280276133_02.jpg",
+    "title": "启航",
+    "post_id": "280276133",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "16d0faf785091b8e2c82286619c17aa812adcb6742a91c52bf12c094673f283f",
+    "duplicate_of": null,
+    "header": "0'g",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "0'g",
+    "today": [
+      "11.20 | 004胜 | 008胜胜 | 1000 | 3861 | 启航"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004胜 | 008胜胜",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3861.0,
+      "odds": null,
+      "printed": "启航",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "16d0faf785091b8e2c82286619c17aa812adcb6742a91c52bf12c094673f283f",
+    "plans": [
+      {
+        "group": "启航",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "004 胜 + 008 胜胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3861,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280415594_03"
+}

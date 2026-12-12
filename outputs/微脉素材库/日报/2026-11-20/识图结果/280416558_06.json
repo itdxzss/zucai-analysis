@@ -1,0 +1,55 @@
+{
+  "image": {
+    "id": "280416558_06",
+    "group": "传奇",
+    "series": "篮球",
+    "path": "原图/2026-11-20/280416558_06.jpg",
+    "title": "颖宝，浩哥，传奇篮球",
+    "post_id": "280416558",
+    "received": null,
+    "published": "2026-11-20 17:11",
+    "sha256": "b15a1df2d23afefdff67c6ff1b57c29413cd0d3e42fea6157ee8a729dc6cc200",
+    "duplicate_of": null,
+    "header": "第261 | 传奇篮球3.0 | 让关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球重复",
+  "vision": {
+    "header": "第261 | 传奇篮球3.0 | 让关",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b15a1df2d23afefdff67c6ff1b57c29413cd0d3e42fea6157ee8a729dc6cc200",
+    "plans": [],
+    "ticket_of": "280416558_05",
+    "basketball": {
+      "group": "传奇",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "306 小166.5 + 310 让负+6.5",
+      "legs": [
+        {
+          "number": "306",
+          "selection": "小166.5"
+        },
+        {
+          "number": "310",
+          "selection": "让负+6.5"
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 280.5,
+      "odds": null,
+      "note": "票面周五306小166.5、310主受让6.5分负，选择与表相同。",
+      "ticket_of": "280416558_05",
+      "subseries": "3.0"
+    },
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "280416558_05"
+}

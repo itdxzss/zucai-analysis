@@ -1,0 +1,77 @@
+{
+  "image": {
+    "id": "280276140_01",
+    "group": "福地",
+    "series": "2.0",
+    "path": "原图/2026-11-20/280276140_01.png",
+    "title": "福地系列，期待🥰下午6点比赛",
+    "post_id": "280276140",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "29c13d6125e8371aaaad7db9f573a91f303220bf4523ede2066a5969d8c6f3cd",
+    "duplicate_of": null,
+    "header": "福地2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "福地2.0",
+    "today": [
+      "11月20日 | 003胜肚 008胜 | 2460"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "29c13d6125e8371aaaad7db9f573a91f303220bf4523ede2066a5969d8c6f3cd",
+    "plans": [
+      {
+        "group": "福地",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "003 胜胜 + 008 胜",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 2460,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ],
+  "reference": "280274524_01"
+}

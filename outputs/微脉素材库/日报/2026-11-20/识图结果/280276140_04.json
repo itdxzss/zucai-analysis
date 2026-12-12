@@ -1,0 +1,65 @@
+{
+  "image": {
+    "id": "280276140_04",
+    "group": "福地",
+    "series": "比分",
+    "path": "原图/2026-11-20/280276140_04.png",
+    "title": "福地系列，期待🥰下午6点比赛",
+    "post_id": "280276140",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "cb7beed053dc212146a92eed7050bca3580e3d09fd20f8b5c123bcaa923a960c",
+    "duplicate_of": null,
+    "header": "福地比分",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "福地比分",
+    "today": [
+      "11月20日 | 003鹿岛鹿角7S清水鼓动 | 2比o和0比0 | 1000 | 4815"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "cb7beed053dc212146a92eed7050bca3580e3d09fd20f8b5c123bcaa923a960c",
+    "plans": [
+      {
+        "group": "福地",
+        "series": "比分",
+        "sport": "足球",
+        "raw": "003 2:0/0:0",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "2:0/0:0",
+            "main": [
+              [
+                "CRS",
+                "2:0"
+              ],
+              [
+                "CRS",
+                "0:0"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4815,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280274524_04"
+}

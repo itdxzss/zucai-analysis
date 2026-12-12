@@ -1,0 +1,77 @@
+{
+  "image": {
+    "id": "280418493_01",
+    "group": "大象",
+    "series": "2.0",
+    "path": "原图/2026-11-20/280418493_01.jpg",
+    "title": "大象",
+    "post_id": "280418493",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "0610a4d8d2bea438d93db8dabf608f25feae9f9b4c084bb4409c7c7b3cb4c621",
+    "duplicate_of": null,
+    "header": "大象2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "大象2.0",
+    "today": [
+      "11月20日 周五 | 006场让胜+让平 | 008场 胜 | 1923 | 大象要收米"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0610a4d8d2bea438d93db8dabf608f25feae9f9b4c084bb4409c7c7b3cb4c621",
+    "plans": [
+      {
+        "group": "大象",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "006 让胜/让平 + 008 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让胜/让平",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1923,
+        "odds": null,
+        "note": "千元可中1923。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280409447_01"
+}

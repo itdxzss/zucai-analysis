@@ -1,0 +1,172 @@
+{
+  "image": {
+    "id": "280413785_01",
+    "group": "胜利",
+    "series": "精选足球3.0",
+    "path": "原图/2026-11-20/280413785_01.jpg",
+    "title": "胜利，百灵鸟",
+    "post_id": "280413785",
+    "received": null,
+    "published": "2026-11-20 15:57",
+    "sha256": "a90f56d7dd78b775b6fe65688e9f12bba8889662425b287f435949a535c99dfc",
+    "duplicate_of": null,
+    "header": "胜利",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "胜利",
+      "series": "精选足球3.0",
+      "sport": "足球",
+      "raw": "006 让负 + 008 胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3065,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280413785_01",
+      "images": [
+        "280413785_01",
+        "280276121_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 15:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280413785_01",
+          "published": "2026-11-20 15:57",
+          "shown_stake": 1000,
+          "shown_amount": 3065,
+          "odds": null
+        },
+        {
+          "id": "280276121_01",
+          "published": "2026-11-20 17:43",
+          "shown_stake": 1000,
+          "shown_amount": 3065,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "胜利",
+    "today": [
+      "11月20日 | 006让负 | 008胜 | 1000 | 3065 | 期待胜利"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006让负 | 008胜",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3065.0,
+      "odds": null,
+      "printed": "期待胜利",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "a90f56d7dd78b775b6fe65688e9f12bba8889662425b287f435949a535c99dfc",
+    "plans": [
+      {
+        "group": "胜利",
+        "series": "精选足球3.0",
+        "sport": "足球",
+        "raw": "006 让负 + 008 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3065,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

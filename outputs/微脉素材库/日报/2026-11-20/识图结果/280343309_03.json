@@ -1,0 +1,125 @@
+{
+  "image": {
+    "id": "280343309_03",
+    "group": "光明",
+    "series": "总进球",
+    "path": "原图/2026-11-20/280343309_03.jpg",
+    "title": "光明系列部分早场",
+    "post_id": "280343309",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "6389abddd49149ef72f360568f977262c2c6c1b8f6e6070084677ba088cb5115",
+    "duplicate_of": null,
+    "header": "光 | 明 | 恩进 | 球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "光 | 明 | 恩进 | 球",
+    "today": [
+      "11.20 | 002.2.3球.003.2.3球 | 1000 | 3200 | 要中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002.2.3球.003.2.3球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2.3球",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2.3球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3200.0,
+      "odds": null,
+      "printed": "要中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "6389abddd49149ef72f360568f977262c2c6c1b8f6e6070084677ba088cb5115",
+    "plans": [
+      {
+        "group": "光明",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "002 2、3球 + 003 2、3球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3200,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280415602_03"
+}

@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280347552_03",
+    "group": "天赐吉运",
+    "series": "3.0",
+    "path": "原图/2026-11-20/280347552_03.jpg",
+    "title": "金迪，天赐吉运",
+    "post_id": "280347552",
+    "received": null,
+    "published": "2026-11-20 20:06",
+    "sha256": "52278d9221c6e8e0400d030442d3c0494fec38478f635749f86b4ac433f0bb03",
+    "duplicate_of": null,
+    "header": "天赐吉运3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "天赐吉运",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "004 胜 + 005 让负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3014,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280347552_03",
+      "images": [
+        "280347552_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:06",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "天赐吉运3.0",
+    "today": [
+      "11月20日 | 004胜 | 005让负 | 000 | 50 | 14 | 天赐吉运"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "52278d9221c6e8e0400d030442d3c0494fec38478f635749f86b4ac433f0bb03",
+    "plans": [
+      {
+        "group": "天赐吉运",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "004 胜 + 005 让负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3014,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

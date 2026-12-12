@@ -1,0 +1,136 @@
+{
+  "image": {
+    "id": "280412557_03",
+    "group": "红冠",
+    "series": "半全场",
+    "path": "原图/2026-11-20/280412557_03.jpg",
+    "title": "星光，红冠",
+    "post_id": "280412557",
+    "received": null,
+    "published": "2026-11-20 15:26",
+    "sha256": "a5e5062d7f2749a31d6533073532214c6d7ce4e03d9c791edda7e60f466437c3",
+    "duplicate_of": null,
+    "header": "红冠",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红冠",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "002 胜胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1950,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280412557_03",
+      "images": [
+        "280412557_03",
+        "280349048_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 15:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280412557_03",
+          "published": "2026-11-20 15:26",
+          "shown_stake": 1000,
+          "shown_amount": 1950,
+          "odds": null
+        },
+        {
+          "id": "280349048_03-1",
+          "published": "2026-11-20 20:57",
+          "shown_stake": 1000,
+          "shown_amount": 1950,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红冠",
+    "today": [
+      "11月20日 | 5002胜胜 | 1000 | 1950 | 中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "5002胜胜",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1950.0,
+      "odds": null,
+      "printed": "中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "a5e5062d7f2749a31d6533073532214c6d7ce4e03d9c791edda7e60f466437c3",
+    "plans": [
+      {
+        "group": "红冠",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "002 胜胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1950,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

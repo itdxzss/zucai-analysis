@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280344496_04",
+    "group": "梦工厂",
+    "series": "2.0",
+    "path": "原图/2026-11-20/280344496_04.jpg",
+    "title": "小姐姐",
+    "post_id": "280344496",
+    "received": null,
+    "published": "2026-11-20 18:38",
+    "sha256": "e1528060c95cafbe3d7b01a1d3e8d0a89f6833b6b8d1ad4a326d60c0dfd34b8b",
+    "duplicate_of": null,
+    "header": "梦工厂2.0\"",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "梦工厂",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "006 胜胜 + 008 2、3球",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280344496_04",
+      "images": [
+        "280344496_04"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:38",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "梦工厂2.0\"",
+    "today": [
+      "11月20日 | 006胜胜 008（2+3） | 1000 | 2000"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e1528060c95cafbe3d7b01a1d3e8d0a89f6833b6b8d1ad4a326d60c0dfd34b8b",
+    "plans": [
+      {
+        "group": "梦工厂",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "006 胜胜 + 008 2、3球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2000,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

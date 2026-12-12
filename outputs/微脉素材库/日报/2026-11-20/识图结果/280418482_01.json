@@ -1,0 +1,258 @@
+{
+  "image": {
+    "id": "280418482_01",
+    "group": "解语花",
+    "series": null,
+    "path": "原图/2026-11-20/280418482_01.jpg",
+    "title": "解语花",
+    "post_id": "280418482",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "6cb7c42f5c88555e4fac8f86c2867b7cd764965b330764113dd3e954cf0429aa",
+    "duplicate_of": null,
+    "header": "0.王 | 4KOC",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "解语花",
+      "series": "足球3.0",
+      "sport": "足球",
+      "raw": "002 胜 + 003 让负",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 3785,
+      "odds": null,
+      "note": "11.20早，左栏。该图时间已到首场开球或更晚。按最早原单查重，迟到不计赛前。",
+      "printed": null,
+      "unclear": [],
+      "id": "280418482_01-1",
+      "images": [
+        "280418482_01",
+        "280349050_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "timing_notes": [
+        "002 发布时间未早于开球",
+        "003 发布时间未早于开球"
+      ],
+      "quotes": [
+        {
+          "id": "280418482_01-1",
+          "published": "2026-11-20 18:03",
+          "shown_stake": null,
+          "shown_amount": 3785,
+          "odds": null
+        },
+        {
+          "id": "280349050_01-1",
+          "published": "2026-11-20 20:57",
+          "shown_stake": null,
+          "shown_amount": 3785,
+          "odds": null
+        }
+      ]
+    },
+    {
+      "group": "解语花",
+      "series": "足球10.0",
+      "sport": "足球",
+      "raw": "002 让平 + 003 让负",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 10030,
+      "odds": null,
+      "note": "11.20早，右栏。昨日右栏12595(13)。该图时间已到首场开球或更晚。按最早原单查重，迟到不计赛前。",
+      "printed": null,
+      "unclear": [],
+      "id": "280418482_01-2",
+      "images": [
+        "280418482_01",
+        "280349050_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "timing_notes": [
+        "002 发布时间未早于开球",
+        "003 发布时间未早于开球"
+      ],
+      "quotes": [
+        {
+          "id": "280418482_01-2",
+          "published": "2026-11-20 18:03",
+          "shown_stake": null,
+          "shown_amount": 10030,
+          "odds": null
+        },
+        {
+          "id": "280349050_01-2",
+          "published": "2026-11-20 20:57",
+          "shown_stake": null,
+          "shown_amount": 10030,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "0.王 | 4KOC",
+    "today": [
+      "11.20早 | 002胜+003让负 | 3785 | 002让平+003让负 | 10030 | 待开花"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "6cb7c42f5c88555e4fac8f86c2867b7cd764965b330764113dd3e954cf0429aa",
+    "plans": [
+      {
+        "group": "解语花",
+        "series": "足球3.0",
+        "sport": "足球",
+        "raw": "002 胜 + 003 让负",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 3785,
+        "odds": null,
+        "note": "11.20早，左栏。该图时间已到首场开球或更晚。按最早原单查重，迟到不计赛前。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "解语花",
+        "series": "足球10.0",
+        "sport": "足球",
+        "raw": "002 让平 + 003 让负",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 10030,
+        "odds": null,
+        "note": "11.20早，右栏。昨日右栏12595(13)。该图时间已到首场开球或更晚。按最早原单查重，迟到不计赛前。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

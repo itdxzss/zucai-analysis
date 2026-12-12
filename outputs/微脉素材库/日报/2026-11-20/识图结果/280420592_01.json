@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280420592_01",
+    "group": "曼城",
+    "series": "连连猜",
+    "path": "原图/2026-11-20/280420592_01.jpg",
+    "title": "曼城",
+    "post_id": "280420592",
+    "received": null,
+    "published": "2026-11-20 19:11",
+    "sha256": "f283c106a5d4566a2916934c363132fbde8ab5164f954fd87b6af63109a58e5d",
+    "duplicate_of": null,
+    "header": "曼城俱乐部竞彩团队推荐",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "曼城",
+      "series": "连连猜",
+      "sport": "足球",
+      "raw": "008 2、3球",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": null,
+      "note": "红色当日贴条写11.20号008/23球，报价与日期位置无法确认，不猜。",
+      "printed": null,
+      "unclear": [],
+      "id": "280420592_01",
+      "images": [
+        "280420592_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 19:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "曼城俱乐部竞彩团队推荐",
+    "today": [
+      "11.20号* | 1优化 | 收米 | 1760"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f283c106a5d4566a2916934c363132fbde8ab5164f954fd87b6af63109a58e5d",
+    "plans": [
+      {
+        "group": "曼城",
+        "series": "连连猜",
+        "sport": "足球",
+        "raw": "008 2、3球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": null,
+        "note": "红色当日贴条写11.20号008/23球，报价与日期位置无法确认，不猜。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

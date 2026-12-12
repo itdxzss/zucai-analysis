@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280341618_02",
+    "group": "拾利",
+    "series": "进球数",
+    "path": "原图/2026-11-20/280341618_02.jpg",
+    "title": "拾利",
+    "post_id": "280341618",
+    "received": null,
+    "published": "2026-11-20 15:26",
+    "sha256": "a37938d758c7b29c854ac1513cb0ade00575b277b04d1e9c2f79c6f41f757063",
+    "duplicate_of": null,
+    "header": "牛谷和 | 利进球数",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "拾利",
+      "series": "进球数",
+      "sport": "足球",
+      "raw": "008 2、3球",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1625,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280341618_02",
+      "images": [
+        "280341618_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 15:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "牛谷和 | 利进球数",
+    "today": [
+      "11月20 | 008 | ［2/3】 | 球 | 1000 | 1625"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a37938d758c7b29c854ac1513cb0ade00575b277b04d1e9c2f79c6f41f757063",
+    "plans": [
+      {
+        "group": "拾利",
+        "series": "进球数",
+        "sport": "足球",
+        "raw": "008 2、3球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1625,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

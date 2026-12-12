@@ -1,0 +1,109 @@
+{
+  "image": {
+    "id": "280276130_08",
+    "group": "任性小小余",
+    "series": "高赔",
+    "path": "原图/2026-11-20/280276130_08.png",
+    "title": "小小余",
+    "post_id": "280276130",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "b2d8a5a0b6821f2cf5f8825e83ca39a896418a8dd17d4648d73b2e8ad800679e",
+    "duplicate_of": null,
+    "header": "任性小小余 | 高赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "任性小小余 | 高赔",
+    "today": [
+      "11月20日 | 007平，008让平 | 1000 | 10335 | 期待"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007平,008让平",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 10335.0,
+      "odds": null,
+      "printed": "期待",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "b2d8a5a0b6821f2cf5f8825e83ca39a896418a8dd17d4648d73b2e8ad800679e",
+    "plans": [
+      {
+        "group": "任性小小余",
+        "series": "高赔",
+        "sport": "足球",
+        "raw": "007 平 + 008 让平",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 10335,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280274517_08"
+}

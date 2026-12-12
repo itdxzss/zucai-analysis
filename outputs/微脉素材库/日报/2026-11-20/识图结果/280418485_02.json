@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280418485_02",
+    "group": "拾光",
+    "series": "双场方案",
+    "path": "原图/2026-11-20/280418485_02.jpg",
+    "title": "拾光",
+    "post_id": "280418485",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "685791dbba91c88cc25357807c769efb8be1988f05d42c2f8fe57e6f53c586ea",
+    "duplicate_of": null,
+    "header": "拾光•双场方案",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "拾光",
+      "series": "双场方案",
+      "sport": "足球",
+      "raw": "005 让负 + 007 胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3045,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280418485_02",
+      "images": [
+        "280418485_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "拾光•双场方案",
+    "today": [
+      "11月20日 | 005 让负 007 胜 | 1,000 | 3,045 | 中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "685791dbba91c88cc25357807c769efb8be1988f05d42c2f8fe57e6f53c586ea",
+    "plans": [
+      {
+        "group": "拾光",
+        "series": "双场方案",
+        "sport": "足球",
+        "raw": "005 让负 + 007 胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3045,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

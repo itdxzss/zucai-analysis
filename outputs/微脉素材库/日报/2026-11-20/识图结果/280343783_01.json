@@ -1,0 +1,107 @@
+{
+  "image": {
+    "id": "280343783_01",
+    "group": "豫西北",
+    "series": "单双球升级版",
+    "path": "原图/2026-11-20/280343783_01.jpg",
+    "title": "豫西北",
+    "post_id": "280343783",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "abed1530c0386aed0dd787c64d5e665d36a5d6f0ad2400aa5d141523b088bb99",
+    "duplicate_of": null,
+    "header": "阀里山体彩 | 豫西北单双球升级版",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "豫西北",
+      "series": "单双球升级版",
+      "sport": "足球",
+      "raw": "003 1、3球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "1、3球",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1987,
+      "odds": null,
+      "note": "据原图当期行核对。该图时间已到首场开球或更晚。按最早原单查重，迟到不计赛前。",
+      "printed": null,
+      "unclear": [],
+      "id": "280343783_01",
+      "images": [
+        "280343783_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "timing_notes": [
+        "003 发布时间未早于开球"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "阀里山体彩 | 豫西北单双球升级版",
+    "today": [
+      "11月20日 | 003鹿岛鹿角 | 1/3球 | 1000 | 1987 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "abed1530c0386aed0dd787c64d5e665d36a5d6f0ad2400aa5d141523b088bb99",
+    "plans": [
+      {
+        "group": "豫西北",
+        "series": "单双球升级版",
+        "sport": "足球",
+        "raw": "003 1、3球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "1、3球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1987,
+        "odds": null,
+        "note": "据原图当期行核对。该图时间已到首场开球或更晚。按最早原单查重，迟到不计赛前。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  }
+}

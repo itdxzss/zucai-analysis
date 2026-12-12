@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280418476_03",
+    "group": "红中联盟",
+    "series": "平局搭进球",
+    "path": "原图/2026-11-20/280418476_03.jpg",
+    "title": "红中联盟，吉利",
+    "post_id": "280418476",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "19a6072f8167a464d9de4853388fb6113a5ce1bc483fd88db31d4a7c1df5d7a0",
+    "duplicate_of": null,
+    "header": "红中联盟高赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红中联盟",
+      "series": "平局搭进球",
+      "sport": "足球",
+      "raw": "007 平 + 004 3球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "3球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 1105,
+      "odds": null,
+      "note": "题头红中联盟高赔。",
+      "printed": null,
+      "unclear": [],
+      "id": "280418476_03",
+      "images": [
+        "280418476_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红中联盟高赔",
+    "today": [
+      "11月20日 | 007平 004 3球 | 100 | 1105"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "19a6072f8167a464d9de4853388fb6113a5ce1bc483fd88db31d4a7c1df5d7a0",
+    "plans": [
+      {
+        "group": "红中联盟",
+        "series": "平局搭进球",
+        "sport": "足球",
+        "raw": "007 平 + 004 3球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 1105,
+        "odds": null,
+        "note": "题头红中联盟高赔。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

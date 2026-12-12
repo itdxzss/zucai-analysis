@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280409455_01",
+    "group": "杰哥球探",
+    "series": "内部2串1推荐",
+    "path": "原图/2026-11-20/280409455_01.jpg",
+    "title": "武杰",
+    "post_id": "280409455",
+    "received": null,
+    "published": "2026-11-20 12:50",
+    "sha256": "8dfa4d9118ed51f18b49c545c552b27af3f3329d516c504cad6d41b9c18bdd9e",
+    "duplicate_of": null,
+    "header": "然豆 | 珠茶",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "杰哥球探",
+      "series": "内部2串1推荐",
+      "sport": "足球",
+      "raw": "002 让胜/让平 + 003 胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "让胜/让平",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2143,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280409455_01",
+      "images": [
+        "280409455_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 12:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "然豆 | 珠茶",
+    "today": [
+      "11月20号 | 002让胜让平003胜 | 1000 | 2143 | 祝红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "8dfa4d9118ed51f18b49c545c552b27af3f3329d516c504cad6d41b9c18bdd9e",
+    "plans": [
+      {
+        "group": "杰哥球探",
+        "series": "内部2串1推荐",
+        "sport": "足球",
+        "raw": "002 让胜/让平 + 003 胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "让胜/让平",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2143,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

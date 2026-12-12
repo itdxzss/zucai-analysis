@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280412546_01",
+    "group": "武神",
+    "series": "进球",
+    "path": "原图/2026-11-20/280412546_01.jpg",
+    "title": "武神",
+    "post_id": "280412546",
+    "received": null,
+    "published": "2026-11-20 15:26",
+    "sha256": "d0f24a42bfcc9206e47657c524655632dc1070da98cd7aceaa5c81ea76229f8e",
+    "duplicate_of": null,
+    "header": "武神进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "武神",
+      "series": "进球",
+      "sport": "足球",
+      "raw": "003 2、3、4球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "2、3、4球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1350,
+      "odds": null,
+      "note": "19日回顾列1300，旧表列1350，原选不变。",
+      "printed": null,
+      "unclear": [],
+      "id": "280412546_01",
+      "images": [
+        "280412546_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 15:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "武神进球",
+    "today": [
+      "11月20日 | 003 | 2/3/4球 | 1000 | 1350 | 怼红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d0f24a42bfcc9206e47657c524655632dc1070da98cd7aceaa5c81ea76229f8e",
+    "plans": [
+      {
+        "group": "武神",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "003 2、3、4球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "2、3、4球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1350,
+        "odds": null,
+        "note": "19日回顾列1300，旧表列1350，原选不变。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

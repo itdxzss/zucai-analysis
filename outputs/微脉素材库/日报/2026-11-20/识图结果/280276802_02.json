@@ -1,0 +1,130 @@
+{
+  "image": {
+    "id": "280276802_02",
+    "group": "十三朝",
+    "series": "总进球2.0+",
+    "path": "原图/2026-11-20/280276802_02.jpg",
+    "title": "十三朝，大四喜",
+    "post_id": "280276802",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "ff3b6f0bdf9376bcc6fcb81a24e112628cadb7ece316d470e230475f523e9f32",
+    "duplicate_of": null,
+    "header": "十三朝",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "十三朝",
+      "series": "总进球2.0+",
+      "sport": "足球",
+      "raw": "003 2、4球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "2、4球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 2.16,
+      "note": "据原图当期行核对。该图时间已到首场开球或更晚。按最早原单查重，迟到不计赛前。",
+      "printed": null,
+      "unclear": [],
+      "id": "280276802_02",
+      "images": [
+        "280276802_02",
+        "280347564_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ],
+      "timing_notes": [
+        "003 发布时间未早于开球"
+      ],
+      "quotes": [
+        {
+          "id": "280276802_02",
+          "published": "2026-11-20 18:03",
+          "shown_stake": null,
+          "shown_amount": null,
+          "odds": 2.16
+        },
+        {
+          "id": "280347564_03-1",
+          "published": "2026-11-20 20:06",
+          "shown_stake": null,
+          "shown_amount": null,
+          "odds": 2.16
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "十三朝",
+    "today": [
+      "11月20日 | 003鹿岛鹿角总进球24 | 2.16 | 加油"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ff3b6f0bdf9376bcc6fcb81a24e112628cadb7ece316d470e230475f523e9f32",
+    "plans": [
+      {
+        "group": "十三朝",
+        "series": "总进球2.0+",
+        "sport": "足球",
+        "raw": "003 2、4球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "2、4球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 2.16,
+        "note": "据原图当期行核对。该图时间已到首场开球或更晚。按最早原单查重，迟到不计赛前。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

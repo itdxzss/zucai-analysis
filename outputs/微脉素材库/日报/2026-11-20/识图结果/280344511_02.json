@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280344511_02",
+    "group": "鹰眼",
+    "series": "2.3球",
+    "path": "原图/2026-11-20/280344511_02.jpg",
+    "title": "鹰眼",
+    "post_id": "280344511",
+    "received": null,
+    "published": "2026-11-20 18:38",
+    "sha256": "bbff689d2b7d4e03c5500e2fe5a36f7ef55b928c806930f346625a8cf6011b72",
+    "duplicate_of": null,
+    "header": "鹰眼23球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "鹰眼",
+      "series": "2.3球",
+      "sport": "足球",
+      "raw": "008 2、3球",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1700,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280344511_02",
+      "images": [
+        "280344511_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:38",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "鹰眼23球",
+    "today": [
+      "11月20日 | 008 2.3球 | 1000 | 1700 | 祝红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "bbff689d2b7d4e03c5500e2fe5a36f7ef55b928c806930f346625a8cf6011b72",
+    "plans": [
+      {
+        "group": "鹰眼",
+        "series": "2.3球",
+        "sport": "足球",
+        "raw": "008 2、3球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1700,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

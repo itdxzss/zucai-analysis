@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280343773_03",
+    "group": "豫北老弟",
+    "series": "二串一",
+    "path": "原图/2026-11-20/280343773_03.jpg",
+    "title": "豫北小老弟",
+    "post_id": "280343773",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "49134366da74d8aaf3c884df443907da2464b8be4dc8c6d60916c6a662de0451",
+    "duplicate_of": null,
+    "header": "豫北小老弟聊球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "豫北老弟",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "007 平 + 008 胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4200,
+      "odds": null,
+      "note": "旧表延续，落款4.0赔率。",
+      "printed": null,
+      "unclear": [],
+      "id": "280343773_03",
+      "images": [
+        "280343773_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "豫北小老弟聊球",
+    "today": [
+      "11月20日 | 五 | 007平 PK 008胜 | 1000 | 4200 | 豫北小弟"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "49134366da74d8aaf3c884df443907da2464b8be4dc8c6d60916c6a662de0451",
+    "plans": [
+      {
+        "group": "豫北老弟",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "007 平 + 008 胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4200,
+        "odds": null,
+        "note": "旧表延续，落款4.0赔率。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280274528_03",
+    "group": "先知",
+    "series": "二串2.0",
+    "path": "原图/2026-11-20/280274528_03.jpg",
+    "title": "先知",
+    "post_id": "280274528",
+    "received": null,
+    "published": "2026-11-20 16:42",
+    "sha256": "61ef073e733281faa89ba4581342c5c12f901df733fe35959b6e22c2fd7e37c3",
+    "duplicate_of": null,
+    "header": "日期 | 二串2.0推荐 | 投入 | 可中 | 中/否 | 备注",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "先知",
+      "series": "二串2.0",
+      "sport": "足球",
+      "raw": "007 让负 + 008 胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2180,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280274528_03",
+      "images": [
+        "280274528_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 16:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "日期 | 二串2.0推荐 | 投入 | 可中 | 中/否 | 备注",
+    "today": [
+      "11月20日 | 007让负＋008胜 | 1000 | 2180 | 先知 | 22:00停售"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007让负+008胜",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2180.0,
+      "odds": null,
+      "printed": "先知22:00停售",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "61ef073e733281faa89ba4581342c5c12f901df733fe35959b6e22c2fd7e37c3",
+    "plans": [
+      {
+        "group": "先知",
+        "series": "二串2.0",
+        "sport": "足球",
+        "raw": "007 让负 + 008 胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2180,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

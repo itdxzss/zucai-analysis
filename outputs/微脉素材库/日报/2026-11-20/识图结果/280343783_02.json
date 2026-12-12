@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280343783_02",
+    "group": "豫西北",
+    "series": "高赔抄底单",
+    "path": "原图/2026-11-20/280343783_02.jpg",
+    "title": "豫西北",
+    "post_id": "280343783",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "ed24dc2a78672b26f9caec0efdfa92d8d40d6f404a2d919bf1a0a6a98e44d818",
+    "duplicate_of": null,
+    "header": "阿里山体彩 | 像内北北高赔抄底单",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "豫西北",
+      "series": "高赔抄底单",
+      "sport": "足球",
+      "raw": "004 平 + 008 让平",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 1052,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280343783_02",
+      "images": [
+        "280343783_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "阿里山体彩 | 像内北北高赔抄底单",
+    "today": [
+      "11月20号 | 004平008让平 | 100 | 1052 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ed24dc2a78672b26f9caec0efdfa92d8d40d6f404a2d919bf1a0a6a98e44d818",
+    "plans": [
+      {
+        "group": "豫西北",
+        "series": "高赔抄底单",
+        "sport": "足球",
+        "raw": "004 平 + 008 让平",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 1052,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

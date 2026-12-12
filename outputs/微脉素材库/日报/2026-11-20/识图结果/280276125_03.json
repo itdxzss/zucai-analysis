@@ -1,0 +1,117 @@
+{
+  "image": {
+    "id": "280276125_03",
+    "group": "行者",
+    "series": "3.0",
+    "path": "原图/2026-11-20/280276125_03.jpg",
+    "title": "当家的行者",
+    "post_id": "280276125",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "4afefd046ad98eb7a0a110b8708b1d43499714aad8569d8c10b48408802bc816",
+    "duplicate_of": null,
+    "header": "行者 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "行者 | 3.0",
+    "today": [
+      "11月20日 | 005胜/007双平 | 1000 | 3150 | 期待"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005胜/007双平",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3150.0,
+      "odds": null,
+      "printed": "期待",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "4afefd046ad98eb7a0a110b8708b1d43499714aad8569d8c10b48408802bc816",
+    "plans": [
+      {
+        "group": "行者",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "005 胜 + 007 双平",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3150,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280413798_03"
+}

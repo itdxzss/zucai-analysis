@@ -1,0 +1,136 @@
+{
+  "image": {
+    "id": "280349048_01",
+    "group": "星光",
+    "series": "足球",
+    "path": "原图/2026-11-20/280349048_01.jpg",
+    "title": "星光，红冠",
+    "post_id": "280349048",
+    "received": null,
+    "published": "2026-11-20 20:57",
+    "sha256": "121d70ef578c4ab78135ed6e8db983f3465a6d9c7dfaa651ab0887f983ab04e5",
+    "duplicate_of": null,
+    "header": "会主义核心价值观",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "星光",
+      "series": "足球",
+      "sport": "足球",
+      "raw": "004 平胜/平负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "平胜/平负",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3000,
+      "odds": null,
+      "note": "晚场新增，按本帖时间记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280349048_01-2",
+      "images": [
+        "280349048_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "会主义核心价值观",
+    "today": [
+      "11月20日 | 001平胜/平负 | 1000 | 3100 | 7",
+      "11月20日 | 004平胜/平负 | 1000 | 3000 | 星光"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "121d70ef578c4ab78135ed6e8db983f3465a6d9c7dfaa651ab0887f983ab04e5",
+    "plans": [
+      {
+        "group": "星光",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "001 平胜/平负",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3100,
+        "odds": null,
+        "note": "原图早场栏，按早发同选查重。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "星光",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "004 平胜/平负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3000,
+        "odds": null,
+        "note": "晚场新增，按本帖时间记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280412557_01"
+}

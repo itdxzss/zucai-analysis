@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280274529_04",
+    "group": "幸运星",
+    "series": "中高陪",
+    "path": "原图/2026-11-20/280274529_04.jpg",
+    "title": "幸运星",
+    "post_id": "280274529",
+    "received": null,
+    "published": "2026-11-20 16:42",
+    "sha256": "f637c4595801d84aaa514c02ed57cefd5d6abeb389a92ab53ff81216cec9f44a",
+    "duplicate_of": null,
+    "header": "幸运星",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "幸运星",
+      "series": "中高陪",
+      "sport": "足球",
+      "raw": "004 让胜 + 008 胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5175,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280274529_04",
+      "images": [
+        "280274529_04"
+      ],
+      "received": null,
+      "published": "2026-11-20 16:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "幸运星",
+    "today": [
+      "11.20 | 004让胜 | 008胜 | 1000 | 5175 | 幸运星"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004让胜 | 008胜",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5175.0,
+      "odds": null,
+      "printed": "幸运星",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "f637c4595801d84aaa514c02ed57cefd5d6abeb389a92ab53ff81216cec9f44a",
+    "plans": [
+      {
+        "group": "幸运星",
+        "series": "中高陪",
+        "sport": "足球",
+        "raw": "004 让胜 + 008 胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5175,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

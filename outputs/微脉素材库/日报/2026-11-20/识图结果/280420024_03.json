@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280420024_03",
+    "group": "热浪",
+    "series": "10.0",
+    "path": "原图/2026-11-20/280420024_03.jpg",
+    "title": "热浪系列",
+    "post_id": "280420024",
+    "received": null,
+    "published": "2026-11-20 18:56",
+    "sha256": "0bb7758210f347bc898d51b752d8481c575e4629b4b36e3ce007cbf6f12e1579",
+    "duplicate_of": null,
+    "header": "热浪 | 10.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "热浪",
+      "series": "10.0",
+      "sport": "足球",
+      "raw": "005 平 + 008 让平",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 10888,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280420024_03",
+      "images": [
+        "280420024_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:56",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "热浪 | 10.0",
+    "today": [
+      "11月20日 | 005平 008让平 | 22:00 | 1000 | 10888 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0bb7758210f347bc898d51b752d8481c575e4629b4b36e3ce007cbf6f12e1579",
+    "plans": [
+      {
+        "group": "热浪",
+        "series": "10.0",
+        "sport": "足球",
+        "raw": "005 平 + 008 让平",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 10888,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

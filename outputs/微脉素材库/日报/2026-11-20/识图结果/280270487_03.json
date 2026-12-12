@@ -1,0 +1,125 @@
+{
+  "image": {
+    "id": "280270487_03",
+    "group": "胡子哥",
+    "series": "二串一",
+    "path": "原图/2026-11-20/280270487_03.jpg",
+    "title": "胡子哥",
+    "post_id": "280270487",
+    "received": null,
+    "published": "2026-11-20 12:50",
+    "sha256": "26b72cabb83ff260283ba91c317ee6a5ece7b7224ee686c7673dc46522ce6683",
+    "duplicate_of": null,
+    "header": "胡子哥",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "胡子哥",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "002 胜 + 005 让负",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 2.22,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280270487_03",
+      "images": [
+        "280270487_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 12:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "胡子哥",
+    "today": [
+      "2026-11-20 | 002胜 005让负 | 2.22"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "26b72cabb83ff260283ba91c317ee6a5ece7b7224ee686c7673dc46522ce6683",
+    "plans": [
+      {
+        "group": "胡子哥",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "002 胜 + 005 让负",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 2.22,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

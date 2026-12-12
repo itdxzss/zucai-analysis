@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280345606_03",
+    "group": "下酒菜",
+    "series": "进球数",
+    "path": "原图/2026-11-20/280345606_03.jpg",
+    "title": "下酒菜",
+    "post_id": "280345606",
+    "received": null,
+    "published": "2026-11-20 19:11",
+    "sha256": "100bf0ea9eb832ebd15077b6e4214a41e90e2926fc52c8c439b721ab3cac9cbf",
+    "duplicate_of": null,
+    "header": "下药菜",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "下酒菜",
+      "series": "进球数",
+      "sport": "足球",
+      "raw": "007 2、3球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1600,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280345606_03",
+      "images": [
+        "280345606_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 19:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "下药菜",
+    "today": [
+      "11.20 | 007 2.3球 平均优化 | 1000 | 1600 | 下酒菜"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "100bf0ea9eb832ebd15077b6e4214a41e90e2926fc52c8c439b721ab3cac9cbf",
+    "plans": [
+      {
+        "group": "下酒菜",
+        "series": "进球数",
+        "sport": "足球",
+        "raw": "007 2、3球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1600,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

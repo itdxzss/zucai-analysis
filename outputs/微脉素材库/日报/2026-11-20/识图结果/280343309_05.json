@@ -1,0 +1,109 @@
+{
+  "image": {
+    "id": "280343309_05",
+    "group": "团队",
+    "series": "中赔",
+    "path": "原图/2026-11-20/280343309_05.jpg",
+    "title": "光明系列部分早场",
+    "post_id": "280343309",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "bb21910d01336cb106f6fc1fa1369991a27f9c534bf897d6bb5034bbcdca4e18",
+    "duplicate_of": null,
+    "header": "团队中赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "团队中赔",
+    "today": [
+      "11.20 | 003让胜002让负 | 1000 | 5400 | 要中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003让胜002让负",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5400.0,
+      "odds": null,
+      "printed": "要中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "bb21910d01336cb106f6fc1fa1369991a27f9c534bf897d6bb5034bbcdca4e18",
+    "plans": [
+      {
+        "group": "团队",
+        "series": "中赔",
+        "sport": "足球",
+        "raw": "003 让胜 + 002 让负",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5400,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280415602_05"
+}

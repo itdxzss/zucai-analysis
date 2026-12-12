@@ -1,0 +1,203 @@
+{
+  "image": {
+    "id": "280347781_01",
+    "group": "桂花酿",
+    "series": "二串一",
+    "path": "原图/2026-11-20/280347781_01.jpg",
+    "title": "桂花酿",
+    "post_id": "280347781",
+    "received": null,
+    "published": "2026-11-20 20:14",
+    "sha256": "6aa340994736d3f01019b9685e50d7cc0ee2c9c4e133b7a14a6552508fff4c83",
+    "duplicate_of": null,
+    "header": "桂花酿",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "桂花酿",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "007 让负 + 004 让负",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2700,
+      "odds": null,
+      "note": "晚场新增，按本帖时间记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280347781_01-2",
+      "images": [
+        "280347781_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:14",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "桂花酿",
+    "today": [
+      "11月20日 | 002胜003双平 | 1000 | 2500 | 1"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002胜003双平",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2500.0,
+      "odds": null,
+      "printed": "1",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "6aa340994736d3f01019b9685e50d7cc0ee2c9c4e133b7a14a6552508fff4c83",
+    "plans": [
+      {
+        "group": "桂花酿",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "002 胜 + 003 双平",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2500,
+        "odds": null,
+        "note": "原图早场栏，按早发同选查重。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "桂花酿",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "007 让负 + 004 让负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2700,
+        "odds": null,
+        "note": "晚场新增，按本帖时间记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280412553_02"
+}

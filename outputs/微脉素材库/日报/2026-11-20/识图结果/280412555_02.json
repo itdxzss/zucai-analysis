@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280412555_02",
+    "group": "宝利",
+    "series": "足球3.0",
+    "path": "原图/2026-11-20/280412555_02.jpg",
+    "title": "金桔，宝利",
+    "post_id": "280412555",
+    "received": null,
+    "published": "2026-11-20 15:26",
+    "sha256": "b92f485cafd5cf3704d0e14ce6cfc680177dea2441c6e61c75ee88ed52dcd535",
+    "duplicate_of": null,
+    "header": "宝利足球3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "宝利",
+      "series": "足球3.0",
+      "sport": "足球",
+      "raw": "006 让胜 + 008 胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2660,
+      "odds": null,
+      "note": "末行山景深色背景上红字，放大为06让胜08胜，1000、2660。",
+      "printed": null,
+      "unclear": [],
+      "id": "280412555_02",
+      "images": [
+        "280412555_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 15:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "宝利足球3.0",
+    "today": [
+      "11月20日 | 06L N0S/ | 1000. | 2060 | 宝利"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b92f485cafd5cf3704d0e14ce6cfc680177dea2441c6e61c75ee88ed52dcd535",
+    "plans": [
+      {
+        "group": "宝利",
+        "series": "足球3.0",
+        "sport": "足球",
+        "raw": "006 让胜 + 008 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2660,
+        "odds": null,
+        "note": "末行山景深色背景上红字，放大为06让胜08胜，1000、2660。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

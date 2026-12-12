@@ -1,0 +1,112 @@
+{
+  "image": {
+    "id": "280418493_03",
+    "group": "大象",
+    "series": "单场进球数",
+    "path": "原图/2026-11-20/280418493_03.jpg",
+    "title": "大象",
+    "post_id": "280418493",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "57c7eb145af3b695d775a15a3894910421dbb079207680226da650d59310592a",
+    "duplicate_of": null,
+    "header": "大象 | 單釣進球數",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大象",
+      "series": "单场进球数",
+      "sport": "足球",
+      "raw": "008 3球",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "3球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3300,
+      "odds": null,
+      "note": "千元可中3300。",
+      "printed": null,
+      "unclear": [],
+      "id": "280418493_03",
+      "images": [
+        "280418493_03",
+        "280418493_04"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280418493_03",
+          "published": "2026-11-20 18:03",
+          "shown_stake": 1000,
+          "shown_amount": 3300,
+          "odds": null
+        },
+        {
+          "id": "280418493_04",
+          "published": "2026-11-20 18:03",
+          "shown_stake": 1000,
+          "shown_amount": 3300,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大象 | 單釣進球數",
+    "today": [
+      "11月20日 周五 | 008场 | 毕尔巴鄂 | 3球 | 3300 | 大象要收米"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "57c7eb145af3b695d775a15a3894910421dbb079207680226da650d59310592a",
+    "plans": [
+      {
+        "group": "大象",
+        "series": "单场进球数",
+        "sport": "足球",
+        "raw": "008 3球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3300,
+        "odds": null,
+        "note": "千元可中3300。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "image": {
+    "id": "280276138_06",
+    "group": "老崔",
+    "series": "比分单挑",
+    "path": "原图/2026-11-20/280276138_06.png",
+    "title": "老崔扫盘系列更新",
+    "post_id": "280276138",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "a9df25e36b09e6847d7482e0ec408fef89aee80ef2f0249643b3ae8619c75f22",
+    "duplicate_of": null,
+    "header": "1960- 0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "1960- 0",
+    "today": [
+      "11月20日 | 003 2:0 | 1000 | 6250 | 待吃肉"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a9df25e36b09e6847d7482e0ec408fef89aee80ef2f0249643b3ae8619c75f22",
+    "plans": [
+      {
+        "group": "老崔",
+        "series": "比分单挑",
+        "sport": "足球",
+        "raw": "003 2:0",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "2:0",
+            "main": [
+              [
+                "CRS",
+                "2:0"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 6250,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280342039_06"
+}

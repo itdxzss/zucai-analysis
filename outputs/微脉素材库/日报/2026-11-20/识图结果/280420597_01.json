@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280420597_01",
+    "group": "江湖",
+    "series": "总球数",
+    "path": "原图/2026-11-20/280420597_01.jpg",
+    "title": "江湖",
+    "post_id": "280420597",
+    "received": null,
+    "published": "2026-11-20 19:11",
+    "sha256": "e0fe76ff6dd0d6f2d4cd631d5e284b0fc97c621d1704c1c65dabb7560255df93",
+    "duplicate_of": null,
+    "header": "日期 | 方業 | 投入 | 收入 | 单博 | 结米",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "江湖",
+      "series": "总球数",
+      "sport": "足球",
+      "raw": "007 3、4球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2060,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280420597_01",
+      "images": [
+        "280420597_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 19:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "日期 | 方業 | 投入 | 收入 | 单博 | 结米",
+    "today": [
+      "11月20日 | 007 3-4球 | 1000 | 2060 | 3栋 | 江粥"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e0fe76ff6dd0d6f2d4cd631d5e284b0fc97c621d1704c1c65dabb7560255df93",
+    "plans": [
+      {
+        "group": "江湖",
+        "series": "总球数",
+        "sport": "足球",
+        "raw": "007 3、4球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2060,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

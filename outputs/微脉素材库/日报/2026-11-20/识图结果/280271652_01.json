@@ -1,0 +1,80 @@
+{
+  "image": {
+    "id": "280271652_01",
+    "group": "毒液",
+    "series": "二串一",
+    "path": "原图/2026-11-20/280271652_01.jpg",
+    "title": "毒液",
+    "post_id": "280271652",
+    "received": null,
+    "published": "2026-11-20 14:15",
+    "sha256": "f328f8729390821222d952f46cac54e4f2840ab8dc7722100d5104bd5e293a91",
+    "duplicate_of": null,
+    "header": "毒液论球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "末行日期印成11月2日，排在11月19日后，无法认定为20日。"
+  ],
+  "status": "待人工",
+  "vision": {
+    "header": "毒液论球",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f328f8729390821222d952f46cac54e4f2840ab8dc7722100d5104bd5e293a91",
+    "plans": [],
+    "reviewed_group": "毒液",
+    "reviewed_series": "二串一",
+    "uncertain_choices": [
+      {
+        "group": "毒液",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "002 胜/平 + 003 让平",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜/平",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ],
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3361,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "pending": "末行日期印成11月2日，排在11月19日后，无法认定为20日。",
+    "prior_reason": "逐图核对"
+  }
+}

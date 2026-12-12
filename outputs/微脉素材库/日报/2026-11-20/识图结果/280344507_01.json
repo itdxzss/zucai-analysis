@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280344507_01",
+    "group": "海尔兄弟",
+    "series": "半全场",
+    "path": "原图/2026-11-20/280344507_01.jpg",
+    "title": "海尔",
+    "post_id": "280344507",
+    "received": null,
+    "published": "2026-11-20 18:38",
+    "sha256": "3b39f309cc4e0ee3e9e4b22cb35c1d64f76ac050568aabe29d61950a16f55f52",
+    "duplicate_of": null,
+    "header": "海尔兄弟 | 半全场 | 竞彩",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "海尔兄弟",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "007 平平/平胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "平平/平胜",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 800,
+      "shown_amount": 1800,
+      "odds": null,
+      "note": "图上千元可中2250，付出800，收获1800。",
+      "printed": null,
+      "unclear": [],
+      "id": "280344507_01",
+      "images": [
+        "280344507_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:38",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "海尔兄弟 | 半全场 | 竞彩",
+    "today": [
+      "11月20日 | 五 | 007 | 平平/平胜 | 直接打 | 2250 | 800 | 1800 | 期待 | ？ | ？"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3b39f309cc4e0ee3e9e4b22cb35c1d64f76ac050568aabe29d61950a16f55f52",
+    "plans": [
+      {
+        "group": "海尔兄弟",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "007 平平/平胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 800,
+        "shown_amount": 1800,
+        "odds": null,
+        "note": "图上千元可中2250，付出800，收获1800。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

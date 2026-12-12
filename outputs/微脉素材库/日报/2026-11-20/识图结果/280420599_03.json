@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280420599_03",
+    "group": "凌云体育",
+    "series": "混合二串",
+    "path": "原图/2026-11-20/280420599_03.jpg",
+    "title": "凌云",
+    "post_id": "280420599",
+    "received": null,
+    "published": "2026-11-20 19:11",
+    "sha256": "1e0f6f87ae89b80e44c78fe1b5b01fdf5a9f48f195e919bd59ec8959309da424",
+    "duplicate_of": null,
+    "header": "Lingyun",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "凌云体育",
+      "series": "混合二串",
+      "sport": "足球",
+      "raw": "006 让胜/让平 + 007 让负",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "让胜/让平",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2330,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280420599_03",
+      "images": [
+        "280420599_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 19:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "Lingyun",
+    "today": [
+      "11.20 | 006让胜+让平/007让负 | 1000 | 2330 | 凌云"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "1e0f6f87ae89b80e44c78fe1b5b01fdf5a9f48f195e919bd59ec8959309da424",
+    "plans": [
+      {
+        "group": "凌云体育",
+        "series": "混合二串",
+        "sport": "足球",
+        "raw": "006 让胜/让平 + 007 让负",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让胜/让平",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2330,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

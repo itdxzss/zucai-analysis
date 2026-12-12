@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280276812_01",
+    "group": "策划团队",
+    "series": "5倍王炸",
+    "path": "原图/2026-11-20/280276812_01.jpg",
+    "title": "策划",
+    "post_id": "280276812",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "348a1a45708b7399b56ae034d44ad2c92089ba97ff60836b800528eed8fb2ada",
+    "duplicate_of": null,
+    "header": "惊喜不断 好运连连 时时在线第， | 间出单",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "策划团队",
+      "series": "5倍王炸",
+      "sport": "足球",
+      "raw": "007 让平 + 004 3、4球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 6300,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280276812_01",
+      "images": [
+        "280276812_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "惊喜不断 好运连连 时时在线第， | 间出单",
+    "today": [
+      "11月20日 | 007让平 | 004的3.4球 | 1000 | 6300 | 策划分析师"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "348a1a45708b7399b56ae034d44ad2c92089ba97ff60836b800528eed8fb2ada",
+    "plans": [
+      {
+        "group": "策划团队",
+        "series": "5倍王炸",
+        "sport": "足球",
+        "raw": "007 让平 + 004 3、4球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 6300,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "image": {
+    "id": "280412549_09",
+    "group": "聚宝盆",
+    "series": "350倍+",
+    "path": "原图/2026-11-20/280412549_09.jpg",
+    "title": "聚宝盆",
+    "post_id": "280412549",
+    "received": null,
+    "published": "2026-11-20 15:26",
+    "sha256": "150c7c78cd9b7731fd74b79bae7887c05255d9930c0b87ff33422aaa0ed64caf",
+    "duplicate_of": null,
+    "header": "收米",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "收米",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "150c7c78cd9b7731fd74b79bae7887c05255d9930c0b87ff33422aaa0ed64caf",
+    "plans": [
+      {
+        "group": "聚宝盆",
+        "series": "350倍+",
+        "sport": "足球",
+        "raw": "007 4:1 + 008 胜平",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "4:1",
+            "main": [
+              [
+                "CRS",
+                "4:1"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜平",
+            "main": [
+              [
+                "HAFU",
+                "胜平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10,
+        "shown_amount": 6840,
+        "odds": null,
+        "note": "聚宝盆实票周五007比分4:1，周五008半全场胜平，10元返6840，千元报价684000。",
+        "printed": null,
+        "unclear": [],
+        "ticket_of": "280412549_08"
+      }
+    ],
+    "ticket_of": "280412549_08",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "280412549_08"
+}

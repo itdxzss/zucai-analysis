@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280345767_03",
+    "group": "衡樾足球",
+    "series": "衡樾足球",
+    "path": "原图/2026-11-20/280345767_03.jpg",
+    "title": "衡樾",
+    "post_id": "280345767",
+    "received": null,
+    "published": "2026-11-20 19:17",
+    "sha256": "95555d34a10372012b48e740fd075be0631dde323cb24d8163683ef5d801d703",
+    "duplicate_of": null,
+    "header": "衡樾足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "衡樾足球",
+      "series": "衡樾足球",
+      "sport": "足球",
+      "raw": "005 双平 + 008 胜胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3330,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280345767_03",
+      "images": [
+        "280345767_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 19:17",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "衡樾足球",
+    "today": [
+      "11月20日 | 005双平008胜胜 | 1000 | 3330 | 衡樾"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005双平008胜胜",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3330.0,
+      "odds": null,
+      "printed": "衡樾",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "95555d34a10372012b48e740fd075be0631dde323cb24d8163683ef5d801d703",
+    "plans": [
+      {
+        "group": "衡樾足球",
+        "series": "衡樾足球",
+        "sport": "足球",
+        "raw": "005 双平 + 008 胜胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3330,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

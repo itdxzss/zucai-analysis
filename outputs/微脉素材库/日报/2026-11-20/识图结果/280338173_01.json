@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280338173_01",
+    "group": "定海神针",
+    "series": "3.0",
+    "path": "原图/2026-11-20/280338173_01.jpg",
+    "title": "定海神针",
+    "post_id": "280338173",
+    "received": null,
+    "published": "2026-11-20 12:50",
+    "sha256": "43e53c087da6a241ecca29691a7837d3650d5d855881859684e3599303e8d004",
+    "duplicate_of": null,
+    "header": "定嗨神针 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "定海神针",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "003 胜 + 004 胜",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2650,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280338173_01",
+      "images": [
+        "280338173_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 12:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "定嗨神针 | 3.0",
+    "today": [
+      "11月20日 | 003胜004胜 | 1000 | 2650 | 定海神针"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003胜004胜",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2650.0,
+      "odds": null,
+      "printed": "定海神针",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "43e53c087da6a241ecca29691a7837d3650d5d855881859684e3599303e8d004",
+    "plans": [
+      {
+        "group": "定海神针",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "003 胜 + 004 胜",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2650,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

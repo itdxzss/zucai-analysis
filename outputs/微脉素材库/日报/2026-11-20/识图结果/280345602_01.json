@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280345602_01",
+    "group": "红烧肉",
+    "series": "红烧计划",
+    "path": "原图/2026-11-20/280345602_01.jpg",
+    "title": "红烧肉，红月",
+    "post_id": "280345602",
+    "received": null,
+    "published": "2026-11-20 19:11",
+    "sha256": "b9d62a0e87ee0b88930420d7db727f9eea6668a744c2449dbe27bd91177fa533",
+    "duplicate_of": null,
+    "header": "紅烧肉",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红烧肉",
+      "series": "红烧计划",
+      "sport": "足球",
+      "raw": "007 平平/平胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "平平/平胜",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2250,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280345602_01",
+      "images": [
+        "280345602_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 19:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "紅烧肉",
+    "today": [
+      "11.20 | 007平平/平胜 | 1000 | 2250 | 待开奖"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007平平/平胜",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平平/平胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2250.0,
+      "odds": null,
+      "printed": "待开奖",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "b9d62a0e87ee0b88930420d7db727f9eea6668a744c2449dbe27bd91177fa533",
+    "plans": [
+      {
+        "group": "红烧肉",
+        "series": "红烧计划",
+        "sport": "足球",
+        "raw": "007 平平/平胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2250,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

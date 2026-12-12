@@ -1,0 +1,66 @@
+{
+  "image": {
+    "id": "280418472_02",
+    "group": "竞胜",
+    "series": "总进球",
+    "path": "原图/2026-11-20/280418472_02.jpg",
+    "title": "竞胜",
+    "post_id": "280418472",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "6e6affb787ced2ead8ab11b2e4c5b52160a52a3ed5ca61fee40a73b5139b818c",
+    "duplicate_of": null,
+    "header": "二连红 | 体形 北城",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "二连红 | 体形 北城",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "6e6affb787ced2ead8ab11b2e4c5b52160a52a3ed5ca61fee40a73b5139b818c",
+    "plans": [
+      {
+        "group": "竞胜",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "003 3、4球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 200,
+        "shown_amount": 530,
+        "odds": null,
+        "note": "票面3球3.5、4球5.3，合计200元。该图时间已到首场开球或更晚。按最早原单查重，迟到不计赛前。",
+        "ticket_of": "280418472_01",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "票面与原表查重",
+    "ticket_of": "280418472_01",
+    "archive_late": true
+  },
+  "reference": "280418472_01"
+}

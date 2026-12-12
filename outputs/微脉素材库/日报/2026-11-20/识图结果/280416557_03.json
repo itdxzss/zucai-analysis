@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280416557_03",
+    "group": "京诚",
+    "series": "二串一",
+    "path": "原图/2026-11-20/280416557_03.jpg",
+    "title": "京诚，传奇",
+    "post_id": "280416557",
+    "received": null,
+    "published": "2026-11-20 17:11",
+    "sha256": "5c25eda08b5aa26b199e779ef156062abddfd3fe6e10cd655c952358f8c17454",
+    "duplicate_of": null,
+    "header": "京诚",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "京诚",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "005 胜 + 006 让胜/让平",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "让胜/让平",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2700,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280416557_03",
+      "images": [
+        "280416557_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 17:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "京诚",
+    "today": [
+      "11/20 | 005胜+006让胜让平 | 1000 | 2700 | 京诚"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "5c25eda08b5aa26b199e779ef156062abddfd3fe6e10cd655c952358f8c17454",
+    "plans": [
+      {
+        "group": "京诚",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "005 胜 + 006 让胜/让平",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "让胜/让平",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2700,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

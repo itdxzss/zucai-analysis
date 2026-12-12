@@ -1,0 +1,60 @@
+{
+  "image": {
+    "id": "280276136_02",
+    "group": "MVP竞技",
+    "series": "篮球",
+    "path": "原图/2026-11-20/280276136_02.jpg",
+    "title": "MVP竞技",
+    "post_id": "280276136",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "8de18eafe51469c6644767f68c37cae0597d8a311709c14a2ad444240ac9bfbd",
+    "duplicate_of": null,
+    "header": "MVP竞技篮彩二串",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "与 280274523_02 画面接近，核对最新行"
+  ],
+  "status": "篮球重复",
+  "vision": {
+    "header": "MVP竞技篮彩二串",
+    "today": [
+      "11月20日 | 5304奥林匹胜 | 5309骑士胜 | 2.01"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "8de18eafe51469c6644767f68c37cae0597d8a311709c14a2ad444240ac9bfbd",
+    "plans": [],
+    "prior_reason": "篮球另核",
+    "basketball": {
+      "group": "MVP竞技",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "304 主胜 + 309 主胜",
+      "legs": [
+        {
+          "number": "304",
+          "selection": "主胜"
+        },
+        {
+          "number": "309",
+          "selection": "主胜"
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 2.01,
+      "note": "据原图当期行核对。",
+      "subseries": "二串一"
+    }
+  },
+  "check_against": [
+    "280274523_02"
+  ],
+  "reference": "280274523_02"
+}

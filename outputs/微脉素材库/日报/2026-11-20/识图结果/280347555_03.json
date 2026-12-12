@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280347555_03",
+    "group": "禧悦",
+    "series": "2.0",
+    "path": "原图/2026-11-20/280347555_03.jpg",
+    "title": "胖哥，禧悦",
+    "post_id": "280347555",
+    "received": null,
+    "published": "2026-11-20 20:06",
+    "sha256": "4bde8a78011435ed56a053f3f8a6d66b034616841799c9a01b5cdf0ce22e27f8",
+    "duplicate_of": null,
+    "header": "禧悦2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "禧悦",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "005 让负 + 008 胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2106,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280347555_03",
+      "images": [
+        "280347555_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:06",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "禧悦2.0",
+    "today": [
+      "11月20日 | 005让负 008胜 | 1000 | 2106 | 禧悦"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005让负008胜",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2106.0,
+      "odds": null,
+      "printed": "禧悦",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "4bde8a78011435ed56a053f3f8a6d66b034616841799c9a01b5cdf0ce22e27f8",
+    "plans": [
+      {
+        "group": "禧悦",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "005 让负 + 008 胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2106,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

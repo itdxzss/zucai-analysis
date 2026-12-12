@@ -1,0 +1,148 @@
+{
+  "image": {
+    "id": "280347564_04",
+    "group": "大四喜",
+    "series": "赵总足球",
+    "path": "原图/2026-11-20/280347564_04.jpg",
+    "title": "十三朝，大四喜",
+    "post_id": "280347564",
+    "received": null,
+    "published": "2026-11-20 20:06",
+    "sha256": "f172a18ea6c337630025dcd10238aa467f67cba1ac2f521ef4198fdcb5128e16",
+    "duplicate_of": null,
+    "header": "GOINTHI",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大四喜",
+      "series": "赵总足球",
+      "sport": "足球",
+      "raw": "005 平胜/平负",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "平胜/平负",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 30875,
+      "odds": null,
+      "note": "晚场新增，以晚图时间登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280347564_04-2",
+      "images": [
+        "280347564_04"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:06",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "GOINTHI",
+    "today": [
+      "11.20 | 02总进球三四03胜 | 10000 | 25200 | 发财",
+      "11.20晚 | 005半全场平胜平负 | 10000 | 30875 | 发财"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f172a18ea6c337630025dcd10238aa467f67cba1ac2f521ef4198fdcb5128e16",
+    "plans": [
+      {
+        "group": "大四喜",
+        "series": "赵总足球",
+        "sport": "足球",
+        "raw": "002 3、4球 + 003 胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 25200,
+        "odds": null,
+        "note": "早场重发，同日早图已有原单。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "大四喜",
+        "series": "赵总足球",
+        "sport": "足球",
+        "raw": "005 平胜/平负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 30875,
+        "odds": null,
+        "note": "晚场新增，以晚图时间登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280276802_01"
+}

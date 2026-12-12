@@ -1,0 +1,60 @@
+{
+  "image": {
+    "id": "280276122_02",
+    "group": "金项链",
+    "series": "篮球",
+    "path": "原图/2026-11-20/280276122_02.jpg",
+    "title": "金项链，财道",
+    "post_id": "280276122",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "3a3302778bb03d0040c2e5d526bb02431c2c7d04b9107d845ba058e6f9ae6ec4",
+    "duplicate_of": null,
+    "header": "參项链",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "与 280342040_01 画面接近，核对最新行"
+  ],
+  "status": "篮球重复",
+  "vision": {
+    "header": "參项链",
+    "today": [
+      "11.20 | 303 （168.5） 小 | 315（224.5）大 | 1000. | 2955 | 金项链"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3a3302778bb03d0040c2e5d526bb02431c2c7d04b9107d845ba058e6f9ae6ec4",
+    "plans": [],
+    "basketball": {
+      "group": "金项链",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "303 小168.5 + 315 大224.5",
+      "legs": [
+        {
+          "number": "303",
+          "selection": "小168.5"
+        },
+        {
+          "number": "315",
+          "selection": "大224.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2955,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "混合二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "check_against": [
+    "280342040_01"
+  ],
+  "reference": "280342040_01"
+}

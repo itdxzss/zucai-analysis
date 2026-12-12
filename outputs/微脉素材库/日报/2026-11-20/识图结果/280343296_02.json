@@ -1,0 +1,60 @@
+{
+  "image": {
+    "id": "280343296_02",
+    "group": "东方明珠",
+    "series": "篮球",
+    "path": "原图/2026-11-20/280343296_02.jpg",
+    "title": "东方明珠",
+    "post_id": "280343296",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "18fd6cb7cfd694b3878887e2044f08150c244b2e3e95a9cc296336f9e3332e9e",
+    "duplicate_of": null,
+    "header": "东方明珠 篮球/ | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "与 280341623_01 画面接近，核对最新行"
+  ],
+  "status": "篮球重复",
+  "vision": {
+    "header": "东方明珠 篮球/ | 3.0",
+    "today": [
+      "11月20日 | 周五310小分（224.5） | 5312让胜（-11.5） | 10000 | 29600 | 东方明珠"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "18fd6cb7cfd694b3878887e2044f08150c244b2e3e95a9cc296336f9e3332e9e",
+    "plans": [],
+    "prior_reason": "篮球另核",
+    "basketball": {
+      "group": "东方明珠",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "310 小224.5 + 312 让胜-11.5",
+      "legs": [
+        {
+          "number": "310",
+          "selection": "小224.5"
+        },
+        {
+          "number": "312",
+          "selection": "让胜-11.5"
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 29600,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "subseries": "3.0"
+    }
+  },
+  "check_against": [
+    "280341623_01"
+  ],
+  "reference": "280341623_01"
+}

@@ -1,0 +1,106 @@
+{
+  "image": {
+    "id": "280343783_03",
+    "group": "豫西北",
+    "series": "胜平负及参考比分",
+    "path": "原图/2026-11-20/280343783_03.jpg",
+    "title": "豫西北",
+    "post_id": "280343783",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "e294a9a4e767d367902609ecfbe53edb139c35611ce7628a10b06740ed0d9fa8",
+    "duplicate_of": null,
+    "header": "YV伟哥体彩 | 豫西北稳",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "豫西北",
+      "series": "胜平负及参考比分",
+      "sport": "足球",
+      "raw": "002 胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 1.27,
+      "note": "赔率栏127，参考比分2:1、3:1、2:0；另列245。该图时间已到首场开球或更晚。按最早原单查重，迟到不计赛前。",
+      "printed": null,
+      "unclear": [],
+      "id": "280343783_03",
+      "images": [
+        "280343783_03",
+        "280418488_05"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ],
+      "timing_notes": [
+        "002 发布时间未早于开球"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "YV伟哥体彩 | 豫西北稳",
+    "today": [
+      "11月20日 | 5002柏太阳神 胜 | 127 | 2:1/3:1/2:0 | 245 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e294a9a4e767d367902609ecfbe53edb139c35611ce7628a10b06740ed0d9fa8",
+    "plans": [
+      {
+        "group": "豫西北",
+        "series": "胜平负及参考比分",
+        "sport": "足球",
+        "raw": "002 胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 1.27,
+        "note": "赔率栏127，参考比分2:1、3:1、2:0；另列245。该图时间已到首场开球或更晚。按最早原单查重，迟到不计赛前。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "image": {
+    "id": "280276136_01",
+    "group": "MVP竞技",
+    "series": "足球单关",
+    "path": "原图/2026-11-20/280276136_01.jpg",
+    "title": "MVP竞技",
+    "post_id": "280276136",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "a8c93a22a07e84a90f0c993c52f0358a1d2ba246094507fe50780f5b885a692d",
+    "duplicate_of": null,
+    "header": "Most Valuable Player",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "Most Valuable Player",
+    "today": [
+      "11月20日 | 5007特鲁瓦负负/平平/平负 | 1.92"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a8c93a22a07e84a90f0c993c52f0358a1d2ba246094507fe50780f5b885a692d",
+    "plans": [
+      {
+        "group": "MVP竞技",
+        "series": "足球单关",
+        "sport": "足球",
+        "raw": "007 负负/平平/平负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "负负/平平/平负",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 1.92,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ],
+  "reference": "280274523_01"
+}

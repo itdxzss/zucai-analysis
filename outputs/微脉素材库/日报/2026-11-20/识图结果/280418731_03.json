@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280418731_03",
+    "group": "任姓小姐姐",
+    "series": "3.0抄底",
+    "path": "原图/2026-11-20/280418731_03.jpg",
+    "title": "任姓小姐姐",
+    "post_id": "280418731",
+    "received": null,
+    "published": "2026-11-20 18:10",
+    "sha256": "e2e501eec66ce39c1c0f2a67b6e6cec860d99fe6b546cbb6f0baa4a812beb759",
+    "duplicate_of": null,
+    "header": "任",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "任姓小姐姐",
+      "series": "3.0抄底",
+      "sport": "足球",
+      "raw": "004 让负 + 005 双平",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2920,
+      "odds": null,
+      "note": "官方千元SP报价。",
+      "printed": null,
+      "unclear": [],
+      "id": "280418731_03",
+      "images": [
+        "280418731_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "任",
+    "today": [
+      "11月20日 | 004让负005双平 | 2920 | 原单间隔7期"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e2e501eec66ce39c1c0f2a67b6e6cec860d99fe6b546cbb6f0baa4a812beb759",
+    "plans": [
+      {
+        "group": "任姓小姐姐",
+        "series": "3.0抄底",
+        "sport": "足球",
+        "raw": "004 让负 + 005 双平",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2920,
+        "odds": null,
+        "note": "官方千元SP报价。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

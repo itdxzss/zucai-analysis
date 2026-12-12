@@ -1,0 +1,65 @@
+{
+  "image": {
+    "id": "280276118_01",
+    "group": "江城子",
+    "series": "三四球",
+    "path": "原图/2026-11-20/280276118_01.jpg",
+    "title": "江城子",
+    "post_id": "280276118",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "78410681160a218187590665e884b96990a88eeac90bccdd368d87bff91fb6f5",
+    "duplicate_of": null,
+    "header": "社会主义核心价值斑",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "社会主义核心价值斑",
+    "today": [
+      "11月20日 | 004三四球 | 1000 | 1938"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "78410681160a218187590665e884b96990a88eeac90bccdd368d87bff91fb6f5",
+    "plans": [
+      {
+        "group": "江城子",
+        "series": "三四球",
+        "sport": "足球",
+        "raw": "004 3、4球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1938,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280413777_01"
+}

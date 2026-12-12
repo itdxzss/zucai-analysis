@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280412534_06",
+    "group": "传奇梅西",
+    "series": "比分",
+    "path": "原图/2026-11-20/280412534_06.jpg",
+    "title": "传奇梅西",
+    "post_id": "280412534",
+    "received": null,
+    "published": "2026-11-20 15:26",
+    "sha256": "d55e98971af85fb91d043c28f91746d546ae22ed9259e3e7d0c6ba0d062c8379",
+    "duplicate_of": null,
+    "header": "传奇-梅西 比分 | Rgkurten",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "传奇梅西",
+      "series": "比分",
+      "sport": "足球",
+      "raw": "005 1:2 + 006 5:0",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "1:2",
+          "main": [
+            [
+              "CRS",
+              "1:2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "5:0",
+          "main": [
+            [
+              "CRS",
+              "5:0"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 97125,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280412534_06",
+      "images": [
+        "280412534_06"
+      ],
+      "received": null,
+      "published": "2026-11-20 15:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "传奇-梅西 比分 | Rgkurten",
+    "today": [
+      "11.20 | 005/1:2 | 006/5:0 | 1000 | 97125"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d55e98971af85fb91d043c28f91746d546ae22ed9259e3e7d0c6ba0d062c8379",
+    "plans": [
+      {
+        "group": "传奇梅西",
+        "series": "比分",
+        "sport": "足球",
+        "raw": "005 1:2 + 006 5:0",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "1:2",
+            "main": [
+              [
+                "CRS",
+                "1:2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "5:0",
+            "main": [
+              [
+                "CRS",
+                "5:0"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 97125,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

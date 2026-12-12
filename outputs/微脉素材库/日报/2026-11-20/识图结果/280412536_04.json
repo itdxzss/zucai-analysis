@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280412536_04",
+    "group": "柠檬",
+    "series": "柠檬",
+    "path": "原图/2026-11-20/280412536_04.jpg",
+    "title": "柠檬",
+    "post_id": "280412536",
+    "received": null,
+    "published": "2026-11-20 15:26",
+    "sha256": "55bf080d4c5eb43cd1520b0af3d1a8afb5747f9cd95d5ae9968588e38a8d9c31",
+    "duplicate_of": null,
+    "header": "10.19 | 006/2/3球 | 1000 | 1718 | 柠檬",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "柠檬",
+      "series": "柠檬",
+      "sport": "足球",
+      "raw": "008 2、3球",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1742,
+      "odds": null,
+      "note": "原图题头柠檬系列进球，沿用此前同系列的“柠檬”键名。",
+      "printed": null,
+      "unclear": [],
+      "id": "280412536_04",
+      "images": [
+        "280412536_04"
+      ],
+      "received": null,
+      "published": "2026-11-20 15:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "10.19 | 006/2/3球 | 1000 | 1718 | 柠檬",
+    "today": [
+      "11.20 | 008/2/3球 | 1000 | 1742"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "008/2/3球",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2/3球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1742.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "55bf080d4c5eb43cd1520b0af3d1a8afb5747f9cd95d5ae9968588e38a8d9c31",
+    "plans": [
+      {
+        "group": "柠檬",
+        "series": "柠檬",
+        "sport": "足球",
+        "raw": "008 2、3球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1742,
+        "odds": null,
+        "note": "原图题头柠檬系列进球，沿用此前同系列的“柠檬”键名。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

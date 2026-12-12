@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280347555_01",
+    "group": "禧悦",
+    "series": "3.0单关",
+    "path": "原图/2026-11-20/280347555_01.jpg",
+    "title": "胖哥，禧悦",
+    "post_id": "280347555",
+    "received": null,
+    "published": "2026-11-20 20:06",
+    "sha256": "8a85f4893b8e7f432cf6918a8a989d891e731308d5c297f925f88c21c3c2a0a8",
+    "duplicate_of": null,
+    "header": "禧悦3.0单关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "禧悦",
+      "series": "3.0单关",
+      "sport": "足球",
+      "raw": "007 胜胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3300,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280347555_01",
+      "images": [
+        "280347555_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:06",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "禧悦3.0单关",
+    "today": [
+      "11月20日 | 007 胜胜 | 1000 | 3300 | 禧悦"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007胜胜",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3300.0,
+      "odds": null,
+      "printed": "禧悦",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "8a85f4893b8e7f432cf6918a8a989d891e731308d5c297f925f88c21c3c2a0a8",
+    "plans": [
+      {
+        "group": "禧悦",
+        "series": "3.0单关",
+        "sport": "足球",
+        "raw": "007 胜胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3300,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

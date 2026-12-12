@@ -1,0 +1,61 @@
+{
+  "image": {
+    "id": "280276140_03",
+    "group": "福地",
+    "series": "单选3.0",
+    "path": "原图/2026-11-20/280276140_03.png",
+    "title": "福地系列，期待🥰下午6点比赛",
+    "post_id": "280276140",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "cd7e7f7cb505a4cbb1f7d496629541d23a0bcd7b6331c9c1d740fdb604247e22",
+    "duplicate_of": null,
+    "header": "福地单选3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "福地单选3.0",
+    "today": [
+      "11月20日 | 003鹿岛鹿角TS清水鼓动 | 2球 | 1000 | 3450"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "cd7e7f7cb505a4cbb1f7d496629541d23a0bcd7b6331c9c1d740fdb604247e22",
+    "plans": [
+      {
+        "group": "福地",
+        "series": "单选3.0",
+        "sport": "足球",
+        "raw": "003 2球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3450,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280274524_03"
+}

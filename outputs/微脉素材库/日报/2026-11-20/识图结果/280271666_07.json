@@ -1,0 +1,120 @@
+{
+  "image": {
+    "id": "280271666_07",
+    "group": "雷神",
+    "series": "进球",
+    "path": "原图/2026-11-20/280271666_07.jpg",
+    "title": "雷神，小目标",
+    "post_id": "280271666",
+    "received": null,
+    "published": "2026-11-20 14:15",
+    "sha256": "669dbb1b2a74dfc81a2c12338579c00758e7afbcc38636a36112912be508cbc1",
+    "duplicate_of": null,
+    "header": "雷神进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "雷神",
+      "series": "进球",
+      "sport": "足球",
+      "raw": "002 3、4球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280271666_07",
+      "images": [
+        "280271666_07",
+        "280423535_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 14:15",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280271666_07",
+          "published": "2026-11-20 14:15",
+          "shown_stake": 1000,
+          "shown_amount": 2000,
+          "odds": null
+        },
+        {
+          "id": "280423535_02-1",
+          "published": "2026-11-20 20:57",
+          "shown_stake": 1000,
+          "shown_amount": 2000,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "雷神进球",
+    "today": [
+      "11月20日 | 早5002三日球 | 18:00 | 1000 | 2000"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "669dbb1b2a74dfc81a2c12338579c00758e7afbcc38636a36112912be508cbc1",
+    "plans": [
+      {
+        "group": "雷神",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "002 3、4球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

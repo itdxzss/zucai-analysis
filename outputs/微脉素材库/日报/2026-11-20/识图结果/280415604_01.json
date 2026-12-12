@@ -1,0 +1,136 @@
+{
+  "image": {
+    "id": "280415604_01",
+    "group": "少林足球",
+    "series": "方丈高赔",
+    "path": "原图/2026-11-20/280415604_01.jpg",
+    "title": "少林足球",
+    "post_id": "280415604",
+    "received": null,
+    "published": "2026-11-20 16:42",
+    "sha256": "c79c9afcfc5457076b0e36dcc1581364e6155f228bccf0b3942386331903d9e2",
+    "duplicate_of": null,
+    "header": "少林足球 | 之方夾高婚",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "少林足球",
+      "series": "方丈高赔",
+      "sport": "足球",
+      "raw": "004 平 + 007 让平",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 12400,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280415604_01",
+      "images": [
+        "280415604_01",
+        "280343310_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 16:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280415604_01",
+          "published": "2026-11-20 16:42",
+          "shown_stake": 1000,
+          "shown_amount": 12400,
+          "odds": null
+        },
+        {
+          "id": "280343310_01",
+          "published": "2026-11-20 17:43",
+          "shown_stake": 1000,
+          "shown_amount": 12400,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "少林足球 | 之方夾高婚",
+    "today": [
+      "11月20号 | 004平 | 007让平 | 1000 | 12400 | 少赫寺"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c79c9afcfc5457076b0e36dcc1581364e6155f228bccf0b3942386331903d9e2",
+    "plans": [
+      {
+        "group": "少林足球",
+        "series": "方丈高赔",
+        "sport": "足球",
+        "raw": "004 平 + 007 让平",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 12400,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

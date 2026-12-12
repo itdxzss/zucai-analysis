@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280343779_03",
+    "group": "富贵",
+    "series": "十倍大米",
+    "path": "原图/2026-11-20/280343779_03.jpg",
+    "title": "富贵",
+    "post_id": "280343779",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "682d43805bfcb15996b5f12bd6a64ce4f86afa26284741d9aeccc513ee9d8d3b",
+    "duplicate_of": null,
+    "header": "11.3 | 004¥010米 | 1000 | 13650 | 中奖啦",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "富贵",
+      "series": "十倍大米",
+      "sport": "足球",
+      "raw": "004 让平 + 008 平",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 16360,
+      "odds": null,
+      "note": "本期水印16倍大米，19日回顾金额改为13360，保留19日原单。",
+      "printed": null,
+      "unclear": [],
+      "id": "280343779_03",
+      "images": [
+        "280343779_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "11.3 | 004¥010米 | 1000 | 13650 | 中奖啦",
+    "today": [
+      "11.20 | 004i¥008平 | 1000 | 16360 | 要中奖"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "682d43805bfcb15996b5f12bd6a64ce4f86afa26284741d9aeccc513ee9d8d3b",
+    "plans": [
+      {
+        "group": "富贵",
+        "series": "十倍大米",
+        "sport": "足球",
+        "raw": "004 让平 + 008 平",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 16360,
+        "odds": null,
+        "note": "本期水印16倍大米，19日回顾金额改为13360，保留19日原单。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

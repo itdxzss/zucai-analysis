@@ -1,0 +1,109 @@
+{
+  "image": {
+    "id": "280418474_01",
+    "group": "白茶彩吧",
+    "series": "白茶彩吧",
+    "path": "原图/2026-11-20/280418474_01.jpg",
+    "title": "白茶彩吧",
+    "post_id": "280418474",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "4e5f9fbe8812b12508a6acce7ec3a8960bced5ed1de42c0a06e58f2da4a19641",
+    "duplicate_of": null,
+    "header": "白茶彩吧",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "白茶彩吧",
+      "series": "白茶彩吧",
+      "sport": "足球",
+      "raw": "004 3、4球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 1.78,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280418474_01",
+      "images": [
+        "280418474_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "白茶彩吧",
+    "today": [
+      "11月20日 | 004 | 34球 | 1.78"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4e5f9fbe8812b12508a6acce7ec3a8960bced5ed1de42c0a06e58f2da4a19641",
+    "plans": [
+      {
+        "group": "白茶彩吧",
+        "series": "白茶彩吧",
+        "sport": "足球",
+        "raw": "004 3、4球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 1.78,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

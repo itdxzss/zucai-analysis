@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280345606_01",
+    "group": "下酒菜",
+    "series": "2.0",
+    "path": "原图/2026-11-20/280345606_01.jpg",
+    "title": "下酒菜",
+    "post_id": "280345606",
+    "received": null,
+    "published": "2026-11-20 19:11",
+    "sha256": "54a67644fed69471d6fe0fda97756c933efe47b819bd8731e033054559465cb5",
+    "duplicate_of": null,
+    "header": "下药菜",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "下酒菜",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "008 胜 + 007 2、3球",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2120,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280345606_01",
+      "images": [
+        "280345606_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 19:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "下药菜",
+    "today": [
+      "11.20 | 008主胜+007 23球 | 1000 | 2120 | 直接出"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "54a67644fed69471d6fe0fda97756c933efe47b819bd8731e033054559465cb5",
+    "plans": [
+      {
+        "group": "下酒菜",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "008 胜 + 007 2、3球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2120,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

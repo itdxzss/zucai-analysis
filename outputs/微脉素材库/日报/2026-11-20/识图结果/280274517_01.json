@@ -1,0 +1,65 @@
+{
+  "image": {
+    "id": "280274517_01",
+    "group": "任性小小余",
+    "series": "进球数",
+    "path": "原图/2026-11-20/280274517_01.jpg",
+    "title": "任性小小余",
+    "post_id": "280274517",
+    "received": null,
+    "published": "2026-11-20 16:42",
+    "sha256": "2cc19ce4a7aca936f684924297bd9b55eb913b9e4cc24b83010ce947a6d01607",
+    "duplicate_of": null,
+    "header": "体彩 | 茳箱",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "体彩 | 茳箱",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2cc19ce4a7aca936f684924297bd9b55eb913b9e4cc24b83010ce947a6d01607",
+    "plans": [
+      {
+        "group": "任性小小余",
+        "series": "进球数",
+        "sport": "足球",
+        "raw": "005 3、4球",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 200,
+        "odds": null,
+        "note": "进球数实票与同帖表一致，票面最高200。",
+        "ticket_of": "280274517_07",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "280274517_07",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "280274517_07"
+}

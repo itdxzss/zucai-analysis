@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280418497_04",
+    "group": "老球迷",
+    "series": "总进球",
+    "path": "原图/2026-11-20/280418497_04.jpg",
+    "title": "老球迷",
+    "post_id": "280418497",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "c4a956e4b7caa39e1167317f87c04ed5dcd02e570c20db0b678b0ea5cbfe2a3b",
+    "duplicate_of": null,
+    "header": "LUUU",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "老球迷",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "008 3、4球",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2010,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280418497_04",
+      "images": [
+        "280418497_04"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "LUUU",
+    "today": [
+      "11月20日 | 008 | 3.4球. | 1000 | 2010 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c4a956e4b7caa39e1167317f87c04ed5dcd02e570c20db0b678b0ea5cbfe2a3b",
+    "plans": [
+      {
+        "group": "老球迷",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "008 3、4球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2010,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

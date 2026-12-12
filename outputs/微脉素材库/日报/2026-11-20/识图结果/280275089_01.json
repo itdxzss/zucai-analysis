@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280275089_01",
+    "group": "彤宝",
+    "series": "足球2串1推荐单",
+    "path": "原图/2026-11-20/280275089_01.jpg",
+    "title": "彤宝，星巴克",
+    "post_id": "280275089",
+    "received": null,
+    "published": "2026-11-20 17:11",
+    "sha256": "4ba5e107e1986c131bb0a1af50c1aa7eadc6dbca8969b91d91c06b8a1f05fb80",
+    "duplicate_of": null,
+    "header": "彤宝足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "彤宝",
+      "series": "足球2串1推荐单",
+      "sport": "足球",
+      "raw": "004 让负 + 006 让胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3200,
+      "odds": null,
+      "note": "表头1000SP，按千元报价基数，非实投。",
+      "printed": null,
+      "unclear": [],
+      "id": "280275089_01",
+      "images": [
+        "280275089_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 17:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "彤宝足球",
+    "today": [
+      "11月20日 | 004让负/006让胜 | 3200 | 形宝"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4ba5e107e1986c131bb0a1af50c1aa7eadc6dbca8969b91d91c06b8a1f05fb80",
+    "plans": [
+      {
+        "group": "彤宝",
+        "series": "足球2串1推荐单",
+        "sport": "足球",
+        "raw": "004 让负 + 006 让胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3200,
+        "odds": null,
+        "note": "表头1000SP，按千元报价基数，非实投。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

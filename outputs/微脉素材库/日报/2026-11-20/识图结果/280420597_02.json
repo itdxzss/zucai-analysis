@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280420597_02",
+    "group": "江湖",
+    "series": "足球",
+    "path": "原图/2026-11-20/280420597_02.jpg",
+    "title": "江湖",
+    "post_id": "280420597",
+    "received": null,
+    "published": "2026-11-20 19:11",
+    "sha256": "ec5a0caa45a8f0d1adee838f972dc8553e4fcc45a520449053d4702c2b9e51a9",
+    "duplicate_of": null,
+    "header": "日期 | 方案 | 找入 | 收入 | 结果",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "江湖",
+      "series": "足球",
+      "sport": "足球",
+      "raw": "007 3、4球 + 005 让负",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3161,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280420597_02",
+      "images": [
+        "280420597_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 19:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "日期 | 方案 | 找入 | 收入 | 结果",
+    "today": [
+      "11月20日 | 007 3-4球005让负 | 1000 | 3161 | 江殿"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ec5a0caa45a8f0d1adee838f972dc8553e4fcc45a520449053d4702c2b9e51a9",
+    "plans": [
+      {
+        "group": "江湖",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "007 3、4球 + 005 让负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3161,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

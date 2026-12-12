@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280412530_02",
+    "group": "龙吟",
+    "series": "3.0",
+    "path": "原图/2026-11-20/280412530_02.jpg",
+    "title": "龙吟，高速公路，特殊指数",
+    "post_id": "280412530",
+    "received": null,
+    "published": "2026-11-20 15:26",
+    "sha256": "2077112bb2a7274d4998b289ad8ea8f7fbe549696a18df4387d52b9dfbc72e3f",
+    "duplicate_of": null,
+    "header": "龙吟",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "龙吟",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "007 2、3球 + 008 胜胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3500,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280412530_02",
+      "images": [
+        "280412530_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 15:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "龙吟",
+    "today": [
+      "11月20日 | 007/2.3球*008胜胜 | 1000 | 3500 | 龙吟"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2077112bb2a7274d4998b289ad8ea8f7fbe549696a18df4387d52b9dfbc72e3f",
+    "plans": [
+      {
+        "group": "龙吟",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "007 2、3球 + 008 胜胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3500,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

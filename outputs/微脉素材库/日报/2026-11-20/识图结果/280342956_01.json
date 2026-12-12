@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280342956_01",
+    "group": "黄渤",
+    "series": "中赔",
+    "path": "原图/2026-11-20/280342956_01.jpg",
+    "title": "黄渤",
+    "post_id": "280342956",
+    "received": null,
+    "published": "2026-11-20 17:11",
+    "sha256": "9d930ada248a257f5f68719e83854dce9a455b600c751c42c0523a5f09a57c13",
+    "duplicate_of": null,
+    "header": "黃渤",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "黄渤",
+      "series": "中赔",
+      "sport": "足球",
+      "raw": "004 让平 + 005 平",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 13700,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280342956_01",
+      "images": [
+        "280342956_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 17:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "黃渤",
+    "today": [
+      "11月20日 | 004让平005平 | 1000 | 13700 | 黄渤"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004让平005平",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 13700.0,
+      "odds": null,
+      "printed": "黄渤",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "9d930ada248a257f5f68719e83854dce9a455b600c751c42c0523a5f09a57c13",
+    "plans": [
+      {
+        "group": "黄渤",
+        "series": "中赔",
+        "sport": "足球",
+        "raw": "004 让平 + 005 平",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 13700,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

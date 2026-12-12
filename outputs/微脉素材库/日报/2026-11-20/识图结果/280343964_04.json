@@ -1,0 +1,117 @@
+{
+  "image": {
+    "id": "280343964_04",
+    "group": "星象",
+    "series": "高赔",
+    "path": "原图/2026-11-20/280343964_04.jpg",
+    "title": "星象",
+    "post_id": "280343964",
+    "received": null,
+    "published": "2026-11-20 18:10",
+    "sha256": "534985a2f1ecb07b45b6ff079d56678393cd8c793fa8620b68ee8ea57c20288a",
+    "duplicate_of": null,
+    "header": "星象高赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "星象",
+      "series": "高赔",
+      "sport": "足球",
+      "raw": "004 负 + 005 让胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 10880,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280343964_04",
+      "images": [
+        "280343964_04"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "星象高赔",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "534985a2f1ecb07b45b6ff079d56678393cd8c793fa8620b68ee8ea57c20288a",
+    "plans": [
+      {
+        "group": "星象",
+        "series": "高赔",
+        "sport": "足球",
+        "raw": "004 负 + 005 让胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 10880,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

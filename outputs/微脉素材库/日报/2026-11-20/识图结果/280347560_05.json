@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280347560_05",
+    "group": "辰彩",
+    "series": "10.0",
+    "path": "原图/2026-11-20/280347560_05.jpg",
+    "title": "辰彩",
+    "post_id": "280347560",
+    "received": null,
+    "published": "2026-11-20 20:06",
+    "sha256": "81d8e76a593baeba99a691e84dc9be7a3a69e4b0536d6de8b0e40b1fd623dfc8",
+    "duplicate_of": null,
+    "header": "辰彩足球 10. | 0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "辰彩",
+      "series": "10.0",
+      "sport": "足球",
+      "raw": "005 负 + 007 平",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 9425,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280347560_05",
+      "images": [
+        "280347560_05"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:06",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "辰彩足球 10. | 0",
+    "today": [
+      "11月20日 | 005负007平 | 1000 | 9425 | 期待"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005负007平",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 9425.0,
+      "odds": null,
+      "printed": "期待",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "81d8e76a593baeba99a691e84dc9be7a3a69e4b0536d6de8b0e40b1fd623dfc8",
+    "plans": [
+      {
+        "group": "辰彩",
+        "series": "10.0",
+        "sport": "足球",
+        "raw": "005 负 + 007 平",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 9425,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

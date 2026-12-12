@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280418732_01",
+    "group": "柒月",
+    "series": "柒月",
+    "path": "原图/2026-11-20/280418732_01.jpg",
+    "title": "小米，柒月",
+    "post_id": "280418732",
+    "received": null,
+    "published": "2026-11-20 18:10",
+    "sha256": "620f98087a71d8bb4f476074ce399ceaf0f2d1ad0d774e7cf33210e4f4c72cf5",
+    "duplicate_of": null,
+    "header": "柒月",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "柒月",
+      "series": "柒月",
+      "sport": "足球",
+      "raw": "006 4、5球 + 008 胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "4、5球",
+          "main": [
+            [
+              "TTG",
+              "4"
+            ],
+            [
+              "TTG",
+              "5"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2925,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280418732_01",
+      "images": [
+        "280418732_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "柒月",
+    "today": [
+      "11月20日 | 006总4.5球008胜 | 1000 | 2925"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "620f98087a71d8bb4f476074ce399ceaf0f2d1ad0d774e7cf33210e4f4c72cf5",
+    "plans": [
+      {
+        "group": "柒月",
+        "series": "柒月",
+        "sport": "足球",
+        "raw": "006 4、5球 + 008 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "4、5球",
+            "main": [
+              [
+                "TTG",
+                "4"
+              ],
+              [
+                "TTG",
+                "5"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2925,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

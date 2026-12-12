@@ -1,0 +1,60 @@
+{
+  "image": {
+    "id": "280276128_01",
+    "group": "许指导",
+    "series": "篮球",
+    "path": "原图/2026-11-20/280276128_01.jpg",
+    "title": "许指导篮球",
+    "post_id": "280276128",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "8419dc51a6baba82f8f6c28548b28e68275f645e3622ee943ae0492122de9d95",
+    "duplicate_of": null,
+    "header": "—午指子篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "与 280274515_01 画面接近，核对最新行"
+  ],
+  "status": "篮球重复",
+  "vision": {
+    "header": "—午指子篮球",
+    "today": [
+      "11月20日 | 310让负 | 2.89 | 许指导"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "8419dc51a6baba82f8f6c28548b28e68275f645e3622ee943ae0492122de9d95",
+    "plans": [],
+    "basketball": {
+      "group": "许指导",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "310 让负+6.5 + 313 让负+5.5",
+      "legs": [
+        {
+          "number": "310",
+          "selection": "让负+6.5"
+        },
+        {
+          "number": "313",
+          "selection": "让负+5.5"
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 2.89,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "混合"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "check_against": [
+    "280274515_01"
+  ],
+  "reference": "280274515_01"
+}

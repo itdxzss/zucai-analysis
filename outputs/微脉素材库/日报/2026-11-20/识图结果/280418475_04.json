@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280418475_04",
+    "group": "Miss张",
+    "series": "中档",
+    "path": "原图/2026-11-20/280418475_04.jpg",
+    "title": "Miss张",
+    "post_id": "280418475",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "6f5864849a36023056cc24a3564e68bcfe557e21b44604a2558a9fd7e02072ad",
+    "duplicate_of": null,
+    "header": "MISS张 中档",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "Miss张",
+      "series": "中档",
+      "sport": "足球",
+      "raw": "005 让负 + 008 让平",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4830,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280418475_04",
+      "images": [
+        "280418475_04"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "MISS张 中档",
+    "today": [
+      "11月20日 | 005让负十008让平 | 1000 | 4830 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "6f5864849a36023056cc24a3564e68bcfe557e21b44604a2558a9fd7e02072ad",
+    "plans": [
+      {
+        "group": "Miss张",
+        "series": "中档",
+        "sport": "足球",
+        "raw": "005 让负 + 008 让平",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4830,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

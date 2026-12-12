@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280420022_02",
+    "group": "壹迪",
+    "series": "私房菜",
+    "path": "原图/2026-11-20/280420022_02.jpg",
+    "title": "壹迪",
+    "post_id": "280420022",
+    "received": null,
+    "published": "2026-11-20 18:56",
+    "sha256": "01557909ed9e9aaf260c6c44e8a233a29dd0930a6b5dd1687c0876eaa35259c4",
+    "duplicate_of": null,
+    "header": "壹迪私房菜",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "壹迪",
+      "series": "私房菜",
+      "sport": "足球",
+      "raw": "007 双平 + 008 2、3球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2900,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280420022_02",
+      "images": [
+        "280420022_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:56",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "壹迪私房菜",
+    "today": [
+      "11/20 | 007双平+008 2/3球 | 1000 | 2900 | 平均优化"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "01557909ed9e9aaf260c6c44e8a233a29dd0930a6b5dd1687c0876eaa35259c4",
+    "plans": [
+      {
+        "group": "壹迪",
+        "series": "私房菜",
+        "sport": "足球",
+        "raw": "007 双平 + 008 2、3球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2900,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

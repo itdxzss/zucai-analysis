@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280344510_02",
+    "group": "公牛竞彩",
+    "series": "让平二串",
+    "path": "原图/2026-11-20/280344510_02.jpg",
+    "title": "公牛",
+    "post_id": "280344510",
+    "received": null,
+    "published": "2026-11-20 18:38",
+    "sha256": "b9f2474f9bda5c4afc8cd1e45bfe0fe6b4398b6195b548d45e6ddd03c70dd472",
+    "duplicate_of": null,
+    "header": "公牛竞彩",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "公牛竞彩",
+      "series": "让平二串",
+      "sport": "足球",
+      "raw": "007 负 + 008 让平",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 9655,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280344510_02",
+      "images": [
+        "280344510_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:38",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "公牛竞彩",
+    "today": [
+      "11月20日 | 007负 | 008让千 | 1000 | 9655 | 要红单"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b9f2474f9bda5c4afc8cd1e45bfe0fe6b4398b6195b548d45e6ddd03c70dd472",
+    "plans": [
+      {
+        "group": "公牛竞彩",
+        "series": "让平二串",
+        "sport": "足球",
+        "raw": "007 负 + 008 让平",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 9655,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

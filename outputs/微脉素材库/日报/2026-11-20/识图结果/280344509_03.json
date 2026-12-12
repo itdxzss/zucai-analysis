@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280344509_03",
+    "group": "夜战八方",
+    "series": "总进球",
+    "path": "原图/2026-11-20/280344509_03.jpg",
+    "title": "八方",
+    "post_id": "280344509",
+    "received": null,
+    "published": "2026-11-20 18:38",
+    "sha256": "c30d839f30e1e580c0f1ea1d49f5fd9426efbbbdc7bd82f120aaab7deaf87d1a",
+    "duplicate_of": null,
+    "header": "夜战八方",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "夜战八方",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "008 2、3球",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1650,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280344509_03",
+      "images": [
+        "280344509_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:38",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "夜战八方",
+    "today": [
+      "11.20 | 008毕尔巴鄂竞技（2.3球） | 1000 | 1650 | 八方"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c30d839f30e1e580c0f1ea1d49f5fd9426efbbbdc7bd82f120aaab7deaf87d1a",
+    "plans": [
+      {
+        "group": "夜战八方",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "008 2、3球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1650,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

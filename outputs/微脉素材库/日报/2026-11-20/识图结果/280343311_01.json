@@ -1,0 +1,117 @@
+{
+  "image": {
+    "id": "280343311_01",
+    "group": "好运来",
+    "series": "足球",
+    "path": "原图/2026-11-20/280343311_01.jpg",
+    "title": "扫地僧 好运来",
+    "post_id": "280343311",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "885bccac3d76f4031c220f76978e2b5c9cae3c25ad143de5fdfa8334feea85bd",
+    "duplicate_of": null,
+    "header": "好运来",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "好运来",
+      "series": "足球",
+      "sport": "足球",
+      "raw": "004 让负 + 007 让负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2705,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280343311_01",
+      "images": [
+        "280343311_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 17:43",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "好运来",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "885bccac3d76f4031c220f76978e2b5c9cae3c25ad143de5fdfa8334feea85bd",
+    "plans": [
+      {
+        "group": "好运来",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "004 让负 + 007 让负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2705,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

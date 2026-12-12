@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280343785_01",
+    "group": "星光足球",
+    "series": "10.0",
+    "path": "原图/2026-11-20/280343785_01.jpg",
+    "title": "星光系列",
+    "post_id": "280343785",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "43b3fc346d242cacc6068f62e6f850bf40c2c2207eb5776594562d8081e8042a",
+    "duplicate_of": null,
+    "header": "10月23日 | 005让平014让平 | 1000 | 星光彩吧 | 10630元",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "星光足球",
+      "series": "10.0",
+      "sport": "足球",
+      "raw": "005 负 + 007 平",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 9590,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280343785_01",
+      "images": [
+        "280343785_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "10月23日 | 005让平014让平 | 1000 | 星光彩吧 | 10630元",
+    "today": [
+      "11月20日 | 005负007平 | 1000 | 要中 | 9590元"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "43b3fc346d242cacc6068f62e6f850bf40c2c2207eb5776594562d8081e8042a",
+    "plans": [
+      {
+        "group": "星光足球",
+        "series": "10.0",
+        "sport": "足球",
+        "raw": "005 负 + 007 平",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 9590,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

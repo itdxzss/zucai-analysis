@@ -1,0 +1,110 @@
+{
+  "image": {
+    "id": "280276138_04",
+    "group": "老崔",
+    "series": "低赔预测",
+    "path": "原图/2026-11-20/280276138_04.png",
+    "title": "老崔扫盘系列更新",
+    "post_id": "280276138",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "6d354993766e044852ab08453d69165ea8f38d7aa7a5ef5a27189c58d147a8c2",
+    "duplicate_of": null,
+    "header": "1960 -00",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "1960 -00",
+    "today": [
+      "11月20日 | 001胜+008胜 | 1000 | 1925 | 待吃肉"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001胜+008胜",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1925.0,
+      "odds": null,
+      "printed": "待吃肉",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "6d354993766e044852ab08453d69165ea8f38d7aa7a5ef5a27189c58d147a8c2",
+    "plans": [
+      {
+        "group": "老崔",
+        "series": "低赔预测",
+        "sport": "足球",
+        "raw": "001 胜 + 008 胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1925,
+        "odds": null,
+        "note": "据原图当期行核对。该图时间已到首场开球或更晚。按最早原单查重，迟到不计赛前。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280342039_04"
+}

@@ -1,0 +1,66 @@
+{
+  "image": {
+    "id": "280347779_04",
+    "group": "红前串",
+    "series": "进",
+    "path": "原图/2026-11-20/280347779_04.jpg",
+    "title": "红豆，红前串",
+    "post_id": "280347779",
+    "received": null,
+    "published": "2026-11-20 20:14",
+    "sha256": "0d1e609b148c5ca6a252cb866db129756b0924ecca49f01df5af97c1854afaa4",
+    "duplicate_of": null,
+    "header": "如意口",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "如意口",
+    "today": [
+      "11.20 | 001 | 3.4球 | 1000 | 1950"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0d1e609b148c5ca6a252cb866db129756b0924ecca49f01df5af97c1854afaa4",
+    "plans": [
+      {
+        "group": "红前串",
+        "series": "进",
+        "sport": "足球",
+        "raw": "001 3、4球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1950,
+        "odds": null,
+        "note": "原图早场栏，按早发同选查重。末行另标11.21 008 3、4球 1000/1980，留原文，不补入本日。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280409454_06"
+}

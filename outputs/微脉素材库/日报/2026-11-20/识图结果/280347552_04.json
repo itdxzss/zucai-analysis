@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280347552_04",
+    "group": "天赐吉运",
+    "series": "5.0",
+    "path": "原图/2026-11-20/280347552_04.jpg",
+    "title": "金迪，天赐吉运",
+    "post_id": "280347552",
+    "received": null,
+    "published": "2026-11-20 20:06",
+    "sha256": "99324876a82154bb53dbb7495cb1b9f7097d0e6388fd47a32f9366d0771af28f",
+    "duplicate_of": null,
+    "header": "天赐吉运5.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "天赐吉运",
+      "series": "5.0",
+      "sport": "足球",
+      "raw": "004 让平 + 005 让负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5890,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280347552_04",
+      "images": [
+        "280347552_04"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:06",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "天赐吉运5.0",
+    "today": [
+      "11月20日 | 004让平 | 005让负 | 1000 | 5890 | 天赐吉运"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004让平 | 005让负",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "005",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5890.0,
+      "odds": null,
+      "printed": "天赐吉运",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "99324876a82154bb53dbb7495cb1b9f7097d0e6388fd47a32f9366d0771af28f",
+    "plans": [
+      {
+        "group": "天赐吉运",
+        "series": "5.0",
+        "sport": "足球",
+        "raw": "004 让平 + 005 让负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5890,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280418501_03",
+    "group": "抄底风暴",
+    "series": "高赔",
+    "path": "原图/2026-11-20/280418501_03.png",
+    "title": "抄底风暴",
+    "post_id": "280418501",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "3f5fca526aeeff9d069bd5f8dc2ad9d85a05b80c3babbc545fb50e434dc0a9c1",
+    "duplicate_of": null,
+    "header": "日期 | 今日推荐 | 原单周期 | 本期可中 | 中否",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "抄底风暴",
+      "series": "高赔",
+      "sport": "足球",
+      "raw": "004 平 + 008 让平",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 10520,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280418501_03",
+      "images": [
+        "280418501_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "日期 | 今日推荐 | 原单周期 | 本期可中 | 中否",
+    "today": [
+      "11月20日 | 004平008让平 | 59期 | 10520 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3f5fca526aeeff9d069bd5f8dc2ad9d85a05b80c3babbc545fb50e434dc0a9c1",
+    "plans": [
+      {
+        "group": "抄底风暴",
+        "series": "高赔",
+        "sport": "足球",
+        "raw": "004 平 + 008 让平",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 10520,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

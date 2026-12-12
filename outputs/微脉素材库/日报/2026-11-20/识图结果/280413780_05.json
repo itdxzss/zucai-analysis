@@ -1,0 +1,112 @@
+{
+  "image": {
+    "id": "280413780_05",
+    "group": "相遇",
+    "series": "进球",
+    "path": "原图/2026-11-20/280413780_05.jpg",
+    "title": "五月花，稳中，相遇",
+    "post_id": "280413780",
+    "received": null,
+    "published": "2026-11-20 15:57",
+    "sha256": "7689e041eebb8b709e0d6c8bd850c016de40a5755732a2dab3d6cc55a336b27d",
+    "duplicate_of": null,
+    "header": "相遇 单吊",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "相遇",
+      "series": "进球",
+      "sport": "足球",
+      "raw": "008 2球",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3450,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280413780_05",
+      "images": [
+        "280413780_05",
+        "280343300_05"
+      ],
+      "received": null,
+      "published": "2026-11-20 15:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280413780_05",
+          "published": "2026-11-20 15:57",
+          "shown_stake": 1000,
+          "shown_amount": 3450,
+          "odds": null
+        },
+        {
+          "id": "280343300_05",
+          "published": "2026-11-20 17:43",
+          "shown_stake": 1000,
+          "shown_amount": 3450,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "相遇 单吊",
+    "today": [
+      "11.20. | 008 | 2球 | 1000 | 3450 | 相遇"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7689e041eebb8b709e0d6c8bd850c016de40a5755732a2dab3d6cc55a336b27d",
+    "plans": [
+      {
+        "group": "相遇",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "008 2球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3450,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

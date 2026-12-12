@@ -1,0 +1,73 @@
+{
+  "image": {
+    "id": "280343300_03",
+    "group": "五月花",
+    "series": "高赔",
+    "path": "原图/2026-11-20/280343300_03.jpg",
+    "title": "五月花 稳中求胜 相遇",
+    "post_id": "280343300",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "5d87b67233593f03888d644e59e48776caf02e87b9f90bc91be2316fc085bf1e",
+    "duplicate_of": null,
+    "header": "9.20 | 010半019肚 | 1000 | 12500 | 五月化",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "9.20 | 010半019肚 | 1000 | 12500 | 五月化",
+    "today": [
+      "11.20. | 004平005让胜 | 1000 | 12000 | 五月花"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "5d87b67233593f03888d644e59e48776caf02e87b9f90bc91be2316fc085bf1e",
+    "plans": [
+      {
+        "group": "五月花",
+        "series": "高赔",
+        "sport": "足球",
+        "raw": "004 平 + 005 让胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 12000,
+        "odds": null,
+        "note": "本图水印五月花十倍，原图明确005让胜。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280413780_03"
+}

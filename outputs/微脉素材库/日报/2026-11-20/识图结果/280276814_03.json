@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280276814_03",
+    "group": "专业抄底",
+    "series": "34球",
+    "path": "原图/2026-11-20/280276814_03.jpg",
+    "title": "专业抄底",
+    "post_id": "280276814",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "eced9ec71bd5377aaf55fcdc99f7a9446fa7de4e79671c33c98b344fd12ec35e",
+    "duplicate_of": null,
+    "header": "专业抄底34球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "专业抄底",
+      "series": "34球",
+      "sport": "足球",
+      "raw": "004 3、4球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1930,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280276814_03",
+      "images": [
+        "280276814_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "专业抄底34球",
+    "today": [
+      "11月20号 | 5004 | 34球 | 1000 | 1930 | 抄底 | 第7期"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "eced9ec71bd5377aaf55fcdc99f7a9446fa7de4e79671c33c98b344fd12ec35e",
+    "plans": [
+      {
+        "group": "专业抄底",
+        "series": "34球",
+        "sport": "足球",
+        "raw": "004 3、4球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1930,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

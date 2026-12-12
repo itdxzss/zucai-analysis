@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280422529_02",
+    "group": "多宝",
+    "series": "二串一",
+    "path": "原图/2026-11-20/280422529_02.jpg",
+    "title": "多宝",
+    "post_id": "280422529",
+    "received": null,
+    "published": "2026-11-20 20:14",
+    "sha256": "1e08b2ff907b17ee5fb9c6c6492fdf0cab2a1d047a778a221177a6d4068af218",
+    "duplicate_of": null,
+    "header": "日期 | 推荐场次 | 投入 | 中奖金额 | 结果",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "多宝",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "004 让负 + 005 胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3010,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280422529_02",
+      "images": [
+        "280422529_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:14",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "日期 | 推荐场次 | 投入 | 中奖金额 | 结果",
+    "today": [
+      "11月20日 | 004计：负005胜 | 1000 | 3010 | 要中奖了"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "1e08b2ff907b17ee5fb9c6c6492fdf0cab2a1d047a778a221177a6d4068af218",
+    "plans": [
+      {
+        "group": "多宝",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "004 让负 + 005 胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3010,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280274531_01",
+    "group": "花园",
+    "series": "足球总进球",
+    "path": "原图/2026-11-20/280274531_01.jpg",
+    "title": "花园系列",
+    "post_id": "280274531",
+    "received": null,
+    "published": "2026-11-20 16:42",
+    "sha256": "9de004dd09361ce78e7a4179cfedb5379b85b34cb563f833c553b217fe05c74e",
+    "duplicate_of": null,
+    "header": "花园",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "花园",
+      "series": "足球总进球",
+      "sport": "足球",
+      "raw": "006 4、5球",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "4、5球",
+          "main": [
+            [
+              "TTG",
+              "4"
+            ],
+            [
+              "TTG",
+              "5"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2350,
+      "odds": null,
+      "note": "5006首位5为周五，19日回顾未见前日同系列原图，不补单。",
+      "printed": null,
+      "unclear": [],
+      "id": "280274531_01",
+      "images": [
+        "280274531_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 16:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "花园",
+    "today": [
+      "11月20 | 5006 4/5球 | 1000 | 2350 | 待中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "9de004dd09361ce78e7a4179cfedb5379b85b34cb563f833c553b217fe05c74e",
+    "plans": [
+      {
+        "group": "花园",
+        "series": "足球总进球",
+        "sport": "足球",
+        "raw": "006 4、5球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "4、5球",
+            "main": [
+              [
+                "TTG",
+                "4"
+              ],
+              [
+                "TTG",
+                "5"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2350,
+        "odds": null,
+        "note": "5006首位5为周五，19日回顾未见前日同系列原图，不补单。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

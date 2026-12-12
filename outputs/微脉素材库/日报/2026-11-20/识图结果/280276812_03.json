@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280276812_03",
+    "group": "策划团队",
+    "series": "10倍王炸",
+    "path": "原图/2026-11-20/280276812_03.jpg",
+    "title": "策划",
+    "post_id": "280276812",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "3cc9e779027ffac8a2468ac7639487aa497d21ed7ae4cb3f21e56ea130b06d8a",
+    "duplicate_of": null,
+    "header": "策划团队",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "策划团队",
+      "series": "10倍王炸",
+      "sport": "足球",
+      "raw": "007 让平 + 004 3球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "3球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 10440,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280276812_03",
+      "images": [
+        "280276812_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "策划团队",
+    "today": [
+      "11月20日 | 007让平 | 004的3球 | 1000 | 10440 | 策划分析师"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3cc9e779027ffac8a2468ac7639487aa497d21ed7ae4cb3f21e56ea130b06d8a",
+    "plans": [
+      {
+        "group": "策划团队",
+        "series": "10倍王炸",
+        "sport": "足球",
+        "raw": "007 让平 + 004 3球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 10440,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "image": {
+    "id": "280413780_03",
+    "group": "五月花",
+    "series": "高赔",
+    "path": "原图/2026-11-20/280413780_03.jpg",
+    "title": "五月花，稳中，相遇",
+    "post_id": "280413780",
+    "received": null,
+    "published": "2026-11-20 15:57",
+    "sha256": "7802e5367e788ef10644d68ae1ff98997e53d65df0667b07627206a9e19d4c27",
+    "duplicate_of": null,
+    "header": "9.20 | 010¥019肚 | 1000 | 12500 | 五月化",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "五月花",
+      "series": "高赔",
+      "sport": "足球",
+      "raw": "004 平 + 005 让胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 12000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280413780_03",
+      "images": [
+        "280413780_03",
+        "280343300_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 15:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280413780_03",
+          "published": "2026-11-20 15:57",
+          "shown_stake": 1000,
+          "shown_amount": 12000,
+          "odds": null
+        },
+        {
+          "id": "280343300_03",
+          "published": "2026-11-20 17:43",
+          "shown_stake": 1000,
+          "shown_amount": 12000,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "9.20 | 010¥019肚 | 1000 | 12500 | 五月化",
+    "today": [
+      "11.20. | 004平005让胜 | 1000 | 12000 | 五月花"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7802e5367e788ef10644d68ae1ff98997e53d65df0667b07627206a9e19d4c27",
+    "plans": [
+      {
+        "group": "五月花",
+        "series": "高赔",
+        "sport": "足球",
+        "raw": "004 平 + 005 让胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 12000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

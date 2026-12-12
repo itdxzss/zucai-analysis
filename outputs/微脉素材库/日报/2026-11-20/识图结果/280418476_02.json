@@ -1,0 +1,137 @@
+{
+  "image": {
+    "id": "280418476_02",
+    "group": "红中联盟",
+    "series": "平局搭进球",
+    "path": "原图/2026-11-20/280418476_02.jpg",
+    "title": "红中联盟，吉利",
+    "post_id": "280418476",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "bde68d7dce8ad277189f282507f1222724c214dda91443f1f913664f27e34d01",
+    "duplicate_of": null,
+    "header": "红中联盟 5.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红中联盟",
+      "series": "平局搭进球",
+      "sport": "足球",
+      "raw": "007 平 + 008 2、3球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": null,
+      "note": "题头红中联盟5.0，原表返还536-544。",
+      "printed": null,
+      "unclear": [],
+      "shown_amount_text": "536-544",
+      "id": "280418476_02",
+      "images": [
+        "280418476_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红中联盟 5.0",
+    "today": [
+      "11月20日 | 0079 | 008 2.3球 | 536-544"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "bde68d7dce8ad277189f282507f1222724c214dda91443f1f913664f27e34d01",
+    "plans": [
+      {
+        "group": "红中联盟",
+        "series": "平局搭进球",
+        "sport": "足球",
+        "raw": "007 平 + 008 2、3球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": null,
+        "note": "题头红中联盟5.0，原表返还536-544。",
+        "printed": null,
+        "unclear": [],
+        "shown_amount_text": "536-544"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

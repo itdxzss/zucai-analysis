@@ -1,0 +1,113 @@
+{
+  "image": {
+    "id": "280413787_06",
+    "group": "东升竞彩",
+    "series": "攻防进球",
+    "path": "原图/2026-11-20/280413787_06.jpg",
+    "title": "东升体育",
+    "post_id": "280413787",
+    "received": null,
+    "published": "2026-11-20 15:57",
+    "sha256": "bd01aea3b057c47fc6e5f3cdac9baac65403ce7f007db683d7ce037f8dc54530",
+    "duplicate_of": null,
+    "header": "东升竞彩奶奶进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "东升竞彩",
+      "series": "攻防进球",
+      "sport": "足球",
+      "raw": "006 5、6球 防7+球",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "5、6球 防7+球",
+          "main": [
+            [
+              "TTG",
+              "5"
+            ],
+            [
+              "TTG",
+              "6"
+            ]
+          ],
+          "cover": [
+            [
+              "TTG",
+              "7+"
+            ]
+          ],
+          "odds": null,
+          "cover_text": "7+球"
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 188,
+      "odds": null,
+      "note": "5球188元、6球177.60元，防7+球106.40元。",
+      "printed": null,
+      "unclear": [],
+      "id": "280413787_06",
+      "images": [
+        "280413787_06"
+      ],
+      "received": null,
+      "published": "2026-11-20 15:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "东升竞彩奶奶进球",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "bd01aea3b057c47fc6e5f3cdac9baac65403ce7f007db683d7ce037f8dc54530",
+    "plans": [
+      {
+        "group": "东升竞彩",
+        "series": "攻防进球",
+        "sport": "足球",
+        "raw": "006 5、6球 防7+球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "5、6球 防7+球",
+            "main": [
+              [
+                "TTG",
+                "5"
+              ],
+              [
+                "TTG",
+                "6"
+              ]
+            ],
+            "cover": [
+              [
+                "TTG",
+                "7+"
+              ]
+            ],
+            "odds": null,
+            "cover_text": "7+球"
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 188,
+        "odds": null,
+        "note": "5球188元、6球177.60元，防7+球106.40元。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

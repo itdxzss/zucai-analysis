@@ -1,0 +1,61 @@
+{
+  "image": {
+    "id": "280418493_06",
+    "group": "大象",
+    "series": "半全场",
+    "path": "原图/2026-11-20/280418493_06.jpg",
+    "title": "大象",
+    "post_id": "280418493",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "2b85ce96c382a8c51f73b3760cfe0a53da61ac75de4a949b26cd8ae51958e85f",
+    "duplicate_of": null,
+    "header": "金额：1000元 | 结束金额： | 4000元",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "金额：1000元 | 结束金额： | 4000元",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2b85ce96c382a8c51f73b3760cfe0a53da61ac75de4a949b26cd8ae51958e85f",
+    "plans": [
+      {
+        "group": "大象",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "008 平胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4000,
+        "odds": null,
+        "note": "008平胜，图示赔率4.00。",
+        "ticket_of": "280418493_05",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "票面与原表查重",
+    "ticket_of": "280418493_05"
+  },
+  "reference": "280418493_05"
+}

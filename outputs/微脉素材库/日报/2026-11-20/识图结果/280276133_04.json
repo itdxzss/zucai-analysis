@@ -1,0 +1,65 @@
+{
+  "image": {
+    "id": "280276133_04",
+    "group": "启航",
+    "series": "总进球",
+    "path": "原图/2026-11-20/280276133_04.jpg",
+    "title": "启航",
+    "post_id": "280276133",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "b077fa30e6daf141a791a49c0272fe61f87e6dea88e4637e8c94b9dc1d5b81f6",
+    "duplicate_of": null,
+    "header": "系航",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "系航",
+    "today": [
+      "11.20 | 004 | 3.4球 | 1000 | 1936 | 启航"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b077fa30e6daf141a791a49c0272fe61f87e6dea88e4637e8c94b9dc1d5b81f6",
+    "plans": [
+      {
+        "group": "启航",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "004 3、4球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1936,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280415594_01"
+}

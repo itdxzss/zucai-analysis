@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280276812_02",
+    "group": "策划团队",
+    "series": "足球",
+    "path": "原图/2026-11-20/280276812_02.jpg",
+    "title": "策划",
+    "post_id": "280276812",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "9840cea88d1e5a720fd8d51591c4cafa162f37f8e756cdde9629fc26e4023041",
+    "duplicate_of": null,
+    "header": "惊喜不断 好运连连 时时在线 第一的间出单",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "策划团队",
+      "series": "足球",
+      "sport": "足球",
+      "raw": "007 胜 + 004 3、4球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3300,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280276812_02",
+      "images": [
+        "280276812_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "惊喜不断 好运连连 时时在线 第一的间出单",
+    "today": [
+      "11月20日 | 007胜 | 004的3.4球 | 1000 | 3300 | 策划分析师"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "9840cea88d1e5a720fd8d51591c4cafa162f37f8e756cdde9629fc26e4023041",
+    "plans": [
+      {
+        "group": "策划团队",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "007 胜 + 004 3、4球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3300,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

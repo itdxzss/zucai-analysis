@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280412534_02",
+    "group": "传奇梅西",
+    "series": "进球",
+    "path": "原图/2026-11-20/280412534_02.jpg",
+    "title": "传奇梅西",
+    "post_id": "280412534",
+    "received": null,
+    "published": "2026-11-20 15:26",
+    "sha256": "e9591fc96c9946bb3c5e78be9b7e1cfd4c42839ed26df4c78b6d0a4127fb0659",
+    "duplicate_of": null,
+    "header": "举 图宴-但影",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "传奇梅西",
+      "series": "进球",
+      "sport": "足球",
+      "raw": "007 2球 + 008 3球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "3球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 12075,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280412534_02",
+      "images": [
+        "280412534_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 15:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "举 图宴-但影",
+    "today": [
+      "11.20 | 007/2球 | 008/3球 | 1000 | 12075"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007/2球 | 008/3球",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "selection": "2球",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "3球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 12075.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "e9591fc96c9946bb3c5e78be9b7e1cfd4c42839ed26df4c78b6d0a4127fb0659",
+    "plans": [
+      {
+        "group": "传奇梅西",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "007 2球 + 008 3球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 12075,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

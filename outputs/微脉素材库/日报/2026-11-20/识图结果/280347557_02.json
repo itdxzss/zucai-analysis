@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280347557_02",
+    "group": "和信",
+    "series": "抄底4.0-5.0",
+    "path": "原图/2026-11-20/280347557_02.jpg",
+    "title": "和信",
+    "post_id": "280347557",
+    "received": null,
+    "published": "2026-11-20 20:06",
+    "sha256": "4109069060cb5c12a8decf4a0f79ac350e09fed9e29cbd7cba1ab6a84939b0ee",
+    "duplicate_of": null,
+    "header": "和信抄底 | （4.0-5.0） | 暂信",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "和信",
+      "series": "抄底4.0-5.0",
+      "sport": "足球",
+      "raw": "008 让平 + 005 让负",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4830,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280347557_02",
+      "images": [
+        "280347557_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:06",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "和信抄底 | （4.0-5.0） | 暂信",
+    "today": [
+      "11月20日 | 008让平005让负 | 1000 | 4830 | 原单间隔21期 | 要收"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "008让平005让负",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "005",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4830.0,
+      "odds": null,
+      "printed": "原单间隔21期要收",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "4109069060cb5c12a8decf4a0f79ac350e09fed9e29cbd7cba1ab6a84939b0ee",
+    "plans": [
+      {
+        "group": "和信",
+        "series": "抄底4.0-5.0",
+        "sport": "足球",
+        "raw": "008 让平 + 005 让负",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4830,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

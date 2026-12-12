@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "280418732_02",
+    "group": "小米",
+    "series": "3.0",
+    "path": "原图/2026-11-20/280418732_02.jpg",
+    "title": "小米，柒月",
+    "post_id": "280418732",
+    "received": null,
+    "published": "2026-11-20 18:10",
+    "sha256": "4351efaa99034c01537db01a97d153591156642499ace320435661cb180daa4c",
+    "duplicate_of": null,
+    "header": "小米3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小米",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "006 4球",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "4球",
+          "main": [
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4500,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280418732_02",
+      "images": [
+        "280418732_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "小米3.0",
+    "today": [
+      "11月20日 | 006总4球 | 1000 | 4500"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4351efaa99034c01537db01a97d153591156642499ace320435661cb180daa4c",
+    "plans": [
+      {
+        "group": "小米",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "006 4球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "4球",
+            "main": [
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4500,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

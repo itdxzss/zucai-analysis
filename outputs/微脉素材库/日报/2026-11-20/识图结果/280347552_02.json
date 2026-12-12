@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280347552_02",
+    "group": "金迪体育",
+    "series": "原小番茄",
+    "path": "原图/2026-11-20/280347552_02.jpg",
+    "title": "金迪，天赐吉运",
+    "post_id": "280347552",
+    "received": null,
+    "published": "2026-11-20 20:06",
+    "sha256": "4943a5eec4f2c13c2401f4d45e12a3a0cd5027e5eb4d46fefac495f90b6fc5ba",
+    "duplicate_of": null,
+    "header": "金迪体育",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "金迪体育",
+      "series": "原小番茄",
+      "sport": "足球",
+      "raw": "004 让负 + 007 双平",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2740,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280347552_02",
+      "images": [
+        "280347552_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:06",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "金迪体育",
+    "today": [
+      "11月20日 | 004让负007双平 | 1000 | 2740 | 金迪体育"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004让负007双平",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2740.0,
+      "odds": null,
+      "printed": "金迪体育",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "4943a5eec4f2c13c2401f4d45e12a3a0cd5027e5eb4d46fefac495f90b6fc5ba",
+    "plans": [
+      {
+        "group": "金迪体育",
+        "series": "原小番茄",
+        "sport": "足球",
+        "raw": "004 让负 + 007 双平",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2740,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

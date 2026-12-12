@@ -1,0 +1,65 @@
+{
+  "image": {
+    "id": "280276138_03",
+    "group": "老崔",
+    "series": "进球数预测",
+    "path": "原图/2026-11-20/280276138_03.png",
+    "title": "老崔扫盘系列更新",
+    "post_id": "280276138",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "f752a89febab9163ca74cea849dca6a2fa03bc7b1b40209a2492d7120ea5ace7",
+    "duplicate_of": null,
+    "header": "1960-∞2",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "1960-∞2",
+    "today": [
+      "11月20日 | 004 | 3/4球 | 1000 | 2250 | 待吃肉"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f752a89febab9163ca74cea849dca6a2fa03bc7b1b40209a2492d7120ea5ace7",
+    "plans": [
+      {
+        "group": "老崔",
+        "series": "进球数预测",
+        "sport": "足球",
+        "raw": "004 3、4球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2250,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280342039_03"
+}

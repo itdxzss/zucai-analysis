@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280418471_04",
+    "group": "牛牛",
+    "series": "高赔",
+    "path": "原图/2026-11-20/280418471_04.jpg",
+    "title": "名仕，牛牛",
+    "post_id": "280418471",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "03f77342b9dc93b8341bd634bcb786e2cb68f263b5355501302c19b24b1b5af0",
+    "duplicate_of": null,
+    "header": "牛牛",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "牛牛",
+      "series": "高赔",
+      "sport": "足球",
+      "raw": "007 平 + 008 让平",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 9680,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280418471_04",
+      "images": [
+        "280418471_04"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "牛牛",
+    "today": [
+      "11.20号 | 007平008让平 | 1000 | 9680 | 牛牛"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "03f77342b9dc93b8341bd634bcb786e2cb68f263b5355501302c19b24b1b5af0",
+    "plans": [
+      {
+        "group": "牛牛",
+        "series": "高赔",
+        "sport": "足球",
+        "raw": "007 平 + 008 让平",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 9680,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280422526_02",
+    "group": "福建大风车",
+    "series": "二串一",
+    "path": "原图/2026-11-20/280422526_02.jpg",
+    "title": "大风车",
+    "post_id": "280422526",
+    "received": null,
+    "published": "2026-11-20 20:14",
+    "sha256": "4a66d751dc4856adc1683f961fd23dda75ad67890200a0efb5bda54af85f2c60",
+    "duplicate_of": null,
+    "header": "9月7日 | 002让负 | 007让负 | 1000 | 2070 | 大风车",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "福建大风车",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "005 双平 + 006 胜胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2100,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280422526_02",
+      "images": [
+        "280422526_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:14",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "9月7日 | 002让负 | 007让负 | 1000 | 2070 | 大风车",
+    "today": [
+      "11月20日 | 五 | 005平/让平 | 006胜胜 | 1000 | 2100 | 要红单"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4a66d751dc4856adc1683f961fd23dda75ad67890200a0efb5bda54af85f2c60",
+    "plans": [
+      {
+        "group": "福建大风车",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "005 双平 + 006 胜胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2100,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

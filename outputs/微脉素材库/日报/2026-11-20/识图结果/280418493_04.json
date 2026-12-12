@@ -1,0 +1,61 @@
+{
+  "image": {
+    "id": "280418493_04",
+    "group": "大象",
+    "series": "单场进球数",
+    "path": "原图/2026-11-20/280418493_04.jpg",
+    "title": "大象",
+    "post_id": "280418493",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "264913bcd2b51cafebec48a6116c88259bee7b1d985f3f7b520848b45a937cf0",
+    "duplicate_of": null,
+    "header": "金额：1000元 | 结束金额：3300元",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "金额：1000元 | 结束金额：3300元",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "264913bcd2b51cafebec48a6116c88259bee7b1d985f3f7b520848b45a937cf0",
+    "plans": [
+      {
+        "group": "大象",
+        "series": "单场进球数",
+        "sport": "足球",
+        "raw": "008 3球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3300,
+        "odds": null,
+        "note": "008进3球，图示赔率3.30。",
+        "ticket_of": "280418493_03",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "票面与原表查重",
+    "ticket_of": "280418493_03"
+  },
+  "reference": "280418493_03"
+}

@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280419373_01",
+    "group": "打火机",
+    "series": "足球",
+    "path": "原图/2026-11-20/280419373_01.jpg",
+    "title": "打火机",
+    "post_id": "280419373",
+    "received": null,
+    "published": "2026-11-20 18:38",
+    "sha256": "dc57886ae38581243e0e9c07b96ebf98e9a6290a7718821e7a3f477b39ea4eee",
+    "duplicate_of": null,
+    "header": "打火机足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "打火机",
+      "series": "足球",
+      "sport": "足球",
+      "raw": "008 3、4球",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 199,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280419373_01",
+      "images": [
+        "280419373_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:38",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "打火机足球",
+    "today": [
+      "11月20日 | 008三四球 | 100 | 199 | ？？？"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "dc57886ae38581243e0e9c07b96ebf98e9a6290a7718821e7a3f477b39ea4eee",
+    "plans": [
+      {
+        "group": "打火机",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "008 3、4球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 199,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280271651_01",
+    "group": "猴子俱乐部",
+    "series": "2.0",
+    "path": "原图/2026-11-20/280271651_01.jpg",
+    "title": "猴子",
+    "post_id": "280271651",
+    "received": null,
+    "published": "2026-11-20 14:15",
+    "sha256": "c38a424206eccce424a89bba4cc83b7ed35f7c57ea0ef40d1cf4dd7e5441451f",
+    "duplicate_of": null,
+    "header": "猴子低乐部 | 俱乐部 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "猴子俱乐部",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "001 让平/让负 + 002 胜",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "让平/让负",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1722,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280271651_01",
+      "images": [
+        "280271651_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 14:15",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "猴子低乐部 | 俱乐部 2.0",
+    "today": [
+      "11月20 | 五 | 001 西悉尼 让平+让负 | 002 柏太阳神 胜 | 1000 | 1722 | 猴子足球篮球"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c38a424206eccce424a89bba4cc83b7ed35f7c57ea0ef40d1cf4dd7e5441451f",
+    "plans": [
+      {
+        "group": "猴子俱乐部",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "001 让平/让负 + 002 胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "让平/让负",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1722,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

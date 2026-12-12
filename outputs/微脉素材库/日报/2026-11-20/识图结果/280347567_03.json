@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280347567_03",
+    "group": "朵朵体育",
+    "series": "进球",
+    "path": "原图/2026-11-20/280347567_03.jpg",
+    "title": "朵朵体育",
+    "post_id": "280347567",
+    "received": null,
+    "published": "2026-11-20 20:06",
+    "sha256": "9310527b491efd851c395217c5890d368d6ec9c601071044a8803e6b019d21c3",
+    "duplicate_of": null,
+    "header": "朵朵体育进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "朵朵体育",
+      "series": "进球",
+      "sport": "足球",
+      "raw": "004 3、4球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1800,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280347567_03",
+      "images": [
+        "280347567_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:06",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "朵朵体育进球",
+    "today": [
+      "11月20日 | 4 3/4 | 1000 | 1800 | 朵朵体育"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "9310527b491efd851c395217c5890d368d6ec9c601071044a8803e6b019d21c3",
+    "plans": [
+      {
+        "group": "朵朵体育",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "004 3、4球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1800,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

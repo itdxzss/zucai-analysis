@@ -1,0 +1,144 @@
+{
+  "image": {
+    "id": "280415604_03",
+    "group": "少林足球",
+    "series": "3.0",
+    "path": "原图/2026-11-20/280415604_03.jpg",
+    "title": "少林足球",
+    "post_id": "280415604",
+    "received": null,
+    "published": "2026-11-20 16:42",
+    "sha256": "b8b2c35096a40fba9aea70510a6e4c8cddd40e13b5229d2368909035ea54f616",
+    "duplicate_of": null,
+    "header": "买彩票",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "少林足球",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "007 3、4球 + 004 让负",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3300,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280415604_03",
+      "images": [
+        "280415604_03",
+        "280343310_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 16:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280415604_03",
+          "published": "2026-11-20 16:42",
+          "shown_stake": 1000,
+          "shown_amount": 3300,
+          "odds": null
+        },
+        {
+          "id": "280343310_03",
+          "published": "2026-11-20 17:43",
+          "shown_stake": 1000,
+          "shown_amount": 3300,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "买彩票",
+    "today": [
+      "11月20日 | 007（3.4球）VS 004让负 | 1000 | 中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b8b2c35096a40fba9aea70510a6e4c8cddd40e13b5229d2368909035ea54f616",
+    "plans": [
+      {
+        "group": "少林足球",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "007 3、4球 + 004 让负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3300,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

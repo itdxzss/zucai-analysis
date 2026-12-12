@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280344496_01",
+    "group": "小姐姐",
+    "series": "最稳进球数分享",
+    "path": "原图/2026-11-20/280344496_01.jpg",
+    "title": "小姐姐",
+    "post_id": "280344496",
+    "received": null,
+    "published": "2026-11-20 18:38",
+    "sha256": "5b7988d9311f8249129cc087b8bab3ce9a238883f278c754faa9d0027ee05ebb",
+    "duplicate_of": null,
+    "header": "最稳进球数分享",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小姐姐",
+      "series": "最稳进球数分享",
+      "sport": "足球",
+      "raw": "006 3、4球",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": null,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "shown_amount_text": "2250-2750",
+      "printed": null,
+      "unclear": [],
+      "id": "280344496_01",
+      "images": [
+        "280344496_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:38",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "最稳进球数分享",
+    "today": [
+      "11月20日 | 006进球三四球 | 1000 | 2250-2750"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "5b7988d9311f8249129cc087b8bab3ce9a238883f278c754faa9d0027ee05ebb",
+    "plans": [
+      {
+        "group": "小姐姐",
+        "series": "最稳进球数分享",
+        "sport": "足球",
+        "raw": "006 3、4球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": null,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "shown_amount_text": "2250-2750",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280422311_03",
+    "group": "辉哥",
+    "series": "高赔",
+    "path": "原图/2026-11-20/280422311_03.jpg",
+    "title": "辉哥",
+    "post_id": "280422311",
+    "received": null,
+    "published": "2026-11-20 20:06",
+    "sha256": "90dada3b5d04298ff89ffcbf63148fa3877c59275aa6369232f4977f3f7134fe",
+    "duplicate_of": null,
+    "header": "辉哥高赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "辉哥",
+      "series": "高赔",
+      "sport": "足球",
+      "raw": "004 让平 + 007 负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 12850,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280422311_03",
+      "images": [
+        "280422311_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:06",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "辉哥高赔",
+    "today": [
+      "11月20日 | 004让 | •007负 | 1000 | 12850 | 看好"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "90dada3b5d04298ff89ffcbf63148fa3877c59275aa6369232f4977f3f7134fe",
+    "plans": [
+      {
+        "group": "辉哥",
+        "series": "高赔",
+        "sport": "足球",
+        "raw": "004 让平 + 007 负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 12850,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

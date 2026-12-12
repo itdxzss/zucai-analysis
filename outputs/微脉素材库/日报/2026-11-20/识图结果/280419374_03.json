@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280419374_03",
+    "group": "路哥",
+    "series": "说球进球数",
+    "path": "原图/2026-11-20/280419374_03.jpg",
+    "title": "路哥",
+    "post_id": "280419374",
+    "received": null,
+    "published": "2026-11-20 18:38",
+    "sha256": "c020d56c6e6bf95ead93fe42145b541d156a2232859dd9011ab56f59d29f5871",
+    "duplicate_of": null,
+    "header": "路哥说球进球数",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "路哥",
+      "series": "说球进球数",
+      "sport": "足球",
+      "raw": "004 3、4球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1800,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280419374_03",
+      "images": [
+        "280419374_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:38",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "路哥说球进球数",
+    "today": [
+      "11.20日 | 5004场3.4球 | 1000 | 1800 | 路哥"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "5004场3.4球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "3.4球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1800.0,
+      "odds": null,
+      "printed": "路哥",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "c020d56c6e6bf95ead93fe42145b541d156a2232859dd9011ab56f59d29f5871",
+    "plans": [
+      {
+        "group": "路哥",
+        "series": "说球进球数",
+        "sport": "足球",
+        "raw": "004 3、4球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1800,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

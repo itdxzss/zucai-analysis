@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280416552_04",
+    "group": "木易",
+    "series": "中赔",
+    "path": "原图/2026-11-20/280416552_04.jpg",
+    "title": "木易",
+    "post_id": "280416552",
+    "received": null,
+    "published": "2026-11-20 17:11",
+    "sha256": "f48cb4cf05e3adf684b728fb45ec531a5e01bcc87ac2c4958f56d746cd8f745d",
+    "duplicate_of": null,
+    "header": "木易中赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "木易",
+      "series": "中赔",
+      "sport": "足球",
+      "raw": "006 胜胜 + 008 让平",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3455,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280416552_04",
+      "images": [
+        "280416552_04"
+      ],
+      "received": null,
+      "published": "2026-11-20 17:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "木易中赔",
+    "today": [
+      "11月20日 | 006拜仁 | 胜胜 | 008毕尔巴票 | 1000 | 3455 | 收米"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f48cb4cf05e3adf684b728fb45ec531a5e01bcc87ac2c4958f56d746cd8f745d",
+    "plans": [
+      {
+        "group": "木易",
+        "series": "中赔",
+        "sport": "足球",
+        "raw": "006 胜胜 + 008 让平",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3455,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

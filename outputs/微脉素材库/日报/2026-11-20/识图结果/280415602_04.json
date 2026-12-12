@@ -1,0 +1,120 @@
+{
+  "image": {
+    "id": "280415602_04",
+    "group": "光明",
+    "series": "比分4.0",
+    "path": "原图/2026-11-20/280415602_04.jpg",
+    "title": "光明",
+    "post_id": "280415602",
+    "received": null,
+    "published": "2026-11-20 16:42",
+    "sha256": "7bfbca361b7d3ab39306be1c2cf2618b728c7378142739f3d95b3ab1c6274106",
+    "duplicate_of": null,
+    "header": "比分4.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "光明",
+      "series": "比分4.0",
+      "sport": "足球",
+      "raw": "002 1:1/2:2",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "1:1/2:2",
+          "main": [
+            [
+              "CRS",
+              "1:1"
+            ],
+            [
+              "CRS",
+              "2:2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4630,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280415602_04",
+      "images": [
+        "280415602_04",
+        "280343309_04"
+      ],
+      "received": null,
+      "published": "2026-11-20 16:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280415602_04",
+          "published": "2026-11-20 16:42",
+          "shown_stake": 1000,
+          "shown_amount": 4630,
+          "odds": null
+        },
+        {
+          "id": "280343309_04",
+          "published": "2026-11-20 17:43",
+          "shown_stake": 1000,
+          "shown_amount": 4630,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "比分4.0",
+    "today": [
+      "11.20 | 002 | 1.1...2.2 | 1000 | 4630 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7bfbca361b7d3ab39306be1c2cf2618b728c7378142739f3d95b3ab1c6274106",
+    "plans": [
+      {
+        "group": "光明",
+        "series": "比分4.0",
+        "sport": "足球",
+        "raw": "002 1:1/2:2",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "1:1/2:2",
+            "main": [
+              [
+                "CRS",
+                "1:1"
+              ],
+              [
+                "CRS",
+                "2:2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4630,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

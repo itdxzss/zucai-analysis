@@ -1,0 +1,60 @@
+{
+  "image": {
+    "id": "280276116_09",
+    "group": "MVP",
+    "series": "篮球",
+    "path": "原图/2026-11-20/280276116_09.png",
+    "title": "长红235+三体+MVP+鸿运蚊子 水自流篮球\n 土里鳖半全 鸿运 焱帝  5.0补充\n[图片][图片]",
+    "post_id": "280276116",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "3e5cab625f6b8d84ee37715b43778f5bdb256864dcf48ff0d3a72c074bc0fed5",
+    "duplicate_of": null,
+    "header": "MVP俗球 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "与 280412564_01 画面接近，核对最新行"
+  ],
+  "status": "篮球重复",
+  "vision": {
+    "header": "MVP俗球 2.0",
+    "today": [
+      "11月20日 | 312胜 | 313大分226.5 | 1000 | 1670 | MVP"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3e5cab625f6b8d84ee37715b43778f5bdb256864dcf48ff0d3a72c074bc0fed5",
+    "plans": [],
+    "basketball": {
+      "group": "MVP",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "312 主胜 + 313 大226.5",
+      "legs": [
+        {
+          "number": "312",
+          "selection": "主胜"
+        },
+        {
+          "number": "313",
+          "selection": "大226.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1670,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "2.0"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "check_against": [
+    "280412564_01"
+  ],
+  "reference": "280412564_01"
+}

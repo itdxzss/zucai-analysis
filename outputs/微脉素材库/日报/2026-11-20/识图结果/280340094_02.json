@@ -1,0 +1,101 @@
+{
+  "image": {
+    "id": "280340094_02",
+    "group": "惊鸿",
+    "series": "稳胆",
+    "path": "原图/2026-11-20/280340094_02.jpg",
+    "title": "惊鸿",
+    "post_id": "280340094",
+    "received": null,
+    "published": "2026-11-20 14:15",
+    "sha256": "1aad88c72e105658f7cd9e77e60aa729034179e426e00974a988b9c27ab11ffc",
+    "duplicate_of": null,
+    "header": "惊鸿稳胆",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "惊鸿",
+      "series": "稳胆",
+      "sport": "足球",
+      "raw": "008 胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 1.33,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280340094_02",
+      "images": [
+        "280340094_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 14:15",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "惊鸿稳胆",
+    "today": [
+      "11月20日 | 008毕尔巴鄂竞技VS西班牙人 | 胜 | 1.33 | 惊鸿"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "1aad88c72e105658f7cd9e77e60aa729034179e426e00974a988b9c27ab11ffc",
+    "plans": [
+      {
+        "group": "惊鸿",
+        "series": "稳胆",
+        "sport": "足球",
+        "raw": "008 胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 1.33,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

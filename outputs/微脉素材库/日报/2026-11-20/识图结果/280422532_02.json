@@ -1,0 +1,217 @@
+{
+  "image": {
+    "id": "280422532_02",
+    "group": "毒液",
+    "series": "二串一",
+    "path": "原图/2026-11-20/280422532_02.jpg",
+    "title": "毒液",
+    "post_id": "280422532",
+    "received": null,
+    "published": "2026-11-20 20:14",
+    "sha256": "b1b305596ac170a66171e6882899a7e012865aa1d45f7c4557e6e00b378804b0",
+    "duplicate_of": null,
+    "header": "康液诊球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "毒液",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "001 胜 + 002 胜",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1920,
+      "odds": null,
+      "note": "早图280271652_03日期写11月2日。本图首次明确为20日，已开赛，按此图时间存档，不倒填早图时刻。",
+      "printed": null,
+      "unclear": [],
+      "id": "280422532_02-1",
+      "images": [
+        "280422532_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:14",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "timing_notes": [
+        "001 发布时间未早于开球",
+        "002 发布时间未早于开球"
+      ]
+    },
+    {
+      "group": "毒液",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "007 双平 + 008 胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2137,
+      "odds": null,
+      "note": "晚场新增，按本帖时间记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280422532_02-2",
+      "images": [
+        "280422532_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:14",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "康液诊球",
+    "today": [
+      "11月20日 | 001胜002胜 | 1000 | 1920 | 1",
+      "11月20日 | 007双平008胜 | 1000 | 2137 | 毒液"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b1b305596ac170a66171e6882899a7e012865aa1d45f7c4557e6e00b378804b0",
+    "plans": [
+      {
+        "group": "毒液",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "001 胜 + 002 胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1920,
+        "odds": null,
+        "note": "早图280271652_03日期写11月2日。本图首次明确为20日，已开赛，按此图时间存档，不倒填早图时刻。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "毒液",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "007 双平 + 008 胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2137,
+        "odds": null,
+        "note": "晚场新增，按本帖时间记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  }
+}

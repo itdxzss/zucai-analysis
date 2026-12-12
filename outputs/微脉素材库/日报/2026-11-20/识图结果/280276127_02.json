@@ -1,0 +1,77 @@
+{
+  "image": {
+    "id": "280276127_02",
+    "group": "金淼",
+    "series": "足球2.0",
+    "path": "原图/2026-11-20/280276127_02.png",
+    "title": "金淼",
+    "post_id": "280276127",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "d5617ddd2ab49c8a47ff6d8e8c77206c5ba6d1606e496d3022389a8ffc0d5d85",
+    "duplicate_of": null,
+    "header": "金淼足球 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "金淼足球 2.0",
+    "today": [
+      "11月20日 | 007 = | 三球008胜 | 10000 | 21920 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d5617ddd2ab49c8a47ff6d8e8c77206c5ba6d1606e496d3022389a8ffc0d5d85",
+    "plans": [
+      {
+        "group": "金淼",
+        "series": "足球2.0",
+        "sport": "足球",
+        "raw": "007 2、3球 + 008 胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 21920,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280342042_02"
+}

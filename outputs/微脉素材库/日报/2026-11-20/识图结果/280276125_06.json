@@ -1,0 +1,60 @@
+{
+  "image": {
+    "id": "280276125_06",
+    "group": "当家的",
+    "series": "篮球",
+    "path": "原图/2026-11-20/280276125_06.jpg",
+    "title": "当家的行者",
+    "post_id": "280276125",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "9bfd072aa2b5c845127665dda597c4c616e5127423858554cb5054a198ee5ab5",
+    "duplicate_of": null,
+    "header": "当家的 | 篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "与 280413798_06 画面接近，核对最新行"
+  ],
+  "status": "篮球重复",
+  "vision": {
+    "header": "当家的 | 篮球",
+    "today": [
+      "11月20日 | 308 | （217.5） 小分 | 312（229.5）大分 | 1000 | 3026 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "9bfd072aa2b5c845127665dda597c4c616e5127423858554cb5054a198ee5ab5",
+    "plans": [],
+    "basketball": {
+      "group": "当家的",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "308 小217.5 + 312 大229.5",
+      "legs": [
+        {
+          "number": "308",
+          "selection": "小217.5"
+        },
+        {
+          "number": "312",
+          "selection": "大229.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3026,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "大小分"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "check_against": [
+    "280413798_06"
+  ],
+  "reference": "280413798_06"
+}

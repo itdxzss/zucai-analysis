@@ -1,0 +1,65 @@
+{
+  "image": {
+    "id": "280276140_02",
+    "group": "福地",
+    "series": "进球",
+    "path": "原图/2026-11-20/280276140_02.png",
+    "title": "福地系列，期待🥰下午6点比赛",
+    "post_id": "280276140",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "963d6fc4a24e79854abe4471207e0b032dab95d70f5c376ec24eaf59a8ea618f",
+    "duplicate_of": null,
+    "header": "福地进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "福地进球",
+    "today": [
+      "11月20日 | 003鹿岛鹿角TS清水鼓动 | 23球 | 1000 | 1750"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "963d6fc4a24e79854abe4471207e0b032dab95d70f5c376ec24eaf59a8ea618f",
+    "plans": [
+      {
+        "group": "福地",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "003 2、3球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1750,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280274524_02"
+}

@@ -1,0 +1,147 @@
+{
+  "image": {
+    "id": "280276802_04",
+    "group": "十三朝",
+    "series": "高赔梦想版10.0+",
+    "path": "原图/2026-11-20/280276802_04.jpg",
+    "title": "十三朝，大四喜",
+    "post_id": "280276802",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "68d5e4518bf39504a05bf726ac9beb4eb34c6c84b7daa130e2bf8d9b2551b48b",
+    "duplicate_of": null,
+    "header": "十三朝",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "十三朝",
+      "series": "高赔梦想版10.0+",
+      "sport": "足球",
+      "raw": "002 让平 + 003 2球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 11.62,
+      "note": "据原图当期行核对。该图时间已到首场开球或更晚。按最早原单查重，迟到不计赛前。",
+      "printed": null,
+      "unclear": [],
+      "id": "280276802_04",
+      "images": [
+        "280276802_04",
+        "280347564_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ],
+      "timing_notes": [
+        "002 发布时间未早于开球",
+        "003 发布时间未早于开球"
+      ],
+      "quotes": [
+        {
+          "id": "280276802_04",
+          "published": "2026-11-20 18:03",
+          "shown_stake": null,
+          "shown_amount": null,
+          "odds": 11.62
+        },
+        {
+          "id": "280347564_01-1",
+          "published": "2026-11-20 20:06",
+          "shown_stake": null,
+          "shown_amount": null,
+          "odds": 11.62
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "十三朝",
+    "today": [
+      "11月20日 | 002柏太阳神让平 | 003鹿岛鹿角总进球2 | 11.62 | 加油"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "68d5e4518bf39504a05bf726ac9beb4eb34c6c84b7daa130e2bf8d9b2551b48b",
+    "plans": [
+      {
+        "group": "十三朝",
+        "series": "高赔梦想版10.0+",
+        "sport": "足球",
+        "raw": "002 让平 + 003 2球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 11.62,
+        "note": "据原图当期行核对。该图时间已到首场开球或更晚。按最早原单查重，迟到不计赛前。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

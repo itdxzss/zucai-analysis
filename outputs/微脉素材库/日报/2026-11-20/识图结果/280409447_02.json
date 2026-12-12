@@ -1,0 +1,77 @@
+{
+  "image": {
+    "id": "280409447_02",
+    "group": "大象",
+    "series": "2.0",
+    "path": "原图/2026-11-20/280409447_02.jpg",
+    "title": "大象",
+    "post_id": "280409447",
+    "received": null,
+    "published": "2026-11-20 12:50",
+    "sha256": "112db36a82f334a27766ccdbbdc07ecc317649c8d0a0e4dcab9b313d53053078",
+    "duplicate_of": null,
+    "header": "金额：1000元［1倍 | 最高奖金： | 1923 | 元",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "金额：1000元［1倍 | 最高奖金： | 1923 | 元",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "112db36a82f334a27766ccdbbdc07ecc317649c8d0a0e4dcab9b313d53053078",
+    "plans": [
+      {
+        "group": "大象",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "006 让胜/让平 + 008 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让胜/让平",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1923,
+        "odds": null,
+        "note": "票面006让胜返1923.48，006让平返1922.90，均串008胜。表列千元1923。",
+        "printed": null,
+        "unclear": [],
+        "ticket_of": "280409447_01"
+      }
+    ],
+    "ticket_of": "280409447_01",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "280409447_01"
+}

@@ -1,0 +1,101 @@
+{
+  "image": {
+    "id": "280416558_05",
+    "group": "传奇",
+    "series": "篮球",
+    "path": "原图/2026-11-20/280416558_05.jpg",
+    "title": "颖宝，浩哥，传奇篮球",
+    "post_id": "280416558",
+    "received": null,
+    "published": "2026-11-20 17:11",
+    "sha256": "3ddb26e92413c73bec3c4fbabd4d66aab83f631bb0ba5e0cd650e79344e94109",
+    "duplicate_of": null,
+    "header": "欢迎关注与咨询",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "欢迎关注与咨询",
+    "today": [
+      "11.20 | 306小分166.5+310让负+6.5 | 1000 | 2820 | 传奇"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3ddb26e92413c73bec3c4fbabd4d66aab83f631bb0ba5e0cd650e79344e94109",
+    "plans": [],
+    "basketball": {
+      "group": "传奇",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "306 小166.5 + 310 让负+6.5",
+      "legs": [
+        {
+          "number": "306",
+          "selection": "小166.5"
+        },
+        {
+          "number": "310",
+          "selection": "让负+6.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2820,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "3.0"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "传奇",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "306 小166.5 + 310 让负+6.5",
+    "legs": [
+      {
+        "number": "306",
+        "selection": "小166.5",
+        "mid": 2042892,
+        "score": "87:91",
+        "checked_lines": [
+          166.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "310",
+        "selection": "让负+6.5",
+        "mid": 2042896,
+        "score": "113:111",
+        "checked_lines": [
+          6.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2820,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "3.0",
+    "id": "basket-280416558_05",
+    "image_id": "280416558_05",
+    "images": [
+      "280416558_05",
+      "280416558_06"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-20",
+    "published": "2026-11-20 17:11",
+    "first_kickoff": "2026-11-21 03:45",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

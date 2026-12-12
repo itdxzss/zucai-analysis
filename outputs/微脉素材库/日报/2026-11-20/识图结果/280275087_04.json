@@ -1,0 +1,144 @@
+{
+  "image": {
+    "id": "280275087_04",
+    "group": "聚焦.足球",
+    "series": "3倍",
+    "path": "原图/2026-11-20/280275087_04.jpg",
+    "title": "聚焦",
+    "post_id": "280275087",
+    "received": null,
+    "published": "2026-11-20 17:11",
+    "sha256": "c9b0b149499a8c144a84fddd53b392b81c41635cc0116d212aeb0782f58927b7",
+    "duplicate_of": null,
+    "header": "聚焦.足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "聚焦.足球",
+      "series": "3倍",
+      "sport": "足球",
+      "raw": "004 让负 + 005 让负 + 006 胜胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3060,
+      "odds": null,
+      "note": "图示04让负05让负06胜胜，三场一单。",
+      "printed": null,
+      "unclear": [],
+      "id": "280275087_04",
+      "images": [
+        "280275087_04",
+        "280423531_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 17:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "聚焦.足球",
+    "today": [
+      "11月20日 | 04让负05让负06胜胜 | 1000 | 3060 | 聚焦.足球"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c9b0b149499a8c144a84fddd53b392b81c41635cc0116d212aeb0782f58927b7",
+    "plans": [
+      {
+        "group": "聚焦.足球",
+        "series": "3倍",
+        "sport": "足球",
+        "raw": "004 让负 + 005 让负 + 006 胜胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3060,
+        "odds": null,
+        "note": "图示04让负05让负06胜胜，三场一单。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

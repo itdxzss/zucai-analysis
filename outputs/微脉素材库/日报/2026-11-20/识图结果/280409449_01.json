@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280409449_01",
+    "group": "小白",
+    "series": "篮球",
+    "path": "原图/2026-11-20/280409449_01.jpg",
+    "title": "小白篮球，小刀割肉",
+    "post_id": "280409449",
+    "received": null,
+    "published": "2026-11-20 12:50",
+    "sha256": "96ac6cdd4fe86ecb9ee83347d7a1bfef2a9fa482a5629b2e23a1432f87b3897e",
+    "duplicate_of": null,
+    "header": "小白篮球 | （3.0）大小分",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "小白篮球 | （3.0）大小分",
+    "today": [
+      "11.20 | 301小分192.5） | 302大175.5 | 1000 | 2890"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "96ac6cdd4fe86ecb9ee83347d7a1bfef2a9fa482a5629b2e23a1432f87b3897e",
+    "plans": [],
+    "basketball": {
+      "group": "小白",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "301 小192.5 + 302 大175.5",
+      "legs": [
+        {
+          "number": "301",
+          "selection": "小192.5"
+        },
+        {
+          "number": "302",
+          "selection": "大175.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2890,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "3.0大小分"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "小白",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "301 小192.5 + 302 大175.5",
+    "legs": [
+      {
+        "number": "301",
+        "selection": "小192.5",
+        "mid": 2042887,
+        "score": "90:98",
+        "checked_lines": [
+          192.5
+        ],
+        "verdict": "命中"
+      },
+      {
+        "number": "302",
+        "selection": "大175.5",
+        "mid": 2042888,
+        "score": "81:107",
+        "checked_lines": [
+          175.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2890,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "3.0大小分",
+    "id": "basket-280409449_01",
+    "image_id": "280409449_01",
+    "images": [
+      "280409449_01"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-20",
+    "published": "2026-11-20 12:50",
+    "first_kickoff": "2026-11-20 16:30",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "命中"
+  }
+}

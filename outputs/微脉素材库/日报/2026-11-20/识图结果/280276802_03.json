@@ -1,0 +1,165 @@
+{
+  "image": {
+    "id": "280276802_03",
+    "group": "十三朝",
+    "series": "中赔稳健版3.0",
+    "path": "原图/2026-11-20/280276802_03.jpg",
+    "title": "十三朝，大四喜",
+    "post_id": "280276802",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "de68492c33a74b5deb30ecf58aaeec72293444c70274bc2ac4483934c06882e3",
+    "duplicate_of": null,
+    "header": "十三朗 | 中赔稳健版 3.D",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "十三朝",
+      "series": "中赔稳健版3.0",
+      "sport": "足球",
+      "raw": "002 让平/让负 + 003 2、4球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "让平/让负",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "2、4球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": null,
+      "note": "图示SP区间2.35-3.78。该图时间已到首场开球或更晚。按最早原单查重，迟到不计赛前。",
+      "printed": null,
+      "unclear": [],
+      "id": "280276802_03",
+      "images": [
+        "280276802_03",
+        "280347564_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "timing_notes": [
+        "002 发布时间未早于开球",
+        "003 发布时间未早于开球"
+      ],
+      "quotes": [
+        {
+          "id": "280276802_03",
+          "published": "2026-11-20 18:03",
+          "shown_stake": null,
+          "shown_amount": null,
+          "odds": null
+        },
+        {
+          "id": "280347564_02-1",
+          "published": "2026-11-20 20:06",
+          "shown_stake": null,
+          "shown_amount": null,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "十三朗 | 中赔稳健版 3.D",
+    "today": [
+      "11月20日 | 02柏太阳神让平让负 | 03鹿岛鹿角总进球24 | 2.35-3.78 | 加油"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "de68492c33a74b5deb30ecf58aaeec72293444c70274bc2ac4483934c06882e3",
+    "plans": [
+      {
+        "group": "十三朝",
+        "series": "中赔稳健版3.0",
+        "sport": "足球",
+        "raw": "002 让平/让负 + 003 2、4球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "让平/让负",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "2、4球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": null,
+        "note": "图示SP区间2.35-3.78。该图时间已到首场开球或更晚。按最早原单查重，迟到不计赛前。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

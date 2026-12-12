@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280420015_03",
+    "group": "老凤祥",
+    "series": "老凤祥",
+    "path": "原图/2026-11-20/280420015_03.jpg",
+    "title": "女主角",
+    "post_id": "280420015",
+    "received": null,
+    "published": "2026-11-20 18:56",
+    "sha256": "9ea1378acb2fcd29bdcdef117dae09c02139010ac4fe1746b009875701922760",
+    "duplicate_of": null,
+    "header": "9.3 | 006平 | 1000 | 3520 | 1老凤祥｝",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "老凤祥",
+      "series": "老凤祥",
+      "sport": "足球",
+      "raw": "005 胜 + 007 胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3600,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280420015_03",
+      "images": [
+        "280420015_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:56",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "9.3 | 006平 | 1000 | 3520 | 1老凤祥｝",
+    "today": [
+      "11.20. | 005胜007胜 | 1000 | 3600 | ｛老凤祥｝"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "9ea1378acb2fcd29bdcdef117dae09c02139010ac4fe1746b009875701922760",
+    "plans": [
+      {
+        "group": "老凤祥",
+        "series": "老凤祥",
+        "sport": "足球",
+        "raw": "005 胜 + 007 胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3600,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

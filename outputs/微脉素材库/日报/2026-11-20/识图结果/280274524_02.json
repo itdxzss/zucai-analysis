@@ -1,0 +1,120 @@
+{
+  "image": {
+    "id": "280274524_02",
+    "group": "福地",
+    "series": "进球",
+    "path": "原图/2026-11-20/280274524_02.jpg",
+    "title": "福地",
+    "post_id": "280274524",
+    "received": null,
+    "published": "2026-11-20 16:42",
+    "sha256": "af63a0d4b44585844f91b7dfc27f08d5db08e0f48be591d01502e1bb229b9e0d",
+    "duplicate_of": null,
+    "header": "福地进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "福地",
+      "series": "进球",
+      "sport": "足球",
+      "raw": "003 2、3球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1750,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280274524_02",
+      "images": [
+        "280274524_02",
+        "280276140_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 16:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280274524_02",
+          "published": "2026-11-20 16:42",
+          "shown_stake": 1000,
+          "shown_amount": 1750,
+          "odds": null
+        },
+        {
+          "id": "280276140_02",
+          "published": "2026-11-20 17:43",
+          "shown_stake": 1000,
+          "shown_amount": 1750,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "福地进球",
+    "today": [
+      "11月20日 | 003鹿岛鹿角VS清水鼓动 | 23球 | 1000 | 1750"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "af63a0d4b44585844f91b7dfc27f08d5db08e0f48be591d01502e1bb229b9e0d",
+    "plans": [
+      {
+        "group": "福地",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "003 2、3球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1750,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

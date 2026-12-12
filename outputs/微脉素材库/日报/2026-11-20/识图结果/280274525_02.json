@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280274525_02",
+    "group": "米兰",
+    "series": "高赔",
+    "path": "原图/2026-11-20/280274525_02.jpg",
+    "title": "米兰",
+    "post_id": "280274525",
+    "received": null,
+    "published": "2026-11-20 16:42",
+    "sha256": "643b1ac9fde78f8ecc8f38ccf6d0e45e084a3d3c0e4a99647391b5c985ee928b",
+    "duplicate_of": null,
+    "header": "米兰10.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "米兰",
+      "series": "高赔",
+      "sport": "足球",
+      "raw": "007 2球 + 008 让平",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 9910,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280274525_02",
+      "images": [
+        "280274525_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 16:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "米兰10.0",
+    "today": [
+      "11月20日 | 007进球2球008让平 | 1000 | 9910 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "643b1ac9fde78f8ecc8f38ccf6d0e45e084a3d3c0e4a99647391b5c985ee928b",
+    "plans": [
+      {
+        "group": "米兰",
+        "series": "高赔",
+        "sport": "足球",
+        "raw": "007 2球 + 008 让平",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 9910,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

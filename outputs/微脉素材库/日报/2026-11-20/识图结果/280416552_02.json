@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280416552_02",
+    "group": "木易",
+    "series": "半全场",
+    "path": "原图/2026-11-20/280416552_02.jpg",
+    "title": "木易",
+    "post_id": "280416552",
+    "received": null,
+    "published": "2026-11-20 17:11",
+    "sha256": "812eeb3fc6cf48107b789b612b29eee213111b2e74c2393f633b258c1c87192f",
+    "duplicate_of": null,
+    "header": "木易心水",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "木易",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "004 胜胜/负负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜胜/负负",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ],
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000,
+      "odds": null,
+      "note": "第二轮新增004。",
+      "printed": null,
+      "unclear": [],
+      "id": "280416552_02-2",
+      "images": [
+        "280416552_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 17:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "木易心水",
+    "today": [
+      "11.20第一轮 | 002柏太阳 | 胜胜 | 1000 | 1950 | 早场",
+      "11.20第二轮 | 004比勒菲尔 | 胜胜/负负 | 1000 | 2000 | 吃肉"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "812eeb3fc6cf48107b789b612b29eee213111b2e74c2393f633b258c1c87192f",
+    "plans": [
+      {
+        "group": "木易",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "002 胜胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1950,
+        "odds": null,
+        "note": "第一轮早场已发，本图同时新增第二轮。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "木易",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "004 胜胜/负负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜胜/负负",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ],
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2000,
+        "odds": null,
+        "note": "第二轮新增004。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280274519_01"
+}

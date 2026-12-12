@@ -1,0 +1,93 @@
+{
+  "image": {
+    "id": "280345604_01",
+    "group": "胡总",
+    "series": "单关",
+    "path": "原图/2026-11-20/280345604_01.jpg",
+    "title": "胡总",
+    "post_id": "280345604",
+    "received": null,
+    "published": "2026-11-20 19:11",
+    "sha256": "8c94960895803d3895ff8d80912f5f4a8aa940029d14d90128b1520910e45cab",
+    "duplicate_of": null,
+    "header": "胡总单关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "胡总",
+      "series": "单关",
+      "sport": "足球",
+      "raw": "004 胜胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 32500,
+      "odds": null,
+      "note": "按表头SP10000记录报价基数，非实投金额。",
+      "printed": null,
+      "unclear": [],
+      "id": "280345604_01",
+      "images": [
+        "280345604_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 19:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "胡总单关",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "8c94960895803d3895ff8d80912f5f4a8aa940029d14d90128b1520910e45cab",
+    "plans": [
+      {
+        "group": "胡总",
+        "series": "单关",
+        "sport": "足球",
+        "raw": "004 胜胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 32500,
+        "odds": null,
+        "note": "按表头SP10000记录报价基数，非实投金额。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

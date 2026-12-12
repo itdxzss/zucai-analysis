@@ -1,0 +1,172 @@
+{
+  "image": {
+    "id": "280347779_03",
+    "group": "红前串",
+    "series": "3.0",
+    "path": "原图/2026-11-20/280347779_03.jpg",
+    "title": "红豆，红前串",
+    "post_id": "280347779",
+    "received": null,
+    "published": "2026-11-20 20:14",
+    "sha256": "b8cf27dbeab6d79c5c16e7ef8b428b9fae95c7453710334efa0c0a3a380c5c58",
+    "duplicate_of": null,
+    "header": "如意品",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红前串",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "005 让负 + 008 3、4球",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3030,
+      "odds": null,
+      "note": "晚场新增，按本帖时间记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280347779_03-2",
+      "images": [
+        "280347779_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:14",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "如意品",
+    "today": [
+      "11.20 | 002 3.4球 003胜胜 | 1000 | 3830",
+      "11.20 | 005让份 | 1008 | 3.4球 | 1000 | 3030"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b8cf27dbeab6d79c5c16e7ef8b428b9fae95c7453710334efa0c0a3a380c5c58",
+    "plans": [
+      {
+        "group": "红前串",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "002 3、4球 + 003 胜胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3830,
+        "odds": null,
+        "note": "原图早场栏，按早发同选查重。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "红前串",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "005 让负 + 008 3、4球",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3030,
+        "odds": null,
+        "note": "晚场新增，按本帖时间记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280409454_04"
+}

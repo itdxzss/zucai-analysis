@@ -1,0 +1,81 @@
+{
+  "image": {
+    "id": "280418493_02",
+    "group": "大象",
+    "series": "2.0",
+    "path": "原图/2026-11-20/280418493_02.jpg",
+    "title": "大象",
+    "post_id": "280418493",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "25c96645bc9ce04f93b53240afa81dcfe05131d9631f9cc025fb9a8d5301398e",
+    "duplicate_of": null,
+    "header": "体彩 | 体彩 | 觉彩",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "体彩 | 体彩 | 觉彩",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "25c96645bc9ce04f93b53240afa81dcfe05131d9631f9cc025fb9a8d5301398e",
+    "plans": [
+      {
+        "group": "大象",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "006 让胜/让平 + 008 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让胜/让平",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 200,
+        "shown_amount": null,
+        "odds": null,
+        "note": "同图两票各100，006让平返645，006让胜返283.50，均串008胜。票下分别手写306、694。",
+        "ticket_of": "280418493_01",
+        "printed": null,
+        "unclear": [],
+        "shown_amount_text": "让平645，另票让胜283.50"
+      }
+    ],
+    "prior_reason": "票面与原表查重",
+    "ticket_of": "280418493_01"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ],
+  "reference": "280409447_01"
+}

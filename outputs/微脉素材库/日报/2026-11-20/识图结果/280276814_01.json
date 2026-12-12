@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280276814_01",
+    "group": "专业抄底",
+    "series": "2.0",
+    "path": "原图/2026-11-20/280276814_01.jpg",
+    "title": "专业抄底",
+    "post_id": "280276814",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "fef0970c281c063952926897410effa5df5d3a10833b2b22d29ac9c9e06d6bcc",
+    "duplicate_of": null,
+    "header": "专业抄底 | 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "专业抄底",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "006 胜胜 + 007 2、3球",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2030,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280276814_01",
+      "images": [
+        "280276814_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "专业抄底 | 2.0",
+    "today": [
+      "11月20号 | 006胜胜 | 007 23球 | 1000 | 2030 | 抄底 | 要中 | 5 | 稳中求胜"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "fef0970c281c063952926897410effa5df5d3a10833b2b22d29ac9c9e06d6bcc",
+    "plans": [
+      {
+        "group": "专业抄底",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "006 胜胜 + 007 2、3球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2030,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

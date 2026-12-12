@@ -1,0 +1,101 @@
+{
+  "image": {
+    "id": "280418475_06",
+    "group": "张姐",
+    "series": "独胆",
+    "path": "原图/2026-11-20/280418475_06.jpg",
+    "title": "Miss张",
+    "post_id": "280418475",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "3ef6254870c91271eb75ca51ed9571bd664ce5c631beb4000a3784ee718c8071",
+    "duplicate_of": null,
+    "header": "张姐独徊",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "张姐",
+      "series": "独胆",
+      "sport": "足球",
+      "raw": "004 胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 1.98,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280418475_06",
+      "images": [
+        "280418475_06"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "张姐独徊",
+    "today": [
+      "11月20日 | 004比勒费VS马格德堡 | 胜1.98 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3ef6254870c91271eb75ca51ed9571bd664ce5c631beb4000a3784ee718c8071",
+    "plans": [
+      {
+        "group": "张姐",
+        "series": "独胆",
+        "sport": "足球",
+        "raw": "004 胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 1.98,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

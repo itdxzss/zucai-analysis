@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280341622_03",
+    "group": "小新",
+    "series": "5.0",
+    "path": "原图/2026-11-20/280341622_03.jpg",
+    "title": "小新",
+    "post_id": "280341622",
+    "received": null,
+    "published": "2026-11-20 15:26",
+    "sha256": "b57f08f60c23df096cc44794785f881836c19209176a3cf056eb522fcb1a9e51",
+    "duplicate_of": null,
+    "header": "小新5.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小新",
+      "series": "5.0",
+      "sport": "足球",
+      "raw": "007 双平 + 005 平",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 6159,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280341622_03",
+      "images": [
+        "280341622_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 15:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "小新5.0",
+    "today": [
+      "11/20 | 周五005 登博思 平 | 1000 | 平均 | 必胜"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b57f08f60c23df096cc44794785f881836c19209176a3cf056eb522fcb1a9e51",
+    "plans": [
+      {
+        "group": "小新",
+        "series": "5.0",
+        "sport": "足球",
+        "raw": "007 双平 + 005 平",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 6159,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

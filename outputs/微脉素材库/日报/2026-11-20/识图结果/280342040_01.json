@@ -1,0 +1,101 @@
+{
+  "image": {
+    "id": "280342040_01",
+    "group": "金项链",
+    "series": "篮球",
+    "path": "原图/2026-11-20/280342040_01.jpg",
+    "title": "金项链，财道",
+    "post_id": "280342040",
+    "received": null,
+    "published": "2026-11-20 15:57",
+    "sha256": "2f31002178eee4c5f5666d3d7e017265087036b610c5f86c417a94cee7a17bb6",
+    "duplicate_of": null,
+    "header": "舍项链",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "舍项链",
+    "today": [
+      "11.20 | 303（168.5）小 | 315（224.5） | 大 | 1000 | 2955 | 金项链"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2f31002178eee4c5f5666d3d7e017265087036b610c5f86c417a94cee7a17bb6",
+    "plans": [],
+    "basketball": {
+      "group": "金项链",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "303 小168.5 + 315 大224.5",
+      "legs": [
+        {
+          "number": "303",
+          "selection": "小168.5"
+        },
+        {
+          "number": "315",
+          "selection": "大224.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2955,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "混合二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "金项链",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "303 小168.5 + 315 大224.5",
+    "legs": [
+      {
+        "number": "303",
+        "selection": "小168.5",
+        "mid": 2042889,
+        "score": "97:91",
+        "checked_lines": [
+          168.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "315",
+        "selection": "大224.5",
+        "mid": 2042901,
+        "score": "124:133",
+        "checked_lines": [
+          224.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2955,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "混合二串一",
+    "id": "basket-280342040_01",
+    "image_id": "280342040_01",
+    "images": [
+      "280342040_01",
+      "280276122_02"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-20",
+    "published": "2026-11-20 15:57",
+    "first_kickoff": "2026-11-21 03:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

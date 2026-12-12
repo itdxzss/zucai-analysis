@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280276810_07",
+    "group": "大白鲨",
+    "series": "三文鱼3.0",
+    "path": "原图/2026-11-20/280276810_07.jpg",
+    "title": "大白鲨，蓝天",
+    "post_id": "280276810",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "6984ae302ac66a2b1b52191abdaa60fb0d0921b7f205636928d4823815434f4f",
+    "duplicate_of": null,
+    "header": "大白鲨 | （三文鱼",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大白鲨",
+      "series": "三文鱼3.0",
+      "sport": "足球",
+      "raw": "005 胜 + 007 双平",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 3527,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280276810_07",
+      "images": [
+        "280276810_07"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大白鲨 | （三文鱼",
+    "today": [
+      "11.20 | 005胜 | 007双平 | 3527 | 直接打"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "6984ae302ac66a2b1b52191abdaa60fb0d0921b7f205636928d4823815434f4f",
+    "plans": [
+      {
+        "group": "大白鲨",
+        "series": "三文鱼3.0",
+        "sport": "足球",
+        "raw": "005 胜 + 007 双平",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 3527,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

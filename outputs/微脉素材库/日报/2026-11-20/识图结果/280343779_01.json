@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280343779_01",
+    "group": "富贵",
+    "series": "3.0",
+    "path": "原图/2026-11-20/280343779_01.jpg",
+    "title": "富贵",
+    "post_id": "280343779",
+    "received": null,
+    "published": "2026-11-20 18:03",
+    "sha256": "25e290078e4c54e87213c2797a6784021e830a3e1423a23a54cc8fb3e848c04c",
+    "duplicate_of": null,
+    "header": "8.23 | 017Y | 1000 | 3800 | 中奖啦",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "富贵",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "004 胜 + 005 让负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3260,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280343779_01",
+      "images": [
+        "280343779_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "8.23 | 017Y | 1000 | 3800 | 中奖啦",
+    "today": [
+      "11.20 | 004胜005让负 | 1000 | 3260 | 要中奖"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004胜005让负",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "005",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3260.0,
+      "odds": null,
+      "printed": "要中奖",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "25e290078e4c54e87213c2797a6784021e830a3e1423a23a54cc8fb3e848c04c",
+    "plans": [
+      {
+        "group": "富贵",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "004 胜 + 005 让负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3260,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

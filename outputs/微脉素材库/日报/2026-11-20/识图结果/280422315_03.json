@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280422315_03",
+    "group": "课代表",
+    "series": "VIP3.0",
+    "path": "原图/2026-11-20/280422315_03.jpg",
+    "title": "课代表",
+    "post_id": "280422315",
+    "received": null,
+    "published": "2026-11-20 20:06",
+    "sha256": "e60406817591452ab72c311714901de03aaef1c80a0eb6089bfca40461593eff",
+    "duplicate_of": null,
+    "header": "课代表VIP3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "课代表",
+      "series": "VIP3.0",
+      "sport": "足球",
+      "raw": "004 胜 + 007 让负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3270,
+      "odds": null,
+      "note": "按表头百元或千元SP记录报价基数，非实投。",
+      "printed": null,
+      "unclear": [],
+      "id": "280422315_03",
+      "images": [
+        "280422315_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:06",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "课代表VIP3.0",
+    "today": [
+      "11月20日 | 004胜 | 007让负 | 3270 | 课代表红单"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e60406817591452ab72c311714901de03aaef1c80a0eb6089bfca40461593eff",
+    "plans": [
+      {
+        "group": "课代表",
+        "series": "VIP3.0",
+        "sport": "足球",
+        "raw": "004 胜 + 007 让负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3270,
+        "odds": null,
+        "note": "按表头百元或千元SP记录报价基数，非实投。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

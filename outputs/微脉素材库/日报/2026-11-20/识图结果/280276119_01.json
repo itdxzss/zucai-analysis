@@ -1,0 +1,80 @@
+{
+  "image": {
+    "id": "280276119_01",
+    "group": "天赋吉运",
+    "series": "2.0",
+    "path": "原图/2026-11-20/280276119_01.jpg",
+    "title": "老湾吉运，其他休息",
+    "post_id": "280276119",
+    "received": null,
+    "published": "2026-11-20 17:43",
+    "sha256": "3f03afd7dc4d22465331d0d9631a4aaeedb6c9645963cc7ceeff8341ae73146b",
+    "duplicate_of": null,
+    "header": "体彩 | 总彩",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "体彩 | 总彩",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3f03afd7dc4d22465331d0d9631a4aaeedb6c9645963cc7ceeff8341ae73146b",
+    "plans": [
+      {
+        "group": "天赋吉运",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "006 胜胜 + 008 2、3球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 200,
+        "shown_amount": 400,
+        "odds": null,
+        "note": "实票周五006胜胜、008进球2或3，原票与首帖相同，同帖表为天赋吉运。",
+        "ticket_of": "280276119_02",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "280276119_02",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "280413784_02",
+  "check_against": [
+    "280413784_01"
+  ]
+}

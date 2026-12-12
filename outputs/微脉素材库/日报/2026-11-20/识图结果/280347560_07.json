@@ -1,0 +1,98 @@
+{
+  "image": {
+    "id": "280347560_07",
+    "group": "辰彩",
+    "series": "篮球",
+    "path": "原图/2026-11-20/280347560_07.jpg",
+    "title": "辰彩",
+    "post_id": "280347560",
+    "received": null,
+    "published": "2026-11-20 20:06",
+    "sha256": "0060bf6d621df7182cf44d5ebdda04e0a913161eb523910c3ffebe27030eecb9",
+    "duplicate_of": null,
+    "header": "辰彩篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "辰彩篮球",
+    "today": [
+      "11月20日 | 307胜308大【216.5】 | 1000 | 1930 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0060bf6d621df7182cf44d5ebdda04e0a913161eb523910c3ffebe27030eecb9",
+    "plans": [],
+    "prior_reason": "篮球另核",
+    "basketball": {
+      "group": "辰彩",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "307 主胜 + 308 大216.5",
+      "legs": [
+        {
+          "number": "307",
+          "selection": "主胜"
+        },
+        {
+          "number": "308",
+          "selection": "大216.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1930,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "subseries": "二串一"
+    }
+  },
+  "basketball": {
+    "group": "辰彩",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "307 主胜 + 308 大216.5",
+    "legs": [
+      {
+        "number": "307",
+        "selection": "主胜",
+        "mid": 2042893,
+        "score": "97:111",
+        "checked_lines": [],
+        "verdict": "命中"
+      },
+      {
+        "number": "308",
+        "selection": "大216.5",
+        "mid": 2042894,
+        "score": "105:102",
+        "checked_lines": [
+          216.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 1930,
+    "odds": null,
+    "note": "按11月20日原图当日行登记。",
+    "subseries": "二串一",
+    "id": "basket-280347560_07",
+    "image_id": "280347560_07",
+    "images": [
+      "280347560_07"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-20",
+    "published": "2026-11-20 20:06",
+    "first_kickoff": "2026-11-21 08:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

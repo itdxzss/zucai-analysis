@@ -1,0 +1,86 @@
+{
+  "image": {
+    "id": "280347778_03",
+    "group": "狼图腾",
+    "series": "2.0",
+    "path": "原图/2026-11-20/280347778_03.jpg",
+    "title": "狼图腾",
+    "post_id": "280347778",
+    "received": null,
+    "published": "2026-11-20 20:14",
+    "sha256": "be4f56cb84690bfee412df2d516f309ba69c5bd4644edc13d33abd1235279385",
+    "duplicate_of": null,
+    "header": "很图勝 | 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "很图勝 | 2.0",
+    "today": [
+      "11.20 | 001 胜胜 | 1000 | 2350 | 2"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001胜胜",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2350.0,
+      "odds": null,
+      "printed": "2",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "be4f56cb84690bfee412df2d516f309ba69c5bd4644edc13d33abd1235279385",
+    "plans": [
+      {
+        "group": "狼图腾",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "001 胜胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2350,
+        "odds": null,
+        "note": "原图早场栏，按早发同选查重。末行另标11.21 007 3、4球 1000/2050，留原文，不补入本日。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280270482_04"
+}

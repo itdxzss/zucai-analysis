@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280275089_03",
+    "group": "彤宝",
+    "series": "足球半全场",
+    "path": "原图/2026-11-20/280275089_03.jpg",
+    "title": "彤宝，星巴克",
+    "post_id": "280275089",
+    "received": null,
+    "published": "2026-11-20 17:11",
+    "sha256": "3bd1e49f9c64ede9e415eb8ea4d69773ad822ae69cb81c0046798a84b9d9ea6e",
+    "duplicate_of": null,
+    "header": "彤宝足求丰全场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "彤宝",
+      "series": "足球半全场",
+      "sport": "足球",
+      "raw": "003 平胜/平负",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "平胜/平负",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3200,
+      "odds": null,
+      "note": "表头1000SP，按千元报价基数，非实投。",
+      "printed": null,
+      "unclear": [],
+      "id": "280275089_03",
+      "images": [
+        "280275089_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 17:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "彤宝足求丰全场",
+    "today": [
+      "11月20日 | 003鹿岛鹿角vs清水鼓动 | 平胜/平负 | 3200 | 彤宝"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3bd1e49f9c64ede9e415eb8ea4d69773ad822ae69cb81c0046798a84b9d9ea6e",
+    "plans": [
+      {
+        "group": "彤宝",
+        "series": "足球半全场",
+        "sport": "足球",
+        "raw": "003 平胜/平负",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3200,
+        "odds": null,
+        "note": "表头1000SP，按千元报价基数，非实投。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

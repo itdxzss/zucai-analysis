@@ -1,0 +1,61 @@
+{
+  "image": {
+    "id": "280409458_03",
+    "group": "神灯妹妹",
+    "series": "篮球",
+    "path": "原图/2026-11-20/280409458_03.jpg",
+    "title": "神灯妹妹",
+    "post_id": "280409458",
+    "received": null,
+    "published": "2026-11-20 12:50",
+    "sha256": "513166352ec73b1f9d1f08f6e85e6c09ea2b977e3ab21163a1adfc9c07ac7515",
+    "duplicate_of": null,
+    "header": "神灯妹妹篮球3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "神灯妹妹篮球3.0原文5307让负+4310让胜，第二腿周标4与首腿5不一致，均未注明让分值。"
+  ],
+  "status": "待人工",
+  "vision": {
+    "header": "神灯妹妹篮球3.0",
+    "today": [
+      "11.20号 | 5307让负+4310让胜 | ¥1,000 | 2,975 | 必中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "513166352ec73b1f9d1f08f6e85e6c09ea2b977e3ab21163a1adfc9c07ac7515",
+    "plans": [],
+    "reviewed_group": "神灯妹妹",
+    "reviewed_series": "篮球",
+    "uncertain_choices": [
+      {
+        "group": "神灯妹妹",
+        "series": "篮球",
+        "sport": "篮球",
+        "raw": "5307让负+4310让胜",
+        "legs": [
+          {
+            "number": "307",
+            "selection": "让负"
+          },
+          {
+            "number": "310",
+            "selection": "让胜"
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2975,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "subseries": "二串一"
+      }
+    ],
+    "pending": "神灯妹妹篮球3.0原文5307让负+4310让胜，第二腿周标4与首腿5不一致，均未注明让分值。",
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280419375_01",
+    "group": "见证鸿哥",
+    "series": "稳胆",
+    "path": "原图/2026-11-20/280419375_01.jpg",
+    "title": "鸿哥",
+    "post_id": "280419375",
+    "received": null,
+    "published": "2026-11-20 18:38",
+    "sha256": "957f05c33736ed7371f7c2c9a2fc7027c2fbb545d8a5b9ccd2bcf3f200b86fcf",
+    "duplicate_of": null,
+    "header": "见证鸿哥 | 稳胆",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "见证鸿哥",
+      "series": "稳胆",
+      "sport": "足球",
+      "raw": "007 胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1850,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280419375_01",
+      "images": [
+        "280419375_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:38",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "见证鸿哥 | 稳胆",
+    "today": [
+      "11.20 | 007胜 | 1000 | 1850 | 追九连鸿"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007胜",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1850.0,
+      "odds": null,
+      "printed": "追九连鸿",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "957f05c33736ed7371f7c2c9a2fc7027c2fbb545d8a5b9ccd2bcf3f200b86fcf",
+    "plans": [
+      {
+        "group": "见证鸿哥",
+        "series": "稳胆",
+        "sport": "足球",
+        "raw": "007 胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1850,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "image": {
+    "id": "280418732_03",
+    "group": "柒月",
+    "series": "2.0",
+    "path": "原图/2026-11-20/280418732_03.jpg",
+    "title": "小米，柒月",
+    "post_id": "280418732",
+    "received": null,
+    "published": "2026-11-20 18:10",
+    "sha256": "74e43420a48ad4cbda872db1a9f9a504309bd4d56f70507ff71f10a1db5d6903",
+    "duplicate_of": null,
+    "header": "-柒月2.0--",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "柒月",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "005 让负 + 008 胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2106,
+      "odds": null,
+      "note": "据原图当期行核对。",
+      "printed": null,
+      "unclear": [],
+      "id": "280418732_03",
+      "images": [
+        "280418732_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 18:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "-柒月2.0--",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "74e43420a48ad4cbda872db1a9f9a504309bd4d56f70507ff71f10a1db5d6903",
+    "plans": [
+      {
+        "group": "柒月",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "005 让负 + 008 胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2106,
+        "odds": null,
+        "note": "据原图当期行核对。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

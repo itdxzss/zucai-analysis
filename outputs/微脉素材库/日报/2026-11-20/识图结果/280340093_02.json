@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280340093_02",
+    "group": "五彩石",
+    "series": "半全场",
+    "path": "原图/2026-11-20/280340093_02.jpg",
+    "title": "五彩石",
+    "post_id": "280340093",
+    "received": null,
+    "published": "2026-11-20 14:15",
+    "sha256": "8dcb4412ccfc8a56975b29a7b8543ee28b6302133340c0b505a6116b4fe1a349",
+    "duplicate_of": null,
+    "header": "五彩石",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "五彩石",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "004 胜胜/负负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜胜/负负",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ],
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1930,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280340093_02",
+      "images": [
+        "280340093_02"
+      ],
+      "received": null,
+      "published": "2026-11-20 14:15",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "五彩石",
+    "today": [
+      "11月20日 | 004/胜胜/负负 | 1000 | 1930 | 五彩石"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004/胜胜/负负",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ],
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜/负负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1930.0,
+      "odds": null,
+      "printed": "五彩石",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "8dcb4412ccfc8a56975b29a7b8543ee28b6302133340c0b505a6116b4fe1a349",
+    "plans": [
+      {
+        "group": "五彩石",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "004 胜胜/负负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜胜/负负",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ],
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1930,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

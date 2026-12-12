@@ -1,0 +1,125 @@
+{
+  "image": {
+    "id": "280422322_01",
+    "group": "德莱文",
+    "series": "体育",
+    "path": "原图/2026-11-20/280422322_01.jpg",
+    "title": "德莱文",
+    "post_id": "280422322",
+    "received": null,
+    "published": "2026-11-20 20:06",
+    "sha256": "c4b422d8d7e14bb33ed69aa13dc291d33480b1847b1911789a451a6311bdf13a",
+    "duplicate_of": null,
+    "header": "德莱文体育",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "德莱文",
+      "series": "体育",
+      "sport": "足球",
+      "raw": "004 胜 + 007 双平",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3291,
+      "odds": null,
+      "note": "按11月20日原图当日行登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280422322_01",
+      "images": [
+        "280422322_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 20:06",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "德莱文体育",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c4b422d8d7e14bb33ed69aa13dc291d33480b1847b1911789a451a6311bdf13a",
+    "plans": [
+      {
+        "group": "德莱文",
+        "series": "体育",
+        "sport": "足球",
+        "raw": "004 胜 + 007 双平",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3291,
+        "odds": null,
+        "note": "按11月20日原图当日行登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

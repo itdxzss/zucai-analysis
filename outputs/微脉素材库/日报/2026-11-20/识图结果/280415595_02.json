@@ -1,0 +1,172 @@
+{
+  "image": {
+    "id": "280415595_02",
+    "group": "王老五",
+    "series": "3.0",
+    "path": "原图/2026-11-20/280415595_02.jpg",
+    "title": "王老五",
+    "post_id": "280415595",
+    "received": null,
+    "published": "2026-11-20 16:42",
+    "sha256": "c9a6873fdaa1e71bdb351debf751ee306dce147f5f086a4d269db287cabdaa79",
+    "duplicate_of": null,
+    "header": "最值得您信赖的",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "王老五",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "004 胜 + 007 胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3760,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280415595_02",
+      "images": [
+        "280415595_02",
+        "280343307_01"
+      ],
+      "received": null,
+      "published": "2026-11-20 16:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280415595_02",
+          "published": "2026-11-20 16:42",
+          "shown_stake": 1000,
+          "shown_amount": 3760,
+          "odds": null
+        },
+        {
+          "id": "280343307_01",
+          "published": "2026-11-20 17:43",
+          "shown_stake": 1000,
+          "shown_amount": 3760,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "最值得您信赖的",
+    "today": [
+      "11.20 | 004胜007胜 | 1000 | 3760 | 中奖"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004胜007胜",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3760.0,
+      "odds": null,
+      "printed": "中奖",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "c9a6873fdaa1e71bdb351debf751ee306dce147f5f086a4d269db287cabdaa79",
+    "plans": [
+      {
+        "group": "王老五",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "004 胜 + 007 胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3760,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

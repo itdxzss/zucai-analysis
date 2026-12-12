@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280340093_03",
+    "group": "五彩石",
+    "series": "二串",
+    "path": "原图/2026-11-20/280340093_03.jpg",
+    "title": "五彩石",
+    "post_id": "280340093",
+    "received": null,
+    "published": "2026-11-20 14:15",
+    "sha256": "2aa173c6fa911a0946aa1620980d61af4b7c3eac087e11b5847505da93d7dde2",
+    "duplicate_of": null,
+    "header": "五彩石",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "五彩石",
+      "series": "二串",
+      "sport": "足球",
+      "raw": "003 胜 + 008 让平/2球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让平/2球",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ],
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2060,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280340093_03",
+      "images": [
+        "280340093_03"
+      ],
+      "received": null,
+      "published": "2026-11-20 14:15",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "五彩石",
+    "today": [
+      "11月20日 | 003胜008让平/2球 | 1000 | 2060 | 五彩石"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2aa173c6fa911a0946aa1620980d61af4b7c3eac087e11b5847505da93d7dde2",
+    "plans": [
+      {
+        "group": "五彩石",
+        "series": "二串",
+        "sport": "足球",
+        "raw": "003 胜 + 008 让平/2球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让平/2球",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2060,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}
