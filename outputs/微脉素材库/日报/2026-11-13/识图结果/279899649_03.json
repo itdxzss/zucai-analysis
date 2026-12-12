@@ -1,0 +1,134 @@
+{
+  "image": {
+    "id": "279899649_03",
+    "group": "财道",
+    "series": "3.0",
+    "path": "原图/2026-11-13/279899649_03.jpg",
+    "title": "财道，金项链，帽子戏法，冰糖葫芦",
+    "post_id": "279899649",
+    "received": null,
+    "published": "2026-11-13 16:42",
+    "sha256": "522dbef81c9343f9470364d727c2943f039470d0d72fe69c5b858d4acd371645",
+    "duplicate_of": null,
+    "header": "财 | 道",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "财道",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "006 2、3球 009 双平",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3320,
+      "odds": null,
+      "printed": "财道",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279899649_03",
+      "images": [
+        "279899649_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 16:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "财 | 道",
+    "today": [
+      "11.13 | 006 | 2.3球 | 009双平 | 1000 | 3320 | 财道"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "522dbef81c9343f9470364d727c2943f039470d0d72fe69c5b858d4acd371645",
+    "plans": [
+      {
+        "group": "财道",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "006 2、3球 009 双平",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3320,
+        "odds": null,
+        "printed": "财道",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

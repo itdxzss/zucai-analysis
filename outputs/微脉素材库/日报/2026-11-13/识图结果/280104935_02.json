@@ -1,0 +1,94 @@
+{
+  "image": {
+    "id": "280104935_02",
+    "group": "富贵",
+    "series": "单吊二球",
+    "path": "原图/2026-11-13/280104935_02.jpg",
+    "title": "富贵",
+    "post_id": "280104935",
+    "received": null,
+    "published": "2026-11-13 18:44",
+    "sha256": "a825923468c586d97f4c191257ac44846aaf905a7a1412054ef45582f0b5eb05",
+    "duplicate_of": null,
+    "header": "8.24 | 002 | 1300 | 平奖吜",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "富贵",
+      "series": "单吊二球",
+      "sport": "足球",
+      "raw": "005 2球",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4700,
+      "odds": null,
+      "printed": "要中奖",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280104935_02",
+      "images": [
+        "280104935_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "8.24 | 002 | 1300 | 平奖吜",
+    "today": [
+      "11.13 | 005 | 2球 | 1000 | 4700 | 要中奖"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a825923468c586d97f4c191257ac44846aaf905a7a1412054ef45582f0b5eb05",
+    "plans": [
+      {
+        "group": "富贵",
+        "series": "单吊二球",
+        "sport": "足球",
+        "raw": "005 2球",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4700,
+        "odds": null,
+        "printed": "要中奖",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

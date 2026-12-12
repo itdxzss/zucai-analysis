@@ -1,0 +1,60 @@
+{
+  "image": {
+    "id": "280110704_03",
+    "group": "福地",
+    "series": "单选3.0",
+    "path": "原图/2026-11-13/280110704_03.jpg",
+    "title": "福地",
+    "post_id": "280110704",
+    "received": null,
+    "published": "2026-11-13 21:03",
+    "sha256": "f81f346b641cf1fed7734a70095bacca16508b7a5b23411efa4b52e8ad0c4633",
+    "duplicate_of": null,
+    "header": "福地单选3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "福地单选3.0",
+    "today": [
+      "11月13日 | 007斯洛伐克TS法罗群岛 | 2球 | 1000 | 3400"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f81f346b641cf1fed7734a70095bacca16508b7a5b23411efa4b52e8ad0c4633",
+    "plans": [
+      {
+        "group": "福地",
+        "series": "单选3.0",
+        "sport": "足球",
+        "raw": "007 2球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3400,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  },
+  "reference": "279950150_03"
+}

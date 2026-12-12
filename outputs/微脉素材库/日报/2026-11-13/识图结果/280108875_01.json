@@ -1,0 +1,126 @@
+{
+  "image": {
+    "id": "280108875_01",
+    "group": "半只狐狸",
+    "series": "半只狐狸",
+    "path": "原图/2026-11-13/280108875_01.jpg",
+    "title": "狐狸，凌云",
+    "post_id": "280108875",
+    "received": null,
+    "published": "2026-11-13 19:51",
+    "sha256": "7aa33fa49e30302b4fad6336da1e315589f9a6d44f9d218044745bc587e3006b",
+    "duplicate_of": null,
+    "header": "半只狐狸",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "半只狐狸",
+      "series": "半只狐狸",
+      "sport": "足球",
+      "raw": "006 胜/平 007 胜胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "胜/平",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ],
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3070,
+      "odds": null,
+      "printed": "博胜优化",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280108875_01",
+      "images": [
+        "280108875_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 19:51",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "半只狐狸",
+    "today": [
+      "11月13日 | 006胜+平 | 007胜胜 | 1000 | 3070 | 博胜优化"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7aa33fa49e30302b4fad6336da1e315589f9a6d44f9d218044745bc587e3006b",
+    "plans": [
+      {
+        "group": "半只狐狸",
+        "series": "半只狐狸",
+        "sport": "足球",
+        "raw": "006 胜/平 007 胜胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "胜/平",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ],
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3070,
+        "odds": null,
+        "printed": "博胜优化",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

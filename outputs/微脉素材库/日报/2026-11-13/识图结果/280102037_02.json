@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "280102037_02",
+    "group": "星光足球",
+    "series": "4.0",
+    "path": "原图/2026-11-13/280102037_02.jpg",
+    "title": "星光系列",
+    "post_id": "280102037",
+    "received": null,
+    "published": "2026-11-13 17:47",
+    "sha256": "86e5a6e57e739e3ca381fdc8fdf667b99a3c61bdf1dfc1e8e6b726d39106b7bf",
+    "duplicate_of": null,
+    "header": "置光足球 | 4..0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "星光足球",
+      "series": "4.0",
+      "sport": "足球",
+      "raw": "003 负 009 让负",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3945,
+      "odds": null,
+      "printed": "要中",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280102037_02",
+      "images": [
+        "280102037_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "置光足球 | 4..0",
+    "today": [
+      "11月13日 | 003负009让负 | 1000 | 要中 | 3945元"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "86e5a6e57e739e3ca381fdc8fdf667b99a3c61bdf1dfc1e8e6b726d39106b7bf",
+    "plans": [
+      {
+        "group": "星光足球",
+        "series": "4.0",
+        "sport": "足球",
+        "raw": "003 负 009 让负",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3945,
+        "odds": null,
+        "printed": "要中",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

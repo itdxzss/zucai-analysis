@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "279895481_04",
+    "group": "雷神",
+    "series": "2.0",
+    "path": "原图/2026-11-13/279895481_04.jpg",
+    "title": "雷神，小目标",
+    "post_id": "279895481",
+    "received": null,
+    "published": "2026-11-13 14:33",
+    "sha256": "c7e83f9ebae7cd334c73570b04a348270ed1a7076ac02ee5247076d13efa8282",
+    "duplicate_of": null,
+    "header": "雷神2.0 | 1",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "雷神",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "007 胜胜 008 负",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2500,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279895481_04",
+      "images": [
+        "279895481_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 14:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "雷神2.0 | 1",
+    "today": [
+      "11月13日 | 5007差5008 | 1000 | 2500"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c7e83f9ebae7cd334c73570b04a348270ed1a7076ac02ee5247076d13efa8282",
+    "plans": [
+      {
+        "group": "雷神",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "007 胜胜 008 负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2500,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

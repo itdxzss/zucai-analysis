@@ -1,0 +1,130 @@
+{
+  "image": {
+    "id": "279951838_02",
+    "group": "星象",
+    "series": "总进球",
+    "path": "原图/2026-11-13/279951838_02.jpg",
+    "title": "星象",
+    "post_id": "279951838",
+    "received": null,
+    "published": "2026-11-13 17:47",
+    "sha256": "a4d32cfae98a5a82366e35d2993433a84defa224c02fd9d64094166f74c34d8c",
+    "duplicate_of": null,
+    "header": "星象总进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "星象",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "003 2、3球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1725,
+      "odds": null,
+      "printed": "星象",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279951838_02",
+      "images": [
+        "279951838_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "星象总进球",
+    "today": [
+      "11月13日 | 003/ | 2.3球 | 1000 | 1725 | 星象"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003/ | 2.3球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2.3球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1725.0,
+      "odds": null,
+      "printed": "星象",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "a4d32cfae98a5a82366e35d2993433a84defa224c02fd9d64094166f74c34d8c",
+    "plans": [
+      {
+        "group": "星象",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "003 2、3球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1725,
+        "odds": null,
+        "printed": "星象",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

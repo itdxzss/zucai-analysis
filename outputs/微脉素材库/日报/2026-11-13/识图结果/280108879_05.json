@@ -1,0 +1,102 @@
+{
+  "image": {
+    "id": "280108879_05",
+    "group": "热浪",
+    "series": "总进球",
+    "path": "原图/2026-11-13/280108879_05.jpg",
+    "title": "热浪",
+    "post_id": "280108879",
+    "received": null,
+    "published": "2026-11-13 19:51",
+    "sha256": "80438497688248851b7df88f93ec7c01b5881699a593ed6d26571d53e523b21f",
+    "duplicate_of": null,
+    "header": "热浪 | 总进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "热浪",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "003 2、3球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1680,
+      "odds": null,
+      "printed": "期待",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280108879_05",
+      "images": [
+        "280108879_05"
+      ],
+      "received": null,
+      "published": "2026-11-13 19:51",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "热浪 | 总进球",
+    "today": [
+      "11月13日 | 003 2球3球 | 22:00 | 1000 | 1680 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "80438497688248851b7df88f93ec7c01b5881699a593ed6d26571d53e523b21f",
+    "plans": [
+      {
+        "group": "热浪",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "003 2、3球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1680,
+        "odds": null,
+        "printed": "期待",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

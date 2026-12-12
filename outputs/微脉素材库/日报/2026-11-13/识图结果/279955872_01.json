@@ -1,0 +1,108 @@
+{
+  "image": {
+    "id": "279955872_01",
+    "group": "紫渊笔记",
+    "series": "紫渊笔记",
+    "path": "原图/2026-11-13/279955872_01.jpg",
+    "title": "紫渊",
+    "post_id": "279955872",
+    "received": null,
+    "published": "2026-11-13 21:03",
+    "sha256": "119ae1b67898c30ea4fac8c9ecf7943a71831e216db07acb45f955d06f28c61d",
+    "duplicate_of": null,
+    "header": "紫渊笔记",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "紫渊笔记",
+    "today": [
+      "11月13日 | 008负 | 009胜 | 1000 | 2000 | 紫渊"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "008负 | 009胜",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000.0,
+      "odds": null,
+      "printed": "紫渊",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "119ae1b67898c30ea4fac8c9ecf7943a71831e216db07acb45f955d06f28c61d",
+    "plans": [
+      {
+        "group": "紫渊笔记",
+        "series": "紫渊笔记",
+        "sport": "足球",
+        "raw": "008 负 009 胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2000,
+        "odds": null,
+        "printed": "紫渊",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  },
+  "reference": "279950151_01"
+}

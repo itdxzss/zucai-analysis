@@ -1,0 +1,152 @@
+{
+  "image": {
+    "id": "279948810_04",
+    "group": "狼图腾",
+    "series": "3.0",
+    "path": "原图/2026-11-13/279948810_04.jpg",
+    "title": "狼图腾",
+    "post_id": "279948810",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "4f1322d53416a112f73e2d2c1439751946c52d64bae23d2a043cd3fab44a3379",
+    "duplicate_of": null,
+    "header": "狠图腾 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "狼图腾",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "002平 007胜",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3430,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "id": "279948810_04",
+      "images": [
+        "279948810_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "狠图腾 | 3.0",
+    "today": [
+      "11.13 | 002平007胜 | 1000 | 3430"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002平007胜",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3430.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "4f1322d53416a112f73e2d2c1439751946c52d64bae23d2a043cd3fab44a3379",
+    "plans": [
+      {
+        "group": "狼图腾",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "002平 007胜",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "平",
+            "odds": null
+          },
+          {
+            "number": "007",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3430,
+        "odds": null,
+        "printed": null,
+        "unclear": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "image": {
+    "id": "280110708_03",
+    "group": "策划团队",
+    "series": "5倍王炸",
+    "path": "原图/2026-11-13/280110708_03.jpg",
+    "title": "策划",
+    "post_id": "280110708",
+    "received": null,
+    "published": "2026-11-13 21:03",
+    "sha256": "e8f909bd7f5ec81f6e1d2645a4e4a88f5a601cdff06bac567aeecb9d5220d218",
+    "duplicate_of": null,
+    "header": "惊喜不断 好远连连 时时在线第一时间",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "惊喜不断 好远连连 时时在线第一时间",
+    "today": [
+      "11月13日 | 006让平一 | 007的3.4球 | 1000 | 7300 | 策划分析师"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e8f909bd7f5ec81f6e1d2645a4e4a88f5a601cdff06bac567aeecb9d5220d218",
+    "plans": [
+      {
+        "group": "策划团队",
+        "series": "5倍王炸",
+        "sport": "足球",
+        "raw": "006 让平 007 3、4球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 7300,
+        "odds": null,
+        "printed": "策划分析师",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  },
+  "reference": "279897567_03"
+}

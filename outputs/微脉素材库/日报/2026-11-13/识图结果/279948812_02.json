@@ -1,0 +1,152 @@
+{
+  "image": {
+    "id": "279948812_02",
+    "group": "章鱼哥",
+    "series": "3.0",
+    "path": "原图/2026-11-13/279948812_02.jpg",
+    "title": "章鱼哥，左岸",
+    "post_id": "279948812",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "6e7fa08dc5ee9af1c2022dcb1acfef337ac81e5fa40e03b193db61eab2792da8",
+    "duplicate_of": null,
+    "header": "章鱼哥 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "章鱼哥",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "003负 006胜",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3250,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "id": "279948812_02",
+      "images": [
+        "279948812_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "章鱼哥 | 3.0",
+    "today": [
+      "11.13 | 003负 | 006胜 | 1000 | 3250"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003负 | 006胜",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3250.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "6e7fa08dc5ee9af1c2022dcb1acfef337ac81e5fa40e03b193db61eab2792da8",
+    "plans": [
+      {
+        "group": "章鱼哥",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "003负 006胜",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          },
+          {
+            "number": "006",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3250,
+        "odds": null,
+        "printed": null,
+        "unclear": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "image": {
+    "id": "280110704_01",
+    "group": "福地",
+    "series": "2.0",
+    "path": "原图/2026-11-13/280110704_01.jpg",
+    "title": "福地",
+    "post_id": "280110704",
+    "received": null,
+    "published": "2026-11-13 21:03",
+    "sha256": "8032b8991399cff22e643ae422804710be4308358b7c499adf7cdd7d3e3b983c",
+    "duplicate_of": null,
+    "header": "福地2.",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "福地2.",
+    "today": [
+      "11月13日 | 007胜胜 008负 | 2500"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "8032b8991399cff22e643ae422804710be4308358b7c499adf7cdd7d3e3b983c",
+    "plans": [
+      {
+        "group": "福地",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "007 胜胜 008 负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 2500,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ],
+  "reference": "279950150_01"
+}

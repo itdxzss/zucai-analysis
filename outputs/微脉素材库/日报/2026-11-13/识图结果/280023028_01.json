@@ -1,0 +1,154 @@
+{
+  "image": {
+    "id": "280023028_01",
+    "group": "单刀",
+    "series": "中高倍",
+    "path": "原图/2026-11-13/280023028_01.jpg",
+    "title": "单刀",
+    "post_id": "280023028",
+    "received": null,
+    "published": "2026-11-13 16:42",
+    "sha256": "a57f03f966114d2cb431c4f366ec587571d49178aaab88db255edd30084f21a4",
+    "duplicate_of": null,
+    "header": "单",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "单刀",
+      "series": "中高倍",
+      "sport": "足球",
+      "raw": "008 让平 011 胜胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5642,
+      "odds": null,
+      "printed": "单刀",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280023028_01",
+      "images": [
+        "280023028_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 16:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "单",
+    "today": [
+      "11.13 | 008让平 | 011胜胜 | 1000 | 5642 | 单刀"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "008让平 | 011胜胜",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "011",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5642.0,
+      "odds": null,
+      "printed": "单刀",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "a57f03f966114d2cb431c4f366ec587571d49178aaab88db255edd30084f21a4",
+    "plans": [
+      {
+        "group": "单刀",
+        "series": "中高倍",
+        "sport": "足球",
+        "raw": "008 让平 011 胜胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5642,
+        "odds": null,
+        "printed": "单刀",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

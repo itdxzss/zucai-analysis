@@ -1,0 +1,152 @@
+{
+  "image": {
+    "id": "280018860_01",
+    "group": "小刀割肉",
+    "series": "小刀割肉",
+    "path": "原图/2026-11-13/280018860_01.jpg",
+    "title": "小刀割肉",
+    "post_id": "280018860",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "1ceefd84d7928381a5f39edf3a89147cac3b6906a2d6f64511da48e3ede68556",
+    "duplicate_of": null,
+    "header": "小刀割肉",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小刀割肉",
+      "series": "小刀割肉",
+      "sport": "足球",
+      "raw": "005负负007胜",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负负",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 19250,
+      "odds": null,
+      "printed": "中",
+      "unclear": [],
+      "id": "280018860_01",
+      "images": [
+        "280018860_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "小刀割肉",
+    "today": [
+      "11.13 | 005负负007胜 | 10000 | 19250"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005负负007胜",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负负",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 19250.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "1ceefd84d7928381a5f39edf3a89147cac3b6906a2d6f64511da48e3ede68556",
+    "plans": [
+      {
+        "group": "小刀割肉",
+        "series": "小刀割肉",
+        "sport": "足球",
+        "raw": "005负负007胜",
+        "legs": [
+          {
+            "number": "005",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负负",
+            "odds": null
+          },
+          {
+            "number": "007",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 19250,
+        "odds": null,
+        "printed": "中",
+        "unclear": []
+      }
+    ]
+  }
+}

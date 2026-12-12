@@ -1,0 +1,171 @@
+{
+  "image": {
+    "id": "279897575_04",
+    "group": "老崔",
+    "series": "低赔预测",
+    "path": "原图/2026-11-13/279897575_04.png",
+    "title": "老崔扫盘系列更新",
+    "post_id": "279897575",
+    "received": null,
+    "published": "2026-11-13 15:48",
+    "sha256": "058d48c9c669fba40c5af9ecd7cbe1a0aa3b2581f524530b1d44366c6a2700df",
+    "duplicate_of": null,
+    "header": "1960 -00",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "老崔",
+      "series": "低赔预测",
+      "sport": "足球",
+      "raw": "006 让负 008 负",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2115,
+      "odds": null,
+      "printed": "待吃肉",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279897575_04",
+      "images": [
+        "279897575_04",
+        "279955871_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "279897575_04",
+          "published": "2026-11-13 15:48",
+          "shown_stake": 1000,
+          "shown_amount": 2115,
+          "odds": null
+        },
+        {
+          "id": "279955871_04",
+          "published": "2026-11-13 21:03",
+          "shown_stake": 1000,
+          "shown_amount": 2115,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "1960 -00",
+    "today": [
+      "11月13日 | 006让负+008负 | 1000 | 2115 | 待吃肉"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006让负+008负",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2115.0,
+      "odds": null,
+      "printed": "待吃肉",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "058d48c9c669fba40c5af9ecd7cbe1a0aa3b2581f524530b1d44366c6a2700df",
+    "plans": [
+      {
+        "group": "老崔",
+        "series": "低赔预测",
+        "sport": "足球",
+        "raw": "006 让负 008 负",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2115,
+        "odds": null,
+        "printed": "待吃肉",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

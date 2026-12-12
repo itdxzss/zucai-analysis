@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "279948816_01",
+    "group": "大象",
+    "series": "2.0",
+    "path": "原图/2026-11-13/279948816_01.jpg",
+    "title": "大象",
+    "post_id": "279948816",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "f4b0a857eb3f20414b092de900ca104d52d87aad34ad6d99358e376424127b36",
+    "duplicate_of": null,
+    "header": "大象",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大象",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "008场负 009场胜",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2055,
+      "odds": null,
+      "printed": "大象要收米",
+      "unclear": [],
+      "note": "按图片表头标示的报价基数记录，非实际投入。",
+      "id": "279948816_01",
+      "images": [
+        "279948816_01",
+        "280105907_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "279948816_01",
+          "published": "2026-11-13 13:57",
+          "shown_stake": 1000,
+          "shown_amount": 2055,
+          "odds": null
+        },
+        {
+          "id": "280105907_02",
+          "published": "2026-11-13 18:59",
+          "shown_stake": 1000,
+          "shown_amount": 2055,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大象",
+    "today": [
+      "11月13日 周五 | 008场负 | 009场 胜 | 2055 | 大象要收米"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f4b0a857eb3f20414b092de900ca104d52d87aad34ad6d99358e376424127b36",
+    "plans": [
+      {
+        "group": "大象",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "008场负 009场胜",
+        "legs": [
+          {
+            "number": "008",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          },
+          {
+            "number": "009",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2055,
+        "odds": null,
+        "printed": "大象要收米",
+        "unclear": [],
+        "note": "按图片表头标示的报价基数记录，非实际投入。"
+      }
+    ]
+  }
+}

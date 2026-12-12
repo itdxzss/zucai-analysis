@@ -1,0 +1,154 @@
+{
+  "image": {
+    "id": "280108875_02",
+    "group": "超级狐狸",
+    "series": "超级狐狸",
+    "path": "原图/2026-11-13/280108875_02.jpg",
+    "title": "狐狸，凌云",
+    "post_id": "280108875",
+    "received": null,
+    "published": "2026-11-13 19:51",
+    "sha256": "9fa2fc2a0df72b88dc625127bdd38ae96049cf1c3ad8ca43b989868ca1c4d535",
+    "duplicate_of": null,
+    "header": "超级狐狸",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "超级狐狸",
+      "series": "超级狐狸",
+      "sport": "足球",
+      "raw": "005 让平 006 让平",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 14360,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280108875_02",
+      "images": [
+        "280108875_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 19:51",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "超级狐狸",
+    "today": [
+      "11月13日 | 005让平006让平 | 1000 | 14360"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005让平006让平",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "006",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 14360.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "9fa2fc2a0df72b88dc625127bdd38ae96049cf1c3ad8ca43b989868ca1c4d535",
+    "plans": [
+      {
+        "group": "超级狐狸",
+        "series": "超级狐狸",
+        "sport": "足球",
+        "raw": "005 让平 006 让平",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 14360,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "image": {
+    "id": "279897559_08",
+    "group": "野火",
+    "series": "高赔10.0",
+    "path": "原图/2026-11-13/279897559_08.jpg",
+    "title": "光明系列",
+    "post_id": "279897559",
+    "received": null,
+    "published": "2026-11-13 15:48",
+    "sha256": "d22e3f67050057ac8bd76f8e9bd37f93ed158cb30eaac3ffed34504eec8130df",
+    "duplicate_of": null,
+    "header": "野火高赔1。",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "野火",
+      "series": "高赔10.0",
+      "sport": "足球",
+      "raw": "008 2球 007 3球",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "3球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 1020,
+      "odds": null,
+      "printed": "要中",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279897559_08",
+      "images": [
+        "279897559_08"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "野火高赔1。",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d22e3f67050057ac8bd76f8e9bd37f93ed158cb30eaac3ffed34504eec8130df",
+    "plans": [
+      {
+        "group": "野火",
+        "series": "高赔10.0",
+        "sport": "足球",
+        "raw": "008 2球 007 3球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 1020,
+        "odds": null,
+        "printed": "要中",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

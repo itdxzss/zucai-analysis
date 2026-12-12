@@ -1,0 +1,154 @@
+{
+  "image": {
+    "id": "280110696_01",
+    "group": "花园",
+    "series": "3.0",
+    "path": "原图/2026-11-13/280110696_01.jpg",
+    "title": "花园",
+    "post_id": "280110696",
+    "received": null,
+    "published": "2026-11-13 21:03",
+    "sha256": "3763c19c0f33d9160f77d511580f1c4472e9004aa612026d1f3640cf4f161573",
+    "duplicate_of": null,
+    "header": "花园",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "花园",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "008 负 011 让胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2820,
+      "odds": null,
+      "printed": "待中",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280110696_01",
+      "images": [
+        "280110696_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 21:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "花园",
+    "today": [
+      "11月13 | 5008负/5011让胜 | 1000 | 2820 | 待 | 中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "5008负/5011让胜",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "011",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2820.0,
+      "odds": null,
+      "printed": "待中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "3763c19c0f33d9160f77d511580f1c4472e9004aa612026d1f3640cf4f161573",
+    "plans": [
+      {
+        "group": "花园",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "008 负 011 让胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2820,
+        "odds": null,
+        "printed": "待中",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

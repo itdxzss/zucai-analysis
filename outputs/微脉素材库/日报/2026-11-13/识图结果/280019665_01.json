@@ -1,0 +1,71 @@
+{
+  "image": {
+    "id": "280019665_01",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-13/280019665_01.jpg",
+    "title": "鸿运当头，北哥",
+    "post_id": "280019665",
+    "received": null,
+    "published": "2026-11-13 14:33",
+    "sha256": "5eda4814d98c68bf129d1f1d12ae5effaa7f0270a33e9961a05f6fefd8998632",
+    "duplicate_of": null,
+    "header": "頭運鴻",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "系列未标明或返还区间"
+  ],
+  "status": "待人工",
+  "vision": {
+    "header": "頭運鴻",
+    "today": [
+      "11.13 | 007让平010让平 | 100 | 1046 | 鸿运当头"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007让平010让平",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 1046.0,
+      "odds": null,
+      "printed": "鸿运当头",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "5eda4814d98c68bf129d1f1d12ae5effaa7f0270a33e9961a05f6fefd8998632",
+    "plans": [],
+    "pending": "系列未标明或返还区间"
+  }
+}

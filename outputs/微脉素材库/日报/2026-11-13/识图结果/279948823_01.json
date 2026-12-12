@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "279948823_01",
+    "group": "皇冠",
+    "series": "皇冠进球",
+    "path": "原图/2026-11-13/279948823_01.jpg",
+    "title": "皇冠，人工智能",
+    "post_id": "279948823",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "4fde52aa76fdde27a794eaca88c1c245ce3e5f1e782af4d972c44f0b160d0a5c",
+    "duplicate_of": null,
+    "header": "皇冠进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "皇冠",
+      "series": "皇冠进球",
+      "sport": "足球",
+      "raw": "003保加利亚【2-3球】 直接出",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2.3球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1800,
+      "odds": null,
+      "printed": "要收",
+      "unclear": [],
+      "id": "279948823_01",
+      "images": [
+        "279948823_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "皇冠进球",
+    "today": [
+      "11月13日 | 003保加利亚【2-3球】 | 直接出 | 1000 | 1800 | 要收"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4fde52aa76fdde27a794eaca88c1c245ce3e5f1e782af4d972c44f0b160d0a5c",
+    "plans": [
+      {
+        "group": "皇冠",
+        "series": "皇冠进球",
+        "sport": "足球",
+        "raw": "003保加利亚【2-3球】 直接出",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "2.3球",
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1800,
+        "odds": null,
+        "printed": "要收",
+        "unclear": []
+      }
+    ]
+  }
+}

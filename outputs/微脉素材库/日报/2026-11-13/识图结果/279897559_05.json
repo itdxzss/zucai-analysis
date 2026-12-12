@@ -1,0 +1,154 @@
+{
+  "image": {
+    "id": "279897559_05",
+    "group": "火彩",
+    "series": "3.0",
+    "path": "原图/2026-11-13/279897559_05.jpg",
+    "title": "光明系列",
+    "post_id": "279897559",
+    "received": null,
+    "published": "2026-11-13 15:48",
+    "sha256": "21cbe3dad538a38369aa139b92d668b485db38b1827bb440c501b7258cd3304c",
+    "duplicate_of": null,
+    "header": "火彩3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "火彩",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "006 胜 009 胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3000,
+      "odds": null,
+      "printed": "要中",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279897559_05",
+      "images": [
+        "279897559_05"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "火彩3.0",
+    "today": [
+      "11.13 | 006胜009胜 | 1000 | 3000 | 要中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006胜009胜",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3000.0,
+      "odds": null,
+      "printed": "要中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "21cbe3dad538a38369aa139b92d668b485db38b1827bb440c501b7258cd3304c",
+    "plans": [
+      {
+        "group": "火彩",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "006 胜 009 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3000,
+        "odds": null,
+        "printed": "要中",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

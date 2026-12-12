@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "279954517_03",
+    "group": "巴萨俱乐部团队",
+    "series": "3.5",
+    "path": "原图/2026-11-13/279954517_03.jpg",
+    "title": "巴萨",
+    "post_id": "279954517",
+    "received": null,
+    "published": "2026-11-13 20:10",
+    "sha256": "2189da0faaff63762bb5811691bf56528020f5685e5e3362ec1aed4de95f37e2",
+    "duplicate_of": null,
+    "header": "巴萨具乐部团队 3.5",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "巴萨俱乐部团队",
+      "series": "3.5",
+      "sport": "足球",
+      "raw": "002 胜 004 胜胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3230,
+      "odds": null,
+      "printed": "巴萨俱乐部",
+      "unclear": [],
+      "note": "按图片表头标示的报价基数记录，非实际投入。",
+      "id": "279954517_03",
+      "images": [
+        "279954517_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 20:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "巴萨具乐部团队 3.5",
+    "today": [
+      "2026/11/13 | 002胜 | 004胜胜 | 3230元 | 巴萨具乐部"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2189da0faaff63762bb5811691bf56528020f5685e5e3362ec1aed4de95f37e2",
+    "plans": [
+      {
+        "group": "巴萨俱乐部团队",
+        "series": "3.5",
+        "sport": "足球",
+        "raw": "002 胜 004 胜胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3230,
+        "odds": null,
+        "printed": "巴萨俱乐部",
+        "unclear": [],
+        "note": "按图片表头标示的报价基数记录，非实际投入。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "image": {
+    "id": "280019670_01",
+    "group": "水花儿",
+    "series": "2.0",
+    "path": "原图/2026-11-13/280019670_01.jpg",
+    "title": "水花",
+    "post_id": "280019670",
+    "received": null,
+    "published": "2026-11-13 14:33",
+    "sha256": "2de6c7d2bfe4ec08ddfbe70a2be144f9a6036fb3cfc7a7e0520be76f2569f609",
+    "duplicate_of": null,
+    "header": "水花儿2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "水花儿",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "007 胜 008 让平/2球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让平/2球",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ],
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1910,
+      "odds": null,
+      "printed": "要收",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280019670_01",
+      "images": [
+        "280019670_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 14:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "水花儿2.0",
+    "today": [
+      "11月13号 | 007胜 | 008让平/2球 | 1000 | 1910 | 要收"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2de6c7d2bfe4ec08ddfbe70a2be144f9a6036fb3cfc7a7e0520be76f2569f609",
+    "plans": [
+      {
+        "group": "水花儿",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "007 胜 008 让平/2球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让平/2球",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1910,
+        "odds": null,
+        "printed": "要收",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "image": {
+    "id": "280105913_03",
+    "group": "喜盈盈",
+    "series": "喜盈盈",
+    "path": "原图/2026-11-13/280105913_03.jpg",
+    "title": "飞龙在天，喜盈盈",
+    "post_id": "280105913",
+    "received": null,
+    "published": "2026-11-13 18:59",
+    "sha256": "d261732cd5de8159be57c3ffead53afac2387490553a049e9311b279d1b58b69",
+    "duplicate_of": null,
+    "header": "喜盈盈",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "喜盈盈",
+      "series": "喜盈盈",
+      "sport": "足球",
+      "raw": "002 双平 009 胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2100,
+      "odds": null,
+      "printed": "中奖",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280105913_03",
+      "images": [
+        "280105913_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "喜盈盈",
+    "today": [
+      "11月13日 | 002双平009胜 | 1000 | 2100 | 中奖 | 喜盈盈"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002双平009胜",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2100.0,
+      "odds": null,
+      "printed": "中奖喜盈盈",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "d261732cd5de8159be57c3ffead53afac2387490553a049e9311b279d1b58b69",
+    "plans": [
+      {
+        "group": "喜盈盈",
+        "series": "喜盈盈",
+        "sport": "足球",
+        "raw": "002 双平 009 胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2100,
+        "odds": null,
+        "printed": "中奖",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

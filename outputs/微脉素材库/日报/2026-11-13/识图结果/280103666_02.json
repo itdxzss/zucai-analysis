@@ -1,0 +1,59 @@
+{
+  "image": {
+    "id": "280103666_02",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-13/280103666_02.jpg",
+    "title": "大柒",
+    "post_id": "280103666",
+    "received": null,
+    "published": "2026-11-13 18:14",
+    "sha256": "d9ce7f72879c213bd8471b24a33a7ab2d37b7b0f1122c97f5aae4a8d69fc2aff",
+    "duplicate_of": null,
+    "header": "大森足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "同名多图需核系列"
+  ],
+  "status": "待人工",
+  "vision": {
+    "header": "大森足球",
+    "today": [
+      "11月13日 | 008负负 | 1000 | 2250 | 大柒"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "008负负",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2250.0,
+      "odds": null,
+      "printed": "大柒",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "d9ce7f72879c213bd8471b24a33a7ab2d37b7b0f1122c97f5aae4a8d69fc2aff",
+    "plans": [],
+    "pending": "同名多图需核系列"
+  }
+}

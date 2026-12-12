@@ -1,0 +1,94 @@
+{
+  "image": {
+    "id": "280105907_05",
+    "group": "大象",
+    "series": "半全场",
+    "path": "原图/2026-11-13/280105907_05.jpg",
+    "title": "大象",
+    "post_id": "280105907",
+    "received": null,
+    "published": "2026-11-13 18:59",
+    "sha256": "de0216d55e6c7b804f8314704c548ae8b01507769d7090fef4ccc650754b80c3",
+    "duplicate_of": null,
+    "header": "大象",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大象",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "006 平平",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "平平",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3600,
+      "odds": null,
+      "printed": "大象要收米",
+      "unclear": [],
+      "note": "按图片表头标示的报价基数记录，非实际投入。",
+      "id": "280105907_05",
+      "images": [
+        "280105907_05"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大象",
+    "today": [
+      "11月13日周五 | 006场 卢森堡 平平 | 3600 | 大象要收米"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "de0216d55e6c7b804f8314704c548ae8b01507769d7090fef4ccc650754b80c3",
+    "plans": [
+      {
+        "group": "大象",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "006 平平",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平平",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3600,
+        "odds": null,
+        "printed": "大象要收米",
+        "unclear": [],
+        "note": "按图片表头标示的报价基数记录，非实际投入。"
+      }
+    ]
+  }
+}

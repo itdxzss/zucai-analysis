@@ -1,0 +1,154 @@
+{
+  "image": {
+    "id": "280104951_01",
+    "group": "红龙鱼",
+    "series": "足球",
+    "path": "原图/2026-11-13/280104951_01.jpg",
+    "title": "红龙鱼，壹迪，红日",
+    "post_id": "280104951",
+    "received": null,
+    "published": "2026-11-13 18:44",
+    "sha256": "e8f820e3b93ffaa15760b1bc44c4d5b677ca7653260200598b802c8c0947ed43",
+    "duplicate_of": null,
+    "header": "兌氣 | 红龍鱼",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红龙鱼",
+      "series": "足球",
+      "sport": "足球",
+      "raw": "009 胜 010 胜胜",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2800,
+      "odds": null,
+      "printed": "红龙鱼",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280104951_01",
+      "images": [
+        "280104951_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "兌氣 | 红龍鱼",
+    "today": [
+      "11/13 | 009胜＋010胜胜 | 1000 | 2800 | 红龍鱼"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "009胜+010胜胜",
+      "legs": [
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2800.0,
+      "odds": null,
+      "printed": "红龍鱼",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "e8f820e3b93ffaa15760b1bc44c4d5b677ca7653260200598b802c8c0947ed43",
+    "plans": [
+      {
+        "group": "红龙鱼",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "009 胜 010 胜胜",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2800,
+        "odds": null,
+        "printed": "红龙鱼",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

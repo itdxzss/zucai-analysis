@@ -1,0 +1,154 @@
+{
+  "image": {
+    "id": "280110702_02",
+    "group": "狂人",
+    "series": "伍",
+    "path": "原图/2026-11-13/280110702_02.jpg",
+    "title": "狂人",
+    "post_id": "280110702",
+    "received": null,
+    "published": "2026-11-13 21:03",
+    "sha256": "b30a8c97b25756d4add6e73d1a39860fa08f79ade9ff54fffa45634e84abff8d",
+    "duplicate_of": null,
+    "header": "狂人",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "狂人",
+      "series": "伍",
+      "sport": "足球",
+      "raw": "003 平 010 胜",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4980,
+      "odds": null,
+      "printed": "期待",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280110702_02",
+      "images": [
+        "280110702_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 21:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "狂人",
+    "today": [
+      "11月13日 | 003平/010胜 | 1000 | 4980 | 期待"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003平/010胜",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4980.0,
+      "odds": null,
+      "printed": "期待",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "b30a8c97b25756d4add6e73d1a39860fa08f79ade9ff54fffa45634e84abff8d",
+    "plans": [
+      {
+        "group": "狂人",
+        "series": "伍",
+        "sport": "足球",
+        "raw": "003 平 010 胜",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4980,
+        "odds": null,
+        "printed": "期待",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

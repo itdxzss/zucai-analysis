@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "280110698_03",
+    "group": "雷雷",
+    "series": "低赔2.0",
+    "path": "原图/2026-11-13/280110698_03.jpg",
+    "title": "雷雷",
+    "post_id": "280110698",
+    "received": null,
+    "published": "2026-11-13 21:03",
+    "sha256": "0b8b199ff51063685a4cd8608e7f466899814dae90ce744714cedccab08e2dc0",
+    "duplicate_of": null,
+    "header": "雷雷",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "雷雷",
+      "series": "低赔2.0",
+      "sport": "足球",
+      "raw": "008 负 009 胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1985,
+      "odds": null,
+      "printed": "期待",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280110698_03",
+      "images": [
+        "280110698_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 21:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "雷雷",
+    "today": [
+      "11月13日 | 周五 | 008负 | 009胜 | 1000 | 1985 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0b8b199ff51063685a4cd8608e7f466899814dae90ce744714cedccab08e2dc0",
+    "plans": [
+      {
+        "group": "雷雷",
+        "series": "低赔2.0",
+        "sport": "足球",
+        "raw": "008 负 009 胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1985,
+        "odds": null,
+        "printed": "期待",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

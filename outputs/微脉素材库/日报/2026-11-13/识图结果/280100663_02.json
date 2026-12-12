@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "280100663_02",
+    "group": "牛牛",
+    "series": "高赔",
+    "path": "原图/2026-11-13/280100663_02.jpg",
+    "title": "牛牛",
+    "post_id": "280100663",
+    "received": null,
+    "published": "2026-11-13 17:23",
+    "sha256": "454d2cf355e6f3ec41338712ee464503835d350a69e6633b104dfa8e92c998f1",
+    "duplicate_of": null,
+    "header": "牛牛 | 確一出单",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "牛牛",
+      "series": "高赔",
+      "sport": "足球",
+      "raw": "008 平 009 让平",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 11502,
+      "odds": null,
+      "printed": "牛牛",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280100663_02",
+      "images": [
+        "280100663_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:23",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "牛牛 | 確一出单",
+    "today": [
+      "11.13号 | 008平 009让平 | 1000 | 11502 | 牛牛"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "454d2cf355e6f3ec41338712ee464503835d350a69e6633b104dfa8e92c998f1",
+    "plans": [
+      {
+        "group": "牛牛",
+        "series": "高赔",
+        "sport": "足球",
+        "raw": "008 平 009 让平",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 11502,
+        "odds": null,
+        "printed": "牛牛",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

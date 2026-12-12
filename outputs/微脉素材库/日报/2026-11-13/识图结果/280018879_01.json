@@ -1,0 +1,116 @@
+{
+  "image": {
+    "id": "280018879_01",
+    "group": "猴子俱乐部",
+    "series": "2.0",
+    "path": "原图/2026-11-13/280018879_01.jpg",
+    "title": "猴子",
+    "post_id": "280018879",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "13f36c2d2d1adc3baa0122c6a110c608885ccad0d0f52afbde75311f488a5e89",
+    "duplicate_of": null,
+    "header": "猴子供乐部 | 俱乐部 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "猴子俱乐部",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "008 斯洛文尼负 010 阿根廷胜",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2058,
+      "odds": null,
+      "printed": "猴子足球篮球",
+      "unclear": [],
+      "id": "280018879_01",
+      "images": [
+        "280018879_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "猴子供乐部 | 俱乐部 2.0",
+    "today": [
+      "11月13 | 五 | 008 斯洛文尼负 | 010 阿根廷 胜 | 1000 | 2058 | 猴子足球篮球"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "13f36c2d2d1adc3baa0122c6a110c608885ccad0d0f52afbde75311f488a5e89",
+    "plans": [
+      {
+        "group": "猴子俱乐部",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "008 斯洛文尼负 010 阿根廷胜",
+        "legs": [
+          {
+            "number": "008",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          },
+          {
+            "number": "010",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2058,
+        "odds": null,
+        "printed": "猴子足球篮球",
+        "unclear": []
+      }
+    ]
+  }
+}

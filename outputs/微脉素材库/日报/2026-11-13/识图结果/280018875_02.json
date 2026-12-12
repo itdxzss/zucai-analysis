@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "280018875_02",
+    "group": "龙吟",
+    "series": "3.0",
+    "path": "原图/2026-11-13/280018875_02.jpg",
+    "title": "特殊指数，高速公路，龙吟",
+    "post_id": "280018875",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "64d836a78db809f059eb48049179c608698ba9ad305228359af339b61eaa4801",
+    "duplicate_of": null,
+    "header": "龙吟",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "龙吟",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "005 让胜 009 胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2775,
+      "odds": null,
+      "printed": "龙吟",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280018875_02",
+      "images": [
+        "280018875_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "龙吟",
+    "today": [
+      "11月13日 | 005让胜*009胜 | 1000 | 2775 | 龙吟"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "64d836a78db809f059eb48049179c608698ba9ad305228359af339b61eaa4801",
+    "plans": [
+      {
+        "group": "龙吟",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "005 让胜 009 胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2775,
+        "odds": null,
+        "printed": "龙吟",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

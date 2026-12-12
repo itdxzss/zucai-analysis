@@ -1,0 +1,130 @@
+{
+  "image": {
+    "id": "280100673_01",
+    "group": "定海神针",
+    "series": "总进球",
+    "path": "原图/2026-11-13/280100673_01.jpg",
+    "title": "定海神针",
+    "post_id": "280100673",
+    "received": null,
+    "published": "2026-11-13 17:23",
+    "sha256": "0fe19ef5f46d0d2ada8e88748704635e87dff6561192a0a26ef00f598bf65802",
+    "duplicate_of": null,
+    "header": "定嗨神针-总进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "定海神针",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "005 3、4球",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1930,
+      "odds": null,
+      "printed": "定海神针",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280100673_01",
+      "images": [
+        "280100673_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:23",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "定嗨神针-总进球",
+    "today": [
+      "11月13日 | 005/3球4球 | 1000 | 1930 | 定海神针"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005/3球4球",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "3球4球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1930.0,
+      "odds": null,
+      "printed": "定海神针",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "0fe19ef5f46d0d2ada8e88748704635e87dff6561192a0a26ef00f598bf65802",
+    "plans": [
+      {
+        "group": "定海神针",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "005 3、4球",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1930,
+        "odds": null,
+        "printed": "定海神针",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

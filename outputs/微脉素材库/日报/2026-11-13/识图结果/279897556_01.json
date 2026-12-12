@@ -1,0 +1,166 @@
+{
+  "image": {
+    "id": "279897556_01",
+    "group": "先知",
+    "series": "二串2.0",
+    "path": "原图/2026-11-13/279897556_01.jpg",
+    "title": "先知",
+    "post_id": "279897556",
+    "received": null,
+    "published": "2026-11-13 15:48",
+    "sha256": "065acb0b58301c70c8fa3e35362ceed2748e0ad215a78f48a57c55347e51d18c",
+    "duplicate_of": null,
+    "header": "日期 | 二串2.0推荐 | 投入 | 可中 | 中/香 | 备注",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "先知",
+      "series": "二串2.0",
+      "sport": "足球",
+      "raw": "005 负 008 双平",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1940,
+      "odds": null,
+      "printed": "先知",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279897556_01",
+      "images": [
+        "279897556_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "日期 | 二串2.0推荐 | 投入 | 可中 | 中/香 | 备注",
+    "today": [
+      "11月13日 | 005负+008双平 | 1000 | 1940 | 先知 | 22:00开赛"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005负+008双平",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1940.0,
+      "odds": null,
+      "printed": "先知22:00开赛",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "065acb0b58301c70c8fa3e35362ceed2748e0ad215a78f48a57c55347e51d18c",
+    "plans": [
+      {
+        "group": "先知",
+        "series": "二串2.0",
+        "sport": "足球",
+        "raw": "005 负 008 双平",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1940,
+        "odds": null,
+        "printed": "先知",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

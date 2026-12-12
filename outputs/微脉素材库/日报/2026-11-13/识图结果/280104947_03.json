@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "280104947_03",
+    "group": "课代表",
+    "series": "VIP3.0",
+    "path": "原图/2026-11-13/280104947_03.jpg",
+    "title": "课代表",
+    "post_id": "280104947",
+    "received": null,
+    "published": "2026-11-13 18:44",
+    "sha256": "b5ee7b9f64f26f4c20cabe72a0a8cd61d5550b5e1dcaa2a8a58cb36d8eb80a0a",
+    "duplicate_of": null,
+    "header": "课代表VIP3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "课代表",
+      "series": "VIP3.0",
+      "sport": "足球",
+      "raw": "004 让胜 006 让负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3456,
+      "odds": null,
+      "printed": "课代表红单",
+      "unclear": [],
+      "note": "按图片表头标示的报价基数记录，非实际投入。",
+      "id": "280104947_03",
+      "images": [
+        "280104947_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "课代表VIP3.0",
+    "today": [
+      "11月13日 | 004让胜 | 006让负 | 3456 | 课代表红单"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b5ee7b9f64f26f4c20cabe72a0a8cd61d5550b5e1dcaa2a8a58cb36d8eb80a0a",
+    "plans": [
+      {
+        "group": "课代表",
+        "series": "VIP3.0",
+        "sport": "足球",
+        "raw": "004 让胜 006 让负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3456,
+        "odds": null,
+        "printed": "课代表红单",
+        "unclear": [],
+        "note": "按图片表头标示的报价基数记录，非实际投入。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "image": {
+    "id": "279951838_05",
+    "group": "星象",
+    "series": "2.0",
+    "path": "原图/2026-11-13/279951838_05.jpg",
+    "title": "星象",
+    "post_id": "279951838",
+    "received": null,
+    "published": "2026-11-13 17:47",
+    "sha256": "ccb9f4a79f4343719d1f73b2b0b5a2d377d337068ab27eb6247fa73e1626a72d",
+    "duplicate_of": null,
+    "header": "星象2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "星象",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "002 让负 009 让平/让负",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "让平/让负",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2120,
+      "odds": null,
+      "printed": "星象",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279951838_05",
+      "images": [
+        "279951838_05"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "星象2.0",
+    "today": [
+      "11月13日 | 002让筑 | 009让平负 | 1000 | 2120 | 星象"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ccb9f4a79f4343719d1f73b2b0b5a2d377d337068ab27eb6247fa73e1626a72d",
+    "plans": [
+      {
+        "group": "星象",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "002 让负 009 让平/让负",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "让平/让负",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2120,
+        "odds": null,
+        "printed": "星象",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

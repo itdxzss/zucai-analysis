@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "279953144_03",
+    "group": "小新",
+    "series": "5.0",
+    "path": "原图/2026-11-13/279953144_03.jpg",
+    "title": "小新，八方",
+    "post_id": "279953144",
+    "received": null,
+    "published": "2026-11-13 18:44",
+    "sha256": "e241f4cc2bd2a43b8eac0b13c9418c37d85b7cd26430729ae023d45e5f9d3bbe",
+    "duplicate_of": null,
+    "header": "小新5.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小新",
+      "series": "5.0",
+      "sport": "足球",
+      "raw": "005 让负 002 负",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 7495,
+      "odds": null,
+      "printed": "必胜",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279953144_03",
+      "images": [
+        "279953144_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "小新5.0",
+    "today": [
+      "11/13 | 周五005 塞尔维亚 让负（+2）+ | 必胜"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e241f4cc2bd2a43b8eac0b13c9418c37d85b7cd26430729ae023d45e5f9d3bbe",
+    "plans": [
+      {
+        "group": "小新",
+        "series": "5.0",
+        "sport": "足球",
+        "raw": "005 让负 002 负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 7495,
+        "odds": null,
+        "printed": "必胜",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

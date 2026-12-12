@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280019668_02",
+    "group": "惊鸿",
+    "series": "稳胆",
+    "path": "原图/2026-11-13/280019668_02.jpg",
+    "title": "惊鸿，热浪篮球",
+    "post_id": "280019668",
+    "received": null,
+    "published": "2026-11-13 14:33",
+    "sha256": "0fc46920d95f381c63e7f4ab6ef4344980aff9b28f1a4869815a59061c4a9e5c",
+    "duplicate_of": null,
+    "header": "惊鸿稳胆",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "惊鸿",
+      "series": "稳胆",
+      "sport": "足球",
+      "raw": "009 胜",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 1.33,
+      "printed": null,
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280019668_02",
+      "images": [
+        "280019668_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 14:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "惊鸿稳胆",
+    "today": [
+      "11月13日 | 009荷兰vs希腊 | 胜 | 1 | .33 | 惊鸿"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0fc46920d95f381c63e7f4ab6ef4344980aff9b28f1a4869815a59061c4a9e5c",
+    "plans": [
+      {
+        "group": "惊鸿",
+        "series": "稳胆",
+        "sport": "足球",
+        "raw": "009 胜",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 1.33,
+        "printed": null,
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

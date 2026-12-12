@@ -1,0 +1,166 @@
+{
+  "image": {
+    "id": "280100673_03",
+    "group": "定海神针",
+    "series": "5.0",
+    "path": "原图/2026-11-13/280100673_03.jpg",
+    "title": "定海神针",
+    "post_id": "280100673",
+    "received": null,
+    "published": "2026-11-13 17:23",
+    "sha256": "d898eac9fded2376e7c2a4bafe81ceeee1be4ca5f0ce7501ba42c4388aeea5f6",
+    "duplicate_of": null,
+    "header": "定嗨神针-5.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "定海神针",
+      "series": "5.0",
+      "sport": "足球",
+      "raw": "002 双平 010 让平",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4900,
+      "odds": null,
+      "printed": "定海神针",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280100673_03",
+      "images": [
+        "280100673_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:23",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "定嗨神针-5.0",
+    "today": [
+      "11月13日 | 002双平010让平 | 1000 | 4900 | 定海神针"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002双平010让平",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4900.0,
+      "odds": null,
+      "printed": "定海神针",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "d898eac9fded2376e7c2a4bafe81ceeee1be4ca5f0ce7501ba42c4388aeea5f6",
+    "plans": [
+      {
+        "group": "定海神针",
+        "series": "5.0",
+        "sport": "足球",
+        "raw": "002 双平 010 让平",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4900,
+        "odds": null,
+        "printed": "定海神针",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

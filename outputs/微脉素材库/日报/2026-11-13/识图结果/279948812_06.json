@@ -1,0 +1,108 @@
+{
+  "image": {
+    "id": "279948812_06",
+    "group": "左岸",
+    "series": "半全场",
+    "path": "原图/2026-11-13/279948812_06.jpg",
+    "title": "章鱼哥，左岸",
+    "post_id": "279948812",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "c40135635ca11dc73bceab9cc973bab696e092d01312b44418686bbec8ce87f9",
+    "duplicate_of": null,
+    "header": "左岸 | 半全场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "左岸",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "008 平平 平胜 平负",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平平/平胜/平负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1870,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "id": "279948812_06",
+      "images": [
+        "279948812_06"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "左岸 | 半全场",
+    "today": [
+      "11.13 | 008二 | 平胜 业负 | 1000 | 1870"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c40135635ca11dc73bceab9cc973bab696e092d01312b44418686bbec8ce87f9",
+    "plans": [
+      {
+        "group": "左岸",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "008 平平 平胜 平负",
+        "legs": [
+          {
+            "number": "008",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "selection": "平平/平胜/平负",
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1870,
+        "odds": null,
+        "printed": null,
+        "unclear": []
+      }
+    ]
+  }
+}

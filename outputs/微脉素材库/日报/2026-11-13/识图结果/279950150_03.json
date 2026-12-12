@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "279950150_03",
+    "group": "福地",
+    "series": "单选3.0",
+    "path": "原图/2026-11-13/279950150_03.png",
+    "title": "福地系列，期待🥰",
+    "post_id": "279950150",
+    "received": null,
+    "published": "2026-11-13 15:48",
+    "sha256": "0a1c7eb32d567c95589dec26777e8a8bd6ccf951bbf229c8304fbbc1e1017c32",
+    "duplicate_of": null,
+    "header": "福地单选3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "福地",
+      "series": "单选3.0",
+      "sport": "足球",
+      "raw": "007 2球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3400,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279950150_03",
+      "images": [
+        "279950150_03",
+        "280110704_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "279950150_03",
+          "published": "2026-11-13 15:48",
+          "shown_stake": 1000,
+          "shown_amount": 3400,
+          "odds": null
+        },
+        {
+          "id": "280110704_03",
+          "published": "2026-11-13 21:03",
+          "shown_stake": 1000,
+          "shown_amount": 3400,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "福地单选3.0",
+    "today": [
+      "11月13日 | 007斯洛伐克7S法罗群岛 | 2球 | 1000 | 3400"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0a1c7eb32d567c95589dec26777e8a8bd6ccf951bbf229c8304fbbc1e1017c32",
+    "plans": [
+      {
+        "group": "福地",
+        "series": "单选3.0",
+        "sport": "足球",
+        "raw": "007 2球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3400,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

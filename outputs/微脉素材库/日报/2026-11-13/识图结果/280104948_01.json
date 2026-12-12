@@ -1,0 +1,154 @@
+{
+  "image": {
+    "id": "280104948_01",
+    "group": "红橘子",
+    "series": "2.0",
+    "path": "原图/2026-11-13/280104948_01.jpg",
+    "title": "红橘子",
+    "post_id": "280104948",
+    "received": null,
+    "published": "2026-11-13 18:44",
+    "sha256": "aa6b35b0cde13693e384172cc7e6651f3df455563554112f1aaf21787596a0a8",
+    "duplicate_of": null,
+    "header": "红橘子 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红橘子",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "005 负负 007 胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "负负",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1860,
+      "odds": null,
+      "printed": "红橘子",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280104948_01",
+      "images": [
+        "280104948_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红橘子 2.0",
+    "today": [
+      "11月13日 | 005负负、007胜 | 1000 | 1860 | 红橘子"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005负负、007胜",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负负",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1860.0,
+      "odds": null,
+      "printed": "红橘子",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "aa6b35b0cde13693e384172cc7e6651f3df455563554112f1aaf21787596a0a8",
+    "plans": [
+      {
+        "group": "红橘子",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "005 负负 007 胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "负负",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1860,
+        "odds": null,
+        "printed": "红橘子",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

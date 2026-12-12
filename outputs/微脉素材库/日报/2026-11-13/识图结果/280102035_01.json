@@ -1,0 +1,154 @@
+{
+  "image": {
+    "id": "280102035_01",
+    "group": "蓝钻",
+    "series": "3.0",
+    "path": "原图/2026-11-13/280102035_01.jpg",
+    "title": "蓝钻，老班长",
+    "post_id": "280102035",
+    "received": null,
+    "published": "2026-11-13 17:47",
+    "sha256": "624698d42f71f1914c8f72312064380a341effd45410f43e5743d77038fa6a15",
+    "duplicate_of": null,
+    "header": "蓝钻",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "蓝钻",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "010 让负 011 胜",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3160,
+      "odds": null,
+      "printed": "红中",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280102035_01",
+      "images": [
+        "280102035_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "蓝钻",
+    "today": [
+      "11.13 | 010让负011胜 | 1000 | 3160 | 红中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "010让负011胜",
+      "legs": [
+        {
+          "number": "010",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "011",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3160.0,
+      "odds": null,
+      "printed": "红中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "624698d42f71f1914c8f72312064380a341effd45410f43e5743d77038fa6a15",
+    "plans": [
+      {
+        "group": "蓝钻",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "010 让负 011 胜",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3160,
+        "odds": null,
+        "printed": "红中",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

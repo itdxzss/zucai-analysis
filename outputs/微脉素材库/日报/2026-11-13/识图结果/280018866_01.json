@@ -1,0 +1,124 @@
+{
+  "image": {
+    "id": "280018866_01",
+    "group": "糖果体育",
+    "series": "3.0",
+    "path": "原图/2026-11-13/280018866_01.jpg",
+    "title": "糖果",
+    "post_id": "280018866",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "d7898690b5480d66adb298a4317e64ae6fa4ac9025e70530c2ad5cf86bfef85a",
+    "duplicate_of": null,
+    "header": "糖果体育3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "糖果体育",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "003 负 005 让胜",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 3.21,
+      "printed": "吃糖",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280018866_01",
+      "images": [
+        "280018866_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "糖果体育3.0",
+    "today": [
+      "11月13日 | 5003负+5005让胜 | 3.21 | 吃糖"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d7898690b5480d66adb298a4317e64ae6fa4ac9025e70530c2ad5cf86bfef85a",
+    "plans": [
+      {
+        "group": "糖果体育",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "003 负 005 让胜",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 3.21,
+        "printed": "吃糖",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

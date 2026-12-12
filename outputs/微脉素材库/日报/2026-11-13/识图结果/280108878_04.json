@@ -1,0 +1,126 @@
+{
+  "image": {
+    "id": "280108878_04",
+    "group": "和信",
+    "series": "抄底3.0",
+    "path": "原图/2026-11-13/280108878_04.jpg",
+    "title": "非你莫属，和信，解语花",
+    "post_id": "280108878",
+    "received": null,
+    "published": "2026-11-13 19:51",
+    "sha256": "a58d08e59002b6e412a778ffad42c196c72c9409fe4809758c9a85ff4d8ef7bc",
+    "duplicate_of": null,
+    "header": "和信秘底（3.0） | 和",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "和信",
+      "series": "抄底3.0",
+      "sport": "足球",
+      "raw": "007 让胜 009 3、4球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3370,
+      "odds": null,
+      "printed": "祝红",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280108878_04",
+      "images": [
+        "280108878_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 19:51",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "和信秘底（3.0） | 和",
+    "today": [
+      "11月13日 | 007让胜009三四球 | 1000 | 3370 | 原单第28期 | 祝红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a58d08e59002b6e412a778ffad42c196c72c9409fe4809758c9a85ff4d8ef7bc",
+    "plans": [
+      {
+        "group": "和信",
+        "series": "抄底3.0",
+        "sport": "足球",
+        "raw": "007 让胜 009 3、4球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3370,
+        "odds": null,
+        "printed": "祝红",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

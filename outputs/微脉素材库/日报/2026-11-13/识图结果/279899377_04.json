@@ -1,0 +1,154 @@
+{
+  "image": {
+    "id": "279899377_04",
+    "group": "金蝉",
+    "series": "3.0",
+    "path": "原图/2026-11-13/279899377_04.jpg",
+    "title": "金蝉",
+    "post_id": "279899377",
+    "received": null,
+    "published": "2026-11-13 16:32",
+    "sha256": "225995ca13e7d16a7122947c85d8cd74d657ce98e066514a48f7f47520f349de",
+    "duplicate_of": null,
+    "header": "金蝉",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "金蝉",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "006 平 007 胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3400,
+      "odds": null,
+      "printed": "金蝉",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279899377_04",
+      "images": [
+        "279899377_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 16:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "金蝉",
+    "today": [
+      "11月13日 | 006平 | 007胜 | 1000 | 3400 | 金蝉"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006平 | 007胜",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3400.0,
+      "odds": null,
+      "printed": "金蝉",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "225995ca13e7d16a7122947c85d8cd74d657ce98e066514a48f7f47520f349de",
+    "plans": [
+      {
+        "group": "金蝉",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "006 平 007 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3400,
+        "odds": null,
+        "printed": "金蝉",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

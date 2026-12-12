@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "279897575_06",
+    "group": "老崔",
+    "series": "比分单挑",
+    "path": "原图/2026-11-13/279897575_06.png",
+    "title": "老崔扫盘系列更新",
+    "post_id": "279897575",
+    "received": null,
+    "published": "2026-11-13 15:48",
+    "sha256": "b6d110f846934dc6a0280b2ce22eabbe5c8b298856e7cf923eaee79fa0ece79f",
+    "duplicate_of": null,
+    "header": "1960 - 00",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "老崔",
+      "series": "比分单挑",
+      "sport": "足球",
+      "raw": "007 2:0",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "2:0",
+          "main": [
+            [
+              "CRS",
+              "2:0"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4900,
+      "odds": null,
+      "printed": "待吃肉",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279897575_06",
+      "images": [
+        "279897575_06",
+        "279955871_06"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "279897575_06",
+          "published": "2026-11-13 15:48",
+          "shown_stake": 1000,
+          "shown_amount": 4900,
+          "odds": null
+        },
+        {
+          "id": "279955871_06",
+          "published": "2026-11-13 21:03",
+          "shown_stake": 1000,
+          "shown_amount": 4900,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "1960 - 00",
+    "today": [
+      "11月13日 | 007 2:0 | 1000 | 4900 | 待吃肉"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b6d110f846934dc6a0280b2ce22eabbe5c8b298856e7cf923eaee79fa0ece79f",
+    "plans": [
+      {
+        "group": "老崔",
+        "series": "比分单挑",
+        "sport": "足球",
+        "raw": "007 2:0",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "2:0",
+            "main": [
+              [
+                "CRS",
+                "2:0"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4900,
+        "odds": null,
+        "printed": "待吃肉",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

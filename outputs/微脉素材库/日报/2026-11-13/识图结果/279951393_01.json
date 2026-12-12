@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "279951393_01",
+    "group": "和信大帝",
+    "series": "高赔",
+    "path": "原图/2026-11-13/279951393_01.jpg",
+    "title": "和信大帝",
+    "post_id": "279951393",
+    "received": null,
+    "published": "2026-11-13 17:23",
+    "sha256": "9109602e3fe971888332f0adea513ca2dfaf16f357c65fefca25bea3cadda4d0",
+    "duplicate_of": null,
+    "header": "和信大帝（高赔）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "和信大帝",
+      "series": "高赔",
+      "sport": "足球",
+      "raw": "006 平 011 3球",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "3球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 9622,
+      "odds": null,
+      "printed": "盼红",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279951393_01",
+      "images": [
+        "279951393_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:23",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "和信大帝（高赔）",
+    "today": [
+      "11月13日 | 006平/011 | 1000 | 9622 | 盼红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "9109602e3fe971888332f0adea513ca2dfaf16f357c65fefca25bea3cadda4d0",
+    "plans": [
+      {
+        "group": "和信大帝",
+        "series": "高赔",
+        "sport": "足球",
+        "raw": "006 平 011 3球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 9622,
+        "odds": null,
+        "printed": "盼红",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

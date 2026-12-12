@@ -1,0 +1,152 @@
+{
+  "image": {
+    "id": "279954515_02",
+    "group": "见证鸿哥",
+    "series": "2.0-5.0",
+    "path": "原图/2026-11-13/279954515_02.jpg",
+    "title": "鸿哥",
+    "post_id": "279954515",
+    "received": null,
+    "published": "2026-11-13 20:10",
+    "sha256": "419e314a41eb43949670b4a854ef04f2676e1a084e50f1ab1a14b1a03a0248f4",
+    "duplicate_of": null,
+    "header": "见证鸿哥 | 2.0-5.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "见证鸿哥",
+      "series": "2.0-5.0",
+      "sport": "足球",
+      "raw": "002胜+003负",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3450,
+      "odds": null,
+      "printed": "追四连鸿",
+      "unclear": [],
+      "id": "279954515_02",
+      "images": [
+        "279954515_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 20:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "见证鸿哥 | 2.0-5.0",
+    "today": [
+      "11.13 | 002胜+003负 | 1000 | 3450 | 追四连鸿"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002胜+003负",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3450.0,
+      "odds": null,
+      "printed": "追四连鸿",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "419e314a41eb43949670b4a854ef04f2676e1a084e50f1ab1a14b1a03a0248f4",
+    "plans": [
+      {
+        "group": "见证鸿哥",
+        "series": "2.0-5.0",
+        "sport": "足球",
+        "raw": "002胜+003负",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3450,
+        "odds": null,
+        "printed": "追四连鸿",
+        "unclear": []
+      }
+    ]
+  }
+}

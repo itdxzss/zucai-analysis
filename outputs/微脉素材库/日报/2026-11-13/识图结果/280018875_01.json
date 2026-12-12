@@ -1,0 +1,166 @@
+{
+  "image": {
+    "id": "280018875_01",
+    "group": "特殊指数",
+    "series": "足球",
+    "path": "原图/2026-11-13/280018875_01.jpg",
+    "title": "特殊指数，高速公路，龙吟",
+    "post_id": "280018875",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "5c552dc8c055c1ad8d8b1d617497d7cbcd482ded36bffa7b4a8dffecef9ea631",
+    "duplicate_of": null,
+    "header": "®",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "特殊指数",
+      "series": "足球",
+      "sport": "足球",
+      "raw": "005 3、4球 008 负",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2915,
+      "odds": null,
+      "printed": "指数",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280018875_01",
+      "images": [
+        "280018875_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "®",
+    "today": [
+      "11月13日 | 005进3.4球+008负 | 1000 | 2915 | 指数"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005进3.4球+008负",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "进3.4球",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2915.0,
+      "odds": null,
+      "printed": "指数",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "5c552dc8c055c1ad8d8b1d617497d7cbcd482ded36bffa7b4a8dffecef9ea631",
+    "plans": [
+      {
+        "group": "特殊指数",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "005 3、4球 008 负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2915,
+        "odds": null,
+        "printed": "指数",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

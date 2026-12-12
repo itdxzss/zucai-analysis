@@ -1,0 +1,94 @@
+{
+  "image": {
+    "id": "280022652_04",
+    "group": "木易",
+    "series": "单吊比分",
+    "path": "原图/2026-11-13/280022652_04.jpg",
+    "title": "木易",
+    "post_id": "280022652",
+    "received": null,
+    "published": "2026-11-13 16:32",
+    "sha256": "3b21dc33a09ff2218f0dae8704fbee0b6faa67a4139410e714fab9cdd68790c8",
+    "duplicate_of": null,
+    "header": "木易单吊",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "木易",
+      "series": "单吊比分",
+      "sport": "足球",
+      "raw": "006 0:0",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "0:0",
+          "main": [
+            [
+              "CRS",
+              "0:0"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 7500,
+      "odds": null,
+      "printed": "收米",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280022652_04",
+      "images": [
+        "280022652_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 16:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "木易单吊",
+    "today": [
+      "11月13日 | 006卢森堡 | 0;0 | 1000 | 7500 | 收米"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3b21dc33a09ff2218f0dae8704fbee0b6faa67a4139410e714fab9cdd68790c8",
+    "plans": [
+      {
+        "group": "木易",
+        "series": "单吊比分",
+        "sport": "足球",
+        "raw": "006 0:0",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "0:0",
+            "main": [
+              [
+                "CRS",
+                "0:0"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 7500,
+        "odds": null,
+        "printed": "收米",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

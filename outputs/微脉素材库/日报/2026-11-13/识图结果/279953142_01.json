@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "279953142_01",
+    "group": "抄底王",
+    "series": "3.0",
+    "path": "原图/2026-11-13/279953142_01.jpg",
+    "title": "3.0抄底王，打火机，女皇",
+    "post_id": "279953142",
+    "received": null,
+    "published": "2026-11-13 18:44",
+    "sha256": "c150356176f45240069ae233dbeea7bee2559f82a486f0e0425b305373e1d89d",
+    "duplicate_of": null,
+    "header": "3.0抄底王",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "抄底王",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "005 负负 011 让胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "负负",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2975,
+      "odds": null,
+      "printed": "待开奖",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279953142_01",
+      "images": [
+        "279953142_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "3.0抄底王",
+    "today": [
+      "11.13 | 005负负011让胜2975 | 1000 | 2975 | 待开奖 | 第5期"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c150356176f45240069ae233dbeea7bee2559f82a486f0e0425b305373e1d89d",
+    "plans": [
+      {
+        "group": "抄底王",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "005 负负 011 让胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "负负",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2975,
+        "odds": null,
+        "printed": "待开奖",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

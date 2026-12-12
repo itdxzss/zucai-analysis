@@ -1,0 +1,154 @@
+{
+  "image": {
+    "id": "280104939_03",
+    "group": "射穿球网",
+    "series": "3.0",
+    "path": "原图/2026-11-13/280104939_03.jpg",
+    "title": "射穿球网",
+    "post_id": "280104939",
+    "received": null,
+    "published": "2026-11-13 18:44",
+    "sha256": "7e09413e5c8b8168ce48195683d120e4f025cbb6d4f2fc8b6fb69330347e5501",
+    "duplicate_of": null,
+    "header": "射穿球网 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "射穿球网",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "008 让负 009 胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3700,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280104939_03",
+      "images": [
+        "280104939_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "射穿球网 | 3.0",
+    "today": [
+      "11.13 | 008让负009胜 | 1000 | 3700"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "008让负009胜",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3700.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "7e09413e5c8b8168ce48195683d120e4f025cbb6d4f2fc8b6fb69330347e5501",
+    "plans": [
+      {
+        "group": "射穿球网",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "008 让负 009 胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3700,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

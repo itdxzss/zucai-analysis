@@ -1,0 +1,171 @@
+{
+  "image": {
+    "id": "279950147_04",
+    "group": "威龙",
+    "series": "中赔",
+    "path": "原图/2026-11-13/279950147_04.jpg",
+    "title": "威龙，阿里云",
+    "post_id": "279950147",
+    "received": null,
+    "published": "2026-11-13 15:48",
+    "sha256": "ffbba0205e31b3b63a16040eb0f00321362b44f11697cb09cff2235d541aea24",
+    "duplicate_of": null,
+    "header": "威龙中赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "威龙",
+      "series": "中赔",
+      "sport": "足球",
+      "raw": "009 让平 011 胜",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4155,
+      "odds": null,
+      "printed": "待中",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279950147_04",
+      "images": [
+        "279950147_04",
+        "280110710_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "279950147_04",
+          "published": "2026-11-13 15:48",
+          "shown_stake": 1000,
+          "shown_amount": 4155,
+          "odds": null
+        },
+        {
+          "id": "280110710_03",
+          "published": "2026-11-13 21:03",
+          "shown_stake": 1000,
+          "shown_amount": 4155,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "威龙中赔",
+    "today": [
+      "11月13日 | 009让平--011胜 | 1000 | 4155 | 待中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "009让平--011胜",
+      "legs": [
+        {
+          "number": "009",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "011",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4155.0,
+      "odds": null,
+      "printed": "待中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "ffbba0205e31b3b63a16040eb0f00321362b44f11697cb09cff2235d541aea24",
+    "plans": [
+      {
+        "group": "威龙",
+        "series": "中赔",
+        "sport": "足球",
+        "raw": "009 让平 011 胜",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4155,
+        "odds": null,
+        "printed": "待中",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

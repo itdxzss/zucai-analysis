@@ -1,0 +1,94 @@
+{
+  "image": {
+    "id": "279949117_02",
+    "group": "红火足球",
+    "series": "红火足球",
+    "path": "原图/2026-11-13/279949117_02.jpg",
+    "title": "红红火火，智慧",
+    "post_id": "279949117",
+    "received": null,
+    "published": "2026-11-13 14:33",
+    "sha256": "39139d6804f49a305b12593a7bef0d797a6bd9a0819cb29a07a2ab57daab4c54",
+    "duplicate_of": null,
+    "header": "红火足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红火足球",
+      "series": "红火足球",
+      "sport": "足球",
+      "raw": "011 2球",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3300,
+      "odds": 3.3,
+      "printed": null,
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279949117_02",
+      "images": [
+        "279949117_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 14:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红火足球",
+    "today": [
+      "11.13 | 011二球 | 3.30 | 1,000 | 3,300"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "39139d6804f49a305b12593a7bef0d797a6bd9a0819cb29a07a2ab57daab4c54",
+    "plans": [
+      {
+        "group": "红火足球",
+        "series": "红火足球",
+        "sport": "足球",
+        "raw": "011 2球",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3300,
+        "odds": 3.3,
+        "printed": null,
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

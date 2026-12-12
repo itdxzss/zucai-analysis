@@ -1,0 +1,102 @@
+{
+  "image": {
+    "id": "280104947_04",
+    "group": "课代表",
+    "series": "进球",
+    "path": "原图/2026-11-13/280104947_04.jpg",
+    "title": "课代表",
+    "post_id": "280104947",
+    "received": null,
+    "published": "2026-11-13 18:44",
+    "sha256": "99a2e79e757ab2fff272fd50204beac5bf53769b667dea28d58f439605f91d45",
+    "duplicate_of": null,
+    "header": "馄代表进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "课代表",
+      "series": "进球",
+      "sport": "足球",
+      "raw": "001 3、4球",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 215,
+      "odds": null,
+      "printed": "课代表红单",
+      "unclear": [],
+      "note": "按图片表头标示的报价基数记录，非实际投入。",
+      "id": "280104947_04",
+      "images": [
+        "280104947_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "馄代表进球",
+    "today": [
+      "11月13日 | 001 3.4球 | 215 | 课代表红单"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "99a2e79e757ab2fff272fd50204beac5bf53769b667dea28d58f439605f91d45",
+    "plans": [
+      {
+        "group": "课代表",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "001 3、4球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 215,
+        "odds": null,
+        "printed": "课代表红单",
+        "unclear": [],
+        "note": "按图片表头标示的报价基数记录，非实际投入。"
+      }
+    ]
+  }
+}

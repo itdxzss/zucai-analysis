@@ -1,0 +1,71 @@
+{
+  "image": {
+    "id": "280105909_02",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-13/280105909_02.jpg",
+    "title": "公牛",
+    "post_id": "280105909",
+    "received": null,
+    "published": "2026-11-13 18:59",
+    "sha256": "f9b4396ce9be27fdabd0cc8722becdc14011e6eb1f2601da59dd26766ef27401",
+    "duplicate_of": null,
+    "header": "公牛竞彩",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "同表头系列需核"
+  ],
+  "status": "待人工",
+  "vision": {
+    "header": "公牛竞彩",
+    "today": [
+      "11月13日 | 004让平009让平 | 1000 | 10690 | 要红单"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004让平009让平",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 10690.0,
+      "odds": null,
+      "printed": "要红单",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "f9b4396ce9be27fdabd0cc8722becdc14011e6eb1f2601da59dd26766ef27401",
+    "plans": [],
+    "pending": "同表头系列需核"
+  }
+}

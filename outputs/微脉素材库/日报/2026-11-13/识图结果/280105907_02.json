@@ -1,0 +1,72 @@
+{
+  "image": {
+    "id": "280105907_02",
+    "group": "大象",
+    "series": "2.0",
+    "path": "原图/2026-11-13/280105907_02.jpg",
+    "title": "大象",
+    "post_id": "280105907",
+    "received": null,
+    "published": "2026-11-13 18:59",
+    "sha256": "53d625e9543489c5ee8ee82c7f9775d26b10e3fd2e7ee7c5706c60f3154f5c8b",
+    "duplicate_of": null,
+    "header": "大象2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "大象2.0",
+    "today": [
+      "11月13日 周五 | 008场负 | 009场 胜 | 2055 | 大象要收米"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "53d625e9543489c5ee8ee82c7f9775d26b10e3fd2e7ee7c5706c60f3154f5c8b",
+    "plans": [
+      {
+        "group": "大象",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "008 负 009 胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2055,
+        "odds": null,
+        "printed": "大象要收米",
+        "unclear": [],
+        "note": "按图片表头标示的报价基数记录，非实际投入。"
+      }
+    ]
+  },
+  "reference": "279948816_01"
+}

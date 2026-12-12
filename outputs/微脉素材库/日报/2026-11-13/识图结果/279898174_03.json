@@ -1,0 +1,117 @@
+{
+  "image": {
+    "id": "279898174_03",
+    "group": "东升竞彩",
+    "series": "半全场3.0",
+    "path": "原图/2026-11-13/279898174_03.jpg",
+    "title": "东升",
+    "post_id": "279898174",
+    "received": null,
+    "published": "2026-11-13 16:01",
+    "sha256": "cb76c86fea9d607577c961216d9371a466a4d079fbb16ec03a6e713791f0b778",
+    "duplicate_of": null,
+    "header": "东升竞彩",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "东升竞彩",
+      "series": "半全场3.0",
+      "sport": "足球",
+      "raw": "010/平胜",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "平胜",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3750,
+      "odds": null,
+      "printed": "祝中",
+      "unclear": [],
+      "id": "279898174_03",
+      "images": [
+        "279898174_03",
+        "279955877_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 16:01",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "东升竞彩",
+    "today": [
+      "11月13日 | 010/平胜 | 1000 | 3750 | 祝中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "010/平胜",
+      "legs": [
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3750.0,
+      "odds": null,
+      "printed": "祝中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "cb76c86fea9d607577c961216d9371a466a4d079fbb16ec03a6e713791f0b778",
+    "plans": [
+      {
+        "group": "东升竞彩",
+        "series": "半全场3.0",
+        "sport": "足球",
+        "raw": "010/平胜",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3750,
+        "odds": null,
+        "printed": "祝中",
+        "unclear": []
+      }
+    ]
+  }
+}

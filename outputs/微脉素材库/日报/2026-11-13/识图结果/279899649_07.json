@@ -1,0 +1,154 @@
+{
+  "image": {
+    "id": "279899649_07",
+    "group": "冰糖葫芦",
+    "series": "冰糖葫芦",
+    "path": "原图/2026-11-13/279899649_07.jpg",
+    "title": "财道，金项链，帽子戏法，冰糖葫芦",
+    "post_id": "279899649",
+    "received": null,
+    "published": "2026-11-13 16:42",
+    "sha256": "f7fffd97fdbbfb76f77de8d84e81108d67ac31c6ed51820ccfe1a33b0477abcd",
+    "duplicate_of": null,
+    "header": "冰糖消芹",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "冰糖葫芦",
+      "series": "冰糖葫芦",
+      "sport": "足球",
+      "raw": "006 让负 009 让胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3195,
+      "odds": null,
+      "printed": "待开奖",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279899649_07",
+      "images": [
+        "279899649_07"
+      ],
+      "received": null,
+      "published": "2026-11-13 16:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "冰糖消芹",
+    "today": [
+      "11.13 | 006让负009让胜 | 1000 | 3195 | 待开奖 | 第5期"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006让负009让胜",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3195.0,
+      "odds": null,
+      "printed": "待开奖第5期",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "f7fffd97fdbbfb76f77de8d84e81108d67ac31c6ed51820ccfe1a33b0477abcd",
+    "plans": [
+      {
+        "group": "冰糖葫芦",
+        "series": "冰糖葫芦",
+        "sport": "足球",
+        "raw": "006 让负 009 让胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3195,
+        "odds": null,
+        "printed": "待开奖",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

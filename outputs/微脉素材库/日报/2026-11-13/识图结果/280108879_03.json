@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "280108879_03",
+    "group": "热浪",
+    "series": "5.0",
+    "path": "原图/2026-11-13/280108879_03.jpg",
+    "title": "热浪",
+    "post_id": "280108879",
+    "received": null,
+    "published": "2026-11-13 19:51",
+    "sha256": "cfbcbcd389e5063e2d423b2b1d0fe4c3b8bdad87ee70f4c4cf89e3a39366d64c",
+    "duplicate_of": null,
+    "header": "热浪 | 5.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "热浪",
+      "series": "5.0",
+      "sport": "足球",
+      "raw": "010 胜 011 平",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 6302,
+      "odds": null,
+      "printed": "期待",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280108879_03",
+      "images": [
+        "280108879_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 19:51",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "热浪 | 5.0",
+    "today": [
+      "11月13日 | 010胜011平 | 22:00 | 1000 | 6302 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "cfbcbcd389e5063e2d423b2b1d0fe4c3b8bdad87ee70f4c4cf89e3a39366d64c",
+    "plans": [
+      {
+        "group": "热浪",
+        "series": "5.0",
+        "sport": "足球",
+        "raw": "010 胜 011 平",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 6302,
+        "odds": null,
+        "printed": "期待",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

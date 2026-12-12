@@ -1,0 +1,102 @@
+{
+  "image": {
+    "id": "279895481_01",
+    "group": "小燕子",
+    "series": "半全场",
+    "path": "原图/2026-11-13/279895481_01.jpg",
+    "title": "雷神，小目标",
+    "post_id": "279895481",
+    "received": null,
+    "published": "2026-11-13 14:33",
+    "sha256": "3ca6f748d54801645247db137dee0db642b64410da6d62202fdef7567f52a970",
+    "duplicate_of": null,
+    "header": "小燕子半全场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小燕子",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "002 平胜/平负",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "平胜/平负",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 274,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279895481_01",
+      "images": [
+        "279895481_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 14:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "小燕子半全场",
+    "today": [
+      "11月13日 | 5002平鞋/平 | 22:00 | 100 | 274"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3ca6f748d54801645247db137dee0db642b64410da6d62202fdef7567f52a970",
+    "plans": [
+      {
+        "group": "小燕子",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "002 平胜/平负",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 274,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

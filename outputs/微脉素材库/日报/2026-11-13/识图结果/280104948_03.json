@@ -1,0 +1,116 @@
+{
+  "image": {
+    "id": "280104948_03",
+    "group": "红橘子",
+    "series": "5.0",
+    "path": "原图/2026-11-13/280104948_03.jpg",
+    "title": "红橘子",
+    "post_id": "280104948",
+    "received": null,
+    "published": "2026-11-13 18:44",
+    "sha256": "7eb3204ed0cbe804d61de34b66690415005dc8c7e8584dd184c0699df5dffea9",
+    "duplicate_of": null,
+    "header": "红橘子5.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红橘子",
+      "series": "5.0",
+      "sport": "足球",
+      "raw": "009 让平 010 胜",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4430,
+      "odds": null,
+      "printed": "红橘子",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280104948_03",
+      "images": [
+        "280104948_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红橘子5.0",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7eb3204ed0cbe804d61de34b66690415005dc8c7e8584dd184c0699df5dffea9",
+    "plans": [
+      {
+        "group": "红橘子",
+        "series": "5.0",
+        "sport": "足球",
+        "raw": "009 让平 010 胜",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4430,
+        "odds": null,
+        "printed": "红橘子",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "image": {
+    "id": "279948821_03",
+    "group": "聚焦.足球",
+    "series": "4倍",
+    "path": "原图/2026-11-13/279948821_03.jpg",
+    "title": "聚焦，mvp竞技",
+    "post_id": "279948821",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "4c07fe379bc85ab16fe98a579ecd95f064709cffd59a1f846c1ef5fd8dcc2197",
+    "duplicate_of": null,
+    "header": "聚焦.足球 4倍",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "聚焦.足球",
+      "series": "4倍",
+      "sport": "足球",
+      "raw": "5006平5010胜",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4020,
+      "odds": null,
+      "printed": "聚焦.足球",
+      "unclear": [],
+      "id": "279948821_03",
+      "images": [
+        "279948821_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "聚焦.足球 4倍",
+    "today": [
+      "11月13日 | 5006平5010胜 | 1000 | 4020 | 聚焦，足球"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "5006平5010胜",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4020.0,
+      "odds": null,
+      "printed": "聚焦,足球",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "4c07fe379bc85ab16fe98a579ecd95f064709cffd59a1f846c1ef5fd8dcc2197",
+    "plans": [
+      {
+        "group": "聚焦.足球",
+        "series": "4倍",
+        "sport": "足球",
+        "raw": "5006平5010胜",
+        "legs": [
+          {
+            "number": "006",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "平",
+            "odds": null
+          },
+          {
+            "number": "010",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4020,
+        "odds": null,
+        "printed": "聚焦.足球",
+        "unclear": []
+      }
+    ]
+  }
+}

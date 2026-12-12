@@ -1,0 +1,154 @@
+{
+  "image": {
+    "id": "280104961_02",
+    "group": "阳光里",
+    "series": "4.0",
+    "path": "原图/2026-11-13/280104961_02.jpg",
+    "title": "阳光里",
+    "post_id": "280104961",
+    "received": null,
+    "published": "2026-11-13 18:44",
+    "sha256": "b72d4301106072566f9d76b705bceb51cc3a2739b5662f2158342331465b464c",
+    "duplicate_of": null,
+    "header": "10月08日 | 004平 | 003负 | 1000 | 4820 | ］",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "阳光里",
+      "series": "4.0",
+      "sport": "足球",
+      "raw": "009 让平 010 胜",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4440,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280104961_02",
+      "images": [
+        "280104961_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "10月08日 | 004平 | 003负 | 1000 | 4820 | ］",
+    "today": [
+      "11月13日 | 009让平 010胜 | 1000 | 4440"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "009让平010胜",
+      "legs": [
+        {
+          "number": "009",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4440.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "b72d4301106072566f9d76b705bceb51cc3a2739b5662f2158342331465b464c",
+    "plans": [
+      {
+        "group": "阳光里",
+        "series": "4.0",
+        "sport": "足球",
+        "raw": "009 让平 010 胜",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4440,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

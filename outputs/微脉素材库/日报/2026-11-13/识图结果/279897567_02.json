@@ -1,0 +1,136 @@
+{
+  "image": {
+    "id": "279897567_02",
+    "group": "策划团队",
+    "series": "10倍王炸",
+    "path": "原图/2026-11-13/279897567_02.jpg",
+    "title": "策划",
+    "post_id": "279897567",
+    "received": null,
+    "published": "2026-11-13 15:48",
+    "sha256": "06bc19074a51fb3f5cf8a698aace693fda83a0fe1ca653dc219f0c0d5fab148e",
+    "duplicate_of": null,
+    "header": "策划团队",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "策划团队",
+      "series": "10倍王炸",
+      "sport": "足球",
+      "raw": "006 让平 007 3球",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "3球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 12200,
+      "odds": null,
+      "printed": "策划分析师",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279897567_02",
+      "images": [
+        "279897567_02",
+        "280110708_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "279897567_02",
+          "published": "2026-11-13 15:48",
+          "shown_stake": 1000,
+          "shown_amount": 12200,
+          "odds": null
+        },
+        {
+          "id": "280110708_02",
+          "published": "2026-11-13 21:03",
+          "shown_stake": 1000,
+          "shown_amount": 12200,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "策划团队",
+    "today": [
+      "11月13日 | 001平 | 007的2球 | 1000 | 10440 | 策划分析师",
+      "11月13日 | 006让平 | 007的3球 | 1000 | 12200 | 策划分析师"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "06bc19074a51fb3f5cf8a698aace693fda83a0fe1ca653dc219f0c0d5fab148e",
+    "plans": [
+      {
+        "group": "策划团队",
+        "series": "10倍王炸",
+        "sport": "足球",
+        "raw": "006 让平 007 3球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 12200,
+        "odds": null,
+        "printed": "策划分析师",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

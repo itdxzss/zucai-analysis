@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "279950150_04",
+    "group": "福地",
+    "series": "比分",
+    "path": "原图/2026-11-13/279950150_04.png",
+    "title": "福地系列，期待🥰",
+    "post_id": "279950150",
+    "received": null,
+    "published": "2026-11-13 15:48",
+    "sha256": "2b9a90bbdd4351f1087a3dff63efb3488d8b1b08c62b7eea3ad02621d5a46bf7",
+    "duplicate_of": null,
+    "header": "福地比分",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "福地",
+      "series": "比分",
+      "sport": "足球",
+      "raw": "007 2:0/4:0",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "2:0/4:0",
+          "main": [
+            [
+              "CRS",
+              "2:0"
+            ],
+            [
+              "CRS",
+              "4:0"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4350,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279950150_04",
+      "images": [
+        "279950150_04",
+        "280110704_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "279950150_04",
+          "published": "2026-11-13 15:48",
+          "shown_stake": 1000,
+          "shown_amount": 4350,
+          "odds": null
+        },
+        {
+          "id": "280110704_04",
+          "published": "2026-11-13 21:03",
+          "shown_stake": 1000,
+          "shown_amount": 4350,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "福地比分",
+    "today": [
+      "11月13日 | 007斯洛伐克gS法罗群岛 | 2比0和4比0 | 1000 | 4350"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2b9a90bbdd4351f1087a3dff63efb3488d8b1b08c62b7eea3ad02621d5a46bf7",
+    "plans": [
+      {
+        "group": "福地",
+        "series": "比分",
+        "sport": "足球",
+        "raw": "007 2:0/4:0",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "2:0/4:0",
+            "main": [
+              [
+                "CRS",
+                "2:0"
+              ],
+              [
+                "CRS",
+                "4:0"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4350,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

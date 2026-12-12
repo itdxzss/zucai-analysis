@@ -1,0 +1,126 @@
+{
+  "image": {
+    "id": "280104963_01",
+    "group": "德莱文",
+    "series": "体育",
+    "path": "原图/2026-11-13/280104963_01.jpg",
+    "title": "德莱文",
+    "post_id": "280104963",
+    "received": null,
+    "published": "2026-11-13 18:44",
+    "sha256": "f796d798f8ac6212e2f4f32ff20c94106c87993cf348138047f6ce347e57b545",
+    "duplicate_of": null,
+    "header": "德莱文体育",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "德莱文",
+      "series": "体育",
+      "sport": "足球",
+      "raw": "004 3、4球 008 负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2821,
+      "odds": null,
+      "printed": "德莱文",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280104963_01",
+      "images": [
+        "280104963_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "德莱文体育",
+    "today": [
+      "11月13日 | 004三四球008负 | 1000 | 2821 | 德莱文"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f796d798f8ac6212e2f4f32ff20c94106c87993cf348138047f6ce347e57b545",
+    "plans": [
+      {
+        "group": "德莱文",
+        "series": "体育",
+        "sport": "足球",
+        "raw": "004 3、4球 008 负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2821,
+        "odds": null,
+        "printed": "德莱文",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

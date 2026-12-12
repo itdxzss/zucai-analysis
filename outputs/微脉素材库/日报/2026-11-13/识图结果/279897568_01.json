@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "279897568_01",
+    "group": "江城子",
+    "series": "三四球",
+    "path": "原图/2026-11-13/279897568_01.jpg",
+    "title": "江城子",
+    "post_id": "279897568",
+    "received": null,
+    "published": "2026-11-13 15:48",
+    "sha256": "2fbcb13ca1b237eeae0967a38b6412da33f95abc701e2b3fc4dd1a7f71652dfa",
+    "duplicate_of": null,
+    "header": "江城子",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "江城子",
+      "series": "三四球",
+      "sport": "足球",
+      "raw": "002 3、4球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2430,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279897568_01",
+      "images": [
+        "279897568_01",
+        "279955874_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "279897568_01",
+          "published": "2026-11-13 15:48",
+          "shown_stake": 1000,
+          "shown_amount": 2430,
+          "odds": null
+        },
+        {
+          "id": "279955874_01",
+          "published": "2026-11-13 21:03",
+          "shown_stake": 1000,
+          "shown_amount": 2430,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "江城子",
+    "today": [
+      "11月13日 | 002三四球 | 1000 | 2430"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2fbcb13ca1b237eeae0967a38b6412da33f95abc701e2b3fc4dd1a7f71652dfa",
+    "plans": [
+      {
+        "group": "江城子",
+        "series": "三四球",
+        "sport": "足球",
+        "raw": "002 3、4球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2430,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

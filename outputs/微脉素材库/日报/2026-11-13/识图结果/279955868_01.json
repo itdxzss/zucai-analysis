@@ -1,0 +1,154 @@
+{
+  "image": {
+    "id": "279955868_01",
+    "group": "黄渤",
+    "series": "高赔",
+    "path": "原图/2026-11-13/279955868_01.jpg",
+    "title": "黄渤",
+    "post_id": "279955868",
+    "received": null,
+    "published": "2026-11-13 21:03",
+    "sha256": "9006ddfc58d2aa0891bcd427dad9268cf3801437282e7d759c7b4bd1a1f76d41",
+    "duplicate_of": null,
+    "header": "【黄渤】高赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "黄渤",
+      "series": "高赔",
+      "sport": "足球",
+      "raw": "003 平负 008 平平",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "平负",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "平平",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 23600,
+      "odds": null,
+      "printed": "黄渤",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279955868_01",
+      "images": [
+        "279955868_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 21:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "【黄渤】高赔",
+    "today": [
+      "11月13日 | 003平负008平平 | 1000 | 23600 | 黄渤"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003平负008平平",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平负",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 23600.0,
+      "odds": null,
+      "printed": "黄渤",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "9006ddfc58d2aa0891bcd427dad9268cf3801437282e7d759c7b4bd1a1f76d41",
+    "plans": [
+      {
+        "group": "黄渤",
+        "series": "高赔",
+        "sport": "足球",
+        "raw": "003 平负 008 平平",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "平负",
+            "main": [
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "平平",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 23600,
+        "odds": null,
+        "printed": "黄渤",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

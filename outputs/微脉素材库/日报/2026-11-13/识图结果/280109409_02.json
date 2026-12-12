@@ -1,0 +1,71 @@
+{
+  "image": {
+    "id": "280109409_02",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-13/280109409_02.jpg",
+    "title": "牛总2，金迪，衡樾，世家",
+    "post_id": "280109409",
+    "received": null,
+    "published": "2026-11-13 20:10",
+    "sha256": "a39aff343df174453cca3b74d081a4b41d80becf15c1a7a35f95b651209580a4",
+    "duplicate_of": null,
+    "header": "金迪体育",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "来源系列需核实"
+  ],
+  "status": "待人工",
+  "vision": {
+    "header": "金迪体育",
+    "today": [
+      "11月13日 | 002胜010胜 | 1000 | 3000 | 金迪体育"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002胜010胜",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3000.0,
+      "odds": null,
+      "printed": "金迪体育",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "a39aff343df174453cca3b74d081a4b41d80becf15c1a7a35f95b651209580a4",
+    "plans": [],
+    "pending": "来源系列需核实"
+  }
+}

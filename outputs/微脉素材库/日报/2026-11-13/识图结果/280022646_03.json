@@ -1,0 +1,124 @@
+{
+  "image": {
+    "id": "280022646_03",
+    "group": "连润",
+    "series": "足球2.0",
+    "path": "原图/2026-11-13/280022646_03.jpg",
+    "title": "连润",
+    "post_id": "280022646",
+    "received": null,
+    "published": "2026-11-13 16:32",
+    "sha256": "38c3825dee0b9342d9b41563812501a6bfb6f161a9eb8b9783cd34b6a4140168",
+    "duplicate_of": null,
+    "header": "连润足球 | 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "连润",
+      "series": "足球2.0",
+      "sport": "足球",
+      "raw": "005 负负 009 胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "负负",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 2.077,
+      "printed": "？？？",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280022646_03",
+      "images": [
+        "280022646_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 16:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "连润足球 | 2.0",
+    "today": [
+      "11.13 | 005负负/009胜 | 2.077 | ？？ | ？"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "38c3825dee0b9342d9b41563812501a6bfb6f161a9eb8b9783cd34b6a4140168",
+    "plans": [
+      {
+        "group": "连润",
+        "series": "足球2.0",
+        "sport": "足球",
+        "raw": "005 负负 009 胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "负负",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 2.077,
+        "printed": "？？？",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

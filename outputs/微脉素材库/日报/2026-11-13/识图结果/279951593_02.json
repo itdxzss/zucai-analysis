@@ -1,0 +1,102 @@
+{
+  "image": {
+    "id": "279951593_02",
+    "group": "老球迷",
+    "series": "总进球",
+    "path": "原图/2026-11-13/279951593_02.jpg",
+    "title": "老球迷",
+    "post_id": "279951593",
+    "received": null,
+    "published": "2026-11-13 17:33",
+    "sha256": "e43e0974f183aa8b6fb93fe1150fa1f9db6e534d2fb3345865b0b84492234a94",
+    "duplicate_of": null,
+    "header": "老球迷总进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "老球迷",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "004 3、4球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1990,
+      "odds": null,
+      "printed": "要中",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279951593_02",
+      "images": [
+        "279951593_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "老球迷总进球",
+    "today": [
+      "11月13日 | 004 | 3.4球 | 1000 | 1990 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e43e0974f183aa8b6fb93fe1150fa1f9db6e534d2fb3345865b0b84492234a94",
+    "plans": [
+      {
+        "group": "老球迷",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "004 3、4球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1990,
+        "odds": null,
+        "printed": "要中",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

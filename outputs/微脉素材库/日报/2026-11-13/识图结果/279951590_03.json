@@ -1,0 +1,154 @@
+{
+  "image": {
+    "id": "279951590_03",
+    "group": "小闫甄选",
+    "series": "足球5.0",
+    "path": "原图/2026-11-13/279951590_03.jpg",
+    "title": "小闫甄选",
+    "post_id": "279951590",
+    "received": null,
+    "published": "2026-11-13 17:33",
+    "sha256": "1f07e6166bdc0d7ba91b128e94f293a68a965829b42c76bee35adf7e1fc5e2c3",
+    "duplicate_of": null,
+    "header": "定球5.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小闫甄选",
+      "series": "足球5.0",
+      "sport": "足球",
+      "raw": "002 平 009 胜胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5615,
+      "odds": null,
+      "printed": "小闫",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279951590_03",
+      "images": [
+        "279951590_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "定球5.0",
+    "today": [
+      "11.13 | 5002平5009胜胜 | 1000 | 5615 | 小闫"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "5002平5009胜胜",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5615.0,
+      "odds": null,
+      "printed": "小闫",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "1f07e6166bdc0d7ba91b128e94f293a68a965829b42c76bee35adf7e1fc5e2c3",
+    "plans": [
+      {
+        "group": "小闫甄选",
+        "series": "足球5.0",
+        "sport": "足球",
+        "raw": "002 平 009 胜胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5615,
+        "odds": null,
+        "printed": "小闫",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

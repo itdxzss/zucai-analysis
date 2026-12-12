@@ -1,0 +1,134 @@
+{
+  "image": {
+    "id": "279950142_04",
+    "group": "辉煌",
+    "series": "3.0",
+    "path": "原图/2026-11-13/279950142_04.jpg",
+    "title": "辉煌",
+    "post_id": "279950142",
+    "received": null,
+    "published": "2026-11-13 15:48",
+    "sha256": "94a989e1e557c56d44ef278354daef2f65c4ba309381e6dba32795bf8869a18c",
+    "duplicate_of": null,
+    "header": "•.",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "辉煌",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "006 双平 008 2、3球",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2762,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279950142_04",
+      "images": [
+        "279950142_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "•.",
+    "today": [
+      "11.13 | 006双Y | 008 2.3球 | 1000 | 2762"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "94a989e1e557c56d44ef278354daef2f65c4ba309381e6dba32795bf8869a18c",
+    "plans": [
+      {
+        "group": "辉煌",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "006 双平 008 2、3球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2762,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

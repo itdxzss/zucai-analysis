@@ -1,0 +1,71 @@
+{
+  "image": {
+    "id": "279899650_03",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-13/279899650_03.jpg",
+    "title": "小牛",
+    "post_id": "279899650",
+    "received": null,
+    "published": "2026-11-13 16:42",
+    "sha256": "71bc33b8109426ccd3c43d7680dc30d10af291468ac453ee0ccbdf882498dc17",
+    "duplicate_of": null,
+    "header": "Z0Z0/6/1 | 0UL半贝 | 006半肚 | 10000 | 20200",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "同表头系列待核"
+  ],
+  "status": "待人工",
+  "vision": {
+    "header": "Z0Z0/6/1 | 0UL半贝 | 006半肚 | 10000 | 20200",
+    "today": [
+      "2026/11/13 | 002平胜 | 003平负 | 10000 | 20000"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002平胜 | 003平负",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 20000.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "71bc33b8109426ccd3c43d7680dc30d10af291468ac453ee0ccbdf882498dc17",
+    "plans": [],
+    "pending": "同表头系列待核"
+  }
+}

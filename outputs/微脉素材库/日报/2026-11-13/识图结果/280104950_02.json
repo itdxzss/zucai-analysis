@@ -1,0 +1,154 @@
+{
+  "image": {
+    "id": "280104950_02",
+    "group": "天赐吉运",
+    "series": "5.0",
+    "path": "原图/2026-11-13/280104950_02.jpg",
+    "title": "天赐吉运",
+    "post_id": "280104950",
+    "received": null,
+    "published": "2026-11-13 18:44",
+    "sha256": "4d78e5d28898dadc6a2c0fffbd0c446cfe6e710ddafb5462ccb04db21760ef00",
+    "duplicate_of": null,
+    "header": "天赐吉运5.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "天赐吉运",
+      "series": "5.0",
+      "sport": "足球",
+      "raw": "008 让胜 010 让负",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5745,
+      "odds": null,
+      "printed": "天赐吉运",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280104950_02",
+      "images": [
+        "280104950_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "天赐吉运5.0",
+    "today": [
+      "11月13日 | 008让胜 | 010让负 | 1000 | 5745 | 天赐吉运"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "008让胜 | 010让负",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5745.0,
+      "odds": null,
+      "printed": "天赐吉运",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "4d78e5d28898dadc6a2c0fffbd0c446cfe6e710ddafb5462ccb04db21760ef00",
+    "plans": [
+      {
+        "group": "天赐吉运",
+        "series": "5.0",
+        "sport": "足球",
+        "raw": "008 让胜 010 让负",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5745,
+        "odds": null,
+        "printed": "天赐吉运",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

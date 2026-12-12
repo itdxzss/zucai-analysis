@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "279953149_05",
+    "group": "任姓小姐姐",
+    "series": "10.0抄底",
+    "path": "原图/2026-11-13/279953149_05.jpg",
+    "title": "任姓小姐姐",
+    "post_id": "279953149",
+    "received": null,
+    "published": "2026-11-13 18:44",
+    "sha256": "59897c61455395da9a920d7598797e4795b953c39bfb8e31f1b7337e2616d0ee",
+    "duplicate_of": null,
+    "header": "姓",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "任姓小姐姐",
+      "series": "10.0抄底",
+      "sport": "足球",
+      "raw": "002 平 005 让平",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 10890,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "note": "按图片表头标示的报价基数记录，非实际投入。",
+      "id": "279953149_05",
+      "images": [
+        "279953149_05"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "姓",
+    "today": [
+      "11月13日 | 002平005让平 | 10890 | 原单间隔21期"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "59897c61455395da9a920d7598797e4795b953c39bfb8e31f1b7337e2616d0ee",
+    "plans": [
+      {
+        "group": "任姓小姐姐",
+        "series": "10.0抄底",
+        "sport": "足球",
+        "raw": "002 平 005 让平",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 10890,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "按图片表头标示的报价基数记录，非实际投入。"
+      }
+    ]
+  }
+}

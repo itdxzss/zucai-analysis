@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "280022652_02",
+    "group": "木易",
+    "series": "低赔",
+    "path": "原图/2026-11-13/280022652_02.jpg",
+    "title": "木易",
+    "post_id": "280022652",
+    "received": null,
+    "published": "2026-11-13 16:32",
+    "sha256": "3b384214b4b050372d6e39573ebae336410377ca1c60359d728c83dc08457d92",
+    "duplicate_of": null,
+    "header": "木易低赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "木易",
+      "series": "低赔",
+      "sport": "足球",
+      "raw": "005 负负 009 胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "负负",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2060,
+      "odds": null,
+      "printed": "收米",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280022652_02",
+      "images": [
+        "280022652_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 16:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "木易低赔",
+    "today": [
+      "11月13日 | 005塞尔维亚 | 负负 | 009荷兰 | 胜 | 1000 | 2060 | 收米"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3b384214b4b050372d6e39573ebae336410377ca1c60359d728c83dc08457d92",
+    "plans": [
+      {
+        "group": "木易",
+        "series": "低赔",
+        "sport": "足球",
+        "raw": "005 负负 009 胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "负负",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2060,
+        "odds": null,
+        "printed": "收米",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

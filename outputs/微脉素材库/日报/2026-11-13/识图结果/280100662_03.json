@@ -1,0 +1,75 @@
+{
+  "image": {
+    "id": "280100662_03",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-13/280100662_03.jpg",
+    "title": "云计算，红中",
+    "post_id": "280100662",
+    "received": null,
+    "published": "2026-11-13 17:23",
+    "sha256": "4f1a97992ecaee8d1e0a6036728beb6c86b1268c5e3df674898ec359ec47ad74",
+    "duplicate_of": null,
+    "header": "9月16日 | 006胜016胜 | 1000 | 2020.00",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "核实系列或日期"
+  ],
+  "status": "待人工",
+  "vision": {
+    "header": "9月16日 | 006胜016胜 | 1000 | 2020.00",
+    "today": [
+      "11月13日 | 002双平007胜 | 1000 | 2000.00"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002双平007胜",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "4f1a97992ecaee8d1e0a6036728beb6c86b1268c5e3df674898ec359ec47ad74",
+    "plans": [],
+    "pending": "核实系列或日期"
+  }
+}

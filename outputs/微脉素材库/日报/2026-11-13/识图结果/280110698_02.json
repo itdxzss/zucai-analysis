@@ -1,0 +1,126 @@
+{
+  "image": {
+    "id": "280110698_02",
+    "group": "雷雷",
+    "series": "中赔3.0",
+    "path": "原图/2026-11-13/280110698_02.jpg",
+    "title": "雷雷",
+    "post_id": "280110698",
+    "received": null,
+    "published": "2026-11-13 21:03",
+    "sha256": "3d3f76b62ff6e01111a82a1c9c5e2c4eaf6fa449799e064254b190e5341abf71",
+    "duplicate_of": null,
+    "header": "雷雷",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "雷雷",
+      "series": "中赔3.0",
+      "sport": "足球",
+      "raw": "002 平/让平 007 让胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "平/让平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2914,
+      "odds": null,
+      "printed": "期待",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280110698_02",
+      "images": [
+        "280110698_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 21:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "雷雷",
+    "today": [
+      "11月13日 | 周五 | 002平/让平 | 007让胜 | 1000 | 2914 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3d3f76b62ff6e01111a82a1c9c5e2c4eaf6fa449799e064254b190e5341abf71",
+    "plans": [
+      {
+        "group": "雷雷",
+        "series": "中赔3.0",
+        "sport": "足球",
+        "raw": "002 平/让平 007 让胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平/让平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2914,
+        "odds": null,
+        "printed": "期待",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

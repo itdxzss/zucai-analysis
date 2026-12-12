@@ -1,0 +1,166 @@
+{
+  "image": {
+    "id": "280100655_03",
+    "group": "路哥",
+    "series": "说球3.0",
+    "path": "原图/2026-11-13/280100655_03.jpg",
+    "title": "路哥",
+    "post_id": "280100655",
+    "received": null,
+    "published": "2026-11-13 17:23",
+    "sha256": "92f735456e8d5b7f00b481044047d1f9d1a79ff86cb96c6c0e25448bd86597c4",
+    "duplicate_of": null,
+    "header": "路哥说球3.0推荐",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "路哥",
+      "series": "说球3.0",
+      "sport": "足球",
+      "raw": "005 3、4球 008 负",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2820,
+      "odds": null,
+      "printed": "路哥",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280100655_03",
+      "images": [
+        "280100655_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:23",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "路哥说球3.0推荐",
+    "today": [
+      "11.13日 | 5005场3.4球5008负 | 1000 | 2820 | 路哥"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "5005场3.4球5008负",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "3.4球",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2820.0,
+      "odds": null,
+      "printed": "路哥",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "92f735456e8d5b7f00b481044047d1f9d1a79ff86cb96c6c0e25448bd86597c4",
+    "plans": [
+      {
+        "group": "路哥",
+        "series": "说球3.0",
+        "sport": "足球",
+        "raw": "005 3、4球 008 负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2820,
+        "odds": null,
+        "printed": "路哥",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

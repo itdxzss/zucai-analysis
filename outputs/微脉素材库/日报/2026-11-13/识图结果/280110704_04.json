@@ -1,0 +1,64 @@
+{
+  "image": {
+    "id": "280110704_04",
+    "group": "福地",
+    "series": "比分",
+    "path": "原图/2026-11-13/280110704_04.jpg",
+    "title": "福地",
+    "post_id": "280110704",
+    "received": null,
+    "published": "2026-11-13 21:03",
+    "sha256": "2b11b9973159d95afdc27d0174e1c4220e6566f042217ae9e7aa79f1a26f9831",
+    "duplicate_of": null,
+    "header": "福地比分",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "福地比分",
+    "today": [
+      "11月13日 | 007斯洛伐克7S法罗群岛 | 2比0和4比0 | 1000 | 4350"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2b11b9973159d95afdc27d0174e1c4220e6566f042217ae9e7aa79f1a26f9831",
+    "plans": [
+      {
+        "group": "福地",
+        "series": "比分",
+        "sport": "足球",
+        "raw": "007 2:0/4:0",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "2:0/4:0",
+            "main": [
+              [
+                "CRS",
+                "2:0"
+              ],
+              [
+                "CRS",
+                "4:0"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4350,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  },
+  "reference": "279950150_04"
+}

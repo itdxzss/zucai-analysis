@@ -1,0 +1,177 @@
+{
+  "image": {
+    "id": "279898174_02",
+    "group": "东升竞彩",
+    "series": "足球3.0",
+    "path": "原图/2026-11-13/279898174_02.jpg",
+    "title": "东升",
+    "post_id": "279898174",
+    "received": null,
+    "published": "2026-11-13 16:01",
+    "sha256": "0674877725be9dc481859c7440aa32ce796837d13c7a83041eecf72002c9b0aa",
+    "duplicate_of": null,
+    "header": "东升竞彩",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "东升竞彩",
+      "series": "足球3.0",
+      "sport": "足球",
+      "raw": "002-23球/005-34球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "2 3",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "3 4",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3378,
+      "odds": null,
+      "printed": "祝中",
+      "unclear": [],
+      "id": "279898174_02",
+      "images": [
+        "279898174_02",
+        "279955877_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 16:01",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "东升竞彩",
+    "today": [
+      "11月13日 | 002-23球/005-34球 | 1000 | 3378 | 祝中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002-23球/005-34球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "23球",
+          "odds": null
+        },
+        {
+          "number": "005",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "34球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3378.0,
+      "odds": null,
+      "printed": "祝中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "0674877725be9dc481859c7440aa32ce796837d13c7a83041eecf72002c9b0aa",
+    "plans": [
+      {
+        "group": "东升竞彩",
+        "series": "足球3.0",
+        "sport": "足球",
+        "raw": "002-23球/005-34球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "2 3",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "3 4",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3378,
+        "odds": null,
+        "printed": "祝中",
+        "unclear": []
+      }
+    ]
+  }
+}

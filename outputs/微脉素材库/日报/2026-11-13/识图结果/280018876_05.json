@@ -1,0 +1,154 @@
+{
+  "image": {
+    "id": "280018876_05",
+    "group": "传奇梅西",
+    "series": "进球",
+    "path": "原图/2026-11-13/280018876_05.jpg",
+    "title": "传奇梅西",
+    "post_id": "280018876",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "4f0c5dc232454b142489fd1abcf2afdb78d8833d56f1a2ae93647761a6c83478",
+    "duplicate_of": null,
+    "header": "valhyoy",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "传奇梅西",
+      "series": "进球",
+      "sport": "足球",
+      "raw": "008 3球 009 3球",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "3球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "3球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 12592,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280018876_05",
+      "images": [
+        "280018876_05"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "valhyoy",
+    "today": [
+      "11.13 | 008/3球 | 009/3球 | 1000 | 12592"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "008/3球 | 009/3球",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "3球",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "3球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 12592.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "4f0c5dc232454b142489fd1abcf2afdb78d8833d56f1a2ae93647761a6c83478",
+    "plans": [
+      {
+        "group": "传奇梅西",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "008 3球 009 3球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 12592,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "image": {
+    "id": "279894611_03",
+    "group": "红前串",
+    "series": "3.0",
+    "path": "原图/2026-11-13/279894611_03.jpg",
+    "title": "红豆，红前串",
+    "post_id": "279894611",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "5be78915dcd1f5997159c9496afa1fe3f441d225f50f7701ed5f73fcce379d60",
+    "duplicate_of": null,
+    "header": "眼邊光歲",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红前串",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "003 3.4球 005负负",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "3.4球",
+          "odds": null
+        },
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3550,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "id": "279894611_03",
+      "images": [
+        "279894611_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "眼邊光歲",
+    "today": [
+      "11.13 | 003 3.4球 005负负 | 1000 | 3550"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "5be78915dcd1f5997159c9496afa1fe3f441d225f50f7701ed5f73fcce379d60",
+    "plans": [
+      {
+        "group": "红前串",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "003 3.4球 005负负",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "selection": "3.4球",
+            "odds": null
+          },
+          {
+            "number": "005",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负负",
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3550,
+        "odds": null,
+        "printed": null,
+        "unclear": []
+      }
+    ]
+  }
+}

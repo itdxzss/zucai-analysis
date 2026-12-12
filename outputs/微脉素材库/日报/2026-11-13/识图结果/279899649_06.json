@@ -1,0 +1,154 @@
+{
+  "image": {
+    "id": "279899649_06",
+    "group": "帽子戏法",
+    "series": "3.0",
+    "path": "原图/2026-11-13/279899649_06.jpg",
+    "title": "财道，金项链，帽子戏法，冰糖葫芦",
+    "post_id": "279899649",
+    "received": null,
+    "published": "2026-11-13 16:42",
+    "sha256": "ad4698870adb55e7bb22b117e4e93f2ff5ce4333f29d24cbad3874aa92a6edcd",
+    "duplicate_of": null,
+    "header": "帽子戏法3.D | 祝启",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "帽子戏法",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "009 让胜 010 胜",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3040,
+      "odds": null,
+      "printed": "祝红",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279899649_06",
+      "images": [
+        "279899649_06"
+      ],
+      "received": null,
+      "published": "2026-11-13 16:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "帽子戏法3.D | 祝启",
+    "today": [
+      "11.13 | 009让胜 | 010胜 | 1000 | 3040 | 祝红"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "009让胜 | 010胜",
+      "legs": [
+        {
+          "number": "009",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3040.0,
+      "odds": null,
+      "printed": "祝红",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "ad4698870adb55e7bb22b117e4e93f2ff5ce4333f29d24cbad3874aa92a6edcd",
+    "plans": [
+      {
+        "group": "帽子戏法",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "009 让胜 010 胜",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3040,
+        "odds": null,
+        "printed": "祝红",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

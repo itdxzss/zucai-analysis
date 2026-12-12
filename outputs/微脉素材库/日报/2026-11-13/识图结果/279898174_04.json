@@ -1,0 +1,117 @@
+{
+  "image": {
+    "id": "279898174_04",
+    "group": "东升竞彩",
+    "series": "半全场2.0",
+    "path": "原图/2026-11-13/279898174_04.jpg",
+    "title": "东升",
+    "post_id": "279898174",
+    "received": null,
+    "published": "2026-11-13 16:01",
+    "sha256": "264b905bc2d22ea1e26090e73f4ad234cc663c22a249ece2c4a81a9234d6d16d",
+    "duplicate_of": null,
+    "header": "东升竞彩会配2。",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "东升竞彩",
+      "series": "半全场2.0",
+      "sport": "足球",
+      "raw": "007/胜胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1700,
+      "odds": null,
+      "printed": "祝中",
+      "unclear": [],
+      "id": "279898174_04",
+      "images": [
+        "279898174_04",
+        "279955877_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 16:01",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "东升竞彩会配2。",
+    "today": [
+      "11月13日 | 007/胜胜 | 1000 | 1700 | 祝中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007/胜胜",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1700.0,
+      "odds": null,
+      "printed": "祝中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "264b905bc2d22ea1e26090e73f4ad234cc663c22a249ece2c4a81a9234d6d16d",
+    "plans": [
+      {
+        "group": "东升竞彩",
+        "series": "半全场2.0",
+        "sport": "足球",
+        "raw": "007/胜胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1700,
+        "odds": null,
+        "printed": "祝中",
+        "unclear": []
+      }
+    ]
+  }
+}

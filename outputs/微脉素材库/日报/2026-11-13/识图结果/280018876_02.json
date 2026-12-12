@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "280018876_02",
+    "group": "传奇梅西",
+    "series": "单关",
+    "path": "原图/2026-11-13/280018876_02.jpg",
+    "title": "传奇梅西",
+    "post_id": "280018876",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "b47de030a4768242c9236b0468d65485ac58c797452dfe76469875ca47deeffc",
+    "duplicate_of": null,
+    "header": "梅西 | 单关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "传奇梅西",
+      "series": "单关",
+      "sport": "足球",
+      "raw": "003 平负",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "平负",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4300,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280018876_02",
+      "images": [
+        "280018876_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "梅西 | 单关",
+    "today": [
+      "11.13 | 003平负 | 1000 | 4300"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003平负",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4300.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "b47de030a4768242c9236b0468d65485ac58c797452dfe76469875ca47deeffc",
+    "plans": [
+      {
+        "group": "传奇梅西",
+        "series": "单关",
+        "sport": "足球",
+        "raw": "003 平负",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "平负",
+            "main": [
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4300,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

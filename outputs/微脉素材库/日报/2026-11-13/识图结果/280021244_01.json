@@ -1,0 +1,102 @@
+{
+  "image": {
+    "id": "280021244_01",
+    "group": "启航",
+    "series": "总进球",
+    "path": "原图/2026-11-13/280021244_01.jpg",
+    "title": "启航",
+    "post_id": "280021244",
+    "received": null,
+    "published": "2026-11-13 15:48",
+    "sha256": "57c35169bf15d0557a83f53ad985bc2703fca3fb1a5785cfe01be8bb488dddb1",
+    "duplicate_of": null,
+    "header": "烏航",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "启航",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "004 3、4球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1990,
+      "odds": null,
+      "printed": "启航",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280021244_01",
+      "images": [
+        "280021244_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "烏航",
+    "today": [
+      "11.13 | 004 | 3.4球 | 1000 | 1990 | 启航"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "57c35169bf15d0557a83f53ad985bc2703fca3fb1a5785cfe01be8bb488dddb1",
+    "plans": [
+      {
+        "group": "启航",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "004 3、4球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1990,
+        "odds": null,
+        "printed": "启航",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

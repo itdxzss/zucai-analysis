@@ -1,0 +1,124 @@
+{
+  "image": {
+    "id": "280018879_02",
+    "group": "猴子俱乐部",
+    "series": "3.0",
+    "path": "原图/2026-11-13/280018879_02.jpg",
+    "title": "猴子",
+    "post_id": "280018879",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "901aa13e9bd936ab9d6fdde92a6d98629fc92c1e6448eeb0d64a5496dca6deb8",
+    "duplicate_of": null,
+    "header": "猴子",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "猴子俱乐部",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "003 保加利亚负 011 哥伦比亚 2球3球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "011",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2球3球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2565,
+      "odds": null,
+      "printed": "猴子足球篮球",
+      "unclear": [],
+      "id": "280018879_02",
+      "images": [
+        "280018879_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "猴子",
+    "today": [
+      "11月13 | 五 | 003 保加利亚负 | 011 哥伦比亚 2球3球 | 1000 | 2565 | 猴子足球盥球"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "901aa13e9bd936ab9d6fdde92a6d98629fc92c1e6448eeb0d64a5496dca6deb8",
+    "plans": [
+      {
+        "group": "猴子俱乐部",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "003 保加利亚负 011 哥伦比亚 2球3球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          },
+          {
+            "number": "011",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "2球3球",
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2565,
+        "odds": null,
+        "printed": "猴子足球篮球",
+        "unclear": []
+      }
+    ]
+  }
+}

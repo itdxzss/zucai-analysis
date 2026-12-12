@@ -1,0 +1,71 @@
+{
+  "image": {
+    "id": "280104956_02",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-13/280104956_02.jpg",
+    "title": "亮剑",
+    "post_id": "280104956",
+    "received": null,
+    "published": "2026-11-13 18:44",
+    "sha256": "300f0d5ce93c0ec9339e978d56aba81f52700ae51df278faf21ae6f29babbf21",
+    "duplicate_of": null,
+    "header": "8月23日 | 021计份 | 1000 | 2285",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "来源系列需核实"
+  ],
+  "status": "待人工",
+  "vision": {
+    "header": "8月23日 | 021计份 | 1000 | 2285",
+    "today": [
+      "11月13日 | 003负. | 006让负 | 1000 | 2160 | 亮剑"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003负. | 006让负",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "006",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2160.0,
+      "odds": null,
+      "printed": "亮剑",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "300f0d5ce93c0ec9339e978d56aba81f52700ae51df278faf21ae6f29babbf21",
+    "plans": [],
+    "pending": "来源系列需核实"
+  }
+}

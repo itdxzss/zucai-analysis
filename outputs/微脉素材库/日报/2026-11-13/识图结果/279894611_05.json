@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "279894611_05",
+    "group": "红前串",
+    "series": "进",
+    "path": "原图/2026-11-13/279894611_05.jpg",
+    "title": "红豆，红前串",
+    "post_id": "279894611",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "0fb940009d60d89d7e7bc8e2ffdaec60cbe76bd03a7be3875b77f64aa31af183",
+    "duplicate_of": null,
+    "header": "红前串选",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红前串",
+      "series": "进",
+      "sport": "足球",
+      "raw": "005 3.4球",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "3.4球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1920,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "id": "279894611_05",
+      "images": [
+        "279894611_05"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红前串选",
+    "today": [
+      "11.13 | 005 | 3.4球 | 1000 | 1920"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0fb940009d60d89d7e7bc8e2ffdaec60cbe76bd03a7be3875b77f64aa31af183",
+    "plans": [
+      {
+        "group": "红前串",
+        "series": "进",
+        "sport": "足球",
+        "raw": "005 3.4球",
+        "legs": [
+          {
+            "number": "005",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "selection": "3.4球",
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1920,
+        "odds": null,
+        "printed": null,
+        "unclear": []
+      }
+    ]
+  }
+}

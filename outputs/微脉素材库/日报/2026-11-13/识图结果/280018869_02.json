@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "280018869_02",
+    "group": "智能团队",
+    "series": "3.0",
+    "path": "原图/2026-11-13/280018869_02.jpg",
+    "title": "百亩良田，智能团队",
+    "post_id": "280018869",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "b47ce6789f9e2138ee38aca72b46b524a8f69e4d8e72484ab530899528c74692",
+    "duplicate_of": null,
+    "header": "智能团队",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "智能团队",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "008 负 010 胜胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3000,
+      "odds": null,
+      "printed": "马到成功",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280018869_02",
+      "images": [
+        "280018869_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "智能团队",
+    "today": [
+      "11月13号 | 008负 | 010胜胜 | 1000 | 3000 | 马到成功"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b47ce6789f9e2138ee38aca72b46b524a8f69e4d8e72484ab530899528c74692",
+    "plans": [
+      {
+        "group": "智能团队",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "008 负 010 胜胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3000,
+        "odds": null,
+        "printed": "马到成功",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "image": {
+    "id": "280110700_01",
+    "group": "行者",
+    "series": "3.0",
+    "path": "原图/2026-11-13/280110700_01.jpg",
+    "title": "行者，当家的",
+    "post_id": "280110700",
+    "received": null,
+    "published": "2026-11-13 21:03",
+    "sha256": "0f020c496746434ccafdb0093952a527adcad32460e9bad380e5e3d61f845c10",
+    "duplicate_of": null,
+    "header": "行者 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "行者 | 3.0",
+    "today": [
+      "11月13日 | 002让负/006胜 | 1000 | 3260 | 期待"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002让负/006胜",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3260.0,
+      "odds": null,
+      "printed": "期待",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "0f020c496746434ccafdb0093952a527adcad32460e9bad380e5e3d61f845c10",
+    "plans": [
+      {
+        "group": "行者",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "002 让负 006 胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3260,
+        "odds": null,
+        "printed": "期待",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  },
+  "reference": "280021243_01"
+}

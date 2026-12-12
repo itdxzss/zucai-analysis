@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "280102044_01",
+    "group": "麒麟",
+    "series": "麒麟",
+    "path": "原图/2026-11-13/280102044_01.jpg",
+    "title": "麒麟",
+    "post_id": "280102044",
+    "received": null,
+    "published": "2026-11-13 17:47",
+    "sha256": "181e69d66559816d2b15257e7c7d785396c03382529775655b1fb80fa9d9f137",
+    "duplicate_of": null,
+    "header": "2026-9-5 | 22平&26平 | 1000 | 12070 | 2",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "麒麟",
+      "series": "麒麟",
+      "sport": "足球",
+      "raw": "008 让平 010 让平",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 9300,
+      "odds": null,
+      "printed": "保佑",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280102044_01",
+      "images": [
+        "280102044_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "2026-9-5 | 22平&26平 | 1000 | 12070 | 2",
+    "today": [
+      "2026-11-13 | 08让平&10让平 | 1000 | 9300 | 保佑"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "181e69d66559816d2b15257e7c7d785396c03382529775655b1fb80fa9d9f137",
+    "plans": [
+      {
+        "group": "麒麟",
+        "series": "麒麟",
+        "sport": "足球",
+        "raw": "008 让平 010 让平",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 9300,
+        "odds": null,
+        "printed": "保佑",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "image": {
+    "id": "279897572_06",
+    "group": "天赋吉运",
+    "series": "2.0",
+    "path": "原图/2026-11-13/279897572_06.jpg",
+    "title": "老湾吉运",
+    "post_id": "279897572",
+    "received": null,
+    "published": "2026-11-13 15:48",
+    "sha256": "39583429e6b12638d2dd05a746d5727c17686c7c24e01c74735fca863fd79244",
+    "duplicate_of": null,
+    "header": "tal",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "天赋吉运",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "002 2、3球 007 胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2250,
+      "odds": null,
+      "printed": "吉运来",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279897572_06",
+      "images": [
+        "279897572_06"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "tal",
+    "today": [
+      "11月13日 | 5002（2/3球）+5007胜 | 1000 | 2250 | 吉运来"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "39583429e6b12638d2dd05a746d5727c17686c7c24e01c74735fca863fd79244",
+    "plans": [
+      {
+        "group": "天赋吉运",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "002 2、3球 007 胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2250,
+        "odds": null,
+        "printed": "吉运来",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

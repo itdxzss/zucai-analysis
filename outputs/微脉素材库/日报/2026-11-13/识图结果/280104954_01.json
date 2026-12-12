@@ -1,0 +1,102 @@
+{
+  "image": {
+    "id": "280104954_01",
+    "group": "鹰眼",
+    "series": "2.3球",
+    "path": "原图/2026-11-13/280104954_01.jpg",
+    "title": "鹰眼",
+    "post_id": "280104954",
+    "received": null,
+    "published": "2026-11-13 18:44",
+    "sha256": "1cd8d101a4e0c200feb1afd916c668df292537b78580b3ef5203fe700ac65fcd",
+    "duplicate_of": null,
+    "header": "鹰眼2.3球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "鹰眼",
+      "series": "2.3球",
+      "sport": "足球",
+      "raw": "008 2、3球",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1730,
+      "odds": null,
+      "printed": "祝红",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280104954_01",
+      "images": [
+        "280104954_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "鹰眼2.3球",
+    "today": [
+      "11月13日 | 008 2.3球 | 1000 | 1730 | 祝红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "1cd8d101a4e0c200feb1afd916c668df292537b78580b3ef5203fe700ac65fcd",
+    "plans": [
+      {
+        "group": "鹰眼",
+        "series": "2.3球",
+        "sport": "足球",
+        "raw": "008 2、3球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1730,
+        "odds": null,
+        "printed": "祝红",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

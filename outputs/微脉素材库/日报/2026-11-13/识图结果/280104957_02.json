@@ -1,0 +1,102 @@
+{
+  "image": {
+    "id": "280104957_02",
+    "group": "上岸",
+    "series": "半全场",
+    "path": "原图/2026-11-13/280104957_02.jpg",
+    "title": "Miss张",
+    "post_id": "280104957",
+    "received": null,
+    "published": "2026-11-13 18:44",
+    "sha256": "1c3130b79b1f1c07cade37e2ee1a828d33d03810fe2daed72373d71b552dcb2c",
+    "duplicate_of": null,
+    "header": "上岸半全场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "上岸",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "006 平胜/平负",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "平胜/平负",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 273,
+      "odds": null,
+      "printed": "要中",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280104957_02",
+      "images": [
+        "280104957_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "上岸半全场",
+    "today": [
+      "11月13日 | 006平胜平负 | 100 | 273 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "1c3130b79b1f1c07cade37e2ee1a828d33d03810fe2daed72373d71b552dcb2c",
+    "plans": [
+      {
+        "group": "上岸",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "006 平胜/平负",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 273,
+        "odds": null,
+        "printed": "要中",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

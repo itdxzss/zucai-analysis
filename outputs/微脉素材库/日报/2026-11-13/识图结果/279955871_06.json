@@ -1,0 +1,60 @@
+{
+  "image": {
+    "id": "279955871_06",
+    "group": "老崔",
+    "series": "比分单挑",
+    "path": "原图/2026-11-13/279955871_06.jpg",
+    "title": "老崔",
+    "post_id": "279955871",
+    "received": null,
+    "published": "2026-11-13 21:03",
+    "sha256": "0675ed990a98a982253978e5a9835e39993316f581b71a1a3ee06409eb0600f1",
+    "duplicate_of": null,
+    "header": "M",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "M",
+    "today": [
+      "11月13日 | 007 2:0 | 1000 | 4900 | 待吃肉"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0675ed990a98a982253978e5a9835e39993316f581b71a1a3ee06409eb0600f1",
+    "plans": [
+      {
+        "group": "老崔",
+        "series": "比分单挑",
+        "sport": "足球",
+        "raw": "007 2:0",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "2:0",
+            "main": [
+              [
+                "CRS",
+                "2:0"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4900,
+        "odds": null,
+        "printed": "待吃肉",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  },
+  "reference": "279897575_06"
+}

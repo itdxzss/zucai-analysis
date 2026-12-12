@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "280022644_02",
+    "group": "雨花石",
+    "series": "2.0",
+    "path": "原图/2026-11-13/280022644_02.jpg",
+    "title": "雨花石",
+    "post_id": "280022644",
+    "received": null,
+    "published": "2026-11-13 16:32",
+    "sha256": "a0f2259b1861fa83951ce6b2cf1388688425b7ba15c8f010a09df4598ded2280",
+    "duplicate_of": null,
+    "header": "丽 花石2",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "雨花石",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "002 让负 009 胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1955,
+      "odds": null,
+      "printed": "要收",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280022644_02",
+      "images": [
+        "280022644_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 16:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "丽 花石2",
+    "today": [
+      "11月13号 | 002让负 | 009胜 | 1000 | 1955 | 要收"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a0f2259b1861fa83951ce6b2cf1388688425b7ba15c8f010a09df4598ded2280",
+    "plans": [
+      {
+        "group": "雨花石",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "002 让负 009 胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1955,
+        "odds": null,
+        "printed": "要收",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

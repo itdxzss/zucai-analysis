@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "279953144_01",
+    "group": "小新",
+    "series": "3.0",
+    "path": "原图/2026-11-13/279953144_01.jpg",
+    "title": "小新，八方",
+    "post_id": "279953144",
+    "received": null,
+    "published": "2026-11-13 18:44",
+    "sha256": "fe20aa72cbb7c0c90d8e273a4f78f19e016053c90b845aad0db4cc2d99dab5bd",
+    "duplicate_of": null,
+    "header": "小新3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小新",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "003 让胜 007 让胜",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3850,
+      "odds": null,
+      "printed": "必胜",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279953144_01",
+      "images": [
+        "279953144_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "小新3.0",
+    "today": [
+      "11/13 | 周五007斯洛伐克 让胜（-1） | 1000 | 3850 | 必胜"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "fe20aa72cbb7c0c90d8e273a4f78f19e016053c90b845aad0db4cc2d99dab5bd",
+    "plans": [
+      {
+        "group": "小新",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "003 让胜 007 让胜",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3850,
+        "odds": null,
+        "printed": "必胜",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

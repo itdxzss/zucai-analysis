@@ -1,0 +1,102 @@
+{
+  "image": {
+    "id": "280024071_04",
+    "group": "蓝天",
+    "series": "进球",
+    "path": "原图/2026-11-13/280024071_04.jpg",
+    "title": "大白鲨，蓝天",
+    "post_id": "280024071",
+    "received": null,
+    "published": "2026-11-13 17:23",
+    "sha256": "e05941cf2f058fb7b3c1a36c13fc23ecf9df8c5723cc8ca369e70adfb449d163",
+    "duplicate_of": null,
+    "header": "蓝天进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "蓝天",
+      "series": "进球",
+      "sport": "足球",
+      "raw": "009 3、4球",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1936,
+      "odds": null,
+      "printed": "冲3连红",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280024071_04",
+      "images": [
+        "280024071_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:23",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "蓝天进球",
+    "today": [
+      "11.13 | 009-3-4球 | 1000 | 1936 | 冲3连红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e05941cf2f058fb7b3c1a36c13fc23ecf9df8c5723cc8ca369e70adfb449d163",
+    "plans": [
+      {
+        "group": "蓝天",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "009 3、4球",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1936,
+        "odds": null,
+        "printed": "冲3连红",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "image": {
+    "id": "279951399_03",
+    "group": "彤宝",
+    "series": "足球半全场",
+    "path": "原图/2026-11-13/279951399_03.jpg",
+    "title": "彤宝，星巴克",
+    "post_id": "279951399",
+    "received": null,
+    "published": "2026-11-13 17:23",
+    "sha256": "3d5b069c478561187e3c6d964930fe7353c8fbee34922716f3baf22fb330336d",
+    "duplicate_of": null,
+    "header": "彤宝",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "彤宝",
+      "series": "足球半全场",
+      "sport": "足球",
+      "raw": "008 平胜/平负",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "平胜/平负",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2860,
+      "odds": null,
+      "printed": "彤宝",
+      "unclear": [],
+      "note": "按图片表头标示的报价基数记录，非实际投入。",
+      "id": "279951399_03",
+      "images": [
+        "279951399_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:23",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "彤宝",
+    "today": [
+      "11月13日 | 008斯洛文尼vs瑞士 | 平胜/平负 | 2860 | 彤宝"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3d5b069c478561187e3c6d964930fe7353c8fbee34922716f3baf22fb330336d",
+    "plans": [
+      {
+        "group": "彤宝",
+        "series": "足球半全场",
+        "sport": "足球",
+        "raw": "008 平胜/平负",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2860,
+        "odds": null,
+        "printed": "彤宝",
+        "unclear": [],
+        "note": "按图片表头标示的报价基数记录，非实际投入。"
+      }
+    ]
+  }
+}

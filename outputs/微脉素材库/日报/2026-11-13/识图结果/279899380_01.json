@@ -1,0 +1,126 @@
+{
+  "image": {
+    "id": "279899380_01",
+    "group": "长红",
+    "series": "水自流2.0",
+    "path": "原图/2026-11-13/279899380_01.jpg",
+    "title": "长红",
+    "post_id": "279899380",
+    "received": null,
+    "published": "2026-11-13 16:32",
+    "sha256": "098c4a24796d0cf93414ba8467f6c7d5745b4b7900562e62582a1962c5067ade",
+    "duplicate_of": null,
+    "header": "长红 | -水自流2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "长红",
+      "series": "水自流2.0",
+      "sport": "足球",
+      "raw": "004 胜 007 2、3球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1800,
+      "odds": null,
+      "printed": "长红",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279899380_01",
+      "images": [
+        "279899380_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 16:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "长红 | -水自流2.0",
+    "today": [
+      "11月13日 | 004胜，007- | 三球 | 1000 | 1800 | 长红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "098c4a24796d0cf93414ba8467f6c7d5745b4b7900562e62582a1962c5067ade",
+    "plans": [
+      {
+        "group": "长红",
+        "series": "水自流2.0",
+        "sport": "足球",
+        "raw": "004 胜 007 2、3球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1800,
+        "odds": null,
+        "printed": "长红",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

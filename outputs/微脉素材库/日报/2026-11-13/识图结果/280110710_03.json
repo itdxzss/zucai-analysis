@@ -1,0 +1,108 @@
+{
+  "image": {
+    "id": "280110710_03",
+    "group": "威龙",
+    "series": "中赔",
+    "path": "原图/2026-11-13/280110710_03.jpg",
+    "title": "威龙，阿里云",
+    "post_id": "280110710",
+    "received": null,
+    "published": "2026-11-13 21:03",
+    "sha256": "2b037538cf9d7e45364f67044c2a15dcc1561c3901c454bac91be5a842de9680",
+    "duplicate_of": null,
+    "header": "威龙中赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "威龙中赔",
+    "today": [
+      "11月13日 | 009让平--011胜 | 1000 | 4155 | 待中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "009让平--011胜",
+      "legs": [
+        {
+          "number": "009",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "011",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4155.0,
+      "odds": null,
+      "printed": "待中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "2b037538cf9d7e45364f67044c2a15dcc1561c3901c454bac91be5a842de9680",
+    "plans": [
+      {
+        "group": "威龙",
+        "series": "中赔",
+        "sport": "足球",
+        "raw": "009 让平 011 胜",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4155,
+        "odds": null,
+        "printed": "待中",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  },
+  "reference": "279950147_04"
+}

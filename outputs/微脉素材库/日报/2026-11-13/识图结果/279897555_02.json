@@ -1,0 +1,126 @@
+{
+  "image": {
+    "id": "279897555_02",
+    "group": "少林足球",
+    "series": "3.0",
+    "path": "原图/2026-11-13/279897555_02.jpg",
+    "title": "少林足球",
+    "post_id": "279897555",
+    "received": null,
+    "published": "2026-11-13 15:48",
+    "sha256": "58073f391c952e30705ebd74e394489d138bdce86ce84ef7e2e392076f95bd15",
+    "duplicate_of": null,
+    "header": "买彩票",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "少林足球",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "011 3、4球 003 负",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3100,
+      "odds": null,
+      "printed": "中",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279897555_02",
+      "images": [
+        "279897555_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "买彩票",
+    "today": [
+      "11月13日 | 011（3.4球）VS 003负 | 1000 | 3100"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "58073f391c952e30705ebd74e394489d138bdce86ce84ef7e2e392076f95bd15",
+    "plans": [
+      {
+        "group": "少林足球",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "011 3、4球 003 负",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3100,
+        "odds": null,
+        "printed": "中",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "image": {
+    "id": "279953149_01",
+    "group": "任姓小姐姐",
+    "series": "5.0中赔",
+    "path": "原图/2026-11-13/279953149_01.jpg",
+    "title": "任姓小姐姐",
+    "post_id": "279953149",
+    "received": null,
+    "published": "2026-11-13 18:44",
+    "sha256": "4c642fa9e0d311944d392db26d2219c465a9a0fe3ce86b087df47393f052e1a9",
+    "duplicate_of": null,
+    "header": "姓",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "任姓小姐姐",
+      "series": "5.0中赔",
+      "sport": "足球",
+      "raw": "002 平 009 3、4球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5566,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "note": "按图片表头标示的报价基数记录，非实际投入。",
+      "id": "279953149_01",
+      "images": [
+        "279953149_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "姓",
+    "today": [
+      "11月13日 | 002平009进3.4球 | 5566"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4c642fa9e0d311944d392db26d2219c465a9a0fe3ce86b087df47393f052e1a9",
+    "plans": [
+      {
+        "group": "任姓小姐姐",
+        "series": "5.0中赔",
+        "sport": "足球",
+        "raw": "002 平 009 3、4球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5566,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "按图片表头标示的报价基数记录，非实际投入。"
+      }
+    ]
+  }
+}

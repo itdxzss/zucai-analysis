@@ -1,0 +1,126 @@
+{
+  "image": {
+    "id": "279895482_04",
+    "group": "耕耘足球A",
+    "series": "3.0",
+    "path": "原图/2026-11-13/279895482_04.jpg",
+    "title": "耕耘",
+    "post_id": "279895482",
+    "received": null,
+    "published": "2026-11-13 14:33",
+    "sha256": "48eb6b15a77e45f9fb1dd84f60d8822b24d1ffb8d7c1a6974c4c3060b314e73a",
+    "duplicate_of": null,
+    "header": "耕耘足球A",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "耕耘足球A",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "007 让胜 009 3、4球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3484,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279895482_04",
+      "images": [
+        "279895482_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 14:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "耕耘足球A",
+    "today": [
+      "11月13日 | 007 | 让胜 | 009 | 3、4球 | 1000 | 3484"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "48eb6b15a77e45f9fb1dd84f60d8822b24d1ffb8d7c1a6974c4c3060b314e73a",
+    "plans": [
+      {
+        "group": "耕耘足球A",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "007 让胜 009 3、4球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3484,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

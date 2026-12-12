@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "279948810_03",
+    "group": "狼图腾",
+    "series": "总进0",
+    "path": "原图/2026-11-13/279948810_03.jpg",
+    "title": "狼图腾",
+    "post_id": "279948810",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "4865580d59ffe1b1e981dbebe6c0ea38ac51c469aa5876e18b79d5c9ada112d2",
+    "duplicate_of": null,
+    "header": "狼图腾",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "狼图腾",
+      "series": "总进0",
+      "sport": "足球",
+      "raw": "003 2.3球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2.3球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1720,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "id": "279948810_03",
+      "images": [
+        "279948810_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "狼图腾",
+    "today": [
+      "11.13 | 003 2.3球 | 1000 | 1720"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4865580d59ffe1b1e981dbebe6c0ea38ac51c469aa5876e18b79d5c9ada112d2",
+    "plans": [
+      {
+        "group": "狼图腾",
+        "series": "总进0",
+        "sport": "足球",
+        "raw": "003 2.3球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "2.3球",
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1720,
+        "odds": null,
+        "printed": null,
+        "unclear": []
+      }
+    ]
+  }
+}

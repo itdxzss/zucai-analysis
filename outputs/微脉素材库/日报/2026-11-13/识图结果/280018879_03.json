@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280018879_03",
+    "group": "猴子俱乐部",
+    "series": "进球数",
+    "path": "原图/2026-11-13/280018879_03.jpg",
+    "title": "猴子",
+    "post_id": "280018879",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "65a932ab93f4a4165a5bd30acdbd67771d728aea44a35b7a9acbfa203f3965b2",
+    "duplicate_of": null,
+    "header": "猴于 | 俱乐部 | （进球数）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "猴子俱乐部",
+      "series": "进球数",
+      "sport": "足球",
+      "raw": "007 斯洛伐克vs法罗群岛 2球3球",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2球3球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1725,
+      "odds": null,
+      "printed": "猴子足球篮球",
+      "unclear": [],
+      "id": "280018879_03",
+      "images": [
+        "280018879_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "猴于 | 俱乐部 | （进球数）",
+    "today": [
+      "11月13 | 五 | 007 斯洛伐克Vs法罗群岛 | 2球3球 | 1000 | 1725 | 猴子足球篮球"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "65a932ab93f4a4165a5bd30acdbd67771d728aea44a35b7a9acbfa203f3965b2",
+    "plans": [
+      {
+        "group": "猴子俱乐部",
+        "series": "进球数",
+        "sport": "足球",
+        "raw": "007 斯洛伐克vs法罗群岛 2球3球",
+        "legs": [
+          {
+            "number": "007",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "2球3球",
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1725,
+        "odds": null,
+        "printed": "猴子足球篮球",
+        "unclear": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,833 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>佳佳 · 各家方案观察</title>
+<style>
+  :root{
+    color-scheme: light;
+    --paper:#f7f5f1; --card:#fffefb; --side:#f0ece4; --ink:#1c1a17; --muted:#857d71;
+    --line:#e3ded5; --line2:#f0ece5;
+    --good:#1f7a4d; --goodbg:#e5f1ea; --crit:#b23b3b; --critbg:#f8e8e6;
+    --warn:#9a5d12; --warnbg:#f8eedc; --doubt:#6a4c93; --doubtbg:#efe9f6;
+    --neutral:#8b8476; --neutralbg:#eeebe4; --accent:#2f4858;
+    --s1:#257de0; --s2:#f47230;          /* 自报 / 实测，两个系列色 */
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{margin:0;background:var(--paper);color:var(--ink);display:flex;
+       font:14.5px/1.55 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+  a{color:var(--accent)}
+  /* ---- 左侧 ---- */
+  aside{width:232px;flex:0 0 232px;background:var(--side);border-right:1px solid var(--line);
+        height:100vh;position:sticky;top:0;display:flex;flex-direction:column;overflow:hidden}
+  .brand{padding:18px 18px 12px}
+  .brand b{font-size:16px;font-weight:600;letter-spacing:.02em;display:block}
+  .brand small{color:var(--muted);font-size:12px}
+  nav{padding:4px 8px 8px;border-bottom:1px solid var(--line)}
+  nav a{display:flex;justify-content:space-between;align-items:center;padding:7px 10px;margin:1px 0;
+        border-radius:7px;color:var(--ink);text-decoration:none;font-size:14px}
+  nav a:hover{background:#e8e3d9}
+  nav a.on{background:var(--card);box-shadow:0 0 0 1px var(--line);font-weight:600}
+  nav a .c{font-size:11.5px;color:var(--muted);font-weight:400}
+  .side-h{padding:12px 18px 6px;font-size:12px;color:var(--muted);display:flex;justify-content:space-between}
+  .side-search{margin:0 12px 6px;padding:6px 9px;border:1px solid var(--line);border-radius:7px;
+        font:inherit;font-size:13px;background:var(--card);width:calc(100% - 24px)}
+  .srclist{list-style:none;margin:0;padding:0 8px 8px;overflow:auto;flex:1}
+  .src-labels,.srclist li{display:grid;grid-template-columns:minmax(0,1fr) auto 44px;align-items:center;gap:3px}
+  .src-labels{margin:0 8px;padding:0 4px 4px;color:var(--muted);font-size:10.5px}
+  .src-labels span:not(:first-child),.srclist .k,.srclist .score{text-align:right;white-space:nowrap}
+  .srclist li{padding:4px;border-radius:6px;cursor:pointer;font-size:13px}
+  .srclist li:hover{background:#e8e3d9}
+  .srclist li.on{background:var(--card);box-shadow:0 0 0 1px var(--line)}
+  .srclist .src-name{display:flex;align-items:center;gap:4px;min-width:0}
+  .srclist .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .srclist .k,.srclist .score{font-size:11px;font-variant-numeric:tabular-nums}
+  .srclist .count,.srclist .score{color:var(--muted)}
+  .side-foot{padding:10px 18px 14px;border-top:1px solid var(--line);font-size:11.5px;color:var(--muted);line-height:1.6}
+  .dot{width:8px;height:8px;border-radius:50%;display:inline-block;flex:0 0 8px}
+  /* ---- 右侧 ---- */
+  main{flex:1;min-width:0;padding:24px 30px 70px;max-width:1340px}
+  h1{margin:0 0 4px;font-size:20px;font-weight:600}
+  .lead{margin:0 0 18px;color:var(--muted);font-size:13px;max-width:900px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:18px}
+  .cards.c7{grid-template-columns:repeat(auto-fit,minmax(138px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:11px 14px}
+  .card .k{font-size:12px;color:var(--muted)}
+  .card .v{font-size:22px;font-weight:600;margin-top:2px;font-variant-numeric:tabular-nums}
+  .card .s{font-size:12px;color:var(--muted);margin-top:1px}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:15px 18px;margin-bottom:16px}
+  .box h2{margin:0 0 3px;font-size:14.5px;font-weight:600}
+  .box .note{margin:0 0 12px;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+  .callout{background:var(--warnbg);border:1px solid #ecd9b5;color:#6b4a14;border-radius:9px;
+           padding:10px 14px;font-size:13px;margin-bottom:16px}
+  .callout.doubt{background:var(--doubtbg);border-color:#d9cdea;color:#4a3570}
+  .err{background:var(--critbg);border:1px solid #e8c9c5;color:var(--crit);padding:12px 14px;border-radius:8px;font-size:13px}
+  .up{color:var(--good)}.down{color:var(--crit)}.mut{color:var(--muted)}
+  .wrap{overflow-x:auto}
+  table{border-collapse:collapse;width:100%;font-size:12.5px}
+  th{text-align:left;font-weight:500;color:var(--muted);font-size:11.5px;padding:6px 7px;
+     border-bottom:1px solid var(--line);white-space:nowrap;background:var(--card);position:sticky;top:0}
+  th.sort{cursor:pointer}th.sort:hover{color:var(--ink)}
+  th.grp{text-align:center;border-bottom:1px solid var(--line);font-size:11px;letter-spacing:.05em}
+  td{padding:5px 7px;border-bottom:1px solid var(--line2);font-variant-numeric:tabular-nums;vertical-align:top}
+  td.r,th.r{text-align:right}
+  tr.click{cursor:pointer}tr.click:hover td{background:#fbf8f2}
+  .sep{border-left:1px solid var(--line)}
+  .clip{max-width:260px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .pill{display:inline-block;padding:1px 8px;border-radius:20px;font-size:11.5px;white-space:nowrap;line-height:1.6}
+  .p-good{background:var(--goodbg);color:var(--good)} .p-crit{background:var(--critbg);color:var(--crit)}
+  .p-warn{background:var(--warnbg);color:var(--warn)} .p-doubt{background:var(--doubtbg);color:var(--doubt)}
+  .p-neutral{background:var(--neutralbg);color:var(--neutral)}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+  select,button,.btn{font:inherit;font-size:13px;padding:5px 10px;border:1px solid var(--line);
+        border-radius:7px;background:var(--card);color:var(--ink);cursor:pointer}
+  button:disabled{opacity:.4;cursor:default}
+  /* 图 */
+  svg{display:block;width:100%;height:auto;overflow:visible}
+  .axis{stroke:var(--line);stroke-width:1}
+  .tick{font-size:10.5px;fill:var(--muted)}
+  .lab{font-size:11.5px;fill:var(--ink)}
+  .legend{display:flex;gap:16px;font-size:12px;color:var(--muted);margin:2px 0 8px;flex-wrap:wrap;align-items:center}
+  .legend span{display:inline-flex;align-items:center;gap:6px}
+  .sw{width:10px;height:10px;border-radius:50%;display:inline-block}
+  .swl{width:18px;height:4px;border-radius:2px;display:inline-block}
+  .strip{display:flex;flex-wrap:wrap;gap:3px;margin-top:4px}
+  .sq{width:13px;height:13px;border-radius:3px}
+  .sq.hit{background:var(--good)}.sq.miss{background:var(--crit)}.sq.even{background:var(--neutral)}
+  /* 收单日历 */
+  .cal td{padding:3px 5px;text-align:left;white-space:nowrap}
+  .cal th{text-align:center}
+  .cells{display:flex;gap:2px}
+  .cell{width:17px;height:17px;border-radius:4px;font-size:10.5px;line-height:17px;text-align:center;color:#fff;font-weight:600}
+  .c-hit{background:var(--good)}.c-miss{background:var(--crit)}.c-cover{background:var(--warn)}
+  .c-wait{background:#fff;color:var(--muted);box-shadow:inset 0 0 0 1.5px #c9c1b3}
+  .c-late{background:#d9d3c8;color:#5d564b}
+  .none{color:#cfc8bb}
+  .c-gap{background:transparent;color:var(--muted);border:1.5px dashed #b9b1a3;line-height:14px}
+  .c-gap.hit{color:var(--good);border-color:var(--good)} .c-gap.miss{color:var(--crit);border-color:var(--crit)}
+  .c-rest{background:var(--neutralbg);color:var(--muted)}
+  .c-ask{background:transparent;color:#b9b1a3;border:1.5px dotted #cfc8bb;line-height:14px}
+  .short{font-size:10.5px;color:var(--warn);padding-left:3px;align-self:center}
+  .tooltip{position:fixed;pointer-events:none;background:#1c1a17;color:#fff;font-size:12px;
+           padding:7px 10px;border-radius:6px;opacity:0;transition:opacity .1s;z-index:9;
+           white-space:pre;line-height:1.5;max-width:340px}
+  .legs{font-size:11.5px;color:var(--muted);line-height:1.5}
+  .legs b{font-weight:500;color:var(--ink)}
+  .tag{font-size:10.5px;padding:0 5px;border-radius:4px;margin-left:3px}
+  .t-hit{background:var(--goodbg);color:var(--good)}.t-miss{background:var(--critbg);color:var(--crit)}
+  .t-cover{background:var(--warnbg);color:var(--warn)}.t-wait{background:var(--neutralbg);color:var(--neutral)}
+  .rules p,.rules li{font-size:13.5px;line-height:1.7}
+  .rules h2{margin-top:6px}
+  @media(max-width:1000px){.grid2{grid-template-columns:1fr}}
+  @media(max-width:860px){
+    body{display:block}
+    aside{width:auto;height:auto;position:static;border-right:0;border-bottom:1px solid var(--line)}
+    nav{display:flex;overflow-x:auto;gap:2px}
+    nav a{white-space:nowrap}
+    .srclist{max-height:180px}
+    main{padding:18px 14px 60px}
+  }
+</style>
+</head>
+<body>
+<aside>
+  <div class="brand"><b>各家方案观察</b><small id="sub">佳佳微脉素材库</small></div>
+  <nav id="nav">
+    <a href="#all" data-p="all">谁值得跟<span class="c" id="n-all"></span></a>
+    <a href="#day" data-p="day">每日收单<span class="c" id="n-day"></span></a>
+    <a href="#basketball" data-p="basketball">篮球记录</a>
+    <a href="#live" data-p="live">实测累计<span class="c" id="n-live"></span></a>
+    <a href="#check" data-p="check">自报对开奖<span class="c" id="n-check"></span></a>
+    <a href="#hist" data-p="hist">自报历史<span class="c">存疑</span></a>
+    <a href="#watch" data-p="watch">观察名单</a>
+    <a href="#rules" data-p="rules">口径说明</a>
+  </nav>
+  <div class="side-h"><span>单家</span><span id="n-src"></span></div>
+  <input class="side-search" id="q" placeholder="搜来源或系列">
+  <div class="src-labels" title="先按实测命中率降序，同率再按自报历史命中率 × 命中期均赔降序。没有已判实测的排在最后。">
+    <span>来源</span><span>实测命中率 ↓</span><span>自报×赔 ↓</span>
+  </div>
+  <ul class="srclist" id="srclist"></ul>
+  <div class="side-foot" id="foot"></div>
+</aside>
+<main id="view"><p class="mut">正在读库…</p></main>
+<div class="tooltip" id="tip"></div>
+
+<script>
+const $ = s => document.querySelector(s);
+const tip = $('#tip');
+const SNAP = window.__SNAPSHOT__ || null;
+const cache = {};
+
+// ---------- 小工具 ----------
+const esc = v => v == null ? '' : String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money = v => v == null ? '—' : (v >= 0 ? '' : '−') + Math.abs(Math.round(v)).toLocaleString('zh-CN');
+const pct = v => v == null ? '—' : (v * 100).toFixed(0) + '%';
+const pct1 = v => v == null ? '—' : (v * 100).toFixed(1) + '%';
+const odds = v => v == null ? '—' : Number(v).toFixed(2);
+const cls = v => v == null ? '' : (v > 0 ? 'up' : v < 0 ? 'down' : '');
+const md = d => d ? d.slice(5) : '';
+const CONC = {'可跟':'p-good','观察中':'p-warn','样本不足':'p-neutral','不跟':'p-crit','存疑':'p-doubt','没收到单':'p-neutral'};
+const CONC_DOT = {'可跟':'var(--good)','观察中':'var(--warn)','样本不足':'#b9b2a5','不跟':'var(--crit)','存疑':'var(--doubt)','没收到单':'#d9d3c8'};
+const VERD = {'命中':'p-good','未中':'p-crit','仅防守':'p-warn','待开奖':'p-neutral','待核对':'p-neutral','无效':'p-neutral'};
+const ELIG = {'历史原帖':'p-neutral','赛前':'p-good','迟到':'p-crit','时间待证':'p-neutral'};
+const LVL = {ok:'p-good', bad:'p-crit', note:'p-warn', wait:'p-neutral'};
+const pill = (t, c, title) => `<span class="pill ${c||'p-neutral'}"${title?` data-tip="${esc(title)}"`:''}>${esc(t)}</span>`;
+const rate = (k, n) => n ? `${pct(k/n)} <span class="mut">(${k}/${n})</span>` : '<span class="mut">—</span>';
+const band = (lo, hi) => lo == null ? '—' : `${pct(lo)}–${pct(hi)}`;
+
+function showTip(e, text){
+  tip.textContent = text; tip.style.opacity = 1;
+  const pad = 14, w = tip.offsetWidth, h = tip.offsetHeight;
+  let x = e.clientX + pad, y = e.clientY + pad;
+  if (x + w > innerWidth - 8) x = e.clientX - w - pad;
+  if (y + h > innerHeight - 8) y = e.clientY - h - pad;
+  tip.style.left = x + 'px'; tip.style.top = y + 'px';
+}
+document.addEventListener('mousemove', e => {
+  const el = e.target.closest && e.target.closest('[data-tip]');
+  if (el) showTip(e, el.dataset.tip); else tip.style.opacity = 0;
+});
+
+async function api(path, key, val){
+  const k = key ? `${path}?${key}=${val}` : path;
+  if (k in cache) return cache[k];
+  if (SNAP){ return cache[k] = (k in SNAP ? SNAP[k] : {error:'快照里没有这一项'}); }
+  const r = await fetch(key ? `${path}?${key}=${encodeURIComponent(val)}` : path);
+  return cache[k] = await r.json();
+}
+
+// 表头点击排序：th 上带 data-k（取值函数名）
+function sortable(tableId, rows, cols, render){
+  let key = null, dir = -1;
+  const draw = () => {
+    const rs = key ? [...rows].sort((a, b) => {
+      const x = cols[key](a), y = cols[key](b);
+      if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1;
+      return (x < y ? -1 : x > y ? 1 : 0) * dir;
+    }) : rows;
+    document.querySelector(`#${tableId} tbody`).innerHTML = rs.map(render).join('');
+    document.querySelectorAll(`#${tableId} th.sort`).forEach(th =>
+      th.textContent = th.dataset.label + (th.dataset.k === key ? (dir < 0 ? ' ↓' : ' ↑') : ''));
+  };
+  document.querySelectorAll(`#${tableId} th.sort`).forEach(th => {
+    th.dataset.label = th.textContent;
+    th.onclick = () => { if (key === th.dataset.k) dir = -dir; else { key = th.dataset.k; dir = -1; } draw(); };
+  });
+  draw();
+}
+
+// ---------- 图：自报 vs 实测命中率 ----------
+function dumbbell(list){
+  const all = list.filter(s => s.live.decided > 0);
+  const rows = all.filter(s => s.live.decided >= 2).sort((a, b) => b.live.decided - a.live.decided || a.source.localeCompare(b.source, 'zh'));
+  const ones = all.filter(s => s.live.decided === 1);
+  if (!rows.length) return `<p class="note">还没有哪家的赛前单已判满 2 单。${ones.length ? `只有 1 单的 ${ones.length} 家见下表。` : ''}</p>`;
+  const W = 1000, RH = 22, M = {l:112, r:74, t:38, b:10}, H = M.t + M.b + RH * rows.length;
+  const X = v => M.l + v * (W - M.l - M.r);
+  let g = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="各家自报命中率与实测命中率对比">`;
+  for (let v = 0; v <= 1.0001; v += 0.25){
+    g += `<line class="axis" x1="${X(v)}" y1="${M.t-6}" x2="${X(v)}" y2="${H-M.b}" opacity=".7"/>`;
+    g += `<text class="tick" x="${X(v)}" y="${M.t-12}" text-anchor="middle">${v*100}%</text>`;
+  }
+  g += `<text class="tick" x="${W-2}" y="${M.t-12}" text-anchor="end">中 / 已判</text>`;
+  rows.forEach((s, i) => {
+    const y = M.t + RH * i + RH / 2, h = s.hist.hit_rate, l = s.live;
+    const t = `${s.source}\n实测（赛前单）：${l.hits}/${l.decided} = ${pct1(l.hit_rate)}\n  90% 区间 ${band(l.lo, l.hi)}\n自报（存疑）：${pct1(h)} · ${s.hist.decided} 期\n结论：${s.conclusion}`;
+    g += `<g data-tip="${esc(t)}" style="cursor:pointer" onclick="go('one','${esc(s.source)}')">`;
+    g += `<rect x="0" y="${y-RH/2}" width="${W}" height="${RH}" fill="transparent"/>`;
+    g += `<text class="lab" x="${M.l-10}" y="${y+4}" text-anchor="end">${esc(s.source)}</text>`;
+    g += `<rect x="${X(l.lo)}" y="${y-3}" width="${Math.max(2, X(l.hi)-X(l.lo))}" height="6" rx="3" fill="var(--s2)" opacity=".22"/>`;
+    if (h != null) g += `<line x1="${X(h)}" y1="${y}" x2="${X(l.hit_rate)}" y2="${y}" stroke="#bdb5a7" stroke-width="2"/>`;
+    if (h != null) g += `<circle cx="${X(h)}" cy="${y}" r="5" fill="var(--s1)" stroke="var(--card)" stroke-width="2"/>`;
+    g += `<circle cx="${X(l.hit_rate)}" cy="${y}" r="5" fill="var(--s2)" stroke="var(--card)" stroke-width="2"/>`;
+    g += `<text class="tick" x="${W-2}" y="${y+4}" text-anchor="end">${l.hits} / ${l.decided}</text>`;
+    g += '</g>';
+  });
+  return `<div class="legend"><span><i class="sw" style="background:var(--s1)"></i>自报命中率（战绩图，存疑）</span>
+    <span><i class="sw" style="background:var(--s2)"></i>实测命中率（我们赛前收到的单）</span>
+    <span><i class="swl" style="background:var(--s2);opacity:.3"></i>实测 90% 区间：单越少越宽</span></div>` + g + '</svg>'
+    + (ones.length ? `<p class="note" style="margin:8px 0 0">只有 1 单的 ${ones.length} 家没画（1 单说明不了什么）：${ones.map(s => esc(s.source) + (s.live.hits ? ' 中' : ' 挂')).join('、')}。</p>` : '');
+}
+
+// ---------- 图：自报 命中率 × 赔率 ----------
+function scatter(sources){
+  const W = 620, H = 380, M = {l:52, r:18, t:14, b:44};
+  const ok = sources.filter(s => s.hit_rate != null && s.avg_odds_lo != null && s.decided >= 1);
+  if (!ok.length) return '';
+  const xs = ok.map(s => s.avg_odds_lo), ys = ok.map(s => s.hit_rate);
+  const x0 = 1.4, x1 = Math.max(3.6, ...xs) * 1.05;
+  const y0 = 0.2, y1 = Math.min(1, Math.max(0.9, ...ys) + .05);
+  const maxN = Math.max(...ok.map(s => s.decided), 1);
+  const X = v => M.l + (v - x0) / (x1 - x0) * (W - M.l - M.r);
+  const Y = v => H - M.b - (v - y0) / (y1 - y0) * (H - M.t - M.b);
+  let path = '';
+  for (let i = 0; i <= 60; i++){
+    const xv = x0 + (x1 - x0) * i / 60, yv = 1 / xv;
+    if (yv < y0 || yv > y1) continue;
+    path += (path ? 'L' : 'M') + X(xv).toFixed(1) + ' ' + Y(yv).toFixed(1);
+  }
+  let g = `<svg viewBox="0 0 ${W} ${H}" role="img">`;
+  g += `<text x="${M.l}" y="10" class="tick">命中率</text>`;
+  for (let v = 0.2; v <= y1 + 1e-9; v += 0.1){
+    g += `<line class="axis" x1="${M.l}" y1="${Y(v)}" x2="${W-M.r}" y2="${Y(v)}" opacity=".55"/>`;
+    g += `<text class="tick" x="${M.l-8}" y="${Y(v)+3.5}" text-anchor="end">${(v*100).toFixed(0)}%</text>`;
+  }
+  for (let v = Math.ceil(x0*2)/2; v <= x1; v += 0.5)
+    g += `<text class="tick" x="${X(v)}" y="${H-M.b+16}" text-anchor="middle">${v.toFixed(1)}</text>`;
+  g += `<text class="tick" x="${(W-M.r+M.l)/2}" y="${H-8}" text-anchor="middle">平均含本金赔率（下限）</text>`;
+  g += `<path d="${path}" fill="none" stroke="#c9a227" stroke-width="1.6" stroke-dasharray="5 4"/>`;
+  const mid = (x0 + x1) / 2;
+  g += `<text class="tick" x="${X(mid)+4}" y="${Y(1/mid)-7}" fill="#a2861f">保本线 · 线上方才赚钱</text>`;
+  const r = s => 4 + 9 * Math.sqrt(s.decided / maxN);
+  const placed = [], names = [];
+  ok.forEach(s => {
+    const col = (s.net_lo || 0) > 0 ? 'var(--good)' : (s.net_lo || 0) < 0 ? 'var(--crit)' : 'var(--neutral)';
+    g += `<circle cx="${X(s.avg_odds_lo)}" cy="${Y(s.hit_rate)}" r="${r(s)}" fill="${col}" fill-opacity=".5"
+      stroke="${col}" stroke-width="1.2" style="cursor:pointer" onclick="go('one','${esc(s.source)}')"
+      data-tip="${esc(`${s.source}（自报，存疑）\n命中率 ${pct1(s.hit_rate)} · 均赔 ${odds(s.avg_odds_lo)}\n模拟净盈亏 ${money(s.net_lo)} 元 · ${s.decided} 期\n保本需 ${pct1(1/s.avg_odds_lo)}`)}"/>`;
+  });
+  [...ok].sort((a, b) => b.decided - a.decided).slice(0, 14).forEach(s => {
+    const cx = X(s.avg_odds_lo), cy = Y(s.hit_rate), rr = r(s), w = s.source.length * 11, h = 12;
+    for (const [x, y, anchor] of [[cx+rr+4, cy+4, 'start'], [cx-rr-4, cy+4, 'end'], [cx, cy-rr-5, 'middle'], [cx, cy+rr+12, 'middle']]){
+      const left = anchor === 'start' ? x : anchor === 'end' ? x - w : x - w / 2;
+      const box = [left - 1, y - h + 2, left + w + 1, y + 3];
+      if (box[0] < M.l - 40 || box[2] > W - 2) continue;
+      if (placed.some(p => !(box[2] < p[0] || box[0] > p[2] || box[3] < p[1] || box[1] > p[3]))) continue;
+      placed.push(box);
+      names.push(`<text class="tick" style="fill:var(--ink)" x="${x}" y="${y}" text-anchor="${anchor}">${esc(s.source)}</text>`);
+      break;
+    }
+  });
+  return g + names.join('') + '</svg>';
+}
+
+// ---------- 图：资金曲线、连中连挂 ----------
+function equity(curve){
+  const W = 620, H = 230, M = {l:58, r:14, t:14, b:26};
+  if (!curve.length) return '<p class="note">没有可计资的记录（这个系列的图上没有投入和金额）。</p>';
+  const lo = Math.min(0, ...curve.map(p => p.cum)), hi = Math.max(0, ...curve.map(p => p.cum));
+  const pad = (hi - lo) * .08 || 1, y0 = lo - pad, y1 = hi + pad;
+  const X = i => M.l + (i - 1) / Math.max(1, curve.length - 1) * (W - M.l - M.r);
+  const Y = v => H - M.b - (v - y0) / (y1 - y0) * (H - M.t - M.b);
+  let line = '';
+  curve.forEach((p, i) => line += (i ? 'L' : 'M') + X(p.i).toFixed(1) + ' ' + Y(p.cum).toFixed(1));
+  const area = line + `L${X(curve.length)} ${Y(0).toFixed(1)}L${X(1)} ${Y(0).toFixed(1)}Z`;
+  const col = curve.at(-1).cum >= 0 ? 'var(--good)' : 'var(--crit)';
+  let g = `<svg viewBox="0 0 ${W} ${H}">`;
+  for (let k = 0; k <= 4; k++){
+    const v = y0 + (y1 - y0) * k / 4;
+    g += `<line class="axis" x1="${M.l}" y1="${Y(v)}" x2="${W-M.r}" y2="${Y(v)}" opacity=".5"/>`;
+    g += `<text class="tick" x="${M.l-8}" y="${Y(v)+3.5}" text-anchor="end">${money(v)}</text>`;
+  }
+  g += `<line x1="${M.l}" y1="${Y(0)}" x2="${W-M.r}" y2="${Y(0)}" stroke="#8b8378" stroke-width="1"/>`;
+  g += `<path d="${area}" fill="${col}" fill-opacity=".09"/><path d="${line}" fill="none" stroke="${col}" stroke-width="2"/>`;
+  const peak = Math.max(...curve.map(p => p.cum));
+  if (peak > 0){
+    const after = curve.slice(curve.findIndex(p => p.cum === peak));
+    g += `<text class="tick" x="${W-M.r}" y="${M.t-2}" text-anchor="end">最高 ${money(peak)} · 之后最深回撤 ${money(Math.min(...after.map(p => p.cum)) - peak)}</text>`;
+  }
+  g += `<text class="tick" x="${M.l}" y="${H-6}">${curve[0].date} → ${curve.at(-1).date}，共 ${curve.length} 期</text>`;
+  // 悬停：按期取最近点
+  g += `<rect x="${M.l}" y="${M.t}" width="${W-M.l-M.r}" height="${H-M.t-M.b}" fill="transparent" class="eqhit"/>`;
+  return g + '</svg>';
+}
+function bindEquity(curve){
+  const svg = document.querySelector('.eqhit')?.ownerSVGElement; if (!svg) return;
+  svg.addEventListener('mousemove', e => {
+    const b = svg.getBoundingClientRect(), W = 620, M = {l:58, r:14};
+    const x = (e.clientX - b.left) / b.width * W;
+    const i = Math.round((x - M.l) / (W - M.l - M.r) * (curve.length - 1));
+    const p = curve[Math.max(0, Math.min(curve.length - 1, i))];
+    showTip(e, `第 ${p.i} 期 · ${p.date} ${p.series}\n${p.raw || ''}\n${p.kind}${p.odds ? ' · 赔 ' + odds(p.odds) : ''} · 本期 ${money(p.net)} · 累计 ${money(p.cum)}`);
+    e.stopPropagation();
+  });
+}
+function strip(seq){
+  const tail = seq.slice(-120);
+  return `<div class="strip">${tail.map(p => `<span class="sq ${p.kind==='命中'?'hit':p.kind==='未中'?'miss':'even'}"
+      data-tip="${esc(`${p.date} ${p.series}\n${p.raw||''}\n末栏「${p.mark??''}」→ ${p.kind}${p.odds?' · 赔 '+odds(p.odds):''}`)}"></span>`).join('')}</div>
+  <div class="legend" style="margin-top:8px"><span><i class="sw" style="background:var(--good);border-radius:2px"></i>中</span>
+  <span><i class="sw" style="background:var(--crit);border-radius:2px"></i>挂</span>
+  <span><i class="sw" style="background:var(--neutral);border-radius:2px"></i>保本</span>
+  <span>左旧右新，最近 ${tail.length} 期；末栏写数字 N 的摊成连挂 N 期。</span></div>`;
+}
+
+// ---------- 逐单的腿 ----------
+function legsHtml(p){
+  return `<div class="legs">${p.legs.map(l => {
+    const sc = l.ft || l.off_ft;
+    const tg = l.verdict === '命中' ? 't-hit' : l.verdict === '未中' ? 't-miss' : l.verdict === '仅防守' ? 't-cover' : 't-wait';
+    return `<div><b>${esc(l.match_number)}</b> ${esc(l.selection)}${l.cover_text ? ` <span class="mut">${esc(l.cover_text)}</span>` : ''}
+      <span class="mut">${esc(l.home||'')}${l.home?' v ':''}${esc(l.away||'')}${sc ? ' ' + esc(sc) : ''}</span><span class="tag ${tg}">${esc(l.verdict||'待开奖')}</span></div>`;
+  }).join('')}</div>`;
+}
+
+
+// ---------- 单家：命中率 × 赔率 ----------
+function beBar(rate, be){
+  if (rate == null) return '<span class="mut">—</span>';
+  const W = 120, x = Math.max(3, Math.round(rate * W)), t = be != null ? Math.round(Math.min(1, be) * W) : null;
+  const col = be == null ? 'var(--neutral)' : rate >= be ? 'var(--good)' : 'var(--crit)';
+  return `<svg width="${W}" height="14" viewBox="0 0 ${W} 14" style="vertical-align:middle" data-tip="${esc(`命中率 ${pct1(rate)}${be != null ? ` · 保本需 ${pct1(be)}（竖线）` : ' · 没有赔率，算不出保本线'}`)}">
+    <rect x="0" y="4" width="${W}" height="6" rx="3" fill="var(--line2)"/><rect x="0" y="4" width="${x}" height="6" rx="3" fill="${col}"/>
+    ${t != null ? `<line x1="${t}" x2="${t}" y1="0" y2="14" stroke="var(--ink)" stroke-width="2"/>` : ''}</svg>`;
+}
+function oddsBox(d){
+  const L = d.live, H = d.hist, K = OV.rules.recentK;
+  const liveWins = d.plans.filter(p => p.elig === '赛前' && p.verdict === '命中' && p.odds).map(p => p.odds).sort((a, b) => a - b);
+  const mid = a => a.length ? (a.length % 2 ? a[(a.length - 1) / 2] : (a[a.length / 2 - 1] + a[a.length / 2]) / 2) : null;
+  const rows = [
+    {label: '实测 · 赛前单', doubt: false, n: L.decided, unit: '单', rate: L.decided ? L.hit_rate : null, win: L.win_odds,
+     min: liveWins[0], med: mid(liveWins), max: liveWins.at(-1), quote: L.avg_odds, ret: L.ret_per_unit, net: L.net},
+    {label: '自报 · 全部', doubt: true, n: H.decided, unit: '期', rate: H.hit_rate, win: H.win_odds_lo,
+     min: H.win_odds_min, med: H.win_odds_med, max: H.win_odds_max, quote: H.avg_odds_lo, ret: H.ret_per_unit, net: H.net_lo},
+    {label: `自报 · 近 ${K} 期`, doubt: true, n: H.recent_n, unit: '期', rate: H.recent_rate, win: H.recent_odds,
+     ret: H.recent_rate != null && H.recent_odds ? H.recent_rate * H.recent_odds : null},
+    ...(d.series.length > 1 ? d.series.map(s => ({label: s.series, doubt: true, sub: true, n: s.decided, unit: '期', rate: s.hit_rate, win: s.win_odds_lo,
+     min: s.win_odds_min, med: s.win_odds_med, max: s.win_odds_max, quote: s.avg_odds_lo, ret: s.ret_per_unit, net: s.net_lo})) : []),
+  ];
+  const be = r => r.win ? 1 / r.win : r.quote ? 1 / r.quote : null;
+  return `<div class="box"><h2>命中率 × 赔率</h2>
+  <p class="note">均赔：中了的那些单（期），图示金额 ÷ 投入，含本金。保本需 = 1 ÷ 均赔，命中率要高过它才赚（条形里的竖线）。
+  每投 1 元回 = 命中率 × 均赔，大于 1 赚、小于 1 亏，跟按图示金额模拟的结果一致。报价均赔把挂了的方案也算进去；要是它明显高过均赔，说明中的多是低赔的那几单。</p>
+  <div class="wrap"><table><thead><tr><th></th><th class="r">已判</th><th class="r">命中率</th><th>命中率 vs 保本线</th><th class="r">均赔</th>
+    <th class="r">最低 / 中位 / 最高</th><th class="r">报价均赔</th><th class="r">保本需</th><th class="r">每投 1 元回</th><th class="r">模拟净额</th></tr></thead><tbody>
+  ${rows.map(r => `<tr${r.doubt ? ' style="background:var(--doubtbg)"' : ''}><td${r.sub ? ' style="padding-left:22px"' : ''}>${esc(r.label)}${r.sub ? ' <span class="mut">系列</span>' : ''}</td>
+    <td class="r">${r.n ?? 0} <span class="mut">${r.unit}</span></td><td class="r">${pct1(r.rate)}</td><td>${beBar(r.rate, be(r))}</td>
+    <td class="r"><b>${odds(r.win)}</b></td>
+    <td class="r mut">${r.min != null ? `${odds(r.min)} / ${odds(r.med)} / ${odds(r.max)}` : '—'}</td>
+    <td class="r mut">${odds(r.quote)}</td><td class="r">${be(r) != null ? pct1(be(r)) : '—'}</td>
+    <td class="r ${r.ret != null ? cls(r.ret - 1) : ''}">${odds(r.ret)}</td><td class="r ${cls(r.net)}">${r.net != null ? money(r.net) : '—'}</td></tr>`).join('')}
+  </tbody></table></div>
+  <p class="note" style="margin-top:8px">紫底是自报（存疑）。实测单数少的时候，均赔和命中率都只是开头几单的样子。</p></div>`;
+}
+
+
+// ---------- 收单覆盖 ----------
+function covCols(c){
+  if (!c) return '<td class="r sep mut">—</td><td class="r mut">—</td><td class="r mut">—</td>';
+  const t = `从 ${c.start} 开始跟，${c.tracked_days} 天里来了 ${c.came_days} 天（赛前 ${c.pre_days} 天）\n按系列算：该收 ${c.owed} 份，赛前收到 ${c.pre_got} 份；漏收 ${c.n_missed}、待确认 ${c.n_pending}、赛后才到 ${c.n_late}、没出方案 ${c.n_rest}`;
+  return `<td class="r sep" data-tip="${esc(t)}">${c.came_days} / ${c.tracked_days}</td>
+    <td class="r ${c.absent_streak ? 'down' : 'mut'}">${c.absent_streak ? c.absent_streak + ' 天' : '0'}</td>
+    <td class="r ${c.coverage != null && c.coverage < 0.7 ? 'down' : ''}" data-tip="${esc(t)}">${pct(c.coverage)}</td>`;
+}
+
+
+function covBox(d){
+  const c = d.cov, L = d.live;
+  if (!c) return '';
+  const days = Object.keys(c.days);
+  const V = {'命中':['c-hit','中'],'仅防守':['c-cover','防'],'未中':['c-miss','挂']};
+  const mark = x => {
+    if (!x) return '<span class="none">·</span>';
+    if (x.status === '赛前收到') return `<span class="cells">${x.verdicts.map(v => `<span class="cell ${(V[v]||['c-wait'])[0]}">${(V[v]||['','待'])[1]}</span>`).join('')}</span>`;
+    if (['历史原帖','时间待证'].includes(x.status)) return esc(x.status);
+    if (x.status === '赛后收到') return `<span class="cells" data-tip="${esc(x.note)}"><span class="cell c-late">迟</span></span>`;
+    if (x.status === '漏收') return `<span class="cells" data-tip="${esc('漏收：' + x.note)}"><span class="cell c-gap ${x.self==='命中'?'hit':x.self==='未中'?'miss':''}">${x.self==='命中'?'中':x.self==='未中'?'挂':'漏'}</span></span>`;
+    if (x.status === '没出方案') return `<span class="cells" data-tip="${esc(x.note)}"><span class="cell c-rest">休</span></span>`;
+    return `<span class="cells" data-tip="${esc(x.note)}"><span class="cell c-ask">?</span></span>`;
+  };
+  const m = c.missed_self;
+  return `<div class="box"><h2>收单覆盖</h2>
+  <p class="note">从 <b>${esc(c.start)}</b> 开始跟，${c.tracked_days} 天里来了 ${c.came_days} 天${c.absent_streak ? `，<span class="down">已经连续 ${c.absent_streak} 天没来</span>（最后一次 ${esc(c.last_came||'—')}）` : ''}。
+  覆盖率 <b>${pct(c.coverage)}</b>：按系列算该收 ${c.owed} 份，赛前收到 ${c.pre_got} 份；漏收 ${c.n_missed}、待确认 ${c.n_pending}、赛后才到 ${c.n_late}、没出方案 ${c.n_rest}。</p>
+  <div class="wrap"><table class="cal" style="width:auto"><thead><tr><th style="text-align:left">系列</th>${days.map(x => `<th>${md(x)}</th>`).join('')}</tr></thead><tbody>
+  ${Object.entries(c.series).map(([se, v]) => `<tr><td>${esc(se)}</td>${days.map(x => `<td>${mark(v[x])}</td>`).join('')}</tr>`).join('')}
+  </tbody></table></div>
+  <p class="note" style="margin-top:10px">收到的日子（实测）：${L.decided ? `中 ${L.hits} / ${L.decided}，${pct(L.hit_rate)}` : '还没有已判的'}；
+  没收到、它事后自报的日子：${m.decided ? `中 ${m.hits} / ${m.decided}，${pct(m.hit_rate)}` : '还没有'}。
+  ${d.flag ? `<span class="pill p-warn">挑着发?</span> ${esc(d.flag)}。` : '两边差太多（没收到的日子明显更好），就要小心它或转发的人在挑着发。'}</p></div>`;
+}
+
+// ============ 页面 ============
+let OV = null;
+
+function pageAll(){
+  const d = OV, L = d.live_total, X = d.xc_total, cc = d.conclusion_counts;
+  const days = d.days.length ? `${md(d.days.at(-1))} 起 ${d.days.length} 天` : '还没有';
+  let h = `<h1>谁值得跟</h1>
+  <p class="lead">结论只看两样：<b>我们赛前收到的单按官方赛果判出来的成绩（实测）</b>，以及<b>它后来发的战绩图跟实测对不对得上（对账）</b>。
+  各家自己发的往期战绩（自报）没有赛前证据，一律存疑，只放在右边作参考。</p>
+  <div class="cards">
+    <div class="card"><div class="k">历史原帖回看</div><div class="v">${L.archive.hits} / ${L.archive.decided}</div><div class="s">已录图中赛前发布并已核开奖的方案</div></div>
+    <div class="card"><div class="k">有图天数</div><div class="v">${d.days.length}</div><div class="s">${days}</div></div>
+    <div class="card"><div class="k">赛前单 · 已判</div><div class="v">${L.decided}<span class="mut" style="font-size:14px"> / ${L.pre}</span></div><div class="s">另有迟到 ${L.late} 单不计</div></div>
+    <div class="card"><div class="k">实测命中率（合计）</div><div class="v">${pct1(L.hit_rate)}</div><div class="s">中 ${L.hits} · 仅防守 ${L.cover} · 挂 ${L.miss}</div></div>
+    <div class="card"><div class="k">自报对开奖</div><div class="v ${X.bad?'down':''}">${X.bad} <span class="mut" style="font-size:14px">处对不上</span></div><div class="s">一致 ${X.ok} · 待对 ${X.wait}</div></div>
+  </div>
+  <div class="row chips">${['可跟','观察中','样本不足','不跟','存疑','没收到单'].map(c =>
+      `${pill(`${c} ${cc[c]||0}`, CONC[c])}`).join('')}
+    <span class="mut" style="font-size:12px">实测满 ${d.rules.minLive} 单才下"可跟/不跟"；区间下限过保本线才算"可跟"。</span></div>`;
+  if (X.wait && !X.ok && !X.bad) h += `<div class="callout">对账还没开始：现在的 ${X.wait} 单都在等各家下一张战绩图。每张新图上都带着前几天的战绩，收到后就能拿来对。</div>`;
+  h += `<div class="box"><h2>自报 vs 实测：命中率</h2>
+    <p class="note">每行一家，只画赛前单已判 2 单以上的。蓝点是它战绩图上的命中率，橙点是我们实测的；橙色淡条是实测的 90% 区间，单数少时会很宽，别只看中间那个点。点一行进单家。</p>
+    ${dumbbell(d.sources)}</div>`;
+  h += `<div class="box"><h2>逐家明细</h2><p class="note">点表头排序，点一行进单家。"覆盖率" = 它出了方案的日子里我们赛前拿到的比例，鼠标停上去看明细。"均赔" = 中了的那些单（期）图示金额 ÷ 投入的平均，含本金；"保本需" = 1 ÷ 均赔，命中率低于它就是亏的。</p>
+  <div class="wrap"><table id="t-all"><thead>
+    <tr><th></th><th></th><th class="grp sep" colspan="8">实测 · 我们赛前收到的单</th><th class="grp sep" colspan="2">对账</th><th class="grp sep" colspan="6">自报 · 战绩图（存疑）</th></tr>
+    <tr><th class="sort" data-k="name">来源</th><th class="sort" data-k="conc">结论</th>
+      <th class="r sort sep" data-k="days">来了 / 跟踪</th><th class="r sort" data-k="abs">连续没来</th><th class="r sort" data-k="cov">覆盖率</th><th class="r sort" data-k="ln">已判</th><th class="r sort" data-k="lr">命中率</th><th class="r">90% 区间</th><th class="r sort" data-k="lo">均赔</th><th class="r sort" data-k="lnet">模拟净额</th>
+      <th class="r sort sep" data-k="xbad">对不上</th><th class="r sort" data-k="xok">一致</th>
+      <th class="r sort sep" data-k="hn">期数</th><th class="r sort" data-k="hr">命中率</th><th class="r sort" data-k="hrr">近 ${d.rules.recentK} 期</th>
+      <th class="r sort" data-k="ho">均赔</th><th class="r">保本需</th><th class="r sort" data-k="hnet">净额</th></tr></thead><tbody></tbody></table></div></div>`;
+  $('#view').innerHTML = h;
+  const order = ['可跟','观察中','样本不足','不跟','存疑','没收到单'];
+  sortable('t-all', d.sources, {
+    name: s => s.source, conc: s => -order.indexOf(s.conclusion), days: s => s.cov?.came_days ?? -1, abs: s => s.cov?.absent_streak ?? -1, cov: s => s.cov?.coverage ?? -1, ln: s => s.live.decided,
+    lr: s => s.live.hit_rate, lnet: s => s.live.net, xbad: s => s.xc.bad, xok: s => s.xc.ok,
+    hn: s => s.hist.decided, hr: s => s.hist.hit_rate, hrr: s => s.hist.recent_rate, ho: s => s.hist.win_odds_lo, lo: s => s.live.win_odds ?? s.live.avg_odds, hnet: s => s.hist.net_lo,
+  }, s => { const l = s.live, H = s.hist; return `<tr class="click" onclick="go('one','${esc(s.source)}')">
+    <td>${esc(s.source)}${s.flag ? ` <span class="pill p-warn" data-tip="${esc(s.flag + '。可能是挑着发，只提示，不进结论')}">挑着发?</span>` : ''}</td><td>${pill(s.conclusion, CONC[s.conclusion], s.reason)}</td>
+    ${covCols(s.cov)}<td class="r">${l.decided}</td><td class="r">${l.decided ? pct(l.hit_rate) : '—'}</td>
+    <td class="r mut">${band(l.lo, l.hi)}</td><td class="r">${odds(l.win_odds ?? l.avg_odds)}</td><td class="r ${cls(l.net)}">${money(l.net)}</td>
+    <td class="r sep ${s.xc.bad?'down':''}">${s.xc.bad || '<span class="mut">0</span>'}</td><td class="r">${s.xc.ok || '<span class="mut">0</span>'}</td>
+    <td class="r sep">${H.decided}</td><td class="r">${pct(H.hit_rate)}</td>
+    <td class="r ${H.recent_rate!=null && H.hit_rate!=null && H.recent_rate < H.hit_rate - 0.1 ? 'down' : ''}">${pct(H.recent_rate)}</td>
+    <td class="r">${odds(H.win_odds_lo)}</td><td class="r mut">${H.win_odds_lo ? pct(1/H.win_odds_lo) : '—'}</td>
+    <td class="r ${cls(H.net_lo)}">${money(H.net_lo)}</td></tr>`; });
+}
+
+async function pageDay(date){
+  const days = OV.days;
+  if (!days.length){ $('#view').innerHTML = '<h1>每日收单</h1><div class="err">库里还没有当期收单。</div>'; return; }
+  date = date && days.includes(date) ? date : days[0];
+  const d = await api('/api/day', 'date', date);
+  if (d.error){ $('#view').innerHTML = `<div class="err">${esc(d.error)}</div>`; return; }
+  const T = d.total, i = days.indexOf(date);
+  const nOff = d.matches.filter(m => m.state === '已开奖').length, nFin = d.matches.filter(m => m.ft).length;
+  let h = `<h1>每日收单</h1>
+  <p class="lead">足球实测只算赛前收到原图且已开奖的方案。补采的历史原图单独统计。${d.basketball_count ? '当天另有 <a href="#basketball">篮球 '+d.basketball_count+' 单</a>，两项合计 '+(T.plans+d.basketball_count)+' 单。' : ''}</p>
+  <div class="row"><button ${i >= days.length-1 ? 'disabled' : ''} onclick="go('day','${days[i+1]}')">← 前一天</button>
+    <select onchange="go('day',this.value)">${days.map(x => `<option ${x===date?'selected':''}>${x}</option>`).join('')}</select>
+    <button ${i <= 0 ? 'disabled' : ''} onclick="go('day','${days[i-1]}')">后一天 →</button></div>
+  <div class="cards">
+    <div class="card"><div class="k">收到</div><div class="v">${T.plans} <span class="mut" style="font-size:14px">单</span></div><div class="s">${d.sources.length} 家（新来 ${d.new.length}）· 之前来过这天没来 ${d.absent.length}</div></div>
+    <div class="card"><div class="k">赛前 / 迟到</div><div class="v">${T.pre} <span class="mut" style="font-size:14px">/ ${T.late}</span></div><div class="s">时间待证 ${T.unknown}</div></div>
+    <div class="card"><div class="k">赛前单结果</div><div class="v"><span class="up">${T.hits}</span> <span class="mut" style="font-size:14px">中</span> <span class="down">${T.miss}</span> <span class="mut" style="font-size:14px">挂</span></div><div class="s">仅防守 ${T.cover} · 待开奖 ${T.pending}</div></div>
+    <div class="card"><div class="k">赛果</div><div class="v">${nFin || nOff}<span class="mut" style="font-size:14px"> / ${d.matches.length} 场</span></div><div class="s">逐玩法正式开奖 ${nOff} 场，其余按完场比分</div></div>
+  </div>
+  ${(d.new.length || d.absent.length || Object.keys(d.short).length) ? `<div class="box"><h2>谁来了、谁没来</h2>
+  ${d.new.length ? `<p style="margin:0 0 6px"><b>第一次来（${d.new.length}）</b>：${d.new.map(esc).join('、')}。从这天起开始跟，它图上这天之前的战绩都是自报。</p>` : ''}
+  ${Object.keys(d.short).length ? `<p style="margin:0 0 6px"><b>只来了部分系列</b>：${Object.entries(d.short).map(([k, v]) => `${esc(k)} 缺 ${v.map(esc).join('、')}`).join('；')}</p>` : ''}
+  ${d.absent.length ? `<p style="margin:0"><b>之前来过、这天没来（${d.absent.length}）</b>：${d.absent.map(a =>
+      `<span data-tip="${esc(`最后一次来：${a.last_came||'—'}\n这天状态：${a.status}${a.self.length?'（它事后说'+a.self.join('/')+'）':''}`)}">${esc(a.source)}${a.streak>1?`<span class="down">（连续 ${a.streak} 天）</span>`:''}${a.status==='漏收'?'<span class="mut">·漏收</span>':a.status==='没出方案'?'<span class="mut">·休</span>':''}</span>`).join('、')}。
+    它们的这天会在下一张战绩图来时补上：有方案就记"漏收"，只对比、不进实测；赛后才补发的单按收到时间自动标"赛后"。</p>` : ''}</div>` : ''}
+  <div class="box"><h2>各家这一天</h2><p class="note">命中率只算赛前单。</p><div class="wrap"><table><thead><tr>
+    <th>来源</th><th class="r">单数</th><th class="r">赛前</th><th class="r">迟到</th><th class="r">中</th><th class="r">仅防守</th><th class="r">挂</th><th class="r">待开奖</th><th class="r">命中率</th></tr></thead><tbody>
+    ${d.sources.map(s => `<tr class="click" onclick="go('one','${esc(s.source)}')"><td>${esc(s.source)}</td><td class="r">${s.plans}</td><td class="r">${s.pre}</td>
+      <td class="r ${s.late?'down':'mut'}">${s.late}</td><td class="r up">${s.hits}</td><td class="r">${s.cover}</td><td class="r down">${s.miss}</td>
+      <td class="r mut">${s.pending}</td><td class="r">${s.decided ? rate(s.hits, s.decided) : '—'}</td></tr>`).join('')}
+  </tbody></table></div>
+</div>
+  <div class="box"><h2>历史原帖回看</h2><p>已核图 ${T.archive.n} 单，赛前发布且已判 ${T.archive.decided} 单，主选命中 ${T.archive.hits} 单，仅防守 ${T.archive.cover} 单，未中 ${T.archive.miss} 单。只统计已录入的样本，缺图和待核行不计入。</p></div>
+  <div class="box"><h2>逐单明细</h2><p class="note">串关每一腿都中才算中；主选没中、只有"防"的选项中了，单列为"仅防守"。</p><div class="wrap"><table><thead><tr>
+    <th>来源 / 系列</th><th>原帖或收到</th><th>首场开球</th><th>时效</th><th>原文</th><th>各腿</th><th class="r">图示金额</th><th>判定</th><th>依据</th></tr></thead><tbody>
+    ${d.plans.map(p => `<tr><td>${esc(p.source)}<div class="mut" style="font-size:11.5px">${esc(p.series)}</div></td>
+      <td class="mut">${esc((p.published||p.received||'').slice(5,16))}</td><td class="mut">${esc((p.first_kickoff||'').slice(5,16))}</td>
+      <td>${pill(p.elig+(p.post_elig?' · '+p.post_elig:''), ELIG[p.elig])}</td><td class="clip" data-tip="${esc(p.raw)}${p.note?'\n'+esc(p.note):''}">${esc(p.raw)}</td><td>${legsHtml(p)}</td>
+      <td class="r">${p.shown_amount == null ? '—' : esc(p.shown_amount)}</td><td>${pill(p.verdict, VERD[p.verdict])}</td>
+      <td class="mut" style="font-size:11.5px">${esc(p.basis||'')}</td></tr>`).join('')}
+  </tbody></table></div></div>
+  <div class="box"><h2>赛程赛果</h2><div class="wrap"><table><thead><tr><th>场次</th><th>联赛</th><th>对阵</th><th>开球</th><th class="r">让球</th><th>半场</th><th>全场</th><th>来源</th></tr></thead><tbody>
+    ${d.matches.map(m => `<tr><td>${esc(m.number)}</td><td class="mut">${esc(m.league||'')}</td><td>${esc(m.home)} v ${esc(m.away)}</td>
+      <td class="mut">${esc((m.kickoff||'').slice(5,16))}</td><td class="r">${m.line ?? '—'}</td><td>${esc(m.ht||'')}</td><td>${esc(m.ft||m.off_ft||'')}</td>
+      <td class="mut" style="font-size:11.5px">${m.state==='已开奖'?'逐玩法正式开奖':m.ft?'完场比分（'+(m.final_source==='formal'?'赛果列表':'比分直播')+'）':m.state||'未完场'}</td></tr>`).join('')}
+  </tbody></table></div></div>`;
+  $('#view').innerHTML = h;
+}
+
+async function pageLive(){
+  const cal = await api('/api/calendar');
+  const by = Object.fromEntries(OV.sources.map(s => [s.source, s]));
+  const rows = cal.rows.filter(r => by[r.source]).sort((a, b) =>
+    (by[b.source].live.plans - by[a.source].live.plans) || a.source.localeCompare(b.source, 'zh'));
+  const cell = c => {
+    if (!c || c.status === '未跟踪') return '<span class="none" data-tip="还没开始跟：这天之前没收到过它的单">·</span>';
+    if (!c.n){
+      const note = Object.entries(c.notes || {}).map(([k, v]) => `${k}：${v}`).join('\n');
+      if (c.status === '漏收'){
+        const v = (c.self || []).includes('命中') ? 'hit' : (c.self || []).includes('未中') ? 'miss' : '';
+        return `<span class="cells" data-tip="${esc('漏收：赛前没收到，它后来的战绩图说这天' + (v==='hit'?'中了':v==='miss'?'挂了':'有方案') + '（只对比，不进实测）\n' + note)}"><span class="cell c-gap ${v}">${v==='hit'?'中':v==='miss'?'挂':'漏'}</span></span>`;
+      }
+      if (c.status === '没出方案') return `<span class="cells" data-tip="${esc('它这天没出方案\n' + note)}"><span class="cell c-rest">休</span></span>`;
+      return `<span class="cells" data-tip="${esc('没收到，等它下一张战绩图确认这天有没有方案')}"><span class="cell c-ask">?</span></span>`;
+    }
+    const out = [];
+    const add = (n, k, t) => { for (let i = 0; i < (n||0); i++) out.push(`<span class="cell ${k}">${t}</span>`); };
+    add(c['历史原帖'], 'c-wait', '史');
+    add(c['命中'], 'c-hit', '中'); add(c['仅防守'], 'c-cover', '防'); add(c['未中'], 'c-miss', '挂');
+    add((c['待开奖']||0) + (c['待核对']||0) + (c['无效']||0), 'c-wait', '待'); add(c['迟到'], 'c-late', '迟'); add(c['时间待证'], 'c-late', '?');
+    const show = out.slice(0, 6).join('') + (out.length > 6 ? `<span class="mut" style="font-size:11px;padding-left:2px">+${out.length-6}</span>` : '')
+      + ((c.short || []).length ? `<span class="short">缺${c.short.length}</span>` : '');
+    const t = `收到 ${c.n} 单：赛前 ${c['赛前']||0}（中 ${c['命中']||0} · 防 ${c['仅防守']||0} · 挂 ${c['未中']||0}）· 迟到 ${c['迟到']||0}`
+      + ((c.short || []).length ? `\n这天没收到的系列：${c.short.join('、')}` : '');
+    return `<span class="cells" data-tip="${esc(t)}">${show}</span>`;
+  };
+  let h = `<h1>实测累计</h1>
+  <p class="lead">“史”标记历史补采原图，只做回看。实测只统计开球前收到的方案。每家从第一次收到它的单那天起开始跟，之后每天都有个说法：
+  收到了就是中/挂；没收到先打"?"，等它后来的战绩图补上这天——图上有方案就是"漏收"（虚线框，它说中就写中、说挂就写挂，只对比、不进实测），没有就是"休"。</p>
+  <div class="box"><h2>收单日历</h2>
+    <div class="legend"><span><span class="cell c-hit">中</span>赛前单 · 中</span><span><span class="cell c-cover">防</span>仅防守中</span>
+      <span><span class="cell c-miss">挂</span>挂</span><span><span class="cell c-wait">待</span>还没开奖</span><span><span class="cell c-late">迟</span>迟到，不计</span><span><span class="cell c-gap hit">中</span><span class="cell c-gap miss" style="margin-left:2px">挂</span>漏收：它事后说中/挂</span>
+      <span><span class="cell c-ask">?</span>没收到，待确认</span><span><span class="cell c-rest">休</span>它没出方案</span><span><span class="short" style="padding:0">缺1</span> 有系列没收到</span><span><span class="none">·</span> 还没开始跟</span></div>
+    <div class="wrap"><table class="cal"><thead><tr><th style="text-align:left">来源</th>${cal.days.map(x => `<th>${md(x)}</th>`).join('')}<th class="r sep">来了 / 跟踪</th><th class="r">连续没来</th><th class="r">覆盖率</th><th class="r sep">赛前已判</th><th class="r">实测</th><th class="r">自报</th><th class="r">差</th></tr></thead><tbody>
+    ${rows.map(r => { const s = by[r.source], l = s.live, diff = l.decided && s.hist.hit_rate != null ? l.hit_rate - s.hist.hit_rate : null;
+      return `<tr class="click" onclick="go('one','${esc(r.source)}')"><td>${esc(r.source)}</td>${cal.days.map(x => `<td>${cell(r.cells[x])}</td>`).join('')}
+      ${covCols(s.cov)}<td class="r sep">${l.decided}</td><td class="r">${l.decided ? pct(l.hit_rate) : '—'}</td><td class="r mut">${pct(s.hist.hit_rate)}</td>
+      <td class="r ${diff==null?'':diff<0?'down':'up'}">${diff==null?'—':(diff>0?'+':'')+Math.round(diff*100)}</td></tr>`; }).join('')}
+    </tbody></table></div>
+    <p class="note" style="margin:10px 0 0">"差" = 实测命中率 − 自报命中率（百分点）。单数少时差多少都说明不了问题，看"谁值得跟"页的区间。<br>
+    "覆盖率" = 它出了方案的日子里，我们赛前就拿到的比例（按系列算，"休"的不算，"?"先当没拿到）。覆盖率低，说明我们只看到它一部分的单，实测成绩可能被挑过。</p></div>`;
+  $('#view').innerHTML = h;
+}
+
+async function pageCheck(){
+  const rows = await api('/api/check');
+  const by = {};
+  rows.forEach(r => { const b = by[r.source] ||= {source:r.source, ok:0, bad:0, note:0, wait:0}; b[r.level]++; });
+  const list = Object.values(by).sort((a, b) => b.bad - a.bad || (b.ok + b.bad) - (a.ok + a.bad) || b.wait - a.wait);
+  const state = window.__chk || 'all';
+  const shown = rows.filter(r => state === 'all' || r.level === state);
+  let h = `<h1>自报对开奖</h1>
+  <p class="lead">历史战绩没有赛前证据，没法验证。能验证的是从我们开始收单那天起：各家每天的新图上都带着前几天的战绩，
+  拿它写的"那天中没中、方案是什么、金额多少"，去对我们<b>赛前</b>就收到的那一单和官方赛果。对不上，就说明它的战绩图会改、会漏、会报喜不报忧。</p>
+  <div class="box"><h2>怎么判</h2><table style="width:auto"><tbody>
+    ${[['一致','p-good','方案、结果、金额都对得上；或者那天被它写进了"连挂 N 期"，我们判的也是挂'],
+       ['报中实挂','p-crit','它写中了，官方赛果是挂'],
+       ['方案对不上','p-crit','那天战绩上写的场次，跟我们赛前收到的不一样'],
+       ['漏报挂单','p-crit','我们收到了一张挂了的单，它的战绩里没有这一天'],
+
+       ['报挂实中 · 漏报中单 · 防守中算中','p-warn','对它不利或说不清的差错，记一笔，不算造假'],
+       ['等它下一张战绩图','p-neutral','它还没发覆盖这一天的战绩']].map(([t, c, x]) =>
+      `<tr><td style="border:0;padding:3px 12px 3px 0">${pill(t, c)}</td><td style="border:0;padding:3px 0" class="mut">${x}</td></tr>`).join('')}
+  </tbody></table></div>`;
+  if (!rows.some(r => r.level !== 'wait'))
+    h += `<div class="callout">目前 ${rows.length} 单都还在等：手上的战绩图只到 ${esc(OV.sources.map(s=>s.hist.last_date).filter(Boolean).sort().at(-1)||'—')}。下一批新图登记进"历史资料"后，这里会自动出结果。</div>`;
+  h += `<div class="grid2"><div class="box"><h2>各家对账</h2><div class="wrap"><table><thead><tr><th>来源</th><th class="r">一致</th><th class="r">对不上</th><th class="r">记一笔</th><th class="r">待对</th></tr></thead><tbody>
+    ${list.map(b => `<tr class="click" onclick="go('one','${esc(b.source)}')"><td>${esc(b.source)}</td><td class="r">${b.ok}</td><td class="r ${b.bad?'down':'mut'}">${b.bad}</td><td class="r">${b.note}</td><td class="r mut">${b.wait}</td></tr>`).join('')}
+    </tbody></table></div></div>
+    <div class="box"><h2>说明</h2><p class="note" style="margin:0">迟到单也拿来对账：它在比赛开始后才发出来，但只要后来战绩上写的跟它对不上，同样说明战绩图有问题。<br><br>
+    同一天同一系列有好几单时，按场次号重合最多的那一行来对。<br><br>
+    "并入连挂"：它那天没单独列一行，但下一行写了连挂 N 期把这天包进去了，而我们判的也是挂，算一致。</p></div></div>
+  <div class="box"><h2>逐单</h2><div class="row">${[['all','全部'],['bad','只看对不上'],['note','记一笔'],['ok','一致'],['wait','待对']].map(([k,t]) =>
+      `<button onclick="window.__chk='${k}';pageCheck()" style="${state===k?'font-weight:600;border-color:#bdb5a7':''}">${t}</button>`).join('')}</div>
+    <div class="wrap"><table><thead><tr><th>日期</th><th>来源 / 系列</th><th>我们收到的</th><th>官方判</th><th>它战绩上写的</th><th>结论</th></tr></thead><tbody>
+    ${shown.slice(0, 400).map(r => `<tr><td>${md(r.date)}</td><td>${esc(r.source)}<div class="mut" style="font-size:11.5px">${esc(r.series)}</div></td>
+      <td class="clip" data-tip="${esc(r.raw)}">${esc(r.raw)} ${r.elig!=='赛前'?pill(r.elig, ELIG[r.elig]):''}</td><td>${pill(r.ours, VERD[r.ours])}</td>
+      <td>${r.their ? `${md(r.their.play_date)} ${esc(r.their.plan||'')} <span class="mut">末栏「${esc(r.their.result_printed??'')}」${r.their.amount?' · '+esc(r.their.amount):''}</span>` : '<span class="mut">—</span>'}</td>
+      <td>${pill(r.status, LVL[r.level])}</td></tr>`).join('')}
+    </tbody></table></div></div>`;
+  $('#view').innerHTML = h;
+}
+
+function pageHist(){
+  const d = OV, t = d.hist_total;
+  const src = d.sources.map(s => ({...s.hist, source: s.source, series: s.series}));
+  let h = `<h1>自报历史</h1>
+  <div class="callout doubt">以下全部来自各家自己发的战绩图，没有赛前证据，真假不知道。只能拿来比"各家自己说自己怎么样"，不能当成真实成绩。真假看"自报对开奖"。</div>
+  <div class="cards">
+    <div class="card"><div class="k">来源 / 系列</div><div class="v">${src.length} / ${src.reduce((a,s)=>a+s.series.length,0)}</div><div class="s">自报已判 ${t.decided} 期</div></div>
+    <div class="card"><div class="k">合计命中率</div><div class="v">${pct1(t.hit_rate)}</div><div class="s">${t.wins} 中 · ${t.misses} 挂</div></div>
+    <div class="card"><div class="k">按图示金额模拟净额</div><div class="v ${cls(t.net_lo)}">${money(t.net_lo)}</div><div class="s">每期 ${Math.round(d.unit)} 元等额</div></div>
+  </div>
+  <div class="grid2"><div class="box"><h2>命中率 × 赔率</h2>
+    <p class="note">每个圈一家，圈越大期数越多；绿色按图示金额算是赚的，红色是亏的。黄线是保本线，圈在线下方，命中率再高也亏。点圈进单家。</p>${scatter(src)}</div>
+    <div class="box"><h2>自报分类</h2><p class="note">分类沿用原来的门限：命中率 ≥ ${pct(d.rules.minHit)}、报价均赔 ≥ ${d.rules.minOdds}、至少 ${d.rules.minDecided} 期、计资覆盖 ≥ ${pct(d.rules.minCoverage)}。这只是"它自己说得好不好"，不是结论。</p>
+    <div class="chips">${Object.entries(src.reduce((a, s) => (a[s.category] = (a[s.category]||0) + 1, a), {})).map(([k, v]) => pill(`${k} ${v}`, k==='重点观察'?'p-good':'p-neutral')).join('')}</div>
+    <p class="note" style="margin-top:14px">近 ${d.rules.recentK} 期比全部低 10 个点以上的（表里标红）：${src.filter(s => s.recent_rate!=null && s.hit_rate!=null && s.recent_rate < s.hit_rate - .1).map(s => esc(s.source)).join('、') || '没有'}。</p></div></div>
+  <div class="box"><h2>全部来源</h2><div class="wrap"><table id="t-hist"><thead><tr>
+    <th class="sort" data-k="name">来源</th><th class="sort" data-k="cat">分类</th><th class="r sort" data-k="n">期数</th><th class="r sort" data-k="hr">命中率</th>
+    <th class="r sort" data-k="rr">近 ${d.rules.recentK} 期</th><th class="r sort" data-k="o">报价均赔</th><th class="r">保本需</th><th class="r sort" data-k="net">净额</th>
+    <th class="r sort" data-k="roi">回报率</th><th class="r sort" data-k="cov">计资覆盖</th><th>起止</th><th>系列</th></tr></thead><tbody></tbody></table></div></div>`;
+  $('#view').innerHTML = h;
+  sortable('t-hist', [...src].sort((a, b) => (b.net_lo ?? -1e9) - (a.net_lo ?? -1e9)), {
+    name: s => s.source, cat: s => s.category, n: s => s.decided, hr: s => s.hit_rate, rr: s => s.recent_rate,
+    o: s => s.avg_odds_lo, net: s => s.net_lo, roi: s => s.roi_lo, cov: s => s.coverage,
+  }, s => `<tr class="click" onclick="go('one','${esc(s.source)}')"><td>${esc(s.source)}</td><td>${pill(s.category, s.category==='重点观察'?'p-good':'p-neutral')}</td>
+    <td class="r">${s.decided}</td><td class="r">${pct1(s.hit_rate)}</td>
+    <td class="r ${s.recent_rate!=null && s.hit_rate!=null && s.recent_rate < s.hit_rate - .1 ? 'down' : ''}">${pct(s.recent_rate)}</td>
+    <td class="r">${odds(s.avg_odds_lo)}</td><td class="r mut">${s.avg_odds_lo ? pct(1/s.avg_odds_lo) : '—'}</td>
+    <td class="r ${cls(s.net_lo)}">${money(s.net_lo)}</td><td class="r ${cls(s.roi_lo)}">${s.roi_lo==null?'—':pct(s.roi_lo)}</td>
+    <td class="r">${pct(s.coverage)}</td><td class="mut" style="white-space:nowrap">${md(s.first_date)}–${md(s.last_date)}</td>
+    <td class="mut" style="font-size:11.5px">${s.series.map(esc).join('、')}</td></tr>`);
+}
+
+async function pageOne(name){
+  const d = await api('/api/source', 'name', name);
+  if (d.error){ $('#view').innerHTML = `<div class="err">${esc(d.error)}</div>`; return; }
+  const H = d.hist, L = d.live, X = d.xc_counts;
+  let h = `<h1>${esc(d.source)} ${pill(d.conclusion, CONC[d.conclusion])}</h1>
+  <p class="lead">${esc(d.reason)}。系列：${d.series.map(s => esc(s.series)).join('、')}</p>
+  <div class="cards c7">
+    <div class="card"><div class="k">实测 · 赛前已判</div><div class="v">${L.decided}</div><div class="s">收到 ${L.days} 天 ${L.plans} 单，迟到 ${L.late}${d.cov ? ` · 覆盖 ${pct(d.cov.coverage)}` : ''}${d.cov?.absent_streak ? ` · <span class="down">连续 ${d.cov.absent_streak} 天没来</span>` : ''}</div></div>
+    <div class="card"><div class="k">实测命中率</div><div class="v">${L.decided ? pct1(L.hit_rate) : '—'}</div><div class="s">90% 区间 ${band(L.lo, L.hi)}</div></div>
+    <div class="card"><div class="k">实测均赔</div><div class="v">${odds(L.win_odds ?? L.avg_odds)}</div><div class="s">${L.win_odds ? '中的单 · 报价均赔 ' + odds(L.avg_odds) : L.avg_odds ? '还没中过，这是报价均赔' : '没有图示金额'}</div></div>
+    <div class="card"><div class="k">实测模拟净额</div><div class="v ${cls(L.net)}">${money(L.net)}</div><div class="s">${L.funded} 单有图示金额可算</div></div>
+    <div class="card"><div class="k">自报对开奖</div><div class="v ${X.bad?'down':''}">${X.bad} <span class="mut" style="font-size:14px">对不上</span></div><div class="s">一致 ${X.ok} · 待对 ${X.wait}</div></div>
+    <div class="card" style="background:var(--doubtbg)"><div class="k">自报命中率（存疑）</div><div class="v">${pct1(H.hit_rate)}</div><div class="s">${H.decided} 期 · 近 ${OV.rules.recentK} 期 ${pct(H.recent_rate)}</div></div>
+    <div class="card" style="background:var(--doubtbg)"><div class="k">自报均赔（存疑）</div><div class="v">${odds(H.win_odds_lo)}</div><div class="s">${H.win_odds_lo ? `保本需 ${pct(1/H.win_odds_lo)} · 每投 1 元回 ${odds(H.ret_per_unit)}` : '图上没有投入和金额'}</div></div>
+  </div>
+  ${oddsBox(d)}
+  ${covBox(d)}
+  <div class="box"><h2>实测 · 我们收到的单</h2><p class="note">按收到先后倒序。迟到单只展示，不进命中率。</p>
+  ${d.plans.length ? `<div class="wrap"><table><thead><tr><th>销售日</th><th>系列</th><th>收到 / 首场</th><th>时效</th><th>原文</th><th>各腿</th><th class="r">图示金额</th><th>判定</th></tr></thead><tbody>
+    ${d.plans.map(p => `<tr><td>${md(p.sale_date)}</td><td class="mut">${esc(p.series)}</td><td class="mut">${esc((p.published||p.received||'').slice(5,16))} / ${esc((p.first_kickoff||'').slice(5,16))}</td>
+      <td>${pill(p.elig+(p.post_elig?' · '+p.post_elig:''), ELIG[p.elig])}</td><td class="clip" data-tip="${esc(p.raw)}">${esc(p.raw)}</td><td>${legsHtml(p)}</td>
+      <td class="r">${p.shown_amount ?? '—'}</td><td>${pill(p.verdict, VERD[p.verdict])}</td></tr>`).join('')}</tbody></table></div>` : '<p class="note">还没收到过它的单。</p>'}</div>
+  <div class="box"><h2>自报对开奖</h2>${d.xc.length ? `<div class="wrap"><table><thead><tr><th>日期</th><th>我们收到的</th><th>官方判</th><th>它战绩上写的</th><th>结论</th></tr></thead><tbody>
+    ${d.xc.map(r => `<tr><td>${md(r.date)}</td><td class="clip">${esc(r.raw)}</td><td>${pill(r.ours, VERD[r.ours])}</td>
+      <td>${r.their ? `${md(r.their.play_date)} ${esc(r.their.plan||'')} <span class="mut">末栏「${esc(r.their.result_printed??'')}」</span>` : '<span class="mut">—</span>'}</td><td>${pill(r.status, LVL[r.level])}</td></tr>`).join('')}
+    </tbody></table></div>` : '<p class="note">没有可对的单。</p>'}</div>
+  <div class="callout doubt" style="margin-top:6px">下面是它战绩图上的自报记录，存疑，只作参考。</div>
+  <div class="grid2"><div class="box"><h2>自报资金曲线</h2><p class="note">每期固定 ${Math.round(OV.unit)} 元，按图示金额折算。冲高之后一路回吐的要小心。</p>${equity(d.curve)}</div>
+    <div class="box"><h2>自报连中连挂</h2><p class="note">一长串红就是连挂。</p>${strip(d.strip)}</div></div>`;
+  h += `<div class="box"><h2>自报原文（照录）</h2><p class="note">末栏怎么读成中/挂，见"读作"和"规则"两列。新的在上。</p><div class="wrap" style="max-height:520px;overflow:auto"><table><thead><tr>
+    <th>日期</th><th>系列</th><th>方案</th><th class="r">投入</th><th class="r">金额</th><th>末栏</th><th>读作</th><th>规则</th></tr></thead><tbody>
+    ${d.hist_rows.map(r => `<tr><td>${md(r.date)}</td><td class="mut">${esc(r.series)}</td><td class="clip" data-tip="${esc(r.plan)}">${esc(r.plan)}</td>
+      <td class="r">${r.stake ?? ''}</td><td class="r">${esc(r.amount ?? '')}</td><td>${esc(r.mark ?? '')}</td>
+      <td>${r.kind!=='方案' ? '<span class="mut">休息</span>' : pill(r.verdict + (r.verdict==='未中' && r.n>1 ? ' ×' + r.n : ''), r.verdict==='命中'?'p-good':r.verdict==='未中'?'p-crit':'p-neutral', r.basis)}</td>
+      <td class="mut" style="font-size:11.5px">${esc(r.rule)}</td></tr>`).join('')}
+    </tbody></table></div></div>`;
+  if(d.period_summaries?.length){
+    h += `<div class="box"><h2>发布方年、月汇总</h2><p class="note">这些期间没有逐单明细和报价，单列展示，不计入逐单命中率或模拟盈亏。</p><div class="wrap"><table><thead><tr><th>期间</th><th>系列</th><th>出单</th><th>命中</th><th>未中</th><th>单月最长连中</th><th>单月最长连挂</th></tr></thead><tbody>${d.period_summaries.map(p=>`<tr><td>${esc(p.period)}</td><td>${esc(p.series)}</td><td>${esc(p.issued)}</td><td>${esc(p.hits)}</td><td>${esc(p.misses)}</td><td>${esc(p.monthly_longest_hit)}</td><td>${esc(p.monthly_longest_miss)}</td></tr>`).join('')}</tbody></table></div></div>`;
+  }
+  $('#view').innerHTML = h;
+  bindEquity(d.curve);
+}
+
+async function pageWatch(){
+  const ws = await api('/api/watch');
+  let h = `<h1>观察名单</h1><p class="lead">按自报历史锁定的一批来源，锁定之后它们的实测表现。锁定时的数字是自报的，存疑；右边的实测才是真的。</p>`;
+  if (!ws.length) h += '<div class="err">观察名单目录里还没有锁定的批次。</div>';
+  ws.forEach(w => {
+    h += `<div class="box"><h2>${esc(w.file)} · 锁定于 ${esc(w.locked)}</h2>
+      <p class="note">自报历史截至 ${esc(w.history_through)}；实测从 ${esc(w.history_through)} 之后的销售日算起。门限：命中率 ≥ ${pct(w.rule?.minHit)}、均赔 ≥ ${w.rule?.minOdds}。</p>
+      <div class="wrap"><table><thead><tr><th>来源</th><th>当时分类</th><th class="r sep">锁定时自报命中率</th><th class="r">均赔</th><th class="r">净额</th>
+      <th class="r sep">实测已判</th><th class="r">中</th><th class="r">命中率</th><th class="r">90% 区间</th><th class="r">迟到</th></tr></thead><tbody>
+      ${w.members.map(m => { const l = m.live; return `<tr class="click" onclick="go('one','${esc(m.group)}')"><td>${esc(m.group)}</td><td>${pill(m.tier, m.tier==='重点观察'?'p-good':'p-neutral')}</td>
+        <td class="r sep">${pct1(m.rate)}</td><td class="r">${odds(m.odds_lo)}</td><td class="r ${cls(m.net_lo)}">${money(m.net_lo)}</td>
+        <td class="r sep">${l.decided}</td><td class="r">${l.hits}</td><td class="r">${l.decided ? pct(l.hit_rate) : '—'}</td><td class="r mut">${band(l.lo, l.hi)}</td><td class="r mut">${l.late}</td></tr>`; }).join('')}
+      </tbody></table></div></div>`;
+  });
+  $('#view').innerHTML = h;
+}
+
+async function pageRules(){
+  const r = await api('/api/rules'), R = r.rules;
+  const NAMES = {'本家中字':'写本家的"中"字（如 粉萝、钢索、收米）→ 中','笔误按中':'笔误，用户确认按中（粉萝写成"菠萝"）',
+    '数字=连挂期数':'出现数字 N（1、2、否2、周6…）→ 连续 N 期没中','没中字样':'"否""爆冷""双爆冷" → 挂 1 期',
+    '保本':'"人工保本" → 保本，退本金','扫盘复盘':'扫盘按复盘图逐场判','补判':'见下方补判清单','待判':'认不出来，不进命中率'};
+  let h = `<h1>口径说明</h1><div class="rules">
+  <div class="box"><h2>两类数据</h2><p><b>实测</b>：我们收到的当日方案，记下微信里的收到时间；收到时间早于该单第一场开球的叫<b>赛前单</b>，只有赛前单进实测。
+  按体彩官方结果判：逐玩法正式开奖优先；正式开奖还没出、但完场比分已经核过的，按常规时间半场、全场比分和主队让球推算。串关每腿都中才算中；主选没中只有"防"中了，单列"仅防守"，进分母不进分子。</p>
+  <p><b>自报</b>：各家战绩图上的往期，照原文转录。没有赛前证据，一律存疑，只作参考，不参与结论。</p></div>
+  <div class="box"><h2>每家每天：收没收到</h2>
+  <p>每个系列从我们<b>第一次收到它的单</b>那天开始跟，之后每个销售日都有一个状态：</p><ul>
+    <li><b>赛前收到</b>：收到时间早于第一场开球，进实测。</li>
+    <li><b>赛后收到</b>：收到时已经开赛（比如第二天才补发），只展示，不进实测。</li>
+    <li><b>待确认</b>：没收到，还没有它之后的战绩图。</li>
+    <li><b>漏收</b>：后来的战绩图上这天有方案。它说的中/挂只拿来对比，不进实测、不进结论。末栏写数字 N 的一行代表连挂 N 期，紧挨着它前面的空白天也算漏收·挂。</li>
+    <li><b>没出方案</b>：后来的战绩图上这天写休息，或者前后都有记录唯独没有这天。</li></ul>
+  <p><b>覆盖率</b> = 它出了方案的日子里，我们赛前就拿到的比例（按系列×天算；没出方案的不算；待确认先当没拿到）。
+  举例：某家跟了 10 天，其中 2 天休息，剩下 8 天里我们赛前拿到 4 天，覆盖率就是 50%。这时它的实测只代表它一半的单，另一半我们没看到。</p>
+  <p><b>挑着发?</b>：没收到的日子它自报的命中率，比收到的日子实测高 25 个点以上（两边都至少 3 单），就标出来。只提示，不进结论。</p>
+  <p class="mut">"连续没来"= 到最近一个销售日为止，连着几天一单都没收到。</p></div>
+  <div class="box"><h2>结论怎么下</h2><ul>
+    <li><b>存疑</b>：它后来的战绩图跟我们赛前收到的单有对不上的（报中实挂、方案对不上、漏报挂单）。</li>
+    <li><b>样本不足</b>：赛前单已判不到 ${R.minLive} 单。</li>
+    <li><b>不跟</b>：按图示金额模拟是亏的，或命中率低于保本线（1 ÷ 均赔）。</li>
+    <li><b>可跟</b>：命中率 90% 区间的<b>下限</b>也高于保本线。</li>
+    <li><b>观察中</b>：在保本线以上，但区间下限还没过线；或者它不报赔率，算不出保本线。</li></ul>
+    <p class="mut">门限在 维护/跟单结论条件.json，改了刷新页面即生效。均赔 = 中了的那些单图示金额 ÷ 投入的平均（含本金），命中率 × 均赔 = 每投 1 元回多少；优先用实测，实测还没中过就用实测全部报价的平均，再没有就用自报的。</p></div>
+  <div class="box"><h2>自报末栏怎么读</h2><div class="wrap"><table><thead><tr><th>规则</th><th class="r">行数</th><th>出现过的写法</th></tr></thead><tbody>
+    ${Object.entries(r.marks).map(([k, v]) => `<tr><td>${esc(NAMES[k]||k)}</td><td class="r">${v.reduce((a, x) => a + x[1], 0)}</td>
+      <td class="mut" style="font-size:12px">${v.slice(0, 24).map(([m, n]) => `${esc(m)}<span style="opacity:.6">×${n}</span>`).join('　')}</td></tr>`).join('')}
+  </tbody></table></div>
+  <p class="mut" style="margin-top:10px">命中率 = 中 ÷（中 + 挂的期数），保本不进分母。模拟金额：每期 ${Math.round(r.unit)} 元等额，中了按图示金额 ÷ 图示投入折算赔率返还，挂了返零；整系列没有报价的不计资。</p></div>
+  <div class="box"><h2>补判清单（${r.overrides.length}）</h2>${r.overrides.length ? `<div class="wrap"><table><thead><tr><th>日期</th><th>来源 / 系列</th><th>方案</th><th>末栏</th><th>补判</th><th>依据</th></tr></thead><tbody>
+    ${r.overrides.map(o => `<tr><td>${md(o.date)}</td><td>${esc(o.source)} / ${esc(o.series)}</td><td>${esc(o.plan)}</td><td>${esc(o.mark)}</td><td>${esc(o.verdict)}${o.n>1?' ×'+o.n:''}</td><td class="mut">${esc(o.basis)}</td></tr>`).join('')}
+    </tbody></table></div>` : '<p class="mut">没有。在 维护/末栏补判.json 里加。</p>'}</div>
+  <div class="box"><h2>还认不出来的末栏（${r.pending.length}）</h2>${r.pending.length ? `<p class="mut">这些行不进命中率。确认后写进 维护/末栏补判.json。</p><div class="wrap"><table><thead><tr><th>日期</th><th>来源 / 系列</th><th>方案</th><th>末栏</th></tr></thead><tbody>
+    ${r.pending.map(o => `<tr><td>${md(o.date)}</td><td>${esc(o.source)} / ${esc(o.series)}</td><td>${esc(o.plan)}</td><td>${esc(o.mark)}</td></tr>`).join('')}
+    </tbody></table></div>` : '<p class="mut">没有。</p>'}</div></div>`;
+  $('#view').innerHTML = h;
+}
+
+// ============ 导航 ============
+async function pageBasketball(){
+  const records=await api('/api/basketball');
+  const live=records.filter(r=>r.kind==='当日收单'), hist=records.filter(r=>r.kind==='历史自报');
+  const field=v=>'<td>'+esc(v)+'</td>';
+  const table=(hdr,rows)=>'<div class="wrap"><table><thead><tr>'+hdr.map(x=>'<th>'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(field).join('')+'</tr>').join('')+'</tbody></table></div>';
+  const ns=new Set(records.map(r=>r.series)).size;
+  const wins=hist.filter(r=>r.self_reported==='命中').length, misses=hist.filter(r=>r.self_reported==='未中').reduce((n,r)=>n+r.periods,0);
+  const teams=r=>r.matches.map(m=>m.number+' '+m.away+'（客） / '+m.home+'（主） '+m.kickoff).join('；');
+  const lines=r=>r.legs.map((l,i)=>l.number+' '+(l.selection.startsWith('让')?'主队让分 '+r.matches[i].official_spread:'大小分 '+r.matches[i].official_total)).join('，');
+  $('#view').innerHTML='<h1>篮球记录</h1><p class="lead">共 '+ns+' 个篮球系列。篮球两场组合记一单，独立于足球汇总。开赛前保存图上的分值，赛程回执另列。</p>'+
+   '<div class="box"><h2>当日收单 · '+live.length+' 单</h2>'+table(['日期','系列','图上方案','收图时间','对阵和开赛时间（北京时间）','图示投入 / 金额','图上末栏','时效','独立赛果','查赛程时的分值'],live.map(r=>[r.date,r.series,r.raw,r.received,teams(r),r.stake+' / '+r.amount,r.result_printed,r.elig,r.verdict,lines(r)]))+'</div>'+
+   '<div class="box"><h2>往期自报 · '+hist.length+' 条图上记录</h2><p class="note">按末栏数字展开，共 '+wins+' 期自报命中、'+misses+' 期自报未中。无当时收图凭据。</p>'+
+   table(['日期','系列','图上方案','图示投入','图示金额','图上末栏','自报判定','代表期数'],hist.map(r=>[r.date,r.series,r.raw,r.stake,r.amount,r.result_printed,r.self_reported,r.periods]))+'</div>';
+}
+function go(p, arg){ location.hash = arg ? `${p}=${encodeURIComponent(arg)}` : p; }
+function route(){
+  const raw = decodeURIComponent(location.hash.slice(1)) || 'all';
+  const [p, ...rest] = raw.split('='), arg = rest.join('=');
+  document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.dataset.p === p));
+  document.querySelectorAll('#srclist li').forEach(li => li.classList.toggle('on', p === 'one' && li.dataset.src === arg));
+  window.scrollTo(0, 0);
+  const f = {all: pageAll, day: () => pageDay(arg), live: pageLive, check: pageCheck, hist: pageHist,
+             one: () => pageOne(arg), watch: pageWatch, rules: pageRules, basketball: pageBasketball}[p] || pageAll;
+  Promise.resolve(f()).catch(e => $('#view').innerHTML = `<div class="err">出错了：${esc(e.message)}</div>`);
+}
+
+function sideList(){
+  const q = $('#q').value.trim();
+  const list = OV.sources.filter(s => !q || s.source.includes(q) || s.series.some(x => x.includes(q)))
+    .map(s => {
+      const {hit_rate, win_odds_lo} = s.hist;
+      return {...s, score: hit_rate != null && win_odds_lo != null ? hit_rate * win_odds_lo : null};
+    })
+    .sort((a, b) => (b.live.hit_rate ?? -1) - (a.live.hit_rate ?? -1) ||
+      (b.score ?? -1) - (a.score ?? -1) || a.source.localeCompare(b.source, 'zh'));
+  $('#srclist').innerHTML = list.map(s => {
+    const live = pct1(s.live.hit_rate).replace('.0%', '%');
+    const sample = s.live.decided ? `${s.live.hits}/${s.live.decided}` : '';
+    const detail = [s.source, sample ? `实测 ${live}（${sample}）` : '暂无已判赛前单',
+      s.score == null ? '缺少自报命中率或命中期赔率' : `自报命中率 ${pct1(s.hist.hit_rate)} × 命中期均赔 ${odds(s.hist.win_odds_lo)} ≈ ${odds(s.score)}`,
+      `${s.conclusion} · ${s.reason}`].join('\n');
+    return `<li data-src="${esc(s.source)}" title="${esc(detail)}">
+      <span class="src-name"><i class="dot" style="background:${CONC_DOT[s.conclusion]}"></i><span class="nm">${esc(s.source)}</span></span>
+      <span class="k">${live} <span class="count">${sample}</span></span><span class="score">${odds(s.score)}</span></li>`;
+  }).join('');
+  $('#srclist').querySelectorAll('li').forEach(li => li.onclick = () => go('one', li.dataset.src));
+  const cur = decodeURIComponent(location.hash.slice(1));
+  if (cur.startsWith('one=')) document.querySelectorAll('#srclist li').forEach(li => li.classList.toggle('on', li.dataset.src === cur.slice(4)));
+}
+
+(async () => {
+  try{
+    OV = await api('/api/overview');
+    if (OV.error) throw new Error(OV.error);
+    $('#sub').textContent = `佳佳转发 · ${OV.sources.length} 家 · 每期模拟 ${Math.round(OV.unit)} 元`;
+    $('#n-all').textContent = OV.conclusion_counts['可跟'] ? `可跟 ${OV.conclusion_counts['可跟']}` : '';
+    $('#n-day').textContent = OV.days[0] ? md(OV.days[0]) : '';
+    $('#n-live').textContent = `${OV.live_total.decided} 单`;
+    $('#n-check').textContent = OV.xc_total.bad ? `对不上 ${OV.xc_total.bad}` : `待对 ${OV.xc_total.wait}`;
+    $('#n-src').textContent = `${OV.sources.length} 家`;
+    $('#foot').innerHTML = `最近收图 ${esc(OV.last_received||'—')}<br>最近核对赛果 ${esc(OV.last_check||'—')}${SNAP ? '<br>这是快照，数据停在导出那一刻' : ''}`;
+    $('#q').oninput = sideList;
+    sideList();
+    addEventListener('hashchange', route);
+    route();
+  } catch(e){
+    $('#view').innerHTML = `<div class="err">读库失败：${esc(e.message)}</div>`;
+  }
+})();
+</script>
+</body>
+</html>

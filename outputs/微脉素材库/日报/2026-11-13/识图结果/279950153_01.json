@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "279950153_01",
+    "group": "金桔足球",
+    "series": "金桔足球",
+    "path": "原图/2026-11-13/279950153_01.jpg",
+    "title": "金桔",
+    "post_id": "279950153",
+    "received": null,
+    "published": "2026-11-13 15:48",
+    "sha256": "1723ff499f05a510d3851bf8034dd263eba8d7409f040f295a5742bfcc14d523",
+    "duplicate_of": null,
+    "header": "金桔足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "金桔足球",
+      "series": "金桔足球",
+      "sport": "足球",
+      "raw": "008 负 011 让胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2820,
+      "odds": null,
+      "printed": "金桔",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279950153_01",
+      "images": [
+        "279950153_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "金桔足球",
+    "today": [
+      "11月13日 | 08负011让胜 | 1000 | 2820 | 金桔"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "1723ff499f05a510d3851bf8034dd263eba8d7409f040f295a5742bfcc14d523",
+    "plans": [
+      {
+        "group": "金桔足球",
+        "series": "金桔足球",
+        "sport": "足球",
+        "raw": "008 负 011 让胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2820,
+        "odds": null,
+        "printed": "金桔",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

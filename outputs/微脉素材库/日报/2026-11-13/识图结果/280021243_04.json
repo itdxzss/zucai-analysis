@@ -1,0 +1,171 @@
+{
+  "image": {
+    "id": "280021243_04",
+    "group": "当家的",
+    "series": "2.0",
+    "path": "原图/2026-11-13/280021243_04.jpg",
+    "title": "行者当家的",
+    "post_id": "280021243",
+    "received": null,
+    "published": "2026-11-13 15:48",
+    "sha256": "3fb8d7e4e83872206e77f88817ed8ec7cf2ce2982e28fc484007735cad2184b8",
+    "duplicate_of": null,
+    "header": "当家的2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "当家的",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "002 让负 010 胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2010,
+      "odds": null,
+      "printed": "期待",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280021243_04",
+      "images": [
+        "280021243_04",
+        "280110700_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280021243_04",
+          "published": "2026-11-13 15:48",
+          "shown_stake": 1000,
+          "shown_amount": 2010,
+          "odds": null
+        },
+        {
+          "id": "280110700_04",
+          "published": "2026-11-13 21:03",
+          "shown_stake": 1000,
+          "shown_amount": 2010,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "当家的2.0",
+    "today": [
+      "11月13日 | 002让负/010胜 | 1000 | 2010 | 期待"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002让负/010胜",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2010.0,
+      "odds": null,
+      "printed": "期待",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "3fb8d7e4e83872206e77f88817ed8ec7cf2ce2982e28fc484007735cad2184b8",
+    "plans": [
+      {
+        "group": "当家的",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "002 让负 010 胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2010,
+        "odds": null,
+        "printed": "期待",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

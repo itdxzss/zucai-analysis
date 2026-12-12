@@ -1,0 +1,102 @@
+{
+  "image": {
+    "id": "280025279_03",
+    "group": "红月",
+    "series": "进球数",
+    "path": "原图/2026-11-13/280025279_03.jpg",
+    "title": "红月",
+    "post_id": "280025279",
+    "received": null,
+    "published": "2026-11-13 18:59",
+    "sha256": "0ff74d73f57cf9cbd34a6796877be6ecde3f03ee1f90cb5ac2814240926cb79f",
+    "duplicate_of": null,
+    "header": "红月进球数",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红月",
+      "series": "进球数",
+      "sport": "足球",
+      "raw": "004 2、3球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1800,
+      "odds": null,
+      "printed": "红月",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280025279_03",
+      "images": [
+        "280025279_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红月进球数",
+    "today": [
+      "11.13 | 004 | 2/3球 | 1000 | 1800 | 红月"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0ff74d73f57cf9cbd34a6796877be6ecde3f03ee1f90cb5ac2814240926cb79f",
+    "plans": [
+      {
+        "group": "红月",
+        "series": "进球数",
+        "sport": "足球",
+        "raw": "004 2、3球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1800,
+        "odds": null,
+        "printed": "红月",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

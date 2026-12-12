@@ -1,0 +1,126 @@
+{
+  "image": {
+    "id": "280108878_02",
+    "group": "非你莫属",
+    "series": "足球3.0",
+    "path": "原图/2026-11-13/280108878_02.jpg",
+    "title": "非你莫属，和信，解语花",
+    "post_id": "280108878",
+    "received": null,
+    "published": "2026-11-13 19:51",
+    "sha256": "5605ebcf4dcd9ad0289608353c91b9128ac7d7648c2cfd32a186eb705f45e62d",
+    "duplicate_of": null,
+    "header": "商",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "非你莫属",
+      "series": "足球3.0",
+      "sport": "足球",
+      "raw": "007 胜胜 010 2、3球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2800,
+      "odds": null,
+      "printed": "要中",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280108878_02",
+      "images": [
+        "280108878_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 19:51",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "商",
+    "today": [
+      "11月13日 | 007胜胜 | 010 2.3球 | 1000 | 2800 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "5605ebcf4dcd9ad0289608353c91b9128ac7d7648c2cfd32a186eb705f45e62d",
+    "plans": [
+      {
+        "group": "非你莫属",
+        "series": "足球3.0",
+        "sport": "足球",
+        "raw": "007 胜胜 010 2、3球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2800,
+        "odds": null,
+        "printed": "要中",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

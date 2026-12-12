@@ -1,0 +1,143 @@
+{
+  "image": {
+    "id": "279950150_01",
+    "group": "福地",
+    "series": "2.0",
+    "path": "原图/2026-11-13/279950150_01.png",
+    "title": "福地系列，期待🥰",
+    "post_id": "279950150",
+    "received": null,
+    "published": "2026-11-13 15:48",
+    "sha256": "dfdd157149f0f29218cee7d811ae77dc9f765f3a616469c2664fb0802cad8c36",
+    "duplicate_of": null,
+    "header": "福地2. | O",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "福地",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "007 胜胜 008 负",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 2500,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279950150_01",
+      "images": [
+        "279950150_01",
+        "280110704_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "quotes": [
+        {
+          "id": "279950150_01",
+          "published": "2026-11-13 15:48",
+          "shown_stake": null,
+          "shown_amount": 2500,
+          "odds": null
+        },
+        {
+          "id": "280110704_01",
+          "published": "2026-11-13 21:03",
+          "shown_stake": null,
+          "shown_amount": 2500,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "福地2. | O",
+    "today": [
+      "11月13日 | 007胜胜 008负 | 2500"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "dfdd157149f0f29218cee7d811ae77dc9f765f3a616469c2664fb0802cad8c36",
+    "plans": [
+      {
+        "group": "福地",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "007 胜胜 008 负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 2500,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

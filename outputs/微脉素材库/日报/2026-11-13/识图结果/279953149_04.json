@@ -1,0 +1,126 @@
+{
+  "image": {
+    "id": "279953149_04",
+    "group": "任姓小姐姐",
+    "series": "5.0抄底",
+    "path": "原图/2026-11-13/279953149_04.jpg",
+    "title": "任姓小姐姐",
+    "post_id": "279953149",
+    "received": null,
+    "published": "2026-11-13 18:44",
+    "sha256": "7417dca23e2f4846b59fe09a5a15d03b01a93977e231bf281118fcea07e26f68",
+    "duplicate_of": null,
+    "header": "任姓小姐姐5.0抄底",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "任姓小姐姐",
+      "series": "5.0抄底",
+      "sport": "足球",
+      "raw": "007 2、3球 008 让平",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4850,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "note": "按图片表头标示的报价基数记录，非实际投入。",
+      "id": "279953149_04",
+      "images": [
+        "279953149_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "任姓小姐姐5.0抄底",
+    "today": [
+      "11月13日 | 007进2.3球008让平 | 4850 | 原单间隔11期"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7417dca23e2f4846b59fe09a5a15d03b01a93977e231bf281118fcea07e26f68",
+    "plans": [
+      {
+        "group": "任姓小姐姐",
+        "series": "5.0抄底",
+        "sport": "足球",
+        "raw": "007 2、3球 008 让平",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4850,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "按图片表头标示的报价基数记录，非实际投入。"
+      }
+    ]
+  }
+}

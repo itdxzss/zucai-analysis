@@ -1,0 +1,154 @@
+{
+  "image": {
+    "id": "279899380_02",
+    "group": "长红",
+    "series": "水自流3.0",
+    "path": "原图/2026-11-13/279899380_02.jpg",
+    "title": "长红",
+    "post_id": "279899380",
+    "received": null,
+    "published": "2026-11-13 16:32",
+    "sha256": "2e8f4fef369b83063c092d19058d1c1e33e40e34c11e7b787e09f6f6ff6431ae",
+    "duplicate_of": null,
+    "header": "长红水自流3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "长红",
+      "series": "水自流3.0",
+      "sport": "足球",
+      "raw": "002 胜 004 胜胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3230,
+      "odds": null,
+      "printed": "长红",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279899380_02",
+      "images": [
+        "279899380_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 16:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "长红水自流3.0",
+    "today": [
+      "11月13日 | 002胜，004胜胜 | 1000 | 3230 | 长红"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002胜,004胜胜",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3230.0,
+      "odds": null,
+      "printed": "长红",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "2e8f4fef369b83063c092d19058d1c1e33e40e34c11e7b787e09f6f6ff6431ae",
+    "plans": [
+      {
+        "group": "长红",
+        "series": "水自流3.0",
+        "sport": "足球",
+        "raw": "002 胜 004 胜胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3230,
+        "odds": null,
+        "printed": "长红",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

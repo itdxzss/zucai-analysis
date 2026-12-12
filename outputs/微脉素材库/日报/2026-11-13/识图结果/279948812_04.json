@@ -1,0 +1,92 @@
+{
+  "image": {
+    "id": "279948812_04",
+    "group": "左岸",
+    "series": "3.0",
+    "path": "原图/2026-11-13/279948812_04.jpg",
+    "title": "章鱼哥，左岸",
+    "post_id": "279948812",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "2b55091fd030102435899fc4b832a43bac6f563bae22ae6b4f57f1a7106c958d",
+    "duplicate_of": null,
+    "header": "左岸 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "左岸",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "003 3球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "3球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3600,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "id": "279948812_04",
+      "images": [
+        "279948812_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "左岸 | 3.0",
+    "today": [
+      "11.13 | 003 3球 | 1000 | 3600"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2b55091fd030102435899fc4b832a43bac6f563bae22ae6b4f57f1a7106c958d",
+    "plans": [
+      {
+        "group": "左岸",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "003 3球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "3球",
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3600,
+        "odds": null,
+        "printed": null,
+        "unclear": []
+      }
+    ]
+  }
+}

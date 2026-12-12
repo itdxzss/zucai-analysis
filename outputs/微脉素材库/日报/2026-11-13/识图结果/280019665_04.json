@@ -1,0 +1,71 @@
+{
+  "image": {
+    "id": "280019665_04",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-13/280019665_04.jpg",
+    "title": "鸿运当头，北哥",
+    "post_id": "280019665",
+    "received": null,
+    "published": "2026-11-13 14:33",
+    "sha256": "cfe56bad983de7ef9f230ed9364f7dcb4656accad798b77d9f5ab937c482e2d7",
+    "duplicate_of": null,
+    "header": "頭當運湯",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "系列未标明或返还区间"
+  ],
+  "status": "待人工",
+  "vision": {
+    "header": "頭當運湯",
+    "today": [
+      "11.13 | 006负011让胜 | 100 | 613 | 鸿运当头"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006负011让胜",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "011",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 613.0,
+      "odds": null,
+      "printed": "鸿运当头",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "cfe56bad983de7ef9f230ed9364f7dcb4656accad798b77d9f5ab937c482e2d7",
+    "plans": [],
+    "pending": "系列未标明或返还区间"
+  }
+}

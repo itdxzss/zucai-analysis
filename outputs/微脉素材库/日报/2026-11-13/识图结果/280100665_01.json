@@ -1,0 +1,142 @@
+{
+  "image": {
+    "id": "280100665_01",
+    "group": "倾沐",
+    "series": "3.0",
+    "path": "原图/2026-11-13/280100665_01.jpg",
+    "title": "倾沐",
+    "post_id": "280100665",
+    "received": null,
+    "published": "2026-11-13 17:23",
+    "sha256": "e93fd1aaf346dd9bb289de4542a0fcc8c2a0f153047ff596639906acf046b34e",
+    "duplicate_of": null,
+    "header": "倾冰3.@、",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "倾沐",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "006 胜平/平平/负平",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "胜平/平平/负平",
+          "main": [
+            [
+              "HAFU",
+              "胜平"
+            ],
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "负平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2650,
+      "odds": null,
+      "printed": "倾沐",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280100665_01",
+      "images": [
+        "280100665_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:23",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "倾冰3.@、",
+    "today": [
+      "11月13日 | 006胜平/平平/负平 | 1000 | 2650 | 倾沐"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006胜平/平平/负平",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAFU",
+              "胜平"
+            ],
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "负平"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜平/平平/负平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2650.0,
+      "odds": null,
+      "printed": "倾沐",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "e93fd1aaf346dd9bb289de4542a0fcc8c2a0f153047ff596639906acf046b34e",
+    "plans": [
+      {
+        "group": "倾沐",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "006 胜平/平平/负平",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "胜平/平平/负平",
+            "main": [
+              [
+                "HAFU",
+                "胜平"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "负平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2650,
+        "odds": null,
+        "printed": "倾沐",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

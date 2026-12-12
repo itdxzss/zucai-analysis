@@ -1,0 +1,116 @@
+{
+  "image": {
+    "id": "279948810_01",
+    "group": "狼图腾",
+    "series": "单关",
+    "path": "原图/2026-11-13/279948810_01.jpg",
+    "title": "狼图腾",
+    "post_id": "279948810",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "6fa3d3b1507f4898a92700cd5c8f1da7cbb74894bf61efa9b23902ec10f3ffd5",
+    "duplicate_of": null,
+    "header": "狼图腾",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "狼图腾",
+      "series": "单关",
+      "sport": "足球",
+      "raw": "006 平胜",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4450,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "id": "279948810_01",
+      "images": [
+        "279948810_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "狼图腾",
+    "today": [
+      "11.13 | 006 | 平胜 | 1000 | 4450"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006 | 平胜",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4450.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "6fa3d3b1507f4898a92700cd5c8f1da7cbb74894bf61efa9b23902ec10f3ffd5",
+    "plans": [
+      {
+        "group": "狼图腾",
+        "series": "单关",
+        "sport": "足球",
+        "raw": "006 平胜",
+        "legs": [
+          {
+            "number": "006",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "平胜",
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4450,
+        "odds": null,
+        "printed": null,
+        "unclear": []
+      }
+    ]
+  }
+}

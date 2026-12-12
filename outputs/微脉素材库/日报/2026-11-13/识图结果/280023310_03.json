@@ -1,0 +1,102 @@
+{
+  "image": {
+    "id": "280023310_03",
+    "group": "小五",
+    "series": "足球进球",
+    "path": "原图/2026-11-13/280023310_03.jpg",
+    "title": "小五",
+    "post_id": "280023310",
+    "received": null,
+    "published": "2026-11-13 16:49",
+    "sha256": "62e20819a54e3d11a999af3166df0b96a169dc21f4eecae8e0c0afefc951ba81",
+    "duplicate_of": null,
+    "header": "小五足球 | 进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小五",
+      "series": "足球进球",
+      "sport": "足球",
+      "raw": "005 3、4球",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000,
+      "odds": null,
+      "printed": "小五",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280023310_03",
+      "images": [
+        "280023310_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 16:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "小五足球 | 进球",
+    "today": [
+      "11月13日 | 005三四球 | 1000 | 2000 | 小"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "62e20819a54e3d11a999af3166df0b96a169dc21f4eecae8e0c0afefc951ba81",
+    "plans": [
+      {
+        "group": "小五",
+        "series": "足球进球",
+        "sport": "足球",
+        "raw": "005 3、4球",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2000,
+        "odds": null,
+        "printed": "小五",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "image": {
+    "id": "279948821_04",
+    "group": "聚焦.足球",
+    "series": "3倍",
+    "path": "原图/2026-11-13/279948821_04.jpg",
+    "title": "聚焦，mvp竞技",
+    "post_id": "279948821",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "acff360a025873bfc6f27e935d2139b274f8dff93ddb5c33da18ca96f79f5466",
+    "duplicate_of": null,
+    "header": "聚焦.足球 3倍",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "聚焦.足球",
+      "series": "3倍",
+      "sport": "足球",
+      "raw": "5002进2球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "selection": "进2球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3100,
+      "odds": null,
+      "printed": "聚焦.足球",
+      "unclear": [],
+      "id": "279948821_04",
+      "images": [
+        "279948821_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "聚焦.足球 3倍",
+    "today": [
+      "11月13日 | 5002进2球 | 1000 | 3100 | 聚焦.足球"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "5002进2球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "selection": "进2球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3100.0,
+      "odds": null,
+      "printed": "聚焦.足球",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "acff360a025873bfc6f27e935d2139b274f8dff93ddb5c33da18ca96f79f5466",
+    "plans": [
+      {
+        "group": "聚焦.足球",
+        "series": "3倍",
+        "sport": "足球",
+        "raw": "5002进2球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "selection": "进2球",
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3100,
+        "odds": null,
+        "printed": "聚焦.足球",
+        "unclear": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "image": {
+    "id": "279955871_05",
+    "group": "老崔",
+    "series": "中赔预测",
+    "path": "原图/2026-11-13/279955871_05.jpg",
+    "title": "老崔",
+    "post_id": "279955871",
+    "received": null,
+    "published": "2026-11-13 21:03",
+    "sha256": "78f36ae7e2db32c2fa5bf2361554af48810d8e2d8530041434ce3923b839c17b",
+    "duplicate_of": null,
+    "header": "1960-00",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "1960-00",
+    "today": [
+      "11月13日 | 007让胜+008 12球 | 1000 | 3240 | 待吃肉"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "78f36ae7e2db32c2fa5bf2361554af48810d8e2d8530041434ce3923b839c17b",
+    "plans": [
+      {
+        "group": "老崔",
+        "series": "中赔预测",
+        "sport": "足球",
+        "raw": "007 让胜 008 1、2球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "1、2球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3240,
+        "odds": null,
+        "printed": "待吃肉",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  },
+  "reference": "279897575_05"
+}

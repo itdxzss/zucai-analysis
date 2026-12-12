@@ -1,0 +1,64 @@
+{
+  "image": {
+    "id": "279955874_01",
+    "group": "江城子",
+    "series": "三四球",
+    "path": "原图/2026-11-13/279955874_01.jpg",
+    "title": "江城子",
+    "post_id": "279955874",
+    "received": null,
+    "published": "2026-11-13 21:03",
+    "sha256": "3187817772216f33eb20655f3bb18881b1859908095f0d6f79c3bc98e37993e0",
+    "duplicate_of": null,
+    "header": "江城子",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "江城子",
+    "today": [
+      "11月13日 | 002三四球 | 1000 | 2430"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3187817772216f33eb20655f3bb18881b1859908095f0d6f79c3bc98e37993e0",
+    "plans": [
+      {
+        "group": "江城子",
+        "series": "三四球",
+        "sport": "足球",
+        "raw": "002 3、4球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2430,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  },
+  "reference": "279897568_01"
+}

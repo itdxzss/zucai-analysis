@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "279898174_01",
+    "group": "东升竞彩",
+    "series": "攻防进球",
+    "path": "原图/2026-11-13/279898174_01.jpg",
+    "title": "东升",
+    "post_id": "279898174",
+    "received": null,
+    "published": "2026-11-13 16:01",
+    "sha256": "665ab5e359856a1d9ec890f6c03023761a6816ac902adfbed45b214f5b411e3d",
+    "duplicate_of": null,
+    "header": "东升竞彩攻防进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "东升竞彩",
+      "series": "攻防进球",
+      "sport": "足球",
+      "raw": "004 攻3、4球 防5球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "3 4",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [
+            [
+              "TTG",
+              "5"
+            ]
+          ],
+          "odds": null,
+          "option_odds": {
+            "3": 3.4,
+            "4": 4.8,
+            "5": 8.5
+          }
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 177,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "id": "279898174_01",
+      "images": [
+        "279898174_01",
+        "279955877_06"
+      ],
+      "received": null,
+      "published": "2026-11-13 16:01",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "东升竞彩攻防进球",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "665ab5e359856a1d9ec890f6c03023761a6816ac902adfbed45b214f5b411e3d",
+    "plans": [
+      {
+        "group": "东升竞彩",
+        "series": "攻防进球",
+        "sport": "足球",
+        "raw": "004 攻3、4球 防5球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "3 4",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [
+              [
+                "TTG",
+                "5"
+              ]
+            ],
+            "odds": null,
+            "option_odds": {
+              "3": 3.4,
+              "4": 4.8,
+              "5": 8.5
+            }
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 177,
+        "odds": null,
+        "printed": null,
+        "unclear": []
+      }
+    ]
+  }
+}

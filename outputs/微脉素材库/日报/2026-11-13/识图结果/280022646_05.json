@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "280022646_05",
+    "group": "连润",
+    "series": "5.0",
+    "path": "原图/2026-11-13/280022646_05.jpg",
+    "title": "连润",
+    "post_id": "280022646",
+    "received": null,
+    "published": "2026-11-13 16:32",
+    "sha256": "810f24921f845cba37f254feb52f3fb24f91be3035ae3168bcc35af2c3f9778a",
+    "duplicate_of": null,
+    "header": "连",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "连润",
+      "series": "5.0",
+      "sport": "足球",
+      "raw": "004 3球 011 2球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "3球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 11220,
+      "odds": null,
+      "printed": "？？？",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280022646_05",
+      "images": [
+        "280022646_05"
+      ],
+      "received": null,
+      "published": "2026-11-13 16:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "连",
+    "today": [
+      "11.13 | 004三球/011二球 | 1000 | 11220 | ？？ | ？"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "810f24921f845cba37f254feb52f3fb24f91be3035ae3168bcc35af2c3f9778a",
+    "plans": [
+      {
+        "group": "连润",
+        "series": "5.0",
+        "sport": "足球",
+        "raw": "004 3球 011 2球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 11220,
+        "odds": null,
+        "printed": "？？？",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

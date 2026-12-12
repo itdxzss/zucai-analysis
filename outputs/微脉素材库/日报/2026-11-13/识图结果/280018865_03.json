@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "280018865_03",
+    "group": "下酒菜",
+    "series": "2.0",
+    "path": "原图/2026-11-13/280018865_03.jpg",
+    "title": "下酒菜",
+    "post_id": "280018865",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "61382051ed99bb697909c21b82936ffb9923204523b89006e9c62fecfa5f0c84",
+    "duplicate_of": null,
+    "header": "下酒菜",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "下酒菜",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "006 让负 009 胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2160,
+      "odds": null,
+      "printed": "下酒菜",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280018865_03",
+      "images": [
+        "280018865_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "下酒菜",
+    "today": [
+      "11.13 | 006让负+009主胜 | 1000 | 2160 | 下酒菜"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "61382051ed99bb697909c21b82936ffb9923204523b89006e9c62fecfa5f0c84",
+    "plans": [
+      {
+        "group": "下酒菜",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "006 让负 009 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2160,
+        "odds": null,
+        "printed": "下酒菜",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

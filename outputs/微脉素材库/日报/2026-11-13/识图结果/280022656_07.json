@@ -1,0 +1,71 @@
+{
+  "image": {
+    "id": "280022656_07",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-13/280022656_07.jpg",
+    "title": "牛总系列",
+    "post_id": "280022656",
+    "received": null,
+    "published": "2026-11-13 16:32",
+    "sha256": "f747b32ed03b247e94e70c85d4085700c9aa1f81a3c0e428581bf0998d86a0fc",
+    "duplicate_of": null,
+    "header": "不总",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "同表头系列待核"
+  ],
+  "status": "待人工",
+  "vision": {
+    "header": "不总",
+    "today": [
+      "11月13日 | 006胜008负 | 1000 | 3350 | 待开奖"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006胜008负",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3350.0,
+      "odds": null,
+      "printed": "待开奖",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "f747b32ed03b247e94e70c85d4085700c9aa1f81a3c0e428581bf0998d86a0fc",
+    "plans": [],
+    "pending": "同表头系列待核"
+  }
+}

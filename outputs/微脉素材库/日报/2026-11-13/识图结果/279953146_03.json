@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "279953146_03",
+    "group": "有才哥",
+    "series": "足球每日自购",
+    "path": "原图/2026-11-13/279953146_03.jpg",
+    "title": "金蟾，有才哥",
+    "post_id": "279953146",
+    "received": null,
+    "published": "2026-11-13 18:44",
+    "sha256": "f2998d9beca0d8186f8b6f3b6f48a557128e5e1fa267b391f8188f175b7e10ea",
+    "duplicate_of": null,
+    "header": "*诚信经营*独家推荐*专业自购",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "有才哥",
+      "series": "足球每日自购",
+      "sport": "足球",
+      "raw": "002 让负 011 让胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": null,
+      "odds": 2.92,
+      "printed": null,
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279953146_03",
+      "images": [
+        "279953146_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "*诚信经营*独家推荐*专业自购",
+    "today": [
+      "11月13日 | 1000 | 02让负11让胜 | 2.92"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f2998d9beca0d8186f8b6f3b6f48a557128e5e1fa267b391f8188f175b7e10ea",
+    "plans": [
+      {
+        "group": "有才哥",
+        "series": "足球每日自购",
+        "sport": "足球",
+        "raw": "002 让负 011 让胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": null,
+        "odds": 2.92,
+        "printed": null,
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

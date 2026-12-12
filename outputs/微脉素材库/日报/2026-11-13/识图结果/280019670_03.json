@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "280019670_03",
+    "group": "水花儿",
+    "series": "3.0",
+    "path": "原图/2026-11-13/280019670_03.jpg",
+    "title": "水花",
+    "post_id": "280019670",
+    "received": null,
+    "published": "2026-11-13 14:33",
+    "sha256": "8d83f78e3577bcfe75968b115f3ad8c08de69f5e2b42eaded926f902f732cbb0",
+    "duplicate_of": null,
+    "header": "水花儿3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "水花儿",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "002 让负 006 胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3180,
+      "odds": null,
+      "printed": "要收",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280019670_03",
+      "images": [
+        "280019670_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 14:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "水花儿3.0",
+    "today": [
+      "11月13号 | 002让负 | 006胜 | 1000 | 3180 | 要收"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "8d83f78e3577bcfe75968b115f3ad8c08de69f5e2b42eaded926f902f732cbb0",
+    "plans": [
+      {
+        "group": "水花儿",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "002 让负 006 胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3180,
+        "odds": null,
+        "printed": "要收",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

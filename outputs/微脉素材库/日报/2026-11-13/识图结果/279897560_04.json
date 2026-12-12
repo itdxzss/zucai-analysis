@@ -1,0 +1,171 @@
+{
+  "image": {
+    "id": "279897560_04",
+    "group": "旺旺",
+    "series": "3.0",
+    "path": "原图/2026-11-13/279897560_04.jpg",
+    "title": "好运来旺旺",
+    "post_id": "279897560",
+    "received": null,
+    "published": "2026-11-13 15:48",
+    "sha256": "1047dc824b0d1f78847c50afcdf9b7424add2d8ab6aaa562eb7f9c202126083b",
+    "duplicate_of": null,
+    "header": "近期有假单抄袭.大家注意甄别.以此为准",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "旺旺",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "005 负负 009 胜胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "负负",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3020,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "279897560_04",
+      "images": [
+        "279897560_04",
+        "279955879_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "279897560_04",
+          "published": "2026-11-13 15:48",
+          "shown_stake": 1000,
+          "shown_amount": 3020,
+          "odds": null
+        },
+        {
+          "id": "279955879_03",
+          "published": "2026-11-13 21:03",
+          "shown_stake": 1000,
+          "shown_amount": 3020,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "近期有假单抄袭.大家注意甄别.以此为准",
+    "today": [
+      "11.13 | 005负负/009胜胜 | 1000 | 3020"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005负负/009胜胜",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负负",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3020.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "1047dc824b0d1f78847c50afcdf9b7424add2d8ab6aaa562eb7f9c202126083b",
+    "plans": [
+      {
+        "group": "旺旺",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "005 负负 009 胜胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "负负",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3020,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

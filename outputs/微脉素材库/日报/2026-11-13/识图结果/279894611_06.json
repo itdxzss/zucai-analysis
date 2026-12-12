@@ -1,0 +1,152 @@
+{
+  "image": {
+    "id": "279894611_06",
+    "group": "红前串",
+    "series": "2.0",
+    "path": "原图/2026-11-13/279894611_06.jpg",
+    "title": "红豆，红前串",
+    "post_id": "279894611",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "3bb58405c45c0f5c3183e20ced3a1b888c265599363f0c4290b063f75d8af923",
+    "duplicate_of": null,
+    "header": "红前串 | 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红前串",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "008负 009胜",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2050,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "id": "279894611_06",
+      "images": [
+        "279894611_06"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红前串 | 2.0",
+    "today": [
+      "11. 13 | 008负 | 009胜 | 1000 | 2050"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "008负 | 009胜",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2050.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "3bb58405c45c0f5c3183e20ced3a1b888c265599363f0c4290b063f75d8af923",
+    "plans": [
+      {
+        "group": "红前串",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "008负 009胜",
+        "legs": [
+          {
+            "number": "008",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          },
+          {
+            "number": "009",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2050,
+        "odds": null,
+        "printed": null,
+        "unclear": []
+      }
+    ]
+  }
+}

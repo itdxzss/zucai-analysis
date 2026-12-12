@@ -1,0 +1,154 @@
+{
+  "image": {
+    "id": "280019665_07",
+    "group": "北哥",
+    "series": "2.0赔率",
+    "path": "原图/2026-11-13/280019665_07.jpg",
+    "title": "鸿运当头，北哥",
+    "post_id": "280019665",
+    "received": null,
+    "published": "2026-11-13 14:33",
+    "sha256": "0eb6196f8d0f86ee04c397f2c5067f09d4364621445e4a40a4b316a83e2f945a",
+    "duplicate_of": null,
+    "header": "北哥2.0赔率",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "北哥",
+      "series": "2.0赔率",
+      "sport": "足球",
+      "raw": "003 负 006 让负",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2240,
+      "odds": null,
+      "printed": "北哥",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280019665_07",
+      "images": [
+        "280019665_07"
+      ],
+      "received": null,
+      "published": "2026-11-13 14:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "北哥2.0赔率",
+    "today": [
+      "11月13日 | 003负 006让负 | 1000 | 2240 | 北哥"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003负006让负",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "006",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2240.0,
+      "odds": null,
+      "printed": "北哥",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "0eb6196f8d0f86ee04c397f2c5067f09d4364621445e4a40a4b316a83e2f945a",
+    "plans": [
+      {
+        "group": "北哥",
+        "series": "2.0赔率",
+        "sport": "足球",
+        "raw": "003 负 006 让负",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2240,
+        "odds": null,
+        "printed": "北哥",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

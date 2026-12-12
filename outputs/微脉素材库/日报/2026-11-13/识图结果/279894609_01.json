@@ -1,0 +1,170 @@
+{
+  "image": {
+    "id": "279894609_01",
+    "group": "追梦",
+    "series": "5.0",
+    "path": "原图/2026-11-13/279894609_01.jpg",
+    "title": "追梦以此为准",
+    "post_id": "279894609",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "f7f9209e75edcf9adaacc8eee7c50ec9cae61caa540166abe94ef107a6d1e88c",
+    "duplicate_of": null,
+    "header": "追梦",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "追梦",
+      "series": "5.0",
+      "sport": "足球",
+      "raw": "002平 009胜胜",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5530,
+      "odds": null,
+      "printed": null,
+      "unclear": [],
+      "id": "279894609_01",
+      "images": [
+        "279894609_01",
+        "279948814_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "279894609_01",
+          "published": "2026-11-13 13:57",
+          "shown_stake": 1000,
+          "shown_amount": 5530,
+          "odds": null
+        },
+        {
+          "id": "279948814_04",
+          "published": "2026-11-13 13:57",
+          "shown_stake": 1000,
+          "shown_amount": 5530,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "追梦",
+    "today": [
+      "11.13 | 002平009胜胜 | 1000 | 5530"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002平009胜胜",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5530.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "f7f9209e75edcf9adaacc8eee7c50ec9cae61caa540166abe94ef107a6d1e88c",
+    "plans": [
+      {
+        "group": "追梦",
+        "series": "5.0",
+        "sport": "足球",
+        "raw": "002平 009胜胜",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "平",
+            "odds": null
+          },
+          {
+            "number": "009",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜胜",
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5530,
+        "odds": null,
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "same_as": "279948814_04"
+  }
+}

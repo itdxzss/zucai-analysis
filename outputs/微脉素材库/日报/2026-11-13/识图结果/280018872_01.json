@@ -1,0 +1,134 @@
+{
+  "image": {
+    "id": "280018872_01",
+    "group": "竞胜",
+    "series": "体育3.0分析",
+    "path": "原图/2026-11-13/280018872_01.jpg",
+    "title": "竞胜",
+    "post_id": "280018872",
+    "received": null,
+    "published": "2026-11-13 13:57",
+    "sha256": "66c07ae24bab5e71c68f8b5b1d86457e44edcaf2929a9c2be10adf22f0238061",
+    "duplicate_of": null,
+    "header": "竟胜碎育3.0分析 | 所罷 | 北餅",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "竞胜",
+      "series": "体育3.0分析",
+      "sport": "足球",
+      "raw": "005 让胜 007 让平/让负",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "让平/让负",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 350,
+      "odds": null,
+      "printed": "22点截止",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280018872_01",
+      "images": [
+        "280018872_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "竟胜碎育3.0分析 | 所罷 | 北餅",
+    "today": [
+      "11月13日 | 周五005让胜， | 007让平.让负 | 350 | 22:00截止"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "66c07ae24bab5e71c68f8b5b1d86457e44edcaf2929a9c2be10adf22f0238061",
+    "plans": [
+      {
+        "group": "竞胜",
+        "series": "体育3.0分析",
+        "sport": "足球",
+        "raw": "005 让胜 007 让平/让负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "让平/让负",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 350,
+        "odds": null,
+        "printed": "22点截止",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "image": {
+    "id": "280100657_03",
+    "group": "繁花",
+    "series": "半全场3.0",
+    "path": "原图/2026-11-13/280100657_03.jpg",
+    "title": "中国银行，繁花",
+    "post_id": "280100657",
+    "received": null,
+    "published": "2026-11-13 17:23",
+    "sha256": "5f859b71ed793933c19dacf1934abba88ffd3b807dbc3e37592790ab2c532e9d",
+    "duplicate_of": null,
+    "header": "繁花半全场3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "繁花",
+      "series": "半全场3.0",
+      "sport": "足球",
+      "raw": "008 平胜/平负",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "平胜/平负",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2850,
+      "odds": null,
+      "printed": "繁花",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280100657_03",
+      "images": [
+        "280100657_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:23",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "繁花半全场3.0",
+    "today": [
+      "11月13日 | 008平胜平负 | 1000 | 2850 | 繁花"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "5f859b71ed793933c19dacf1934abba88ffd3b807dbc3e37592790ab2c532e9d",
+    "plans": [
+      {
+        "group": "繁花",
+        "series": "半全场3.0",
+        "sport": "足球",
+        "raw": "008 平胜/平负",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2850,
+        "odds": null,
+        "printed": "繁花",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}

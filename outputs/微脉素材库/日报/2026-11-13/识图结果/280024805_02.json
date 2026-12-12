@@ -1,0 +1,154 @@
+{
+  "image": {
+    "id": "280024805_02",
+    "group": "好运鸿鲤",
+    "series": "私家菜",
+    "path": "原图/2026-11-13/280024805_02.jpg",
+    "title": "好运鸿鲤",
+    "post_id": "280024805",
+    "received": null,
+    "published": "2026-11-13 18:14",
+    "sha256": "fb7612c5080ea3851c75de7e2301ee96a47246494c00ad2221701752027a69d6",
+    "duplicate_of": null,
+    "header": "好运鸿鲤 | 私家菜",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "好运鸿鲤",
+      "series": "私家菜",
+      "sport": "足球",
+      "raw": "006 胜 008 负",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3360,
+      "odds": null,
+      "printed": "好运鸿鲤",
+      "unclear": [],
+      "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
+      "id": "280024805_02",
+      "images": [
+        "280024805_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:14",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "好运鸿鲤 | 私家菜",
+    "today": [
+      "11月13日 | 006胜008负 | 1000 | 3360 | 好运鸿鲤"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006胜008负",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3360.0,
+      "odds": null,
+      "printed": "好运鸿鲤",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "fb7612c5080ea3851c75de7e2301ee96a47246494c00ad2221701752027a69d6",
+    "plans": [
+      {
+        "group": "好运鸿鲤",
+        "series": "私家菜",
+        "sport": "足球",
+        "raw": "006 胜 008 负",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3360,
+        "odds": null,
+        "printed": "好运鸿鲤",
+        "unclear": [],
+        "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。"
+      }
+    ]
+  }
+}
