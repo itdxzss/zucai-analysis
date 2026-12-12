@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280239830_01",
+    "group": "花园",
+    "series": "足球总进球",
+    "path": "原图/2026-11-18/280239830_01.jpg",
+    "title": "花园",
+    "post_id": "280239830",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "a7f04345fbb958638f403bce5139ffa91870544b9fdb623ac37aec13612272b5",
+    "duplicate_of": null,
+    "header": "花园",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "3/4球",
+          "odds": null
+        }
+      ],
+      "raw": "004 3/4球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2350.0,
+      "unclear": [],
+      "printed": null,
+      "group": "花园",
+      "series": "足球总进球",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280239830_01",
+      "images": [
+        "280239830_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "花园",
+    "today": [
+      "11月18 | 3004 3/4球 | 1000 | 2350 | 待中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a7f04345fbb958638f403bce5139ffa91870544b9fdb623ac37aec13612272b5",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "selection": "3/4球",
+            "odds": null
+          }
+        ],
+        "raw": "004 3/4球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2350.0,
+        "unclear": [],
+        "printed": null,
+        "group": "花园",
+        "series": "足球总进球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

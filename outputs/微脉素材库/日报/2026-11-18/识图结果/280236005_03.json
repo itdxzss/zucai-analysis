@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280236005_03",
+    "group": "毒液",
+    "series": "二串一",
+    "path": "原图/2026-11-18/280236005_03.jpg",
+    "title": "毒液",
+    "post_id": "280236005",
+    "received": null,
+    "published": "2026-11-18 14:42",
+    "sha256": "f52ff6eb88a7c151c08e85e012f7b98437deda5957de0a854d7f4d00def83cda",
+    "duplicate_of": null,
+    "header": "薏液论球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "raw": "001 双平 + 002 胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1867.0,
+      "unclear": [],
+      "printed": null,
+      "group": "毒液",
+      "series": "二串一",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280236005_03",
+      "images": [
+        "280236005_03"
+      ],
+      "received": null,
+      "published": "2026-11-18 14:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "薏液论球",
+    "today": [
+      "11月18日 | 001双平002胜 | 1000 | 1867 | 毒液"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001双平002胜",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1867.0,
+      "odds": null,
+      "printed": "毒液",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "f52ff6eb88a7c151c08e85e012f7b98437deda5957de0a854d7f4d00def83cda",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "双平",
+            "odds": null
+          },
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "001 双平 + 002 胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1867.0,
+        "unclear": [],
+        "printed": null,
+        "group": "毒液",
+        "series": "二串一",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

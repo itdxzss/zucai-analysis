@@ -1,0 +1,101 @@
+{
+  "image": {
+    "id": "280186774_01",
+    "group": "炫彩",
+    "series": "篮球",
+    "path": "原图/2026-11-18/280186774_01.jpg",
+    "title": "炫彩篮球以此为准",
+    "post_id": "280186774",
+    "received": null,
+    "published": "2026-11-18 18:59",
+    "sha256": "bba5725e4da31776ce92d23ac5c759a9509cdd47f0f507dc19b43a93058c80c3",
+    "duplicate_of": null,
+    "header": "炫彩篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "炫彩篮球",
+    "today": [
+      "11.18 | 306 | -5.5 让负 305【228.5】小 | 1000 | 2975 | 炫彩"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "bba5725e4da31776ce92d23ac5c759a9509cdd47f0f507dc19b43a93058c80c3",
+    "plans": [],
+    "basketball": {
+      "group": "炫彩",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "306 让负-5.5 + 305 小228.5",
+      "legs": [
+        {
+          "number": "306",
+          "selection": "让负-5.5"
+        },
+        {
+          "number": "305",
+          "selection": "小228.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2975,
+      "odds": null,
+      "note": "原帖明确更正306让负的分值为-5.5，以更正时间核对开球。",
+      "subseries": "3.0"
+    },
+    "replaces": "280185321_01",
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "炫彩",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "306 让负-5.5 + 305 小228.5",
+    "legs": [
+      {
+        "number": "306",
+        "selection": "让负-5.5",
+        "mid": 2042862,
+        "score": "124:121",
+        "checked_lines": [
+          -5.5
+        ],
+        "verdict": "命中"
+      },
+      {
+        "number": "305",
+        "selection": "小228.5",
+        "mid": 2042861,
+        "score": "119:104",
+        "checked_lines": [
+          228.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2975,
+    "odds": null,
+    "note": "原帖明确更正306让负的分值为-5.5，以更正时间核对开球。",
+    "subseries": "3.0",
+    "id": "basket-280186774_01",
+    "image_id": "280186774_01",
+    "images": [
+      "280186774_01"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-18",
+    "published": "2026-11-18 18:59",
+    "first_kickoff": "2026-11-19 08:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "命中"
+  }
+}

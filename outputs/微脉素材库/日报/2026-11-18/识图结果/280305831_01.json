@@ -1,0 +1,141 @@
+{
+  "image": {
+    "id": "280305831_01",
+    "group": "倾沐",
+    "series": "双平",
+    "path": "原图/2026-11-18/280305831_01.jpg",
+    "title": "倾沐",
+    "post_id": "280305831",
+    "received": null,
+    "published": "2026-11-18 16:52",
+    "sha256": "2698d830bfbc4a9ba1b2e222727d7030f96cfd40bbae50af2ee248b7fa18bd06",
+    "duplicate_of": null,
+    "header": "倾沐双平",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "倾沐",
+      "series": "双平",
+      "sport": "足球",
+      "raw": "001 双平 + 003 双平",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 2700,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280305831_01",
+      "images": [
+        "280305831_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 16:52",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "倾沐双平",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2698d830bfbc4a9ba1b2e222727d7030f96cfd40bbae50af2ee248b7fa18bd06",
+    "plans": [
+      {
+        "group": "倾沐",
+        "series": "双平",
+        "sport": "足球",
+        "raw": "001 双平 + 003 双平",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 2700,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

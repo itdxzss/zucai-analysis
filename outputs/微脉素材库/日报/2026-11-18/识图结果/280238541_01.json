@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280238541_01",
+    "group": "狂人",
+    "series": "叁",
+    "path": "原图/2026-11-18/280238541_01.jpg",
+    "title": "狂人",
+    "post_id": "280238541",
+    "received": null,
+    "published": "2026-11-18 16:19",
+    "sha256": "6c096c35224b5b22e4e8b67da379e298eb07d614789ed6ecb6ddfffe0c2707e1",
+    "duplicate_of": null,
+    "header": "狂人",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜",
+          "odds": null
+        }
+      ],
+      "raw": "002 平胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3900.0,
+      "unclear": [],
+      "printed": null,
+      "group": "狂人",
+      "series": "叁",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280238541_01",
+      "images": [
+        "280238541_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 16:19",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "狂人",
+    "today": [
+      "11月18日 | 002平胜 | 1000 | 3900 | 期待"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002平胜",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3900.0,
+      "odds": null,
+      "printed": "期待",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "6c096c35224b5b22e4e8b67da379e298eb07d614789ed6ecb6ddfffe0c2707e1",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "平胜",
+            "odds": null
+          }
+        ],
+        "raw": "002 平胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3900.0,
+        "unclear": [],
+        "printed": null,
+        "group": "狂人",
+        "series": "叁",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280307300_01",
+    "group": "小闫甄选",
+    "series": "足球信心单",
+    "path": "原图/2026-11-18/280307300_01.jpg",
+    "title": "小闫甄选，",
+    "post_id": "280307300",
+    "received": null,
+    "published": "2026-11-18 17:45",
+    "sha256": "d5e5877bc10e287810916eb7c239ea08b39f6ee23d6424cf718fb178be4bffee",
+    "duplicate_of": null,
+    "header": "建王",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "二三球",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "raw": "001 二三球 + 002 胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1800.0,
+      "unclear": [],
+      "printed": null,
+      "group": "小闫甄选",
+      "series": "足球信心单",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280307300_01",
+      "images": [
+        "280307300_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:45",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "建王",
+    "today": [
+      "11.18 | 3001二三球3002胜 | 1000 | 1800 | 小闫"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d5e5877bc10e287810916eb7c239ea08b39f6ee23d6424cf718fb178be4bffee",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "二三球",
+            "odds": null
+          },
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "001 二三球 + 002 胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1800.0,
+        "unclear": [],
+        "printed": null,
+        "group": "小闫甄选",
+        "series": "足球信心单",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

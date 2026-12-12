@@ -1,0 +1,172 @@
+{
+  "image": {
+    "id": "280238568_02",
+    "group": "左岸",
+    "series": "3.0",
+    "path": "原图/2026-11-18/280238568_02.jpg",
+    "title": "左岸更新",
+    "post_id": "280238568",
+    "received": null,
+    "published": "2026-11-18 16:19",
+    "sha256": "a6633602b5f61b8dd00552589a0fac6f2e17ae8082610a1ac2cfbd6d452b4fdd",
+    "duplicate_of": null,
+    "header": "左岸 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "raw": "002 胜胜 + 004 胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3140.0,
+      "unclear": [],
+      "printed": null,
+      "group": "左岸",
+      "series": "3.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280238568_02",
+      "images": [
+        "280238568_02",
+        "280239848_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 16:19",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280238568_02",
+          "published": "2026-11-18 16:19",
+          "shown_stake": 1000,
+          "shown_amount": 3140.0,
+          "odds": null
+        },
+        {
+          "id": "280239848_02",
+          "published": "2026-11-18 17:04",
+          "shown_stake": 1000,
+          "shown_amount": 3140.0,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "左岸 | 3.0",
+    "today": [
+      "11.18 | 002胜胜 004胜 | 1000 | 3140"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002胜胜004胜",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3140.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "a6633602b5f61b8dd00552589a0fac6f2e17ae8082610a1ac2cfbd6d452b4fdd",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜胜",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "002 胜胜 + 004 胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3140.0,
+        "unclear": [],
+        "printed": null,
+        "group": "左岸",
+        "series": "3.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

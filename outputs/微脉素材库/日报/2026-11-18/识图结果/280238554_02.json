@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "280238554_02",
+    "group": "王子小公主",
+    "series": "4.0",
+    "path": "原图/2026-11-18/280238554_02.jpg",
+    "title": "王子小公主",
+    "post_id": "280238554",
+    "received": null,
+    "published": "2026-11-18 16:19",
+    "sha256": "00359c14d8dcd221a663775fd5b84a3f6cfeb1cf67441b929956fefe6c855b04",
+    "duplicate_of": null,
+    "header": "4.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "王子小公主",
+      "series": "4.0",
+      "sport": "足球",
+      "raw": "002 平胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "平胜",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3900,
+      "odds": null,
+      "note": "按图中千元报价基数留档，不代表实际投入。",
+      "printed": null,
+      "unclear": [],
+      "id": "280238554_02",
+      "images": [
+        "280238554_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 16:19",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "4.0",
+    "today": [
+      "11月18日 | 002平胜 | 3900"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "00359c14d8dcd221a663775fd5b84a3f6cfeb1cf67441b929956fefe6c855b04",
+    "plans": [
+      {
+        "group": "王子小公主",
+        "series": "4.0",
+        "sport": "足球",
+        "raw": "002 平胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3900,
+        "odds": null,
+        "note": "按图中千元报价基数留档，不代表实际投入。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "image": {
+    "id": "280238554_06",
+    "group": "王子小公主",
+    "series": null,
+    "path": "原图/2026-11-18/280238554_06.jpg",
+    "title": "王子小公主",
+    "post_id": "280238554",
+    "received": null,
+    "published": "2026-11-18 16:19",
+    "sha256": "3a07a6409937f06626f40879547a2b8a48d10788ffa15f794f0061e11e775098",
+    "duplicate_of": null,
+    "header": "玉子小公生 比分AB单",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "王子小公主",
+      "series": "比分A单",
+      "sport": "足球",
+      "raw": "002 3:1",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "3:1",
+          "main": [
+            [
+              "CRS",
+              "3:1"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 8100,
+      "odds": null,
+      "note": "按图中千元报价基数留档，不代表实际投入。A、B单场及二串有各自的报价和结果栏，分别登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280238554_06-1",
+      "images": [
+        "280238554_06"
+      ],
+      "received": null,
+      "published": "2026-11-18 16:19",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    },
+    {
+      "group": "王子小公主",
+      "series": "比分B单",
+      "sport": "足球",
+      "raw": "004 2:2",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "2:2",
+          "main": [
+            [
+              "CRS",
+              "2:2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 10500,
+      "odds": null,
+      "note": "按图中千元报价基数留档，不代表实际投入。A、B单场及二串有各自的报价和结果栏，分别登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280238554_06-2",
+      "images": [
+        "280238554_06"
+      ],
+      "received": null,
+      "published": "2026-11-18 16:19",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    },
+    {
+      "group": "王子小公主",
+      "series": "比分二串",
+      "sport": "足球",
+      "raw": "002 3:1 + 004 2:2",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "3:1",
+          "main": [
+            [
+              "CRS",
+              "3:1"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "2:2",
+          "main": [
+            [
+              "CRS",
+              "2:2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 85050,
+      "odds": null,
+      "note": "按图中千元报价基数留档，不代表实际投入。A、B单场及二串有各自的报价和结果栏，分别登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280238554_06-3",
+      "images": [
+        "280238554_06"
+      ],
+      "received": null,
+      "published": "2026-11-18 16:19",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "玉子小公生 比分AB单",
+    "today": [
+      "11月18日 | 002比分3-1 | 8100 | 004比分2-2 | 10500 | 85050"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3a07a6409937f06626f40879547a2b8a48d10788ffa15f794f0061e11e775098",
+    "plans": [
+      {
+        "group": "王子小公主",
+        "series": "比分A单",
+        "sport": "足球",
+        "raw": "002 3:1",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "3:1",
+            "main": [
+              [
+                "CRS",
+                "3:1"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 8100,
+        "odds": null,
+        "note": "按图中千元报价基数留档，不代表实际投入。A、B单场及二串有各自的报价和结果栏，分别登记。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "王子小公主",
+        "series": "比分B单",
+        "sport": "足球",
+        "raw": "004 2:2",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "2:2",
+            "main": [
+              [
+                "CRS",
+                "2:2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 10500,
+        "odds": null,
+        "note": "按图中千元报价基数留档，不代表实际投入。A、B单场及二串有各自的报价和结果栏，分别登记。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "王子小公主",
+        "series": "比分二串",
+        "sport": "足球",
+        "raw": "002 3:1 + 004 2:2",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "3:1",
+            "main": [
+              [
+                "CRS",
+                "3:1"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "2:2",
+            "main": [
+              [
+                "CRS",
+                "2:2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 85050,
+        "odds": null,
+        "note": "按图中千元报价基数留档，不代表实际投入。A、B单场及二串有各自的报价和结果栏，分别登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

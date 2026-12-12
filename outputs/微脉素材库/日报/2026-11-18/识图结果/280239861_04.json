@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280239861_04",
+    "group": "红塔山",
+    "series": "3.0",
+    "path": "原图/2026-11-18/280239861_04.jpg",
+    "title": "光明",
+    "post_id": "280239861",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "c1784d450edba954c97481e4856a9e95b3fd3591b933fda252d0fa5e4c40082f",
+    "duplicate_of": null,
+    "header": "红塔山3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "raw": "004 双平 + 001 负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3140.0,
+      "unclear": [],
+      "printed": null,
+      "group": "红塔山",
+      "series": "3.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280239861_04",
+      "images": [
+        "280239861_04"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红塔山3.0",
+    "today": [
+      "11.18 | 004双平001负 | 1000 | 3140 | 要中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004双平001负",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3140.0,
+      "odds": null,
+      "printed": "要中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "c1784d450edba954c97481e4856a9e95b3fd3591b933fda252d0fa5e4c40082f",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "双平",
+            "odds": null
+          },
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          }
+        ],
+        "raw": "004 双平 + 001 负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3140.0,
+        "unclear": [],
+        "printed": null,
+        "group": "红塔山",
+        "series": "3.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

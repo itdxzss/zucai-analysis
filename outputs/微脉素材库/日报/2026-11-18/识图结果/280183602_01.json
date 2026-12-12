@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "280183602_01",
+    "group": "木鱼石",
+    "series": "3.0",
+    "path": "原图/2026-11-18/280183602_01.jpg",
+    "title": "木鱼石",
+    "post_id": "280183602",
+    "received": null,
+    "published": "2026-11-18 16:19",
+    "sha256": "0933548dba733e4a96b64aa2e8f44b0dbde5302a53ce77ba3b8684ea533f5315",
+    "duplicate_of": null,
+    "header": "体彩公益金 有您的奉献",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "3球",
+          "odds": null
+        }
+      ],
+      "raw": "001 3球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3250.0,
+      "unclear": [],
+      "printed": null,
+      "group": "木鱼石",
+      "series": "3.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280183602_01",
+      "images": [
+        "280183602_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 16:19",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "体彩公益金 有您的奉献",
+    "today": [
+      "11.18 | 001 | 3球 | 1000 | 3250"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0933548dba733e4a96b64aa2e8f44b0dbde5302a53ce77ba3b8684ea533f5315",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "3球",
+            "odds": null
+          }
+        ],
+        "raw": "001 3球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3250.0,
+        "unclear": [],
+        "printed": null,
+        "group": "木鱼石",
+        "series": "3.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

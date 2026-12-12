@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280186777_04",
+    "group": "新起点",
+    "series": "3.0",
+    "path": "原图/2026-11-18/280186777_04.jpg",
+    "title": "幻影，新起点",
+    "post_id": "280186777",
+    "received": null,
+    "published": "2026-11-18 18:59",
+    "sha256": "da57fc39a09e20edcbecdedd6f7bae116f744ff52411ea34143c7d924c63260b",
+    "duplicate_of": null,
+    "header": "新起点 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "新起点",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "001 负 + 004 3、4球",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3510,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280186777_04",
+      "images": [
+        "280186777_04"
+      ],
+      "received": null,
+      "published": "2026-11-18 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "新起点 | 3.0",
+    "today": [
+      "11月18号 | 001负004【3.4】球 | 1000 | 3510 | 看好"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "da57fc39a09e20edcbecdedd6f7bae116f744ff52411ea34143c7d924c63260b",
+    "plans": [
+      {
+        "group": "新起点",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "001 负 + 004 3、4球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3510,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

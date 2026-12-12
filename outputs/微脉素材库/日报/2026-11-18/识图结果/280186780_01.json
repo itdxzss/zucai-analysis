@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280186780_01",
+    "group": "亮剑",
+    "series": "半全场",
+    "path": "原图/2026-11-18/280186780_01.jpg",
+    "title": "亮剑",
+    "post_id": "280186780",
+    "received": null,
+    "published": "2026-11-18 18:59",
+    "sha256": "a7646cabd70ffbeb568fdcd7dd3838843be21174fa483f1c350f3d911e0c0d99",
+    "duplicate_of": null,
+    "header": "8月21日 | 004 | 半负 千胜 | 1002 | 190 | 完剑 | 十肝",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平平平负",
+          "odds": null
+        }
+      ],
+      "raw": "001 平平平负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2268.0,
+      "unclear": [],
+      "printed": null,
+      "group": "亮剑",
+      "series": "半全场",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280186780_01",
+      "images": [
+        "280186780_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "8月21日 | 004 | 半负 千胜 | 1002 | 190 | 完剑 | 十肝",
+    "today": [
+      "11月18日 | 001 | 平平 | 平负 | 1000 | 2268 | 亮剑"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a7646cabd70ffbeb568fdcd7dd3838843be21174fa483f1c350f3d911e0c0d99",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "selection": "平平平负",
+            "odds": null
+          }
+        ],
+        "raw": "001 平平平负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2268.0,
+        "unclear": [],
+        "printed": null,
+        "group": "亮剑",
+        "series": "半全场",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

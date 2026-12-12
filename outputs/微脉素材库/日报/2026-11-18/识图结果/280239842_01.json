@@ -1,0 +1,117 @@
+{
+  "image": {
+    "id": "280239842_01",
+    "group": "单刀",
+    "series": "3.0",
+    "path": "原图/2026-11-18/280239842_01.jpg",
+    "title": "单刀",
+    "post_id": "280239842",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "e96d433fbd2576f2c6900457f7c82d8c8b04dcb9cf954643d806afca832efed2",
+    "duplicate_of": null,
+    "header": "单",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "单",
+    "today": [
+      "11.18 | 001负 | 004双平 | 1000 | 3145 | 单刀"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001负 | 004双平",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3145.0,
+      "odds": null,
+      "printed": "单刀",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "e96d433fbd2576f2c6900457f7c82d8c8b04dcb9cf954643d806afca832efed2",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "双平",
+            "odds": null
+          }
+        ],
+        "raw": "001 负 + 004 双平",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3145.0,
+        "unclear": [],
+        "printed": null,
+        "group": "单刀",
+        "series": "3.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280238561_03"
+}

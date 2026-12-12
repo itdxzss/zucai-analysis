@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280239865_01",
+    "group": "欢鱼",
+    "series": "球球",
+    "path": "原图/2026-11-18/280239865_01.jpg",
+    "title": "欢鱼",
+    "post_id": "280239865",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "1c44f41d134fcc45c461f3213256f43ad512938ed433b7fff7e38870eedbdc86",
+    "duplicate_of": null,
+    "header": "欢 | 球球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "3/4球",
+          "odds": null
+        }
+      ],
+      "raw": "001 3/4球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1981.0,
+      "unclear": [],
+      "printed": null,
+      "group": "欢鱼",
+      "series": "球球",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280239865_01",
+      "images": [
+        "280239865_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "欢 | 球球",
+    "today": [
+      "11月18日 | 001 3/4球 | 1000 | 1981"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "1c44f41d134fcc45c461f3213256f43ad512938ed433b7fff7e38870eedbdc86",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "selection": "3/4球",
+            "odds": null
+          }
+        ],
+        "raw": "001 3/4球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1981.0,
+        "unclear": [],
+        "printed": null,
+        "group": "欢鱼",
+        "series": "球球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

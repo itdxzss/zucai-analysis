@@ -1,0 +1,120 @@
+{
+  "image": {
+    "id": "280310738_03",
+    "group": "和信",
+    "series": "精选高抄",
+    "path": "原图/2026-11-18/280310738_03.jpg",
+    "title": "和信",
+    "post_id": "280310738",
+    "received": null,
+    "published": "2026-11-18 19:32",
+    "sha256": "da6b8f77f6fd2b430b62111a226458c863b6d5d2e0ef42aaab2254461b4e2cc4",
+    "duplicate_of": null,
+    "header": "和信精选高抄 | （11月18日）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "和信",
+      "series": "精选高抄",
+      "sport": "足球",
+      "raw": "003 让平 + 004 平",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 9450,
+      "odds": null,
+      "note": "精选3号。1、4休息，2号已在单表登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280310738_03",
+      "images": [
+        "280310738_03"
+      ],
+      "received": null,
+      "published": "2026-11-18 19:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "和信精选高抄 | （11月18日）",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "da6b8f77f6fd2b430b62111a226458c863b6d5d2e0ef42aaab2254461b4e2cc4",
+    "plans": [
+      {
+        "group": "和信",
+        "series": "精选高抄",
+        "sport": "足球",
+        "raw": "003 让平 + 004 平",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 9450,
+        "odds": null,
+        "note": "精选3号。1、4休息，2号已在单表登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "also_shown": [
+      "280310738_01"
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

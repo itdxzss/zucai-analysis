@@ -1,0 +1,109 @@
+{
+  "image": {
+    "id": "280312106_02",
+    "group": "公牛竞彩",
+    "series": "让平二串",
+    "path": "原图/2026-11-18/280312106_02.jpg",
+    "title": "公牛",
+    "post_id": "280312106",
+    "received": null,
+    "published": "2026-11-18 20:32",
+    "sha256": "6a8d861d3de290f7128da1ef8436a906ec628b57b04369abc4aa4bdace81db0b",
+    "duplicate_of": null,
+    "header": "公牛竞彩",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "公牛竞彩",
+    "today": [
+      "11月18日 | 002让平003让平 | 1000 | 10370 | 要红单"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002让平003让平",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 10370.0,
+      "odds": null,
+      "printed": "要红单",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "6a8d861d3de290f7128da1ef8436a906ec628b57b04369abc4aa4bdace81db0b",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "让平",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "让平",
+            "odds": null
+          }
+        ],
+        "raw": "002 让平 + 003 让平",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 10370.0,
+        "unclear": [],
+        "printed": null,
+        "group": "公牛竞彩",
+        "series": "让平二串",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280187141_02"
+}

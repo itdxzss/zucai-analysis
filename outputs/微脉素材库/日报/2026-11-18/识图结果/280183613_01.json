@@ -1,0 +1,101 @@
+{
+  "image": {
+    "id": "280183613_01",
+    "group": "许指导",
+    "series": "篮球",
+    "path": "原图/2026-11-18/280183613_01.jpg",
+    "title": "许指导篮球",
+    "post_id": "280183613",
+    "received": null,
+    "published": "2026-11-18 16:19",
+    "sha256": "01e623a19fdbb6cbac307c558dd95bbca066241c149eca1a87e57091a36b1e45",
+    "duplicate_of": null,
+    "header": "许指导篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "许指导篮球",
+    "today": [
+      "11月18日 | 30 | 9 | 让 | 2.89 | 许指导"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "01e623a19fdbb6cbac307c558dd95bbca066241c149eca1a87e57091a36b1e45",
+    "plans": [],
+    "basketball": {
+      "group": "许指导",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "306 让胜-5.5 + 309 让负-7.5",
+      "legs": [
+        {
+          "number": "306",
+          "selection": "让胜-5.5"
+        },
+        {
+          "number": "309",
+          "selection": "让负-7.5"
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 2.89,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "混合"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "许指导",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "306 让胜-5.5 + 309 让负-7.5",
+    "legs": [
+      {
+        "number": "306",
+        "selection": "让胜-5.5",
+        "mid": 2042862,
+        "score": "124:121",
+        "checked_lines": [
+          -5.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "309",
+        "selection": "让负-7.5",
+        "mid": 2042865,
+        "score": "94:116",
+        "checked_lines": [
+          -7.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": null,
+    "shown_amount": null,
+    "odds": 2.89,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "混合",
+    "id": "basket-280183613_01",
+    "image_id": "280183613_01",
+    "images": [
+      "280183613_01",
+      "280306295_01"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-18",
+    "published": "2026-11-18 16:19",
+    "first_kickoff": "2026-11-19 08:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

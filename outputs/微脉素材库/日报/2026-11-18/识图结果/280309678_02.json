@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280309678_02",
+    "group": "红橘子",
+    "series": "3.0",
+    "path": "原图/2026-11-18/280309678_02.jpg",
+    "title": "红橘子",
+    "post_id": "280309678",
+    "received": null,
+    "published": "2026-11-18 18:59",
+    "sha256": "1a40ad34160e4441e987e0c620fe3f4f0dd1b9fbcf46e4604f93245735c93fd2",
+    "duplicate_of": null,
+    "header": "红橘子3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红橘子",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "001 3、4球 + 004 让负",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3006,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280309678_02",
+      "images": [
+        "280309678_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红橘子3.0",
+    "today": [
+      "11月18日 | 001（34）球、004让负 | 1000 | 3006 | 红橘子"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "1a40ad34160e4441e987e0c620fe3f4f0dd1b9fbcf46e4604f93245735c93fd2",
+    "plans": [
+      {
+        "group": "红橘子",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "001 3、4球 + 004 让负",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3006,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

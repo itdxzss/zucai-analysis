@@ -1,0 +1,60 @@
+{
+  "image": {
+    "id": "280239835_03",
+    "group": "红火",
+    "series": "篮球",
+    "path": "原图/2026-11-18/280239835_03.jpg",
+    "title": "红红火火",
+    "post_id": "280239835",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "de7fa4b71dfd4c81edec8690ce60b39f30d1491322277d4857058d5b92f70700",
+    "duplicate_of": null,
+    "header": "红火篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "与 280238552_03 画面接近，核对最新行"
+  ],
+  "status": "篮球重复",
+  "vision": {
+    "header": "红火篮球",
+    "today": [
+      "11.18 | 306让负-4.5，309让胜-6.5 | 2.90 | 1,000 | 2,895"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "de7fa4b71dfd4c81edec8690ce60b39f30d1491322277d4857058d5b92f70700",
+    "plans": [],
+    "basketball": {
+      "group": "红火",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "306 让负-4.5 + 309 让胜-6.5",
+      "legs": [
+        {
+          "number": "306",
+          "selection": "让负-4.5"
+        },
+        {
+          "number": "309",
+          "selection": "让胜-6.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2895,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "3.0"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "check_against": [
+    "280238552_03"
+  ],
+  "reference": "280238552_03"
+}

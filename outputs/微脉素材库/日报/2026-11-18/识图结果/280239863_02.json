@@ -1,0 +1,104 @@
+{
+  "image": {
+    "id": "280239863_02",
+    "group": "牛总",
+    "series": "半全场",
+    "path": "原图/2026-11-18/280239863_02.jpg",
+    "title": "牛总系列",
+    "post_id": "280239863",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "519073a97b42f3653aa52d1baa88a509aee79f778c9cf76f470cf10d05648d90",
+    "duplicate_of": null,
+    "header": "干总",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平平平胜",
+          "odds": null
+        }
+      ],
+      "raw": "004 平平平胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2500.0,
+      "unclear": [],
+      "printed": null,
+      "group": "牛总",
+      "series": "半全场",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280239863_02",
+      "images": [
+        "280239863_02",
+        "280240646_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "干总",
+    "today": [
+      "11月18日 | 004 平平平胜 | 1000 | 2500 | 待开奖"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "519073a97b42f3653aa52d1baa88a509aee79f778c9cf76f470cf10d05648d90",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "平平平胜",
+            "odds": null
+          }
+        ],
+        "raw": "004 平平平胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2500.0,
+        "unclear": [],
+        "printed": null,
+        "group": "牛总",
+        "series": "半全场",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

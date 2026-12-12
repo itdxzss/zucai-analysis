@@ -1,0 +1,129 @@
+{
+  "image": {
+    "id": "280236587_04",
+    "group": "小牛",
+    "series": "胜平负二串",
+    "path": "原图/2026-11-18/280236587_04.jpg",
+    "title": "小牛",
+    "post_id": "280236587",
+    "received": null,
+    "published": "2026-11-18 15:07",
+    "sha256": "6bd3fcea97f6753aea1cde804d87aa9ba54c9c3bc8a60fa50d5a94e0b310365f",
+    "duplicate_of": null,
+    "header": "9月29日 | 010胜 | 015让胜 | 遗漏12 | 30500 | 收米",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小牛",
+      "series": "胜平负二串",
+      "sport": "足球",
+      "raw": "001 负 + 003 胜",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 30800,
+      "odds": null,
+      "note": "同帖两张独立跟踪表，前日分别是003让平搭007让负、004让负搭009胜。此单为遗漏表。",
+      "printed": null,
+      "unclear": [],
+      "independent_id": "遗漏表",
+      "id": "280236587_04",
+      "images": [
+        "280236587_04"
+      ],
+      "received": null,
+      "published": "2026-11-18 15:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "9月29日 | 010胜 | 015让胜 | 遗漏12 | 30500 | 收米",
+    "today": [
+      "11月18日 | 001负 | 003胜 | 遗漏18 | 30800"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "6bd3fcea97f6753aea1cde804d87aa9ba54c9c3bc8a60fa50d5a94e0b310365f",
+    "plans": [
+      {
+        "group": "小牛",
+        "series": "胜平负二串",
+        "sport": "足球",
+        "raw": "001 负 + 003 胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 30800,
+        "odds": null,
+        "note": "同帖两张独立跟踪表，前日分别是003让平搭007让负、004让负搭009胜。此单为遗漏表。",
+        "printed": null,
+        "unclear": [],
+        "independent_id": "遗漏表"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

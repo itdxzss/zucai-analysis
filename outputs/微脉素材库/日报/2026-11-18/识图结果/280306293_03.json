@@ -1,0 +1,60 @@
+{
+  "image": {
+    "id": "280306293_03",
+    "group": "金项链",
+    "series": "篮球",
+    "path": "原图/2026-11-18/280306293_03.jpg",
+    "title": "财道，金项链",
+    "post_id": "280306293",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "dd19d7b9eb1ff3d65f6e2eeea4d736411a959d3a88f9a50abd9df76f8a41dc76",
+    "duplicate_of": null,
+    "header": "舍项链",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "与 280238558_01 画面接近，核对最新行"
+  ],
+  "status": "篮球重复",
+  "vision": {
+    "header": "舍项链",
+    "today": [
+      "11.18 | 304 （222.5）小 | 308（227.5）大 | 1000 | 2822 | 金项链"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "dd19d7b9eb1ff3d65f6e2eeea4d736411a959d3a88f9a50abd9df76f8a41dc76",
+    "plans": [],
+    "basketball": {
+      "group": "金项链",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "304 小222.5 + 308 大227.5",
+      "legs": [
+        {
+          "number": "304",
+          "selection": "小222.5"
+        },
+        {
+          "number": "308",
+          "selection": "大227.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2822,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "混合二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "check_against": [
+    "280238558_01"
+  ],
+  "reference": "280238558_01"
+}

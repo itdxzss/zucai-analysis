@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280242903_04",
+    "group": "辉煌",
+    "series": "进球",
+    "path": "原图/2026-11-18/280242903_04.jpg",
+    "title": "辉煌，小旋风",
+    "post_id": "280242903",
+    "received": null,
+    "published": "2026-11-18 18:59",
+    "sha256": "4013402ee6f2f6bbc81e527f593248f04a3c4e517e6719262874533aa3a5d254",
+    "duplicate_of": null,
+    "header": "辉煌进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2.3球",
+          "odds": null
+        }
+      ],
+      "raw": "004 2.3球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1702.0,
+      "unclear": [],
+      "printed": null,
+      "group": "辉煌",
+      "series": "进球",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280242903_04",
+      "images": [
+        "280242903_04"
+      ],
+      "received": null,
+      "published": "2026-11-18 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "辉煌进球",
+    "today": [
+      "11.18 | 004 2.3球 | 1000 | 1702"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4013402ee6f2f6bbc81e527f593248f04a3c4e517e6719262874533aa3a5d254",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "2.3球",
+            "odds": null
+          }
+        ],
+        "raw": "004 2.3球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1702.0,
+        "unclear": [],
+        "printed": null,
+        "group": "辉煌",
+        "series": "进球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

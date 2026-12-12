@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280301435_02",
+    "group": "光明鼎",
+    "series": "2.0",
+    "path": "原图/2026-11-18/280301435_02.jpg",
+    "title": "光明鼎",
+    "post_id": "280301435",
+    "received": null,
+    "published": "2026-11-18 12:32",
+    "sha256": "66679643ae931ee6894e0e2e0b2be0ac6472e16f3ae783fe81df292026eb96ec",
+    "duplicate_of": null,
+    "header": "財 | 財",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜平平平负",
+          "odds": null
+        }
+      ],
+      "raw": "003 平胜平平平负",
+      "odds": null,
+      "shown_stake": 1500,
+      "shown_amount": 2880.0,
+      "unclear": [],
+      "printed": null,
+      "group": "光明鼎",
+      "series": "2.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280301435_02",
+      "images": [
+        "280301435_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 12:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "財 | 財",
+    "today": [
+      "11.18 | 003平胜平平平负 | 1500 | 2880 | 光明鼎"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "66679643ae931ee6894e0e2e0b2be0ac6472e16f3ae783fe81df292026eb96ec",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "selection": "平胜平平平负",
+            "odds": null
+          }
+        ],
+        "raw": "003 平胜平平平负",
+        "odds": null,
+        "shown_stake": 1500,
+        "shown_amount": 2880.0,
+        "unclear": [],
+        "printed": null,
+        "group": "光明鼎",
+        "series": "2.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

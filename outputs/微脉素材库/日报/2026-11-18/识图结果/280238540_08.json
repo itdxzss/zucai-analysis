@@ -1,0 +1,98 @@
+{
+  "image": {
+    "id": "280238540_08",
+    "group": "MVP",
+    "series": "篮球",
+    "path": "原图/2026-11-18/280238540_08.png",
+    "title": "长红235+三体+MVP+鸿运蚊子 水自流篮球\n 土里鳖半全 鸿运 焱帝  5.0补充",
+    "post_id": "280238540",
+    "received": null,
+    "published": "2026-11-18 16:19",
+    "sha256": "f5cff1d42ac1dabbc6fd5743bb8563a4c302c62b47ab370728f23e76fd9ac726",
+    "duplicate_of": null,
+    "header": "MMVP侪球 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "MMVP侪球 2.0",
+    "today": [
+      "11月18日 | 305负 | 306大分237.5 | 1000 | 1910 | MVP"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f5cff1d42ac1dabbc6fd5743bb8563a4c302c62b47ab370728f23e76fd9ac726",
+    "plans": [],
+    "basketball": {
+      "group": "MVP",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "305 主负 + 306 大237.5",
+      "legs": [
+        {
+          "number": "305",
+          "selection": "主负"
+        },
+        {
+          "number": "306",
+          "selection": "大237.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1910,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "2.0"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "MVP",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "305 主负 + 306 大237.5",
+    "legs": [
+      {
+        "number": "305",
+        "selection": "主负",
+        "mid": 2042861,
+        "score": "119:104",
+        "checked_lines": [],
+        "verdict": "命中"
+      },
+      {
+        "number": "306",
+        "selection": "大237.5",
+        "mid": 2042862,
+        "score": "124:121",
+        "checked_lines": [
+          237.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 1910,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "2.0",
+    "id": "basket-280238540_08",
+    "image_id": "280238540_08",
+    "images": [
+      "280238540_08"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-18",
+    "published": "2026-11-18 16:19",
+    "first_kickoff": "2026-11-19 08:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "命中"
+  }
+}

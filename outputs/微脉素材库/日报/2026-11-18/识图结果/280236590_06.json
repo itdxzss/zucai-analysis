@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280236590_06",
+    "group": "雷神",
+    "series": "单关",
+    "path": "原图/2026-11-18/280236590_06.jpg",
+    "title": "雷神，小目标",
+    "post_id": "280236590",
+    "received": null,
+    "published": "2026-11-18 15:07",
+    "sha256": "51069e29f1a7efcb3ead48e77b528725b553fde1f2daab88325f5af8bcaeba6f",
+    "duplicate_of": null,
+    "header": "雷神单关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平平/平胜",
+          "odds": null
+        }
+      ],
+      "raw": "004 平平/平胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2687.0,
+      "unclear": [],
+      "printed": null,
+      "group": "雷神",
+      "series": "单关",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280236590_06",
+      "images": [
+        "280236590_06"
+      ],
+      "received": null,
+      "published": "2026-11-18 15:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "雷神单关",
+    "today": [
+      "11月18日 | 3004平平/平胜 | 22:00 | 1000 | 2687"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "51069e29f1a7efcb3ead48e77b528725b553fde1f2daab88325f5af8bcaeba6f",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "平平/平胜",
+            "odds": null
+          }
+        ],
+        "raw": "004 平平/平胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2687.0,
+        "unclear": [],
+        "printed": null,
+        "group": "雷神",
+        "series": "单关",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

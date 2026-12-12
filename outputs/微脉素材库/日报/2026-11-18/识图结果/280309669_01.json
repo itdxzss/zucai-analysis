@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280309669_01",
+    "group": "富贵",
+    "series": "单吊二球",
+    "path": "原图/2026-11-18/280309669_01.jpg",
+    "title": "富贵，女主角，老凤祥，中国银行",
+    "post_id": "280309669",
+    "received": null,
+    "published": "2026-11-18 18:59",
+    "sha256": "e9668c6397cf6c2a16ff7b80ab35ed21df813e387590c91429e09982ab3a0202",
+    "duplicate_of": null,
+    "header": "富贵2号 | 3球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "TTG",
+              "0"
+            ],
+            [
+              "TTG",
+              "1"
+            ]
+          ],
+          "cover": [],
+          "selection": "01球",
+          "odds": null
+        }
+      ],
+      "raw": "004 01球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 4488.0,
+      "unclear": [],
+      "printed": null,
+      "group": "富贵",
+      "series": "单吊二球",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280309669_01",
+      "images": [
+        "280309669_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "富贵2号 | 3球",
+    "today": [
+      "11.18 | 004 | 01球 | 1000 | 4488 | 要中奖"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e9668c6397cf6c2a16ff7b80ab35ed21df813e387590c91429e09982ab3a0202",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "TTG",
+                "0"
+              ],
+              [
+                "TTG",
+                "1"
+              ]
+            ],
+            "cover": [],
+            "selection": "01球",
+            "odds": null
+          }
+        ],
+        "raw": "004 01球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 4488.0,
+        "unclear": [],
+        "printed": null,
+        "group": "富贵",
+        "series": "单吊二球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

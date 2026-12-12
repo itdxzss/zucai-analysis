@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280239854_02",
+    "group": "王老五",
+    "series": "3.0",
+    "path": "原图/2026-11-18/280239854_02.jpg",
+    "title": "王老五",
+    "post_id": "280239854",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "92ce82d52ac25e89e664ad5e4e498b8280db8afd2b6850ff3555c9f303ed1c77",
+    "duplicate_of": null,
+    "header": "疑值得您信赖的",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "raw": "001 负 + 003 让负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3420.0,
+      "unclear": [],
+      "printed": null,
+      "group": "王老五",
+      "series": "3.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280239854_02",
+      "images": [
+        "280239854_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "疑值得您信赖的",
+    "today": [
+      "11.18 | 001负003让负 | 1000 | 3420 | 中奖"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001负003让负",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3420.0,
+      "odds": null,
+      "printed": "中奖",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "92ce82d52ac25e89e664ad5e4e498b8280db8afd2b6850ff3555c9f303ed1c77",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让负",
+            "odds": null
+          }
+        ],
+        "raw": "001 负 + 003 让负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3420.0,
+        "unclear": [],
+        "printed": null,
+        "group": "王老五",
+        "series": "3.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

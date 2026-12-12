@@ -1,0 +1,65 @@
+{
+  "image": {
+    "id": "280239833_01",
+    "group": "启航",
+    "series": "总进球",
+    "path": "原图/2026-11-18/280239833_01.jpg",
+    "title": "启航，智慧",
+    "post_id": "280239833",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "83697990018e8cfbf4c63ed7f503ff37ed5172ff9cd653d1ee1182bfe0867ca2",
+    "duplicate_of": null,
+    "header": "社会主义核心价值观",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "社会主义核心价值观",
+    "today": [
+      "11.18 | 004 | 3.4球 | 1000 | 1973 | 启航"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "83697990018e8cfbf4c63ed7f503ff37ed5172ff9cd653d1ee1182bfe0867ca2",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "selection": "3.4球",
+            "odds": null
+          }
+        ],
+        "raw": "004 3.4球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1973.0,
+        "unclear": [],
+        "printed": null,
+        "group": "启航",
+        "series": "总进球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280304908_02"
+}

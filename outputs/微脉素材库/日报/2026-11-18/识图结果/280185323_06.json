@@ -1,0 +1,136 @@
+{
+  "image": {
+    "id": "280185323_06",
+    "group": "竞胜",
+    "series": "总进球",
+    "path": "原图/2026-11-18/280185323_06.jpg",
+    "title": "竞胜",
+    "post_id": "280185323",
+    "received": null,
+    "published": "2026-11-18 17:50",
+    "sha256": "cec9b5d273aa69563c3532a902d17ea02d9a2e9a1a7f4bbdccaa57eed1ab959f",
+    "duplicate_of": null,
+    "header": "竟胜总进球 | 体茄 | 北城",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "竞胜",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "001 2、3球",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 166,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280185323_06",
+      "images": [
+        "280185323_06",
+        "280185320_01",
+        "280185323_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "quotes": [
+        {
+          "id": "280185323_06",
+          "published": "2026-11-18 17:50",
+          "shown_stake": null,
+          "shown_amount": 166,
+          "odds": null
+        },
+        {
+          "id": "280185320_01",
+          "published": "2026-11-18 17:50",
+          "shown_stake": 200,
+          "shown_amount": 340,
+          "odds": null
+        },
+        {
+          "id": "280185323_01",
+          "published": "2026-11-18 17:50",
+          "shown_stake": 200,
+          "shown_amount": 340,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "竟胜总进球 | 体茄 | 北城",
+    "today": [
+      "11月18日 | 周三001科里蒂巴 2.3球 | 166 | 22:00截止"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "cec9b5d273aa69563c3532a902d17ea02d9a2e9a1a7f4bbdccaa57eed1ab959f",
+    "plans": [
+      {
+        "group": "竞胜",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "001 2、3球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 166,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

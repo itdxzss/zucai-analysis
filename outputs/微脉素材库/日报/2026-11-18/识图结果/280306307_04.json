@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280306307_04",
+    "group": "智能团队",
+    "series": "3.0",
+    "path": "原图/2026-11-18/280306307_04.jpg",
+    "title": "百亩良田，智能团队",
+    "post_id": "280306307",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "bb5e26de3da88766dd91ac291629fa0bedd0f13cd75849d2bdfa4946ec1030f2",
+    "duplicate_of": null,
+    "header": "智能团队",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "raw": "001 负 + 003 胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3000.0,
+      "unclear": [],
+      "printed": null,
+      "group": "智能团队",
+      "series": "3.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280306307_04",
+      "images": [
+        "280306307_04"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "智能团队",
+    "today": [
+      "11月18号 | 001负 | 003胜 | 1000 | 3000 | 马到成功"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "bb5e26de3da88766dd91ac291629fa0bedd0f13cd75849d2bdfa4946ec1030f2",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "001 负 + 003 胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3000.0,
+        "unclear": [],
+        "printed": null,
+        "group": "智能团队",
+        "series": "3.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280239869_03",
+    "group": "武杰",
+    "series": "精选进球",
+    "path": "原图/2026-11-18/280239869_03.jpg",
+    "title": "武杰",
+    "post_id": "280239869",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "a2a2c92316f108523b1b404a26f274bacb1f587adad88a38e0fb908b72112191",
+    "duplicate_of": null,
+    "header": "精选进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "二三球",
+          "odds": null
+        }
+      ],
+      "raw": "001 二三球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1625.0,
+      "unclear": [],
+      "printed": null,
+      "group": "武杰",
+      "series": "精选进球",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280239869_03",
+      "images": [
+        "280239869_03"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "精选进球",
+    "today": [
+      "11月18号 | 001 | 二三球 | 1000 | 1625 | 祝红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a2a2c92316f108523b1b404a26f274bacb1f587adad88a38e0fb908b72112191",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "二三球",
+            "odds": null
+          }
+        ],
+        "raw": "001 二三球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1625.0,
+        "unclear": [],
+        "printed": null,
+        "group": "武杰",
+        "series": "精选进球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

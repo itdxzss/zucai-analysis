@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280239850_01",
+    "group": "彤宝",
+    "series": "足球2串1推荐单",
+    "path": "原图/2026-11-18/280239850_01.jpg",
+    "title": "彤宝＋星巴克",
+    "post_id": "280239850",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "293c0b172403de7c1a6425f831b6641362666bed06aa73f11d2f70a240e5c9b8",
+    "duplicate_of": null,
+    "header": "彤宝足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "彤宝",
+      "series": "足球2串1推荐单",
+      "sport": "足球",
+      "raw": "001 负 + 004 让负",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 2890,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280239850_01",
+      "images": [
+        "280239850_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "彤宝足球",
+    "today": [
+      "11月18日 | 001负/004让负 | 2890 | 形宝"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "293c0b172403de7c1a6425f831b6641362666bed06aa73f11d2f70a240e5c9b8",
+    "plans": [
+      {
+        "group": "彤宝",
+        "series": "足球2串1推荐单",
+        "sport": "足球",
+        "raw": "001 负 + 004 让负",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 2890,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

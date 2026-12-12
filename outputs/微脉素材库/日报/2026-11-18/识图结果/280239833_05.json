@@ -1,0 +1,65 @@
+{
+  "image": {
+    "id": "280239833_05",
+    "group": "智慧",
+    "series": "总进球",
+    "path": "原图/2026-11-18/280239833_05.jpg",
+    "title": "启航，智慧",
+    "post_id": "280239833",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "54c71b0b98ce64b27cb897fbcad1db24bf2d63996bb53407035042fe28b92d12",
+    "duplicate_of": null,
+    "header": "智慧",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "智慧",
+    "today": [
+      "11.18 | 004 | 2.3球 | 1000 | 1700 | 智慧"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "54c71b0b98ce64b27cb897fbcad1db24bf2d63996bb53407035042fe28b92d12",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "2.3球",
+            "odds": null
+          }
+        ],
+        "raw": "004 2.3球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1700.0,
+        "unclear": [],
+        "printed": null,
+        "group": "智慧",
+        "series": "总进球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280238550_03"
+}

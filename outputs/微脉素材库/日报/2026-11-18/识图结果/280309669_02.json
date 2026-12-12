@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280309669_02",
+    "group": "富贵",
+    "series": "十倍大米",
+    "path": "原图/2026-11-18/280309669_02.jpg",
+    "title": "富贵，女主角，老凤祥，中国银行",
+    "post_id": "280309669",
+    "received": null,
+    "published": "2026-11-18 18:59",
+    "sha256": "585819daebee6a0d9ff2395602e918c37ae2519d85c8118fefb914a03ceeb37a",
+    "duplicate_of": null,
+    "header": "富贵3号 | 10倍",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        }
+      ],
+      "raw": "003 平 + 004 让平",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 12300.0,
+      "unclear": [],
+      "printed": null,
+      "group": "富贵",
+      "series": "十倍大米",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280309669_02",
+      "images": [
+        "280309669_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "富贵3号 | 10倍",
+    "today": [
+      "11.18 | 003平004让平 | 1000 | 12300 | 要中奖"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003平004让平",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 12300.0,
+      "odds": null,
+      "printed": "要中奖",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "585819daebee6a0d9ff2395602e918c37ae2519d85c8118fefb914a03ceeb37a",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "平",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "让平",
+            "odds": null
+          }
+        ],
+        "raw": "003 平 + 004 让平",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 12300.0,
+        "unclear": [],
+        "printed": null,
+        "group": "富贵",
+        "series": "十倍大米",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

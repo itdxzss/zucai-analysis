@@ -1,0 +1,137 @@
+{
+  "image": {
+    "id": "280240637_02",
+    "group": "红中联盟",
+    "series": "平局搭进球",
+    "path": "原图/2026-11-18/280240637_02.jpg",
+    "title": "吉利，红中联盟",
+    "post_id": "280240637",
+    "received": null,
+    "published": "2026-11-18 17:45",
+    "sha256": "996908f4eb13407c4d380d81d098d5bb8c08827444e6e0929e70e07d92cfc8e3",
+    "duplicate_of": null,
+    "header": "9月10日 | 007平 006 2.3球 | 472-493 | 1",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红中联盟",
+      "series": "平局搭进球",
+      "sport": "足球",
+      "raw": "004 平 + 003 2、3球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "shown_amount_text": "511-519",
+      "printed": null,
+      "unclear": [],
+      "id": "280240637_02",
+      "images": [
+        "280240637_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:45",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "9月10日 | 007平 006 2.3球 | 472-493 | 1",
+    "today": [
+      "11月18日 | 004平 003 2.3球 | 511-519"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "996908f4eb13407c4d380d81d098d5bb8c08827444e6e0929e70e07d92cfc8e3",
+    "plans": [
+      {
+        "group": "红中联盟",
+        "series": "平局搭进球",
+        "sport": "足球",
+        "raw": "004 平 + 003 2、3球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "shown_amount_text": "511-519",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

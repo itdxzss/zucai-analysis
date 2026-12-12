@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280236591_01",
+    "group": "天赋吉运",
+    "series": "2.0",
+    "path": "原图/2026-11-18/280236591_01.jpg",
+    "title": "天赋吉运",
+    "post_id": "280236591",
+    "received": null,
+    "published": "2026-11-18 15:07",
+    "sha256": "16706e9a2892617d88fa151b4a5710cd02fd2d82ce875a79972e357e5aff4470",
+    "duplicate_of": null,
+    "header": "Bakdall",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "天赋吉运",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "001 负 + 002 胜",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2100,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280236591_01",
+      "images": [
+        "280236591_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 15:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "Bakdall",
+    "today": [
+      "11月18日 | 3001负＋3002胜 | 1000 | 2100 | 吉运来"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "3001负+3002胜",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2100.0,
+      "odds": null,
+      "printed": "吉运来",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "16706e9a2892617d88fa151b4a5710cd02fd2d82ce875a79972e357e5aff4470",
+    "plans": [
+      {
+        "group": "天赋吉运",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "001 负 + 002 胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2100,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

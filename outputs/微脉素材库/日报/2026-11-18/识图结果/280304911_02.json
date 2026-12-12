@@ -1,0 +1,120 @@
+{
+  "image": {
+    "id": "280304911_02",
+    "group": "老球迷",
+    "series": "总进球",
+    "path": "原图/2026-11-18/280304911_02.jpg",
+    "title": "老球迷",
+    "post_id": "280304911",
+    "received": null,
+    "published": "2026-11-18 16:19",
+    "sha256": "6acb5ac3cbf353cd559bb67980c196a65bbdd59bce32952e4b30f65e6c49a13e",
+    "duplicate_of": null,
+    "header": "老球迷总进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "3.4球",
+          "odds": null
+        }
+      ],
+      "raw": "004 3.4球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1940.0,
+      "unclear": [],
+      "printed": null,
+      "group": "老球迷",
+      "series": "总进球",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280304911_02",
+      "images": [
+        "280304911_02",
+        "280306299_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 16:19",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280304911_02",
+          "published": "2026-11-18 16:19",
+          "shown_stake": 1000,
+          "shown_amount": 1940.0,
+          "odds": null
+        },
+        {
+          "id": "280306299_02",
+          "published": "2026-11-18 17:04",
+          "shown_stake": 1000,
+          "shown_amount": 1940.0,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "老球迷总进球",
+    "today": [
+      "11月18日 | 004 | 3.4球 | 1000 | 1940 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "6acb5ac3cbf353cd559bb67980c196a65bbdd59bce32952e4b30f65e6c49a13e",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "selection": "3.4球",
+            "odds": null
+          }
+        ],
+        "raw": "004 3.4球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1940.0,
+        "unclear": [],
+        "printed": null,
+        "group": "老球迷",
+        "series": "总进球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

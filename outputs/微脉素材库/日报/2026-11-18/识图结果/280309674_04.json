@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280309674_04",
+    "group": "禧悦",
+    "series": "总进球",
+    "path": "原图/2026-11-18/280309674_04.jpg",
+    "title": "胖哥，禧悦",
+    "post_id": "280309674",
+    "received": null,
+    "published": "2026-11-18 18:59",
+    "sha256": "18c7b4ff5d0174d32058406ccc341c4792a9dd63d99964edca6141177343c0ed",
+    "duplicate_of": null,
+    "header": "禧悦总进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "34球",
+          "odds": null
+        }
+      ],
+      "raw": "001 34球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1984.0,
+      "unclear": [],
+      "printed": null,
+      "group": "禧悦",
+      "series": "总进球",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280309674_04",
+      "images": [
+        "280309674_04"
+      ],
+      "received": null,
+      "published": "2026-11-18 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "禧悦总进球",
+    "today": [
+      "11月18日 | 001 34球 | 1000 | 1984 | 禧悦"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "18c7b4ff5d0174d32058406ccc341c4792a9dd63d99964edca6141177343c0ed",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "selection": "34球",
+            "odds": null
+          }
+        ],
+        "raw": "001 34球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1984.0,
+        "unclear": [],
+        "printed": null,
+        "group": "禧悦",
+        "series": "总进球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

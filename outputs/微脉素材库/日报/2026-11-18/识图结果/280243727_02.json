@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280243727_02",
+    "group": "大柒",
+    "series": "总进球",
+    "path": "原图/2026-11-18/280243727_02.jpg",
+    "title": "大柒",
+    "post_id": "280243727",
+    "received": null,
+    "published": "2026-11-18 19:32",
+    "sha256": "bbc02aadfd198e9641ac8836e99a5df6f6b2fb3692d719f556990b9f2592dff7",
+    "duplicate_of": null,
+    "header": "大柒足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2/3球",
+          "odds": null
+        }
+      ],
+      "raw": "003 2/3球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1888.0,
+      "unclear": [],
+      "printed": null,
+      "group": "大柒",
+      "series": "总进球",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280243727_02",
+      "images": [
+        "280243727_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 19:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大柒足球",
+    "today": [
+      "11月18日 | 003 2/3球 | 1000 | 1888 | 大柒"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "bbc02aadfd198e9641ac8836e99a5df6f6b2fb3692d719f556990b9f2592dff7",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "2/3球",
+            "odds": null
+          }
+        ],
+        "raw": "003 2/3球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1888.0,
+        "unclear": [],
+        "printed": null,
+        "group": "大柒",
+        "series": "总进球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

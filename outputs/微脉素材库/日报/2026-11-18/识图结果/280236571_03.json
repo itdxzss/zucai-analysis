@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280236571_03",
+    "group": "首发十四场",
+    "series": "二串一",
+    "path": "原图/2026-11-18/280236571_03.jpg",
+    "title": "首发十四场",
+    "post_id": "280236571",
+    "received": null,
+    "published": "2026-11-18 15:07",
+    "sha256": "136021ce54fae62e62f708dd8cb57d12d11ea41b22a69711fbd45f7b5d9cf981",
+    "duplicate_of": null,
+    "header": "首发十四场二串",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "raw": "002 胜 + 003 胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1940.0,
+      "unclear": [],
+      "printed": null,
+      "group": "首发十四场",
+      "series": "二串一",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280236571_03",
+      "images": [
+        "280236571_03"
+      ],
+      "received": null,
+      "published": "2026-11-18 15:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "首发十四场二串",
+    "today": [
+      "11月18日 | 002胜003胜 | 1000 | 1940"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002胜003胜",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1940.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "136021ce54fae62e62f708dd8cb57d12d11ea41b22a69711fbd45f7b5d9cf981",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "002 胜 + 003 胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1940.0,
+        "unclear": [],
+        "printed": null,
+        "group": "首发十四场",
+        "series": "二串一",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "image": {
+    "id": "280185193_05",
+    "group": "任性小小余",
+    "series": "进球数",
+    "path": "原图/2026-11-18/280185193_05.jpg",
+    "title": "任性小小余",
+    "post_id": "280185193",
+    "received": null,
+    "published": "2026-11-18 17:45",
+    "sha256": "ce49f1f5aa51abb304959aa5ebcab489f0b7bb3550ad7bb3c1bd6f2d663e1bfa",
+    "duplicate_of": null,
+    "header": "任性小小余 | 进球数",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "任性小小余",
+      "series": "进球数",
+      "sport": "足球",
+      "raw": "002 3、4球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1802,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280185193_05",
+      "images": [
+        "280185193_05",
+        "280185193_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:45",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280185193_05",
+          "published": "2026-11-18 17:45",
+          "shown_stake": 1000,
+          "shown_amount": 1802,
+          "odds": null
+        },
+        {
+          "id": "280185193_01",
+          "published": "2026-11-18 17:45",
+          "shown_stake": 100,
+          "shown_amount": 195,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "任性小小余 | 进球数",
+    "today": [
+      "11月18日 | 002弗拉门戈vS巴竞技 | 3球4球 | 1000 | 1802 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ce49f1f5aa51abb304959aa5ebcab489f0b7bb3550ad7bb3c1bd6f2d663e1bfa",
+    "plans": [
+      {
+        "group": "任性小小余",
+        "series": "进球数",
+        "sport": "足球",
+        "raw": "002 3、4球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1802,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

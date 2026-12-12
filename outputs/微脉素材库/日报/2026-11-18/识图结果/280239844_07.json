@@ -1,0 +1,61 @@
+{
+  "image": {
+    "id": "280239844_07",
+    "group": "十倍幸运",
+    "series": "十倍幸运",
+    "path": "原图/2026-11-18/280239844_07.jpg",
+    "title": "米兰",
+    "post_id": "280239844",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "c31277a25e1ea36311f58e2ee5b295c696d62875fda13cbc2c0698ec1246249b",
+    "duplicate_of": null,
+    "header": "十倍幸运",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "十倍幸运",
+    "today": [
+      "11月18日 | 001进球3球 | 1000 | 3150 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c31277a25e1ea36311f58e2ee5b295c696d62875fda13cbc2c0698ec1246249b",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "进球3球",
+            "odds": null
+          }
+        ],
+        "raw": "001 进球3球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3150.0,
+        "unclear": [],
+        "printed": null,
+        "group": "十倍幸运",
+        "series": "十倍幸运",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280238563_08"
+}

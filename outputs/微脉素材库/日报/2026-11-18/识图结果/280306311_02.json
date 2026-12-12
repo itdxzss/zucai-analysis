@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280306311_02",
+    "group": "财鑫",
+    "series": "进球",
+    "path": "原图/2026-11-18/280306311_02.jpg",
+    "title": "阿里山，财鑫，豫西北",
+    "post_id": "280306311",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "20f80ac56f05d7692573d1979405f36b8786e569a149ceed06e4a618877797b6",
+    "duplicate_of": null,
+    "header": "体彩 | 财鑫进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "3/4球",
+          "odds": null
+        }
+      ],
+      "raw": "002 3/4球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1790.0,
+      "unclear": [],
+      "printed": null,
+      "group": "财鑫",
+      "series": "进球",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280306311_02",
+      "images": [
+        "280306311_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "体彩 | 财鑫进球",
+    "today": [
+      "11月18日 | 002 | 3/4球 | 1000 | 1790 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "20f80ac56f05d7692573d1979405f36b8786e569a149ceed06e4a618877797b6",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "selection": "3/4球",
+            "odds": null
+          }
+        ],
+        "raw": "002 3/4球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1790.0,
+        "unclear": [],
+        "printed": null,
+        "group": "财鑫",
+        "series": "进球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

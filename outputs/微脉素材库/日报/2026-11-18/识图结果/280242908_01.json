@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280242908_01",
+    "group": "江湖",
+    "series": "足球",
+    "path": "原图/2026-11-18/280242908_01.jpg",
+    "title": "江湖",
+    "post_id": "280242908",
+    "received": null,
+    "published": "2026-11-18 18:59",
+    "sha256": "75e75a04a7239d326058f1382eacbc247be65cfaf07473ef007a18e986bd70a4",
+    "duplicate_of": null,
+    "header": "日期 | 方案 | 找入 | 收入 | 结果",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "江湖",
+      "series": "足球",
+      "sport": "足球",
+      "raw": "004 2、4球 + 002 胜胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "2、4球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2920,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280242908_01",
+      "images": [
+        "280242908_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "日期 | 方案 | 找入 | 收入 | 结果",
+    "today": [
+      "11月18日 | 004 2-4球002胜胜 | 1000 | 2920 | 江脂"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "75e75a04a7239d326058f1382eacbc247be65cfaf07473ef007a18e986bd70a4",
+    "plans": [
+      {
+        "group": "江湖",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "004 2、4球 + 002 胜胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "2、4球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2920,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

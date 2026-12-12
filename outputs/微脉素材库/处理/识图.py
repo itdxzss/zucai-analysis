@@ -7,6 +7,7 @@ from 公共 import ROOT, OBS, LOCAL, check_review, dump, read, save
 from 历史赛程 import schedule, BASE
 from 读当日行 import candidate, flat
 import 离线读图
+import 录入防错
 sys.path.insert(0, str(OBS/'系统'))
 from 去重 import merge, check_doc, near_pairs
 
@@ -141,7 +142,7 @@ def official(days,online=False):
 def update():
     subprocess.run([sys.executable,'-B',str(OBS/'系统/每日更新.py'),'--不联网','--不刷新表格'],check=True)
 
-def project(day,files,prior):
+def project(day,files,prior,*,save_basketball=False):
     stamp=checksum(离线读图.SRC)
     matches=schedule(day)
     if not matches:raise ValueError('体彩赛程缺失')
@@ -232,6 +233,8 @@ def project(day,files,prior):
                 choices=[dict(result['plan'],group=g,series=se)]
                 if flat(g) not in flat(im['header']) or flat(se) not in flat(im['header']):
                     reasons.append('表头不完整')
+                if day>=录入防错.START:
+                    reasons.extend(录入防错.auto_risks(choices[0]))
         proposed=[]
         for j,c in enumerate(choices):
             p=dict(c,id=k if len(choices)==1 else f'{k}-{j+1}',images=[k],received=None,published=pub,
@@ -257,6 +260,16 @@ def project(day,files,prior):
                     old=(decision or {}).get('replaces')
                     if old and old in records and fixed.get(old,{}).get('superseded_by')==k and not compare and not fixed[old]['plans']:
                         p['replaces']=old
+                    elif (not old and not other and len(choices)==1
+                          and isinstance((decision or {}).get('revision_first'),str)
+                          and decision['revision_first'].strip() and '以此为准' in r['标题']
+                          and p['group'] in r['标题']
+                          and not any((q.get('group'),q.get('series'))==(p['group'],p['series'])
+                                      for key in records if key!=k
+                                      for name in ('plans','superseded_choices','uncertain_choices')
+                                      for q in fixed.get(key,{}).get(name,[]))):
+                        # 仅有明示版本时按这条帖子的时间记，不能回填更早的时间。
+                        p['revision_first']=decision['revision_first']
                     elif not ((decision or {}).get('revision_other_source') and decision['revision_other_source']!=p['group']
                               and decision['revision_other_source'] in r['标题'] and p['group'] in r['标题']):
                         reasons.append('修订说明待核')
@@ -325,8 +338,11 @@ def project(day,files,prior):
                 series=ref['series'],group=ref['group'],plan=v.get('reported_raw',v['previous_raw']),amount=v['shown_amount'],
                 result_printed=v['printed'],sweep_grade=v.get('self_grade')))
     check_doc(doc,set())
+    if day>=录入防错.START:
+        录入防错.check(day,records)
     import 篮球
-    篮球.archive(doc,records)
+    # 单独预检时不落正式篮球批次，否则主表尚无原图，下一次更新会失败。
+    篮球.archive(doc,records,write=save_basketball)
     return doc,records,known,prior_series
 
 def report_results(doc,folder,known,prior_series):
@@ -366,7 +382,7 @@ def run(day,prepare=False,online=False):
         前日核对.compare(prior[-1],day,files,REVIEW/(day+'.回报.json'),folder,write_csv)
     离线读图.run(day)
     check_review()
-    doc,records,known,prior_series=project(day,files,prior)
+    doc,records,known,prior_series=project(day,files,prior,save_basketball=True)
     dest=LEDGER/(day+'.json')
     if dest.exists():
         prev=read(dest)

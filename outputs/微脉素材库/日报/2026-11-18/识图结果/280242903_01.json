@@ -1,0 +1,179 @@
+{
+  "image": {
+    "id": "280242903_01",
+    "group": "辉煌",
+    "series": "3.0",
+    "path": "原图/2026-11-18/280242903_01.jpg",
+    "title": "辉煌，小旋风",
+    "post_id": "280242903",
+    "received": null,
+    "published": "2026-11-18 18:59",
+    "sha256": "f5c487dcaef20aa0553fef466f698a45f3491c3fa4a1c4cde845db286b1b23e4",
+    "duplicate_of": null,
+    "header": "辉煌 3 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "raw": "003 双平 + 004 双平",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2790.0,
+      "unclear": [],
+      "printed": null,
+      "group": "辉煌",
+      "series": "3.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280242903_01",
+      "images": [
+        "280242903_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "辉煌 3 | 3.0",
+    "today": [
+      "11.18 | 003双平 004双平 | 1000 | 2790"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003双平004双平",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2790.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "f5c487dcaef20aa0553fef466f698a45f3491c3fa4a1c4cde845db286b1b23e4",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "双平",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "双平",
+            "odds": null
+          }
+        ],
+        "raw": "003 双平 + 004 双平",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2790.0,
+        "unclear": [],
+        "printed": null,
+        "group": "辉煌",
+        "series": "3.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

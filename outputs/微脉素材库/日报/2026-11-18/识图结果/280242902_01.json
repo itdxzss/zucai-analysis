@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280242902_01",
+    "group": "牛牛",
+    "series": "高赔",
+    "path": "原图/2026-11-18/280242902_01.jpg",
+    "title": "牛牛",
+    "post_id": "280242902",
+    "received": null,
+    "published": "2026-11-18 18:59",
+    "sha256": "765074825b8c51c8829e9f7aff9fa6df365e32059e48863aadb0b2f07c17ccc1",
+    "duplicate_of": null,
+    "header": "牛午",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        }
+      ],
+      "raw": "003 负 + 004 平",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 13160.0,
+      "unclear": [],
+      "printed": null,
+      "group": "牛牛",
+      "series": "高赔",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280242902_01",
+      "images": [
+        "280242902_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "牛午",
+    "today": [
+      "11.18号 | 003负 004平 | 1000 | 13160 | 牛牛"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "765074825b8c51c8829e9f7aff9fa6df365e32059e48863aadb0b2f07c17ccc1",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "平",
+            "odds": null
+          }
+        ],
+        "raw": "003 负 + 004 平",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 13160.0,
+        "unclear": [],
+        "printed": null,
+        "group": "牛牛",
+        "series": "高赔",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

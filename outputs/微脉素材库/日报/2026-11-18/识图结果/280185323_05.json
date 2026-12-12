@@ -1,0 +1,55 @@
+{
+  "image": {
+    "id": "280185323_05",
+    "group": "竞胜",
+    "series": "篮球",
+    "path": "原图/2026-11-18/280185323_05.jpg",
+    "title": "竞胜",
+    "post_id": "280185323",
+    "received": null,
+    "published": "2026-11-18 17:50",
+    "sha256": "bd2a901b4f11396bf01161f98c719f719196b67e1f3038558d02ca86a08cef19",
+    "duplicate_of": null,
+    "header": "1.周三303密尔沃基雄鹿VS边阿出热入",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球重复",
+  "vision": {
+    "header": "1.周三303密尔沃基雄鹿VS边阿出热入",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "bd2a901b4f11396bf01161f98c719f719196b67e1f3038558d02ca86a08cef19",
+    "plans": [],
+    "ticket_of": "280185320_04",
+    "basketball": {
+      "group": "竞胜",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "303 大235.5 + 312 让负+2.5",
+      "legs": [
+        {
+          "number": "303",
+          "selection": "大235.5"
+        },
+        {
+          "number": "312",
+          "selection": "让负+2.5"
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 280.5,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "ticket_of": "280185320_04",
+      "subseries": "3.0"
+    },
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "280185320_02"
+}

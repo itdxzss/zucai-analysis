@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280238537_05",
+    "group": "行者",
+    "series": "5.0",
+    "path": "原图/2026-11-18/280238537_05.jpg",
+    "title": "行者，当家的",
+    "post_id": "280238537",
+    "received": null,
+    "published": "2026-11-18 16:19",
+    "sha256": "61d98a6aaec4fd73e8303449ca4690db5969bb827651a0e780ef6d35dcacf8e0",
+    "duplicate_of": null,
+    "header": "行者 | 5.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "raw": "002 胜 + 003 负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 4560.0,
+      "unclear": [],
+      "printed": null,
+      "group": "行者",
+      "series": "5.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280238537_05",
+      "images": [
+        "280238537_05"
+      ],
+      "received": null,
+      "published": "2026-11-18 16:19",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "行者 | 5.0",
+    "today": [
+      "11月18日 | 002胜/003负 | 1000 | 4560 | 期待"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002胜/003负",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4560.0,
+      "odds": null,
+      "printed": "期待",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "61d98a6aaec4fd73e8303449ca4690db5969bb827651a0e780ef6d35dcacf8e0",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          }
+        ],
+        "raw": "002 胜 + 003 负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 4560.0,
+        "unclear": [],
+        "printed": null,
+        "group": "行者",
+        "series": "5.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

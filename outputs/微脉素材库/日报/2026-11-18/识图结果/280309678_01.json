@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280309678_01",
+    "group": "红橘子",
+    "series": "10.0",
+    "path": "原图/2026-11-18/280309678_01.jpg",
+    "title": "红橘子",
+    "post_id": "280309678",
+    "received": null,
+    "published": "2026-11-18 18:59",
+    "sha256": "d2a39296be57be823ed5d07184b81f5e2c0027a5bf33bea8beafaa63e7b29582",
+    "duplicate_of": null,
+    "header": "红橘子10.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "raw": "001 让平 + 003 胜胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 11880.0,
+      "unclear": [],
+      "printed": null,
+      "group": "红橘子",
+      "series": "10.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280309678_01",
+      "images": [
+        "280309678_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红橘子10.0",
+    "today": [
+      "11月18日 | 001让平、003胜胜 | 1000 | 11880 | 红橘子〇"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001让平、003胜胜",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 11880.0,
+      "odds": null,
+      "printed": "红橘子〇",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "d2a39296be57be823ed5d07184b81f5e2c0027a5bf33bea8beafaa63e7b29582",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "让平",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜胜",
+            "odds": null
+          }
+        ],
+        "raw": "001 让平 + 003 胜胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 11880.0,
+        "unclear": [],
+        "printed": null,
+        "group": "红橘子",
+        "series": "10.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

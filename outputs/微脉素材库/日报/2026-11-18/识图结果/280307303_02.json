@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280307303_02",
+    "group": "好运鸿鲤",
+    "series": "私家菜",
+    "path": "原图/2026-11-18/280307303_02.jpg",
+    "title": "好运鸿鲤",
+    "post_id": "280307303",
+    "received": null,
+    "published": "2026-11-18 17:45",
+    "sha256": "0995a6e7be21a900f7993f0cc8109017bed9747eefc0031aa0703f762ba3d550",
+    "duplicate_of": null,
+    "header": "好运鸿鲤 | 私家菜",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "raw": "001 负 + 003 胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3000.0,
+      "unclear": [],
+      "printed": null,
+      "group": "好运鸿鲤",
+      "series": "私家菜",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280307303_02",
+      "images": [
+        "280307303_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:45",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "好运鸿鲤 | 私家菜",
+    "today": [
+      "11月18日 | 001负 003胜 | 1000 | 3000 | 好运鸿鲤"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001负003胜",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3000.0,
+      "odds": null,
+      "printed": "好运鸿鲤",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "0995a6e7be21a900f7993f0cc8109017bed9747eefc0031aa0703f762ba3d550",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "001 负 + 003 胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3000.0,
+        "unclear": [],
+        "printed": null,
+        "group": "好运鸿鲤",
+        "series": "私家菜",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

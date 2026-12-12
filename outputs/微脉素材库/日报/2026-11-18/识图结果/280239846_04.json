@@ -1,0 +1,60 @@
+{
+  "image": {
+    "id": "280239846_04",
+    "group": "星光足球",
+    "series": "篮球",
+    "path": "原图/2026-11-18/280239846_04.jpg",
+    "title": "星光系列",
+    "post_id": "280239846",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "35bf03df7a300a44f12a3c77911b82725bd966312b15d675c12c3336a5068032",
+    "duplicate_of": null,
+    "header": "8月16日 | 301小分（179.5） 302让负（-1.5） | 1000 | 2890 | 2连中",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "与 280238566_04 画面接近，核对最新行"
+  ],
+  "status": "篮球重复",
+  "vision": {
+    "header": "8月16日 | 301小分（179.5） 302让负（-1.5） | 1000 | 2890 | 2连中",
+    "today": [
+      "11月18日 | 305大分（227.5） 306让负（-5.5） | 1000 | 中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "35bf03df7a300a44f12a3c77911b82725bd966312b15d675c12c3336a5068032",
+    "plans": [],
+    "basketball": {
+      "group": "星光足球",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "305 大227.5 + 306 让负-5.5",
+      "legs": [
+        {
+          "number": "305",
+          "selection": "大227.5"
+        },
+        {
+          "number": "306",
+          "selection": "让负-5.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": null,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "check_against": [
+    "280238566_04"
+  ],
+  "reference": "280238566_04"
+}

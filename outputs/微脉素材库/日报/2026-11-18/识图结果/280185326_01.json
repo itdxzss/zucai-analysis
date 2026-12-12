@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280185326_01",
+    "group": "专业抄底",
+    "series": "进球",
+    "path": "原图/2026-11-18/280185326_01.jpg",
+    "title": "专业抄底",
+    "post_id": "280185326",
+    "received": null,
+    "published": "2026-11-18 17:50",
+    "sha256": "4d0b85420feeb55f76b3524f210660e39b84b04e15468d7b81c6f1a970d92996",
+    "duplicate_of": null,
+    "header": "专业抄底进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "二球三球",
+          "odds": null
+        }
+      ],
+      "raw": "003 二球三球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1650.0,
+      "unclear": [],
+      "printed": null,
+      "group": "专业抄底",
+      "series": "进球",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280185326_01",
+      "images": [
+        "280185326_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "专业抄底进球",
+    "today": [
+      "11月18号 | 3003 | 二球三球 | 1000 | 1650 | 抄底 | 第7期"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4d0b85420feeb55f76b3524f210660e39b84b04e15468d7b81c6f1a970d92996",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "二球三球",
+            "odds": null
+          }
+        ],
+        "raw": "003 二球三球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1650.0,
+        "unclear": [],
+        "printed": null,
+        "group": "专业抄底",
+        "series": "进球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

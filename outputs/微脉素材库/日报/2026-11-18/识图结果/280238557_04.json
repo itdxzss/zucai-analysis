@@ -1,0 +1,136 @@
+{
+  "image": {
+    "id": "280238557_04",
+    "group": "幸运星",
+    "series": "单关",
+    "path": "原图/2026-11-18/280238557_04.jpg",
+    "title": "幸运星",
+    "post_id": "280238557",
+    "received": null,
+    "published": "2026-11-18 16:19",
+    "sha256": "e5f08974fed2c7a5e120863d85ae180dafabd466a150353883a52ea884c62776",
+    "duplicate_of": null,
+    "header": "幸运星",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜",
+          "odds": null
+        }
+      ],
+      "raw": "003 平胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 4400.0,
+      "unclear": [],
+      "printed": null,
+      "group": "幸运星",
+      "series": "单关",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280238557_04",
+      "images": [
+        "280238557_04",
+        "280239836_04"
+      ],
+      "received": null,
+      "published": "2026-11-18 16:19",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280238557_04",
+          "published": "2026-11-18 16:19",
+          "shown_stake": 1000,
+          "shown_amount": 4400.0,
+          "odds": null
+        },
+        {
+          "id": "280239836_04",
+          "published": "2026-11-18 17:04",
+          "shown_stake": 1000,
+          "shown_amount": 4400.0,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "幸运星",
+    "today": [
+      "11.18 | 003平胜 | 1000 | 4400 | 幸运星"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003平胜",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4400.0,
+      "odds": null,
+      "printed": "幸运星",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "e5f08974fed2c7a5e120863d85ae180dafabd466a150353883a52ea884c62776",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "平胜",
+            "odds": null
+          }
+        ],
+        "raw": "003 平胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 4400.0,
+        "unclear": [],
+        "printed": null,
+        "group": "幸运星",
+        "series": "单关",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

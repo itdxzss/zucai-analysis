@@ -1,0 +1,75 @@
+{
+  "image": {
+    "id": "280310730_02",
+    "group": "夜战八方",
+    "series": "足球5.0",
+    "path": "原图/2026-11-18/280310730_02.jpg",
+    "title": "红烧肉，八方足球",
+    "post_id": "280310730",
+    "received": null,
+    "published": "2026-11-18 19:32",
+    "sha256": "63b8ea8dcfa42b0405dc65792ecc7d233fc28b380befbc3ba86feb4fb72152c0",
+    "duplicate_of": null,
+    "header": "夜战八方，",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "日期写111.8，不能仅按收到时间推断为11.18。"
+  ],
+  "status": "待人工",
+  "vision": {
+    "header": "夜战八方，",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "63b8ea8dcfa42b0405dc65792ecc7d233fc28b380befbc3ba86feb4fb72152c0",
+    "plans": [],
+    "pending": "日期写111.8，不能仅按收到时间推断为11.18。",
+    "uncertain_choices": [
+      {
+        "group": "夜战八方",
+        "series": "足球5.0",
+        "sport": "足球",
+        "raw": "002 让负 + 004 胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4775,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "reviewed_group": "夜战八方",
+    "prior_reason": "逐图核对"
+  }
+}

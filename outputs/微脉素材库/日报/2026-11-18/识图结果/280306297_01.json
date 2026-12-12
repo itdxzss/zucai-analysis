@@ -1,0 +1,398 @@
+{
+  "image": {
+    "id": "280306297_01",
+    "group": "指路明灯",
+    "series": null,
+    "path": "原图/2026-11-18/280306297_01.jpg",
+    "title": "明灯",
+    "post_id": "280306297",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "6ae2745d31a9c61a7d956ff34977779806950909fd53ad3e558dea9daf13b350",
+    "duplicate_of": null,
+    "header": "11月18日 鸿运当头-指路明灯",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "11月18日 鸿运当头-指路明灯",
+    "today": [
+      "11月18日 鸿运当头-指路明灯",
+      "2026年11月18日 16时2分52秒 成功保存备份点 详情"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "6ae2745d31a9c61a7d956ff34977779806950909fd53ad3e558dea9daf13b350",
+    "plans": [
+      {
+        "group": "指路明灯",
+        "series": "独胆",
+        "sport": "足球",
+        "raw": "004 让负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 1.53,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "指路明灯",
+        "series": "低配",
+        "sport": "足球",
+        "raw": "004 让负 + 003 2、3球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 257,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "指路明灯",
+        "series": "中配",
+        "sport": "足球",
+        "raw": "001 让胜 + 003 胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 296,
+        "odds": null,
+        "note": "同张图明确并列03、04两单，场次相同，001分别选让胜和双平。按编号区分，重发不增加单数。",
+        "printed": null,
+        "unclear": [],
+        "independent_id": "中配03"
+      },
+      {
+        "group": "指路明灯",
+        "series": "中配",
+        "sport": "足球",
+        "raw": "003 胜 + 001 双平",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "001",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 283,
+        "odds": null,
+        "note": "同张图明确并列03、04两单，场次相同，001分别选让胜和双平。按编号区分，重发不增加单数。",
+        "printed": null,
+        "unclear": [],
+        "independent_id": "中配04"
+      },
+      {
+        "group": "指路明灯",
+        "series": "双平",
+        "sport": "足球",
+        "raw": "001 双平 + 003 双平",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 104,
+        "shown_amount": 275,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "指路明灯",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "001 2、3球 + 003 2、3球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 104,
+        "shown_amount": 384,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "指路明灯",
+        "series": "半场",
+        "sport": "足球",
+        "raw": "003 平平/平胜",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 263,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "指路明灯",
+        "series": "半场",
+        "sport": "足球",
+        "raw": "001 平平/平胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 270,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "指路明灯",
+        "series": "博单",
+        "sport": "足球",
+        "raw": "001 1:1/1:2 + 003 2:1/1:1",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "1:1/1:2",
+            "main": [
+              [
+                "CRS",
+                "1:1"
+              ],
+              [
+                "CRS",
+                "1:2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "2:1/1:1",
+            "main": [
+              [
+                "CRS",
+                "2:1"
+              ],
+              [
+                "CRS",
+                "1:1"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 104,
+        "shown_amount": 1065,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "sweep": {
+      "group": "指路明灯",
+      "sport": "足球",
+      "items": {
+        "001": "双平",
+        "002": "胜",
+        "003": "胜/平",
+        "004": "让负"
+      },
+      "note": "逐场方向只留档，不另拆单。"
+    },
+    "prior_reason": "须核整页"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ],
+  "reference": "280183615_01"
+}

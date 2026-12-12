@@ -1,0 +1,68 @@
+{
+  "image": {
+    "id": "280188157_02",
+    "group": "十三朝",
+    "series": "总进球2.0+",
+    "path": "原图/2026-11-18/280188157_02.jpg",
+    "title": "十三朝，大四喜",
+    "post_id": "280188157",
+    "received": null,
+    "published": "2026-11-18 20:32",
+    "sha256": "f67e9e7d3a26d73178e2b66cd539fd4c33c6879df41e308d340072ef5ec38d8e",
+    "duplicate_of": null,
+    "header": "十三朝",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "十三朝",
+    "today": [
+      "11月18日 | 001科里蒂巴总进球24 | 2.15 | 加油"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f67e9e7d3a26d73178e2b66cd539fd4c33c6879df41e308d340072ef5ec38d8e",
+    "plans": [
+      {
+        "group": "十三朝",
+        "series": "总进球2.0+",
+        "sport": "足球",
+        "raw": "001 2、4球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "2、4球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 2.15,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ],
+  "reference": "280243720_02"
+}

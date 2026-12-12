@@ -1,0 +1,101 @@
+{
+  "image": {
+    "id": "280180378_02",
+    "group": "老崔",
+    "series": "稳胆记录",
+    "path": "原图/2026-11-18/280180378_02.jpg",
+    "title": "老崔",
+    "post_id": "280180378",
+    "received": null,
+    "published": "2026-11-18 12:32",
+    "sha256": "41c9b7eab82bc92a6d5f7afa0eb7cd81da8cbfe269d696b875464c92a0485c47",
+    "duplicate_of": null,
+    "header": "M",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "老崔",
+      "series": "稳胆记录",
+      "sport": "足球",
+      "raw": "004 让负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 1.53,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280180378_02",
+      "images": [
+        "280180378_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 12:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "M",
+    "today": [
+      "11月18日 | 004让负 | 1.53 | 待吃肉"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "41c9b7eab82bc92a6d5f7afa0eb7cd81da8cbfe269d696b875464c92a0485c47",
+    "plans": [
+      {
+        "group": "老崔",
+        "series": "稳胆记录",
+        "sport": "足球",
+        "raw": "004 让负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 1.53,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

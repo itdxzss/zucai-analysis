@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280310732_01",
+    "group": "非你莫属",
+    "series": "单关进球",
+    "path": "原图/2026-11-18/280310732_01.jpg",
+    "title": "非你莫属",
+    "post_id": "280310732",
+    "received": null,
+    "published": "2026-11-18 19:32",
+    "sha256": "825f0ed23609e599abcf056c1fbf8de271f94c5ca2a5b9f6c960d780da73de63",
+    "duplicate_of": null,
+    "header": "我多",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2.3球",
+          "odds": null
+        }
+      ],
+      "raw": "003 2.3球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1750.0,
+      "unclear": [],
+      "printed": null,
+      "group": "非你莫属",
+      "series": "单关进球",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280310732_01",
+      "images": [
+        "280310732_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 19:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "我多",
+    "today": [
+      "11月18日 | 003 | 2.3球 | 1000 | 1750 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "825f0ed23609e599abcf056c1fbf8de271f94c5ca2a5b9f6c960d780da73de63",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "2.3球",
+            "odds": null
+          }
+        ],
+        "raw": "003 2.3球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1750.0,
+        "unclear": [],
+        "printed": null,
+        "group": "非你莫属",
+        "series": "单关进球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

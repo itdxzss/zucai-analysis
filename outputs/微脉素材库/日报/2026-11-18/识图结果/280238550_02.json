@@ -1,0 +1,112 @@
+{
+  "image": {
+    "id": "280238550_02",
+    "group": "智慧",
+    "series": "3.0",
+    "path": "原图/2026-11-18/280238550_02.jpg",
+    "title": "智慧",
+    "post_id": "280238550",
+    "received": null,
+    "published": "2026-11-18 16:19",
+    "sha256": "61288310d867d5ae1cb2dbac39ba3227d4beceeba899e1516a5cc9b17c0055b4",
+    "duplicate_of": null,
+    "header": "智慧 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "selection": "2球",
+          "odds": null
+        }
+      ],
+      "raw": "004 2球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3500.0,
+      "unclear": [],
+      "printed": null,
+      "group": "智慧",
+      "series": "3.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280238550_02",
+      "images": [
+        "280238550_02",
+        "280239833_06"
+      ],
+      "received": null,
+      "published": "2026-11-18 16:19",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280238550_02",
+          "published": "2026-11-18 16:19",
+          "shown_stake": 1000,
+          "shown_amount": 3500.0,
+          "odds": null
+        },
+        {
+          "id": "280239833_06",
+          "published": "2026-11-18 17:04",
+          "shown_stake": 1000,
+          "shown_amount": 3500.0,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "智慧 | 3.0",
+    "today": [
+      "11.18 | 004 | 2球 | 1000 | 3500 | 智慧"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "61288310d867d5ae1cb2dbac39ba3227d4beceeba899e1516a5cc9b17c0055b4",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "selection": "2球",
+            "odds": null
+          }
+        ],
+        "raw": "004 2球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3500.0,
+        "unclear": [],
+        "printed": null,
+        "group": "智慧",
+        "series": "3.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

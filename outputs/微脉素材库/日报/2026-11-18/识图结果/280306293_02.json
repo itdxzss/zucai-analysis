@@ -1,0 +1,85 @@
+{
+  "image": {
+    "id": "280306293_02",
+    "group": "财道",
+    "series": "3.0",
+    "path": "原图/2026-11-18/280306293_02.jpg",
+    "title": "财道，金项链",
+    "post_id": "280306293",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "438ca8f124db8e414cc87240ccc0341451f442f375acf694b35505774d65cf19",
+    "duplicate_of": null,
+    "header": "社会主义核心价值观",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "社会主义核心价值观",
+    "today": [
+      "11.18 | 001负负 | 1000 | 3050 | 财道"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001负负",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3050.0,
+      "odds": null,
+      "printed": "财道",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "438ca8f124db8e414cc87240ccc0341451f442f375acf694b35505774d65cf19",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负负",
+            "odds": null
+          }
+        ],
+        "raw": "001 负负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3050.0,
+        "unclear": [],
+        "printed": null,
+        "group": "财道",
+        "series": "3.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280238558_02"
+}

@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280186777_03",
+    "group": "新起点",
+    "series": "总进球",
+    "path": "原图/2026-11-18/280186777_03.jpg",
+    "title": "幻影，新起点",
+    "post_id": "280186777",
+    "received": null,
+    "published": "2026-11-18 18:59",
+    "sha256": "160c8f6f2175bf7eb8792d30a8983a0b3705414fcfc2e4fc425c5d56ef6cf2c4",
+    "duplicate_of": null,
+    "header": "新起点",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "13.4球",
+          "odds": null
+        }
+      ],
+      "raw": "003 13.4球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2050.0,
+      "unclear": [],
+      "printed": null,
+      "group": "新起点",
+      "series": "总进球",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280186777_03",
+      "images": [
+        "280186777_03"
+      ],
+      "received": null,
+      "published": "2026-11-18 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "新起点",
+    "today": [
+      "11月18号 | 003 | 13.4 | 球 | 1000 | 2050 | 看好"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "160c8f6f2175bf7eb8792d30a8983a0b3705414fcfc2e4fc425c5d56ef6cf2c4",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "selection": "13.4球",
+            "odds": null
+          }
+        ],
+        "raw": "003 13.4球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2050.0,
+        "unclear": [],
+        "printed": null,
+        "group": "新起点",
+        "series": "总进球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

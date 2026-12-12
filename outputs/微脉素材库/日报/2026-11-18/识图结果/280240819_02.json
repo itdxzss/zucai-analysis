@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280240819_02",
+    "group": "鲨嫂",
+    "series": "进球",
+    "path": "原图/2026-11-18/280240819_02.jpg",
+    "title": "大白鲨，蓝天",
+    "post_id": "280240819",
+    "received": null,
+    "published": "2026-11-18 17:50",
+    "sha256": "40669b32f3420ec899206e3e02c3256d583548d9ee1f9f0aa1a15ba6406b9760",
+    "duplicate_of": null,
+    "header": "鲨嫂 进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "23球",
+          "odds": null
+        }
+      ],
+      "raw": "003 23球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1700.0,
+      "unclear": [],
+      "printed": null,
+      "group": "鲨嫂",
+      "series": "进球",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280240819_02",
+      "images": [
+        "280240819_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "鲨嫂 进球",
+    "today": [
+      "11.18 | 3003-23球 | 1000 | 1700 | 祝红"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "3003-23球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "23球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1700.0,
+      "odds": null,
+      "printed": "祝红",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "40669b32f3420ec899206e3e02c3256d583548d9ee1f9f0aa1a15ba6406b9760",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "23球",
+            "odds": null
+          }
+        ],
+        "raw": "003 23球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1700.0,
+        "unclear": [],
+        "printed": null,
+        "group": "鲨嫂",
+        "series": "进球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

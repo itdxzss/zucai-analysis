@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280236579_02",
+    "group": "先知",
+    "series": "二串3.0",
+    "path": "原图/2026-11-18/280236579_02.jpg",
+    "title": "先知",
+    "post_id": "280236579",
+    "received": null,
+    "published": "2026-11-18 15:07",
+    "sha256": "540c5fcf8128df569b4136e418ef0b09241b646449e0c5d97d1065fe00cdb2d9",
+    "duplicate_of": null,
+    "header": "光、麵",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "raw": "003 胜 + 004 双平",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2930.0,
+      "unclear": [],
+      "printed": null,
+      "group": "先知",
+      "series": "二串3.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280236579_02",
+      "images": [
+        "280236579_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 15:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "光、麵",
+    "today": [
+      "11月18日 | 003胜+004双平 | 1000 | 2930 | 先知 | 22:00停售"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003胜+004双平",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2930.0,
+      "odds": null,
+      "printed": "先知22:00停售",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "540c5fcf8128df569b4136e418ef0b09241b646449e0c5d97d1065fe00cdb2d9",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "双平",
+            "odds": null
+          }
+        ],
+        "raw": "003 胜 + 004 双平",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2930.0,
+        "unclear": [],
+        "printed": null,
+        "group": "先知",
+        "series": "二串3.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

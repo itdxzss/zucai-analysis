@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280239876_02",
+    "group": "老班长",
+    "series": "3倍",
+    "path": "原图/2026-11-18/280239876_02.jpg",
+    "title": "老班长，东方明珠",
+    "post_id": "280239876",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "3b8ce7eadbd6a4150dc3c8022eef69f07ee23c4493ef8bf797dc24ef03505521",
+    "duplicate_of": null,
+    "header": "老班长3",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "raw": "002 让负 + 004 让负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3220.0,
+      "unclear": [],
+      "printed": null,
+      "group": "老班长",
+      "series": "3倍",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280239876_02",
+      "images": [
+        "280239876_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "老班长3",
+    "today": [
+      "11.18 | 002让负004让负 | 1000 | 3220 | 中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002让负004让负",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3220.0,
+      "odds": null,
+      "printed": "中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "3b8ce7eadbd6a4150dc3c8022eef69f07ee23c4493ef8bf797dc24ef03505521",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让负",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让负",
+            "odds": null
+          }
+        ],
+        "raw": "002 让负 + 004 让负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3220.0,
+        "unclear": [],
+        "printed": null,
+        "group": "老班长",
+        "series": "3倍",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

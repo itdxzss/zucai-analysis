@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280239869_02",
+    "group": "杰哥球探",
+    "series": "内部半全场",
+    "path": "原图/2026-11-18/280239869_02.jpg",
+    "title": "武杰",
+    "post_id": "280239869",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "d5d51118cc0eec1fda6adf1a058b250ee043122f7f10b0ade7e466505137cf45",
+    "duplicate_of": null,
+    "header": "斑茶",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "杰哥球探",
+      "series": "内部半全场",
+      "sport": "足球",
+      "raw": "001 平平/平胜/平负",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "平平/平胜/平负",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1990,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280239869_02",
+      "images": [
+        "280239869_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "斑茶",
+    "today": [
+      "11月18号 | 001 平胜 平平 平负 半全场 | 1000 | 1990 | 祝红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d5d51118cc0eec1fda6adf1a058b250ee043122f7f10b0ade7e466505137cf45",
+    "plans": [
+      {
+        "group": "杰哥球探",
+        "series": "内部半全场",
+        "sport": "足球",
+        "raw": "001 平平/平胜/平负",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "平平/平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1990,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

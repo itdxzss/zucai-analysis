@@ -1,0 +1,60 @@
+{
+  "image": {
+    "id": "280185323_04",
+    "group": "竞胜",
+    "series": "篮球",
+    "path": "原图/2026-11-18/280185323_04.jpg",
+    "title": "竞胜",
+    "post_id": "280185323",
+    "received": null,
+    "published": "2026-11-18 17:50",
+    "sha256": "b4e2d3febeb09b30420491efdf947edcb2688afd99bea43d47458dcc42a18480",
+    "duplicate_of": null,
+    "header": "竟胜篮球 | 3.0 | 体置 北研",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "与 280185320_04 画面接近，核对最新行"
+  ],
+  "status": "篮球重复",
+  "vision": {
+    "header": "竟胜篮球 | 3.0 | 体置 北研",
+    "today": [
+      "11月18日 | 周三303大（235.5），312让负（+2.5） | 280 | 22:00截止"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b4e2d3febeb09b30420491efdf947edcb2688afd99bea43d47458dcc42a18480",
+    "plans": [],
+    "basketball": {
+      "group": "竞胜",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "303 大235.5 + 312 让负+2.5",
+      "legs": [
+        {
+          "number": "303",
+          "selection": "大235.5"
+        },
+        {
+          "number": "312",
+          "selection": "让负+2.5"
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 280,
+      "odds": null,
+      "note": "与竞胜篮球实票选号相同，实票为100兑280.5，表中写280。",
+      "subseries": "3.0"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "check_against": [
+    "280185320_04"
+  ],
+  "reference": "280185320_02"
+}

@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280242911_05",
+    "group": "小姐姐",
+    "series": "半全场",
+    "path": "原图/2026-11-18/280242911_05.jpg",
+    "title": "小姐姐",
+    "post_id": "280242911",
+    "received": null,
+    "published": "2026-11-18 18:59",
+    "sha256": "bfaee9d88e5f2ec7adfb83292334f096c3da4e75b7dde404789b61eef2d8d962",
+    "duplicate_of": null,
+    "header": "小姐姐半全场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜+平负",
+          "odds": null
+        }
+      ],
+      "raw": "004 平胜+平负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2880.0,
+      "unclear": [],
+      "printed": null,
+      "group": "小姐姐",
+      "series": "半全场",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280242911_05",
+      "images": [
+        "280242911_05"
+      ],
+      "received": null,
+      "published": "2026-11-18 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "小姐姐半全场",
+    "today": [
+      "11月18日 | 004平胜+平负 | 1000 | 2880"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "bfaee9d88e5f2ec7adfb83292334f096c3da4e75b7dde404789b61eef2d8d962",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "selection": "平胜+平负",
+            "odds": null
+          }
+        ],
+        "raw": "004 平胜+平负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2880.0,
+        "unclear": [],
+        "printed": null,
+        "group": "小姐姐",
+        "series": "半全场",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

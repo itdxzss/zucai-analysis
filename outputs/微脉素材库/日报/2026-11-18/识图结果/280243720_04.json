@@ -1,0 +1,160 @@
+{
+  "image": {
+    "id": "280243720_04",
+    "group": "十三朝",
+    "series": "中赔稳健版3.0",
+    "path": "原图/2026-11-18/280243720_04.jpg",
+    "title": "十三朝，大四喜",
+    "post_id": "280243720",
+    "received": null,
+    "published": "2026-11-18 19:32",
+    "sha256": "aced10376e3851cfbfdbbd8c93e7f1982d6ba994636a297d70d74f2a128e112f",
+    "duplicate_of": null,
+    "header": "十三朗 | 中赔稳健版 3.D",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "十三朝",
+      "series": "中赔稳健版3.0",
+      "sport": "足球",
+      "raw": "003 2、3球 + 004 双平",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。 图示赔率区间 2.61-3.21。 表内仅见17日晚场，和原收17日场次不同，不代替原单也不补单。",
+      "printed": null,
+      "unclear": [],
+      "id": "280243720_04",
+      "images": [
+        "280243720_04",
+        "280188157_04"
+      ],
+      "received": null,
+      "published": "2026-11-18 19:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "quotes": [
+        {
+          "id": "280243720_04",
+          "published": "2026-11-18 19:32",
+          "shown_stake": null,
+          "shown_amount": null,
+          "odds": null
+        },
+        {
+          "id": "280188157_04",
+          "published": "2026-11-18 20:32",
+          "shown_stake": null,
+          "shown_amount": null,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "十三朗 | 中赔稳健版 3.D",
+    "today": [
+      "11月18日 | 003科林蒂安总进球23 | 004格雷米奥双平 | 2.61-3.21 | 加油"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "aced10376e3851cfbfdbbd8c93e7f1982d6ba994636a297d70d74f2a128e112f",
+    "plans": [
+      {
+        "group": "十三朝",
+        "series": "中赔稳健版3.0",
+        "sport": "足球",
+        "raw": "003 2、3球 + 004 双平",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。 图示赔率区间 2.61-3.21。 表内仅见17日晚场，和原收17日场次不同，不代替原单也不补单。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

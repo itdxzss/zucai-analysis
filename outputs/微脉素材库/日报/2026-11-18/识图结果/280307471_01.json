@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280307471_01",
+    "group": "胡总",
+    "series": "单关",
+    "path": "原图/2026-11-18/280307471_01.jpg",
+    "title": "胡总",
+    "post_id": "280307471",
+    "received": null,
+    "published": "2026-11-18 17:50",
+    "sha256": "535e7339c673d6a73e9da9e53523cee8275d4e986af3b04495350895b7fbc960",
+    "duplicate_of": null,
+    "header": "胡总单关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "胡总",
+      "series": "单关",
+      "sport": "足球",
+      "raw": "003 胜胜",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 27500,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280307471_01",
+      "images": [
+        "280307471_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "胡总单关",
+    "today": [
+      "11月18日 | 3003胜胜 | 27500 | 22点"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "535e7339c673d6a73e9da9e53523cee8275d4e986af3b04495350895b7fbc960",
+    "plans": [
+      {
+        "group": "胡总",
+        "series": "单关",
+        "sport": "足球",
+        "raw": "003 胜胜",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 27500,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "image": {
+    "id": "280239836_03",
+    "group": "幸运星",
+    "series": "中高陪",
+    "path": "原图/2026-11-18/280239836_03.jpg",
+    "title": "幸运星",
+    "post_id": "280239836",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "cc9d07934e3845bb6aa3d90978851ea57f7eefb7db80da721c2dbd532febd515",
+    "duplicate_of": null,
+    "header": "幸运星",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "幸运星",
+    "today": [
+      "11.18 | 001让负 | 002胜胜 | 1000 | 5512 | 幸运星"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001让负 | 002胜胜",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5512.0,
+      "odds": null,
+      "printed": "幸运星",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "cc9d07934e3845bb6aa3d90978851ea57f7eefb7db80da721c2dbd532febd515",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让负",
+            "odds": null
+          },
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜胜",
+            "odds": null
+          }
+        ],
+        "raw": "001 让负 + 002 胜胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 5512.0,
+        "unclear": [],
+        "printed": null,
+        "group": "幸运星",
+        "series": "中高陪",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280238557_01"
+}

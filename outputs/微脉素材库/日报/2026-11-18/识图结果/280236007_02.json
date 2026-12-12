@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280236007_02",
+    "group": "鸿运当头",
+    "series": "混合二串",
+    "path": "原图/2026-11-18/280236007_02.jpg",
+    "title": "鸿运当头",
+    "post_id": "280236007",
+    "received": null,
+    "published": "2026-11-18 14:42",
+    "sha256": "b47d5b75cfd96707256d2a16152591f63cc58ce52066a920504e8984f817f348",
+    "duplicate_of": null,
+    "header": "頭當運鴻",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "进2.3球",
+          "odds": null
+        }
+      ],
+      "raw": "001 负 + 003 进2.3球",
+      "odds": null,
+      "shown_stake": 100,
+      "shown_amount": 321.0,
+      "unclear": [],
+      "printed": null,
+      "group": "鸿运当头",
+      "series": "混合二串",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280236007_02",
+      "images": [
+        "280236007_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 14:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "頭當運鴻",
+    "today": [
+      "11.18 | 001负003进2.3球 | 100 | 321 | 鸿运当头"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001负003进2.3球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "进2.3球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 321.0,
+      "odds": null,
+      "printed": "鸿运当头",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "b47d5b75cfd96707256d2a16152591f63cc58ce52066a920504e8984f817f348",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "进2.3球",
+            "odds": null
+          }
+        ],
+        "raw": "001 负 + 003 进2.3球",
+        "odds": null,
+        "shown_stake": 100,
+        "shown_amount": 321.0,
+        "unclear": [],
+        "printed": null,
+        "group": "鸿运当头",
+        "series": "混合二串",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

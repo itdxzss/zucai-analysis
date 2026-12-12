@@ -1,0 +1,98 @@
+{
+  "image": {
+    "id": "280238548_01",
+    "group": "MVP竞技",
+    "series": "篮球",
+    "path": "原图/2026-11-18/280238548_01.jpg",
+    "title": "MVP竞技",
+    "post_id": "280238548",
+    "received": null,
+    "published": "2026-11-18 16:19",
+    "sha256": "c039d8d1916dc5e2142cb2ea1e50481ce92f2377925cb07d960c2719e848fa6f",
+    "duplicate_of": null,
+    "header": "MVP竞技篮彩二串",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "MVP竞技篮彩二串",
+    "today": [
+      "11月18日 | 3302贝西克+7.5胜 | 3309独行侠胜 | 2.2"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c039d8d1916dc5e2142cb2ea1e50481ce92f2377925cb07d960c2719e848fa6f",
+    "plans": [],
+    "basketball": {
+      "group": "MVP竞技",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "302 让胜+7.5 + 309 主胜",
+      "legs": [
+        {
+          "number": "302",
+          "selection": "让胜+7.5"
+        },
+        {
+          "number": "309",
+          "selection": "主胜"
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 2.2,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "MVP竞技",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "302 让胜+7.5 + 309 主胜",
+    "legs": [
+      {
+        "number": "302",
+        "selection": "让胜+7.5",
+        "mid": 2042858,
+        "score": "79:83",
+        "checked_lines": [
+          7.5
+        ],
+        "verdict": "命中"
+      },
+      {
+        "number": "309",
+        "selection": "主胜",
+        "mid": 2042865,
+        "score": "94:116",
+        "checked_lines": [],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": null,
+    "shown_amount": null,
+    "odds": 2.2,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "二串一",
+    "id": "basket-280238548_01",
+    "image_id": "280238548_01",
+    "images": [
+      "280238548_01"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-18",
+    "published": "2026-11-18 16:19",
+    "first_kickoff": "2026-11-19 01:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "命中"
+  }
+}

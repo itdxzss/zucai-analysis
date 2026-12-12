@@ -1,0 +1,77 @@
+{
+  "image": {
+    "id": "280188157_01",
+    "group": "大四喜",
+    "series": "赵总足球",
+    "path": "原图/2026-11-18/280188157_01.jpg",
+    "title": "十三朝，大四喜",
+    "post_id": "280188157",
+    "received": null,
+    "published": "2026-11-18 20:32",
+    "sha256": "cf8dd92a41e714b89d58608051b343127d2d2395217b778c36d77e26f2c80bca",
+    "duplicate_of": null,
+    "header": "JOUNTRY",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "JOUNTRY",
+    "today": [
+      "11.18 | 002让胜让平003胜 | 10000 | 25225 | 发财"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "cf8dd92a41e714b89d58608051b343127d2d2395217b778c36d77e26f2c80bca",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "让胜让平",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "002 让胜让平 + 003 胜",
+        "odds": null,
+        "shown_stake": 10000,
+        "shown_amount": 25225.0,
+        "unclear": [],
+        "printed": null,
+        "group": "大四喜",
+        "series": "赵总足球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280243720_01"
+}

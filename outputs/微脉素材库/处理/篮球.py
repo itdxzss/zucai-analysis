@@ -59,7 +59,7 @@ def settle(leg,match):
     outcomes={((h+v>a)==(kind=='让胜') if spread else (h+a>v)==(kind=='大')) for v in values}
     return (outcomes.pop() if len(outcomes)==1 else None),values
 
-def archive(doc,records):
+def archive(doc,records,*,write=True):
     day=doc['date']
     batch=[r for r in records.values() if r.get('review',{}).get('basketball')]
     if not batch:return None
@@ -107,6 +107,6 @@ def archive(doc,records):
     images={i:dict(path=records[i]['image']['path'],sha256=records[i]['image']['sha256']) for p in rows for i in p['images']}
     result=dict(batch=day,sport='篮球',origin='历史原帖',timing=timing,receipt=receipt,images=images,
                 matches=sorted(matches.values(),key=lambda m:m['number']),rows=rows)
-    dump(OBS/'篮球记录'/(day+'.json'),result)
+    if write:dump(OBS/'篮球记录'/(day+'.json'),result)
     return result
 

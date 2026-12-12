@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280236005_04",
+    "group": "毒液",
+    "series": "总进球",
+    "path": "原图/2026-11-18/280236005_04.jpg",
+    "title": "毒液",
+    "post_id": "280236005",
+    "received": null,
+    "published": "2026-11-18 14:42",
+    "sha256": "ce70ea7772a3fbe61c2eb46a7affd00add8957cd644f46c61f2ef6f059214e9f",
+    "duplicate_of": null,
+    "header": "毒液论球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "一三球",
+          "odds": null
+        }
+      ],
+      "raw": "003 一三球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2250.0,
+      "unclear": [],
+      "printed": null,
+      "group": "毒液",
+      "series": "总进球",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280236005_04",
+      "images": [
+        "280236005_04"
+      ],
+      "received": null,
+      "published": "2026-11-18 14:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "毒液论球",
+    "today": [
+      "11月18日 | 003一三球 | 1000 | 2250 | 毒液"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ce70ea7772a3fbe61c2eb46a7affd00add8957cd644f46c61f2ef6f059214e9f",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "一三球",
+            "odds": null
+          }
+        ],
+        "raw": "003 一三球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2250.0,
+        "unclear": [],
+        "printed": null,
+        "group": "毒液",
+        "series": "总进球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

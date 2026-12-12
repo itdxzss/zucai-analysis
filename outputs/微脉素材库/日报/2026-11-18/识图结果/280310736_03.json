@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280310736_03",
+    "group": "凌云体育",
+    "series": "半全场",
+    "path": "原图/2026-11-18/280310736_03.jpg",
+    "title": "凌云",
+    "post_id": "280310736",
+    "received": null,
+    "published": "2026-11-18 19:32",
+    "sha256": "04803f97c5d7da0b1f8884697fcc1fd97cfdf4ad1005d5a838a4670cdf271eaf",
+    "duplicate_of": null,
+    "header": "Lingyun",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜/平负",
+          "odds": null
+        }
+      ],
+      "raw": "004 平胜/平负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2850.0,
+      "unclear": [],
+      "printed": null,
+      "group": "凌云体育",
+      "series": "半全场",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280310736_03",
+      "images": [
+        "280310736_03"
+      ],
+      "received": null,
+      "published": "2026-11-18 19:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "Lingyun",
+    "today": [
+      "11.18 | 004平胜/平负 | 1000 | 2850 | 凌云"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004平胜/平负",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜/平负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2850.0,
+      "odds": null,
+      "printed": "凌云",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "04803f97c5d7da0b1f8884697fcc1fd97cfdf4ad1005d5a838a4670cdf271eaf",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "selection": "平胜/平负",
+            "odds": null
+          }
+        ],
+        "raw": "004 平胜/平负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2850.0,
+        "unclear": [],
+        "printed": null,
+        "group": "凌云体育",
+        "series": "半全场",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

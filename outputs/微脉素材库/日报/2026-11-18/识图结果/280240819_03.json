@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280240819_03",
+    "group": "大白鲨",
+    "series": "三文鱼3.0",
+    "path": "原图/2026-11-18/280240819_03.jpg",
+    "title": "大白鲨，蓝天",
+    "post_id": "280240819",
+    "received": null,
+    "published": "2026-11-18 17:50",
+    "sha256": "3b7375820fe2641b045da7428e0be021e51aea9878d5d797b174d6d649dca2c4",
+    "duplicate_of": null,
+    "header": "大白鲨 | （三文鱼 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大白鲨",
+      "series": "三文鱼3.0",
+      "sport": "足球",
+      "raw": "001 负 + 003 双平",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 2985,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280240819_03",
+      "images": [
+        "280240819_03"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大白鲨 | （三文鱼 | 3.0",
+    "today": [
+      "11.18 | 001负 | 003双平 | 2985 | 直接打"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3b7375820fe2641b045da7428e0be021e51aea9878d5d797b174d6d649dca2c4",
+    "plans": [
+      {
+        "group": "大白鲨",
+        "series": "三文鱼3.0",
+        "sport": "足球",
+        "raw": "001 负 + 003 双平",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 2985,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

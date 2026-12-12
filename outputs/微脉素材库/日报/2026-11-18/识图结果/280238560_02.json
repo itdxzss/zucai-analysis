@@ -1,0 +1,178 @@
+{
+  "image": {
+    "id": "280238560_02",
+    "group": "福星",
+    "series": "3.0",
+    "path": "原图/2026-11-18/280238560_02.jpg",
+    "title": "福星",
+    "post_id": "280238560",
+    "received": null,
+    "published": "2026-11-18 16:19",
+    "sha256": "936a636e5edb0bc53562fbeace0262b016026d2f542e3591e40976c5a73d484b",
+    "duplicate_of": null,
+    "header": "8月26日 | 005胜009让负 | 1000 | 2990 | 福星彩吧",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "福星",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "001 负 + 003 胜",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": null,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280238560_02",
+      "images": [
+        "280238560_02",
+        "280239838_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 16:19",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "缺少有效赔率或返还金额"
+      ],
+      "quotes": [
+        {
+          "id": "280238560_02",
+          "published": "2026-11-18 16:19",
+          "shown_stake": 1000,
+          "shown_amount": null,
+          "odds": null
+        },
+        {
+          "id": "280239838_02",
+          "published": "2026-11-18 17:04",
+          "shown_stake": 1000,
+          "shown_amount": null,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "8月26日 | 005胜009让负 | 1000 | 2990 | 福星彩吧",
+    "today": [
+      "11月18日 | 001负003胜 | 1000 | 305 | 要由"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001负003胜",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 305.0,
+      "odds": null,
+      "printed": "要由",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "936a636e5edb0bc53562fbeace0262b016026d2f542e3591e40976c5a73d484b",
+    "plans": [
+      {
+        "group": "福星",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "001 负 + 003 胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": null,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ]
+}

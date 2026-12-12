@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280307304_02",
+    "group": "一触即发",
+    "series": "二串一",
+    "path": "原图/2026-11-18/280307304_02.jpg",
+    "title": "一触即发",
+    "post_id": "280307304",
+    "received": null,
+    "published": "2026-11-18 17:45",
+    "sha256": "6ce725bf54128cfd6961aab295c00671894cc6bcd38f7c69b5adb9e35e072e9c",
+    "duplicate_of": null,
+    "header": "一触即发 | 二串一",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平让负",
+          "odds": null
+        }
+      ],
+      "raw": "001 双平 + 003 让平让负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1964.0,
+      "unclear": [],
+      "printed": null,
+      "group": "一触即发",
+      "series": "二串一",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280307304_02",
+      "images": [
+        "280307304_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:45",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "一触即发 | 二串一",
+    "today": [
+      "11月18日 | 3001双平 | 3003让平让负 | 1000 | 1964"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "6ce725bf54128cfd6961aab295c00671894cc6bcd38f7c69b5adb9e35e072e9c",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "双平",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让平让负",
+            "odds": null
+          }
+        ],
+        "raw": "001 双平 + 003 让平让负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1964.0,
+        "unclear": [],
+        "printed": null,
+        "group": "一触即发",
+        "series": "二串一",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

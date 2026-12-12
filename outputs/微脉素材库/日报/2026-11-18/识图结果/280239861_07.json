@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280239861_07",
+    "group": "小狼女",
+    "series": "篮球",
+    "path": "原图/2026-11-18/280239861_07.jpg",
+    "title": "光明",
+    "post_id": "280239861",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "2959e1a269db779ce479bd1ff42df15aee43c9c9bbe979551c89480b4cc6d4c0",
+    "duplicate_of": null,
+    "header": "火狼女蓝球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "火狼女蓝球",
+    "today": [
+      "11.18 | 306让负-5.5/303小235.5 | 1000 | 2920 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2959e1a269db779ce479bd1ff42df15aee43c9c9bbe979551c89480b4cc6d4c0",
+    "plans": [],
+    "basketball": {
+      "group": "小狼女",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "306 让负-5.5 + 303 小235.5",
+      "legs": [
+        {
+          "number": "306",
+          "selection": "让负-5.5"
+        },
+        {
+          "number": "303",
+          "selection": "小235.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2920,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "小狼女",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "306 让负-5.5 + 303 小235.5",
+    "legs": [
+      {
+        "number": "306",
+        "selection": "让负-5.5",
+        "mid": 2042862,
+        "score": "124:121",
+        "checked_lines": [
+          -5.5
+        ],
+        "verdict": "命中"
+      },
+      {
+        "number": "303",
+        "selection": "小235.5",
+        "mid": 2042859,
+        "score": "130:137",
+        "checked_lines": [
+          235.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2920,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "二串一",
+    "id": "basket-280239861_07",
+    "image_id": "280239861_07",
+    "images": [
+      "280239861_07"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-18",
+    "published": "2026-11-18 17:04",
+    "first_kickoff": "2026-11-19 08:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

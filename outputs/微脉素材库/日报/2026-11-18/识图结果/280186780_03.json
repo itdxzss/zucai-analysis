@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280186780_03",
+    "group": "亮剑",
+    "series": "二串一",
+    "path": "原图/2026-11-18/280186780_03.jpg",
+    "title": "亮剑",
+    "post_id": "280186780",
+    "received": null,
+    "published": "2026-11-18 18:59",
+    "sha256": "398c242665ed4558d177b9d6664a7fb1ce7277f1b84e753c19c3ea9764ee7037",
+    "duplicate_of": null,
+    "header": "9月2日 | 亮剑",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平/负",
+          "odds": null
+        }
+      ],
+      "raw": "004 让负 + 001 平/负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2239.0,
+      "unclear": [],
+      "printed": null,
+      "group": "亮剑",
+      "series": "二串一",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280186780_03",
+      "images": [
+        "280186780_03"
+      ],
+      "received": null,
+      "published": "2026-11-18 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "9月2日 | 亮剑",
+    "today": [
+      "11月18日 | 004让负 | 001平/负 | 1000 | 2239 | 亮剑"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "398c242665ed4558d177b9d6664a7fb1ce7277f1b84e753c19c3ea9764ee7037",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让负",
+            "odds": null
+          },
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "平/负",
+            "odds": null
+          }
+        ],
+        "raw": "004 让负 + 001 平/负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2239.0,
+        "unclear": [],
+        "printed": null,
+        "group": "亮剑",
+        "series": "二串一",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

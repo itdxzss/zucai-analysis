@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280239874_01",
+    "group": "星光",
+    "series": "足球",
+    "path": "原图/2026-11-18/280239874_01.jpg",
+    "title": "星光",
+    "post_id": "280239874",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "58927acbb4d3f84fe5f986a96c3a368b36e6c370f0662c56ea297eee7a4fdcbf",
+    "duplicate_of": null,
+    "header": "社会主义核心价值观",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜/平负",
+          "odds": null
+        }
+      ],
+      "raw": "003 平胜/平负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3000.0,
+      "unclear": [],
+      "printed": null,
+      "group": "星光",
+      "series": "足球",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280239874_01",
+      "images": [
+        "280239874_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "社会主义核心价值观",
+    "today": [
+      "11月18日 | 003平胜/平负 | 1000 | 3000 | 星光"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003平胜/平负",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜/平负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3000.0,
+      "odds": null,
+      "printed": "星光",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "58927acbb4d3f84fe5f986a96c3a368b36e6c370f0662c56ea297eee7a4fdcbf",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "selection": "平胜/平负",
+            "odds": null
+          }
+        ],
+        "raw": "003 平胜/平负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3000.0,
+        "unclear": [],
+        "printed": null,
+        "group": "星光",
+        "series": "足球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

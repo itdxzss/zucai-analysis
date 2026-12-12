@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280242898_02",
+    "group": "星象",
+    "series": "2.0",
+    "path": "原图/2026-11-18/280242898_02.jpg",
+    "title": "星象",
+    "post_id": "280242898",
+    "received": null,
+    "published": "2026-11-18 18:59",
+    "sha256": "29f79ae4326e21f1be958accb11a02e4bfb24eb758ede232484a5c93bedd5b3f",
+    "duplicate_of": null,
+    "header": "星象2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平平平胜",
+          "odds": null
+        }
+      ],
+      "raw": "004 平平平胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2500.0,
+      "unclear": [],
+      "printed": null,
+      "group": "星象",
+      "series": "2.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280242898_02",
+      "images": [
+        "280242898_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "星象2.0",
+    "today": [
+      "11月18日 | 004平平平胜 | 1000 | 2500 | 星象"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "29f79ae4326e21f1be958accb11a02e4bfb24eb758ede232484a5c93bedd5b3f",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "平平平胜",
+            "odds": null
+          }
+        ],
+        "raw": "004 平平平胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2500.0,
+        "unclear": [],
+        "printed": null,
+        "group": "星象",
+        "series": "2.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

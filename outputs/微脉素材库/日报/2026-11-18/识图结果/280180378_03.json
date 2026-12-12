@@ -1,0 +1,120 @@
+{
+  "image": {
+    "id": "280180378_03",
+    "group": "老崔",
+    "series": "进球数预测",
+    "path": "原图/2026-11-18/280180378_03.jpg",
+    "title": "老崔",
+    "post_id": "280180378",
+    "received": null,
+    "published": "2026-11-18 12:32",
+    "sha256": "21b737986a44f44438d337dd09cabd8194dc28dc12a9fbd818c18344a9209b54",
+    "duplicate_of": null,
+    "header": "00000",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2/3球",
+          "odds": null
+        }
+      ],
+      "raw": "003 2/3球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1700.0,
+      "unclear": [],
+      "printed": null,
+      "group": "老崔",
+      "series": "进球数预测",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280180378_03",
+      "images": [
+        "280180378_03",
+        "280180378_07"
+      ],
+      "received": null,
+      "published": "2026-11-18 12:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280180378_03",
+          "published": "2026-11-18 12:32",
+          "shown_stake": 1000,
+          "shown_amount": 1700.0,
+          "odds": null
+        },
+        {
+          "id": "280180378_07",
+          "published": "2026-11-18 12:32",
+          "shown_stake": 1000,
+          "shown_amount": 1700.0,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "00000",
+    "today": [
+      "11月18日 | 003 | 2/3球 | 1000 | 1700 | 待吃肉"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "21b737986a44f44438d337dd09cabd8194dc28dc12a9fbd818c18344a9209b54",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "2/3球",
+            "odds": null
+          }
+        ],
+        "raw": "003 2/3球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1700.0,
+        "unclear": [],
+        "printed": null,
+        "group": "老崔",
+        "series": "进球数预测",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

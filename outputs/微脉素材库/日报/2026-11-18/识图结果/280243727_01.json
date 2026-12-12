@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280243727_01",
+    "group": "大柒",
+    "series": "混合二串一",
+    "path": "原图/2026-11-18/280243727_01.jpg",
+    "title": "大柒",
+    "post_id": "280243727",
+    "received": null,
+    "published": "2026-11-18 19:32",
+    "sha256": "6628c8b82fac51dc7a9b8b313373f308013e64f3a0d88cd6f19a17a325a7a5ea",
+    "duplicate_of": null,
+    "header": "大森足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "raw": "002 胜胜 + 003 胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2484.0,
+      "unclear": [],
+      "printed": null,
+      "group": "大柒",
+      "series": "混合二串一",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280243727_01",
+      "images": [
+        "280243727_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 19:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大森足球",
+    "today": [
+      "11月18日 | 002胜胜 003胜 | 1000 | 2484 | 大柒"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002胜胜003胜",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2484.0,
+      "odds": null,
+      "printed": "大柒",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "6628c8b82fac51dc7a9b8b313373f308013e64f3a0d88cd6f19a17a325a7a5ea",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜胜",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "002 胜胜 + 003 胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2484.0,
+        "unclear": [],
+        "printed": null,
+        "group": "大柒",
+        "series": "混合二串一",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

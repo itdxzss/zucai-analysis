@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280309669_07",
+    "group": "中国银行",
+    "series": "总进球",
+    "path": "原图/2026-11-18/280309669_07.jpg",
+    "title": "富贵，女主角，老凤祥，中国银行",
+    "post_id": "280309669",
+    "received": null,
+    "published": "2026-11-18 18:59",
+    "sha256": "d7acf3a96225ac61afcf824998d04810b8a3edda27250d762d5af6ed6be0b183",
+    "duplicate_of": null,
+    "header": "中國级行",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "中国银行",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "004 2、3球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1750,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280309669_07",
+      "images": [
+        "280309669_07"
+      ],
+      "received": null,
+      "published": "2026-11-18 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "中國级行",
+    "today": [
+      "11月18日 | 004:23球 | 1000 | 1750 | 中国银行 | 22:00"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d7acf3a96225ac61afcf824998d04810b8a3edda27250d762d5af6ed6be0b183",
+    "plans": [
+      {
+        "group": "中国银行",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "004 2、3球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1750,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

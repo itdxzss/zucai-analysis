@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280304901_03",
+    "group": "神灯妹妹",
+    "series": "10倍",
+    "path": "原图/2026-11-18/280304901_03.jpg",
+    "title": "神灯",
+    "post_id": "280304901",
+    "received": null,
+    "published": "2026-11-18 16:19",
+    "sha256": "f44644447dea4558cc3576592c953011e4d0a64968375276d8257bb13dd8d84c",
+    "duplicate_of": null,
+    "header": "神灯妹妹10倍 内都特供",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "神灯妹妹",
+      "series": "10倍",
+      "sport": "足球",
+      "raw": "003 平 + 004 让平",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 12300,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280304901_03",
+      "images": [
+        "280304901_03"
+      ],
+      "received": null,
+      "published": "2026-11-18 16:19",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "神灯妹妹10倍 内都特供",
+    "today": [
+      "11.18号 | 3003平+3004让平 | ¥1,000 | 12,300 | 必中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f44644447dea4558cc3576592c953011e4d0a64968375276d8257bb13dd8d84c",
+    "plans": [
+      {
+        "group": "神灯妹妹",
+        "series": "10倍",
+        "sport": "足球",
+        "raw": "003 平 + 004 让平",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 12300,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

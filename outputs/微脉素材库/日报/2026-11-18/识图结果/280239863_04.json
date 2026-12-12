@@ -1,0 +1,104 @@
+{
+  "image": {
+    "id": "280239863_04",
+    "group": "牛总",
+    "series": "3.4球",
+    "path": "原图/2026-11-18/280239863_04.jpg",
+    "title": "牛总系列",
+    "post_id": "280239863",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "4a5280c967c948250826f8ac54874aa9042976d723cf8c6fe802b8fe290f6fdd",
+    "duplicate_of": null,
+    "header": "平遠",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "3.4球",
+          "odds": null
+        }
+      ],
+      "raw": "001 3.4球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1980.0,
+      "unclear": [],
+      "printed": null,
+      "group": "牛总",
+      "series": "3.4球",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280239863_04",
+      "images": [
+        "280239863_04",
+        "280240646_04"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "平遠",
+    "today": [
+      "11月18日 | 001 | 3.4球 | 1000 | 1980 | 待开奖"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4a5280c967c948250826f8ac54874aa9042976d723cf8c6fe802b8fe290f6fdd",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "selection": "3.4球",
+            "odds": null
+          }
+        ],
+        "raw": "001 3.4球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1980.0,
+        "unclear": [],
+        "printed": null,
+        "group": "牛总",
+        "series": "3.4球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

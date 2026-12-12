@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280243729_01",
+    "group": "红牛",
+    "series": "二串一",
+    "path": "原图/2026-11-18/280243729_01.jpg",
+    "title": "红牛",
+    "post_id": "280243729",
+    "received": null,
+    "published": "2026-11-18 19:32",
+    "sha256": "41b4f40133a2c562efe265bf8706afc8ed286a64e34dfc16fe47e2fc4966eaab",
+    "duplicate_of": null,
+    "header": "红牛",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "raw": "001 负 + 004 双平",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3145.0,
+      "unclear": [],
+      "printed": null,
+      "group": "红牛",
+      "series": "二串一",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280243729_01",
+      "images": [
+        "280243729_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 19:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红牛",
+    "today": [
+      "11月18日 | 001负 004双平 | 1000 | 3145 | 红牛"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001负004双平",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3145.0,
+      "odds": null,
+      "printed": "红牛",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "41b4f40133a2c562efe265bf8706afc8ed286a64e34dfc16fe47e2fc4966eaab",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "双平",
+            "odds": null
+          }
+        ],
+        "raw": "001 负 + 004 双平",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3145.0,
+        "unclear": [],
+        "printed": null,
+        "group": "红牛",
+        "series": "二串一",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

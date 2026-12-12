@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280238546_01",
+    "group": "抄底王",
+    "series": "3.0",
+    "path": "原图/2026-11-18/280238546_01.jpg",
+    "title": "抄底王",
+    "post_id": "280238546",
+    "received": null,
+    "published": "2026-11-18 16:19",
+    "sha256": "9c8be6fda6d02cf5f6033a5efce17c77cf3ded555bf6c9d314161211f1510ecf",
+    "duplicate_of": null,
+    "header": "3.0抄底王",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "raw": "003 胜 + 004 胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3610.0,
+      "unclear": [],
+      "printed": null,
+      "group": "抄底王",
+      "series": "3.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280238546_01",
+      "images": [
+        "280238546_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 16:19",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "3.0抄底王",
+    "today": [
+      "11.18 | 003胜004胜 | 1000 | 3610 | 待开奖 | 第6期"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003胜004胜",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3610.0,
+      "odds": null,
+      "printed": "待开奖第6期",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "9c8be6fda6d02cf5f6033a5efce17c77cf3ded555bf6c9d314161211f1510ecf",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "003 胜 + 004 胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3610.0,
+        "unclear": [],
+        "printed": null,
+        "group": "抄底王",
+        "series": "3.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

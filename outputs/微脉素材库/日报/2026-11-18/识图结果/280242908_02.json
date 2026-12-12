@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280242908_02",
+    "group": "江湖",
+    "series": "总球数",
+    "path": "原图/2026-11-18/280242908_02.jpg",
+    "title": "江湖",
+    "post_id": "280242908",
+    "received": null,
+    "published": "2026-11-18 18:59",
+    "sha256": "95ffeb9029950d924c2f9edf98a16bedace7b9af4a5d0ffc09accaf647061375",
+    "duplicate_of": null,
+    "header": "日期 | 方業 | 投入 | 收入 | 单博 | 结果",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "江湖",
+      "series": "总球数",
+      "sport": "足球",
+      "raw": "004 2、4球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "2、4球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1980,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280242908_02",
+      "images": [
+        "280242908_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "日期 | 方業 | 投入 | 收入 | 单博 | 结果",
+    "today": [
+      "11月18日 | 0042-4球 | 1000 | 1980 | 2球 | 江脚"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "95ffeb9029950d924c2f9edf98a16bedace7b9af4a5d0ffc09accaf647061375",
+    "plans": [
+      {
+        "group": "江湖",
+        "series": "总球数",
+        "sport": "足球",
+        "raw": "004 2、4球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "2、4球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1980,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280240819_04",
+    "group": "大白鲨",
+    "series": "金枪鱼",
+    "path": "原图/2026-11-18/280240819_04.jpg",
+    "title": "大白鲨，蓝天",
+    "post_id": "280240819",
+    "received": null,
+    "published": "2026-11-18 17:50",
+    "sha256": "fb7325f8fac5748d8d8cc471ae92638574082e7b2ee9c16fb4c219f4c6947b86",
+    "duplicate_of": null,
+    "header": "大白鲨 | （金枪鱼）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "raw": "001 双平 + 002 胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1860.0,
+      "unclear": [],
+      "printed": null,
+      "group": "大白鲨",
+      "series": "金枪鱼",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280240819_04",
+      "images": [
+        "280240819_04"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大白鲨 | （金枪鱼）",
+    "today": [
+      "11.18 | 001双平002胜 | 1000 | 1860 | 冲4连红"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001双平002胜",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1860.0,
+      "odds": null,
+      "printed": "冲4连红",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "fb7325f8fac5748d8d8cc471ae92638574082e7b2ee9c16fb4c219f4c6947b86",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "双平",
+            "odds": null
+          },
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "001 双平 + 002 胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1860.0,
+        "unclear": [],
+        "printed": null,
+        "group": "大白鲨",
+        "series": "金枪鱼",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

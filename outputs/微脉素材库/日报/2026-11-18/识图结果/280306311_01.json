@@ -1,0 +1,101 @@
+{
+  "image": {
+    "id": "280306311_01",
+    "group": "阿里山",
+    "series": "进球数",
+    "path": "原图/2026-11-18/280306311_01.jpg",
+    "title": "阿里山，财鑫，豫西北",
+    "post_id": "280306311",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "7d0c97858ee540fefc697be44f7380942b2ef76879b6645e2d28c35dd669c2c7",
+    "duplicate_of": null,
+    "header": "阿里山体彩 | 阿里山进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "阿里山",
+      "series": "进球数",
+      "sport": "足球",
+      "raw": "003 2、3球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 335,
+      "odds": null,
+      "note": "图头写百元可中，双选2、3球，看好2球。",
+      "printed": null,
+      "unclear": [],
+      "id": "280306311_01",
+      "images": [
+        "280306311_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "阿里山体彩 | 阿里山进球",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7d0c97858ee540fefc697be44f7380942b2ef76879b6645e2d28c35dd669c2c7",
+    "plans": [
+      {
+        "group": "阿里山",
+        "series": "进球数",
+        "sport": "足球",
+        "raw": "003 2、3球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 335,
+        "odds": null,
+        "note": "图头写百元可中，双选2、3球，看好2球。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

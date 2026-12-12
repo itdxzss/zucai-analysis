@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280238544_03",
+    "group": "好运来",
+    "series": "2.0",
+    "path": "原图/2026-11-18/280238544_03.jpg",
+    "title": "旺旺，好运来",
+    "post_id": "280238544",
+    "received": null,
+    "published": "2026-11-18 16:19",
+    "sha256": "0fe06794f446899d8839a3577b11c80779ee9e65b26a08c11bae817d2e87622e",
+    "duplicate_of": null,
+    "header": "好运来。",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "raw": "001 负 + 002 胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2020.0,
+      "unclear": [],
+      "printed": null,
+      "group": "好运来",
+      "series": "2.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280238544_03",
+      "images": [
+        "280238544_03"
+      ],
+      "received": null,
+      "published": "2026-11-18 16:19",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "好运来。",
+    "today": [
+      "11.18 | 001负/002胜 | 1000 | 2020"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001负/002胜",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2020.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "0fe06794f446899d8839a3577b11c80779ee9e65b26a08c11bae817d2e87622e",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          },
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "001 负 + 002 胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2020.0,
+        "unclear": [],
+        "printed": null,
+        "group": "好运来",
+        "series": "2.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

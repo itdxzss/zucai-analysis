@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280238554_01",
+    "group": "王子小公主",
+    "series": "进球",
+    "path": "原图/2026-11-18/280238554_01.jpg",
+    "title": "王子小公主",
+    "post_id": "280238554",
+    "received": null,
+    "published": "2026-11-18 16:19",
+    "sha256": "949c3f27e756ff45e3cb9bfcb3aa3857daea18fe9bcb0a3c1eb2223bfa735a80",
+    "duplicate_of": null,
+    "header": "三子小公生 | 进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "王子小公主",
+      "series": "进球",
+      "sport": "足球",
+      "raw": "002 4、5球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "4、5球",
+          "main": [
+            [
+              "TTG",
+              "4"
+            ],
+            [
+              "TTG",
+              "5"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2580,
+      "odds": null,
+      "note": "按图中千元报价基数留档，不代表实际投入。",
+      "printed": null,
+      "unclear": [],
+      "id": "280238554_01",
+      "images": [
+        "280238554_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 16:19",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "三子小公生 | 进球",
+    "today": [
+      "11月18日 | 002进45球 | 2580"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "949c3f27e756ff45e3cb9bfcb3aa3857daea18fe9bcb0a3c1eb2223bfa735a80",
+    "plans": [
+      {
+        "group": "王子小公主",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "002 4、5球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "4、5球",
+            "main": [
+              [
+                "TTG",
+                "4"
+              ],
+              [
+                "TTG",
+                "5"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2580,
+        "odds": null,
+        "note": "按图中千元报价基数留档，不代表实际投入。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

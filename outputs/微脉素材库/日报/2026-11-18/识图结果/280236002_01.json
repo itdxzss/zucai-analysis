@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "280236002_01",
+    "group": "红豆",
+    "series": "3.0",
+    "path": "原图/2026-11-18/280236002_01.jpg",
+    "title": "红豆，红前串",
+    "post_id": "280236002",
+    "received": null,
+    "published": "2026-11-18 14:42",
+    "sha256": "600376eebff619fc7fd8ade0d883fb4d724450aea9645fcd0ec19ac4f9b2b0d1",
+    "duplicate_of": null,
+    "header": "红豆3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "selection": "2球",
+          "odds": null
+        }
+      ],
+      "raw": "004 2球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3650.0,
+      "unclear": [],
+      "printed": null,
+      "group": "红豆",
+      "series": "3.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280236002_01",
+      "images": [
+        "280236002_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 14:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红豆3.0",
+    "today": [
+      "11.18 | 004 2球 | 1000 | 3650"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "600376eebff619fc7fd8ade0d883fb4d724450aea9645fcd0ec19ac4f9b2b0d1",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "selection": "2球",
+            "odds": null
+          }
+        ],
+        "raw": "004 2球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3650.0,
+        "unclear": [],
+        "printed": null,
+        "group": "红豆",
+        "series": "3.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

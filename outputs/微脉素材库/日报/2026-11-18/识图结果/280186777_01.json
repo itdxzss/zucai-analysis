@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280186777_01",
+    "group": "幻影",
+    "series": "3.0",
+    "path": "原图/2026-11-18/280186777_01.jpg",
+    "title": "幻影，新起点",
+    "post_id": "280186777",
+    "received": null,
+    "published": "2026-11-18 18:59",
+    "sha256": "8f3b009ae7bf1fb2d0d1507075bd207545fad3d1b7ea8e2332af50040649cc24",
+    "duplicate_of": null,
+    "header": "幻影 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平+负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        }
+      ],
+      "raw": "001 平+负 + 003 让平",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3740.0,
+      "unclear": [],
+      "printed": null,
+      "group": "幻影",
+      "series": "3.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280186777_01",
+      "images": [
+        "280186777_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "幻影 | 3.0",
+    "today": [
+      "11月18号 | 001平+负003让平 | 1000 | 3740 | 看好"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "8f3b009ae7bf1fb2d0d1507075bd207545fad3d1b7ea8e2332af50040649cc24",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "平+负",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "让平",
+            "odds": null
+          }
+        ],
+        "raw": "001 平+负 + 003 让平",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3740.0,
+        "unclear": [],
+        "printed": null,
+        "group": "幻影",
+        "series": "3.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

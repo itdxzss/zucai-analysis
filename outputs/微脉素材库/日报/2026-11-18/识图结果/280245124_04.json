@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280245124_04",
+    "group": "阳光里",
+    "series": "二串一",
+    "path": "原图/2026-11-18/280245124_04.jpg",
+    "title": "阳光里",
+    "post_id": "280245124",
+    "received": null,
+    "published": "2026-11-18 20:32",
+    "sha256": "9afe8fbc4a3d0f624395ee24598fa78e89b983cee56a79faa1b1ac66dcd9dcf4",
+    "duplicate_of": null,
+    "header": "10 1口 | 00S正贝 | 005肚 | 1000 | 2210 | 門光生",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        },
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "raw": "002 胜胜 + 001 双平",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2430.0,
+      "unclear": [],
+      "printed": null,
+      "group": "阳光里",
+      "series": "二串一",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280245124_04",
+      "images": [
+        "280245124_04"
+      ],
+      "received": null,
+      "published": "2026-11-18 20:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "10 1口 | 00S正贝 | 005肚 | 1000 | 2210 | 門光生",
+    "today": [
+      "11月18日 | 002胜胜 | 001双平 | 1000 | 2430"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002胜胜 | 001双平",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        },
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2430.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "9afe8fbc4a3d0f624395ee24598fa78e89b983cee56a79faa1b1ac66dcd9dcf4",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜胜",
+            "odds": null
+          },
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "双平",
+            "odds": null
+          }
+        ],
+        "raw": "002 胜胜 + 001 双平",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2430.0,
+        "unclear": [],
+        "printed": null,
+        "group": "阳光里",
+        "series": "二串一",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

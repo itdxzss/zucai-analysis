@@ -1,0 +1,136 @@
+{
+  "image": {
+    "id": "280238550_01",
+    "group": "智慧",
+    "series": "半全场",
+    "path": "原图/2026-11-18/280238550_01.jpg",
+    "title": "智慧",
+    "post_id": "280238550",
+    "received": null,
+    "published": "2026-11-18 16:19",
+    "sha256": "65ca64c4b434e3cb76a4d49acac3df715be882436943b1949ad2bd8d6aa394d9",
+    "duplicate_of": null,
+    "header": "智慧",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负负",
+          "odds": null
+        }
+      ],
+      "raw": "001 负负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3050.0,
+      "unclear": [],
+      "printed": null,
+      "group": "智慧",
+      "series": "半全场",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280238550_01",
+      "images": [
+        "280238550_01",
+        "280239833_07"
+      ],
+      "received": null,
+      "published": "2026-11-18 16:19",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280238550_01",
+          "published": "2026-11-18 16:19",
+          "shown_stake": 1000,
+          "shown_amount": 3050.0,
+          "odds": null
+        },
+        {
+          "id": "280239833_07",
+          "published": "2026-11-18 17:04",
+          "shown_stake": 1000,
+          "shown_amount": 3050.0,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "智慧",
+    "today": [
+      "11.18 | 001 负负 | 1000 | 3050 | 智慧"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001负负",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3050.0,
+      "odds": null,
+      "printed": "智慧",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "65ca64c4b434e3cb76a4d49acac3df715be882436943b1949ad2bd8d6aa394d9",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负负",
+            "odds": null
+          }
+        ],
+        "raw": "001 负负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3050.0,
+        "unclear": [],
+        "printed": null,
+        "group": "智慧",
+        "series": "半全场",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280309675_02",
+    "group": "路哥",
+    "series": "说球3.0",
+    "path": "原图/2026-11-18/280309675_02.jpg",
+    "title": "路哥足球，其他休息",
+    "post_id": "280309675",
+    "received": null,
+    "published": "2026-11-18 18:59",
+    "sha256": "20c29bfbb627a82348e17fb874e5552b100823b1a54bf4daa157a5a853cc9089",
+    "duplicate_of": null,
+    "header": "路哥说球3.0推荐",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "场2.3球",
+          "odds": null
+        }
+      ],
+      "raw": "001 负 + 003 场2.3球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2930.0,
+      "unclear": [],
+      "printed": null,
+      "group": "路哥",
+      "series": "说球3.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280309675_02",
+      "images": [
+        "280309675_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "路哥说球3.0推荐",
+    "today": [
+      "11.18日 | 3001负3003场2.3球 | 1000 | 2930 | 路哥"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "3001负3003场2.3球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2.3球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2930.0,
+      "odds": null,
+      "printed": "路哥",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "20c29bfbb627a82348e17fb874e5552b100823b1a54bf4daa157a5a853cc9089",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "场2.3球",
+            "odds": null
+          }
+        ],
+        "raw": "001 负 + 003 场2.3球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2930.0,
+        "unclear": [],
+        "printed": null,
+        "group": "路哥",
+        "series": "说球3.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

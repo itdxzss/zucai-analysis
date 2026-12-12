@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280182691_01",
+    "group": "柠檬",
+    "series": "5.0",
+    "path": "原图/2026-11-18/280182691_01.jpg",
+    "title": "柠檬",
+    "post_id": "280182691",
+    "received": null,
+    "published": "2026-11-18 15:07",
+    "sha256": "d45d0e80a671241b996bb8f55b3625a0ebf86ddaabc46ebcfb99abba42f4d6a5",
+    "duplicate_of": null,
+    "header": "社会主义核心价值观",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "raw": "001 平 + 003 胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 5557.0,
+      "unclear": [],
+      "printed": null,
+      "group": "柠檬",
+      "series": "5.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280182691_01",
+      "images": [
+        "280182691_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 15:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "社会主义核心价值观",
+    "today": [
+      "11.18 | 001平003胜 | 1000 | 5557"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001平003胜",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5557.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "d45d0e80a671241b996bb8f55b3625a0ebf86ddaabc46ebcfb99abba42f4d6a5",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "平",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "001 平 + 003 胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 5557.0,
+        "unclear": [],
+        "printed": null,
+        "group": "柠檬",
+        "series": "5.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

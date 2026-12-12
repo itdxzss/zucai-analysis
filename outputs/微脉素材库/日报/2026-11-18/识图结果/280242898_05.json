@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280242898_05",
+    "group": "星象",
+    "series": "总进球",
+    "path": "原图/2026-11-18/280242898_05.jpg",
+    "title": "星象",
+    "post_id": "280242898",
+    "received": null,
+    "published": "2026-11-18 18:59",
+    "sha256": "8a425b0d72f3a38f948a4d0266f65f455667692751bb1a2e463e2a7528ba2e34",
+    "duplicate_of": null,
+    "header": "星象总进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2.3球",
+          "odds": null
+        }
+      ],
+      "raw": "003 2.3球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1725.0,
+      "unclear": [],
+      "printed": null,
+      "group": "星象",
+      "series": "总进球",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280242898_05",
+      "images": [
+        "280242898_05"
+      ],
+      "received": null,
+      "published": "2026-11-18 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "星象总进球",
+    "today": [
+      "11月18日 | 003 | 2.3球 | 1000 | 1725 | 星象"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "8a425b0d72f3a38f948a4d0266f65f455667692751bb1a2e463e2a7528ba2e34",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "2.3球",
+            "odds": null
+          }
+        ],
+        "raw": "003 2.3球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1725.0,
+        "unclear": [],
+        "printed": null,
+        "group": "星象",
+        "series": "总进球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

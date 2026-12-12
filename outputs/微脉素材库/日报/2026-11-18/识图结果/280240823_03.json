@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280240823_03",
+    "group": "雨花石",
+    "series": "2.0",
+    "path": "原图/2026-11-18/280240823_03.jpg",
+    "title": "雨花石",
+    "post_id": "280240823",
+    "received": null,
+    "published": "2026-11-18 17:50",
+    "sha256": "d6eafe4e57f8edc31aeb154561ebd7151fa07cfda36072d4d95b580ecd297b00",
+    "duplicate_of": null,
+    "header": "雨花",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜让平",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "raw": "002 让胜让平 + 004 让负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2290.0,
+      "unclear": [],
+      "printed": null,
+      "group": "雨花石",
+      "series": "2.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280240823_03",
+      "images": [
+        "280240823_03"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "雨花",
+    "today": [
+      "11月18号 | 002让胜让平 | 004让负 | 1000 | 2290 | 要收"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d6eafe4e57f8edc31aeb154561ebd7151fa07cfda36072d4d95b580ecd297b00",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "让胜让平",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让负",
+            "odds": null
+          }
+        ],
+        "raw": "002 让胜让平 + 004 让负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2290.0,
+        "unclear": [],
+        "printed": null,
+        "group": "雨花石",
+        "series": "2.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

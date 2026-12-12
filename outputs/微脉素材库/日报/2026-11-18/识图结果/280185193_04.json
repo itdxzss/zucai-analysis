@@ -1,0 +1,98 @@
+{
+  "image": {
+    "id": "280185193_04",
+    "group": "任性小小余",
+    "series": "篮球",
+    "path": "原图/2026-11-18/280185193_04.jpg",
+    "title": "任性小小余",
+    "post_id": "280185193",
+    "received": null,
+    "published": "2026-11-18 17:45",
+    "sha256": "80105670f3cb435dda34db383cc2cd2d975f93ba7db33f56b984b3555a9af445",
+    "duplicate_of": null,
+    "header": "任性小小余 | 篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "任性小小余 | 篮球",
+    "today": [
+      "11月18日 | 308让分-7.5负，310主 | 1000 | 1970 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "80105670f3cb435dda34db383cc2cd2d975f93ba7db33f56b984b3555a9af445",
+    "plans": [],
+    "basketball": {
+      "group": "任性小小余",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "308 让负-7.5 + 310 主胜",
+      "legs": [
+        {
+          "number": "308",
+          "selection": "让负-7.5"
+        },
+        {
+          "number": "310",
+          "selection": "主胜"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1970,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "混合二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "任性小小余",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "308 让负-7.5 + 310 主胜",
+    "legs": [
+      {
+        "number": "308",
+        "selection": "让负-7.5",
+        "mid": 2042864,
+        "score": "103:99",
+        "checked_lines": [
+          -7.5
+        ],
+        "verdict": "命中"
+      },
+      {
+        "number": "310",
+        "selection": "主胜",
+        "mid": 2042866,
+        "score": "117:112",
+        "checked_lines": [],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 1970,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "混合二串一",
+    "id": "basket-280185193_04",
+    "image_id": "280185193_04",
+    "images": [
+      "280185193_04"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-18",
+    "published": "2026-11-18 17:45",
+    "first_kickoff": "2026-11-19 08:30",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

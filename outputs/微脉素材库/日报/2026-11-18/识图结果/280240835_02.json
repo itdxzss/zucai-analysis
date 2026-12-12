@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280240835_02",
+    "group": "名仕",
+    "series": "内部3.0",
+    "path": "原图/2026-11-18/280240835_02.jpg",
+    "title": "名仕，重炮",
+    "post_id": "280240835",
+    "received": null,
+    "published": "2026-11-18 17:50",
+    "sha256": "5a0527684cdb84bfa7f1921152fb76d3cc9f37881147b370d5083c23743acc6b",
+    "duplicate_of": null,
+    "header": "名仕 | 内部3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "名仕",
+      "series": "内部3.0",
+      "sport": "足球",
+      "raw": "001 让胜 + 003 让负",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 3280,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280240835_02",
+      "images": [
+        "280240835_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "名仕 | 内部3.0",
+    "today": [
+      "11月18号 | 周三 | 001让胜 003让负 | 3280 | 二连红继续"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "5a0527684cdb84bfa7f1921152fb76d3cc9f37881147b370d5083c23743acc6b",
+    "plans": [
+      {
+        "group": "名仕",
+        "series": "内部3.0",
+        "sport": "足球",
+        "raw": "001 让胜 + 003 让负",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 3280,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

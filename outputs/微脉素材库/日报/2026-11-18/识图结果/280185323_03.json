@@ -1,0 +1,76 @@
+{
+  "image": {
+    "id": "280185323_03",
+    "group": "竞胜",
+    "series": "体育3.0分析",
+    "path": "原图/2026-11-18/280185323_03.jpg",
+    "title": "竞胜",
+    "post_id": "280185323",
+    "received": null,
+    "published": "2026-11-18 17:50",
+    "sha256": "5e5b00cb5c6b3fcd5efa1b8124c62a7ca99121d55e012290fc77f3efedc5db6d",
+    "duplicate_of": null,
+    "header": "1周三001 科里蒂巴VS桑托斯 胜平负",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "1周三001 科里蒂巴VS桑托斯 胜平负",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "5e5b00cb5c6b3fcd5efa1b8124c62a7ca99121d55e012290fc77f3efedc5db6d",
+    "plans": [
+      {
+        "group": "竞胜",
+        "series": "体育3.0分析",
+        "sport": "足球",
+        "raw": "001 负 + 004 让负",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 283,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "ticket_of": "280185323_02",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "280185323_02",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "280185323_02",
+  "check_against": [
+    "280185320_03"
+  ]
+}

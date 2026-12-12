@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280240830_01",
+    "group": "有才哥",
+    "series": "足球每日自购",
+    "path": "原图/2026-11-18/280240830_01.jpg",
+    "title": "有才哥，",
+    "post_id": "280240830",
+    "received": null,
+    "published": "2026-11-18 17:50",
+    "sha256": "65ea9a294c313f283f2b0bcb92402e353688b3910be0aa1b9bf09a5ecd6c8006",
+    "duplicate_of": null,
+    "header": "有才哥足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "有才哥",
+      "series": "足球每日自购",
+      "sport": "足球",
+      "raw": "001 负 + 003 2、3球",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": null,
+      "odds": 3.1,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280240830_01",
+      "images": [
+        "280240830_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "有才哥足球",
+    "today": [
+      "11月18日 | 1000 | 01负03二三球 | 3.1"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "65ea9a294c313f283f2b0bcb92402e353688b3910be0aa1b9bf09a5ecd6c8006",
+    "plans": [
+      {
+        "group": "有才哥",
+        "series": "足球每日自购",
+        "sport": "足球",
+        "raw": "001 负 + 003 2、3球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": null,
+        "odds": 3.1,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

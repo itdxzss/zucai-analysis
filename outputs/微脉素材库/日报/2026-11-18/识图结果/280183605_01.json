@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280183605_01",
+    "group": "飞跃",
+    "series": "3.0",
+    "path": "原图/2026-11-18/280183605_01.jpg",
+    "title": "牛头，飞跃，飞虎队，老彩民",
+    "post_id": "280183605",
+    "received": null,
+    "published": "2026-11-18 16:19",
+    "sha256": "c02e92b106b43e0ef33af50c17f490965b24e161afef1e305ea812f3e762b031",
+    "duplicate_of": null,
+    "header": "态应认定怀是否",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "raw": "001 负 + 003 胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3075.0,
+      "unclear": [],
+      "printed": null,
+      "group": "飞跃",
+      "series": "3.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280183605_01",
+      "images": [
+        "280183605_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 16:19",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "态应认定怀是否",
+    "today": [
+      "11月18日 | 001负/003胜 | 1000 | 3075 | 抄底"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001负/003胜",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3075.0,
+      "odds": null,
+      "printed": "抄底",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "c02e92b106b43e0ef33af50c17f490965b24e161afef1e305ea812f3e762b031",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "001 负 + 003 胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3075.0,
+        "unclear": [],
+        "printed": null,
+        "group": "飞跃",
+        "series": "3.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

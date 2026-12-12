@@ -1,0 +1,117 @@
+{
+  "image": {
+    "id": "280238548_02",
+    "group": "MVP竞技",
+    "series": "足球单关",
+    "path": "原图/2026-11-18/280238548_02.jpg",
+    "title": "MVP竞技",
+    "post_id": "280238548",
+    "received": null,
+    "published": "2026-11-18 16:19",
+    "sha256": "f6d4045163034d2d5174f9805b03db7fad3d7d786905eca1589e4ec37d55d2c2",
+    "duplicate_of": null,
+    "header": "Most Valuable Player",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "MVP竞技",
+      "series": "足球单关",
+      "sport": "足球",
+      "raw": "004 负负/平平/平负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "负负/平平/平负",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ],
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 1.85,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280238548_02",
+      "images": [
+        "280238548_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 16:19",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "Most Valuable Player",
+    "today": [
+      "11月18日 | 3004格雷米奥负负/平平/平负 | 1.85"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f6d4045163034d2d5174f9805b03db7fad3d7d786905eca1589e4ec37d55d2c2",
+    "plans": [
+      {
+        "group": "MVP竞技",
+        "series": "足球单关",
+        "sport": "足球",
+        "raw": "004 负负/平平/平负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "负负/平平/平负",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 1.85,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "image": {
+    "id": "280238563_07",
+    "group": "米兰",
+    "series": "专业抄底3.0（1）",
+    "path": "原图/2026-11-18/280238563_07.jpg",
+    "title": "米兰——\n上善若水，水善利万物而不争。\n水滋养世间万物，却从不争高低。人活到通透，不是处处要强，而是学会柔和，不争，反而少了很多烦恼。",
+    "post_id": "280238563",
+    "received": null,
+    "published": "2026-11-18 16:19",
+    "sha256": "23ba01b3097a31abcd6594ddf9c3eea40e7fb205ce7d57fec1b1e9ffcac56947",
+    "duplicate_of": null,
+    "header": "米兰专业抄底3.0（1）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "米兰",
+      "series": "专业抄底3.0（1）",
+      "sport": "足球",
+      "raw": "001 负 + 003 胜",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 3080,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280238563_07",
+      "images": [
+        "280238563_07",
+        "280239844_06"
+      ],
+      "received": null,
+      "published": "2026-11-18 16:19",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "quotes": [
+        {
+          "id": "280238563_07",
+          "published": "2026-11-18 16:19",
+          "shown_stake": null,
+          "shown_amount": 3080,
+          "odds": null
+        },
+        {
+          "id": "280239844_06",
+          "published": "2026-11-18 17:04",
+          "shown_stake": null,
+          "shown_amount": 3080,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "米兰专业抄底3.0（1）",
+    "today": [
+      "11月18日 | 001负003胜 | 3080 | 原单黑13 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "23ba01b3097a31abcd6594ddf9c3eea40e7fb205ce7d57fec1b1e9ffcac56947",
+    "plans": [
+      {
+        "group": "米兰",
+        "series": "专业抄底3.0（1）",
+        "sport": "足球",
+        "raw": "001 负 + 003 胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 3080,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

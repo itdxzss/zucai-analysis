@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280240823_01",
+    "group": "雨花石",
+    "series": "进球2.0",
+    "path": "原图/2026-11-18/280240823_01.jpg",
+    "title": "雨花石",
+    "post_id": "280240823",
+    "received": null,
+    "published": "2026-11-18 17:50",
+    "sha256": "6c6644f9441d83cc00586d90ec7e16d9f871c9503528bbd0635c4032a5ed570b",
+    "duplicate_of": null,
+    "header": "雨花石进城2",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "雨花石",
+      "series": "进球2.0",
+      "sport": "足球",
+      "raw": "003 3、4球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2100,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280240823_01",
+      "images": [
+        "280240823_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "雨花石进城2",
+    "today": [
+      "11月18号 | 003（3/4球）平均优化 | 1000 | 2100 | 要收"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "6c6644f9441d83cc00586d90ec7e16d9f871c9503528bbd0635c4032a5ed570b",
+    "plans": [
+      {
+        "group": "雨花石",
+        "series": "进球2.0",
+        "sport": "足球",
+        "raw": "003 3、4球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2100,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

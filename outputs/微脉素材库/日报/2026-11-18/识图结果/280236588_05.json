@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280236588_05",
+    "group": "传奇梅西",
+    "series": "单关",
+    "path": "原图/2026-11-18/280236588_05.jpg",
+    "title": "传奇梅西",
+    "post_id": "280236588",
+    "received": null,
+    "published": "2026-11-18 15:07",
+    "sha256": "6308a8b4237510cddf3ef6961f9b84c08c82599637c9ace305fdbd74e00a775c",
+    "duplicate_of": null,
+    "header": "社会主义核心价值观",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平负",
+          "odds": null
+        }
+      ],
+      "raw": "001 平负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3900.0,
+      "unclear": [],
+      "printed": null,
+      "group": "传奇梅西",
+      "series": "单关",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280236588_05",
+      "images": [
+        "280236588_05"
+      ],
+      "received": null,
+      "published": "2026-11-18 15:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "社会主义核心价值观",
+    "today": [
+      "11.18 | 001平负 | 1000 | 3900"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001平负",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3900.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "6308a8b4237510cddf3ef6961f9b84c08c82599637c9ace305fdbd74e00a775c",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "selection": "平负",
+            "odds": null
+          }
+        ],
+        "raw": "001 平负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3900.0,
+        "unclear": [],
+        "printed": null,
+        "group": "传奇梅西",
+        "series": "单关",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280180375_02",
+    "group": "小刀割肉",
+    "series": "小刀割肉",
+    "path": "原图/2026-11-18/280180375_02.jpg",
+    "title": "小白篮球，小刀割肉",
+    "post_id": "280180375",
+    "received": null,
+    "published": "2026-11-18 12:32",
+    "sha256": "567f8e201eb9d7f87537659062f0395414db54301b821aa8b0ff0e533fc174e0",
+    "duplicate_of": null,
+    "header": "小刀割肉",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "raw": "001 双平 + 002 胜",
+      "odds": null,
+      "shown_stake": 10000,
+      "shown_amount": 19000.0,
+      "unclear": [],
+      "printed": null,
+      "group": "小刀割肉",
+      "series": "小刀割肉",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280180375_02",
+      "images": [
+        "280180375_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 12:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "小刀割肉",
+    "today": [
+      "11.18 | 001双平002胜 | 10000 | 19000"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001双平002胜",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 19000.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "567f8e201eb9d7f87537659062f0395414db54301b821aa8b0ff0e533fc174e0",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "双平",
+            "odds": null
+          },
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "001 双平 + 002 胜",
+        "odds": null,
+        "shown_stake": 10000,
+        "shown_amount": 19000.0,
+        "unclear": [],
+        "printed": null,
+        "group": "小刀割肉",
+        "series": "小刀割肉",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

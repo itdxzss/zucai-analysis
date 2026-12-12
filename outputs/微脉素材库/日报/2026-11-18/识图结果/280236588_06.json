@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280236588_06",
+    "group": "传奇梅西",
+    "series": "中赔",
+    "path": "原图/2026-11-18/280236588_06.jpg",
+    "title": "传奇梅西",
+    "post_id": "280236588",
+    "received": null,
+    "published": "2026-11-18 15:07",
+    "sha256": "ca01d7003a424933af6ba81f49cf3131b21aa72f5c9864b343a84c93f3fb7291",
+    "duplicate_of": null,
+    "header": "社会主义恢心价值观",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "raw": "002 让平 + 004 让负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 5538.0,
+      "unclear": [],
+      "printed": null,
+      "group": "传奇梅西",
+      "series": "中赔",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280236588_06",
+      "images": [
+        "280236588_06"
+      ],
+      "received": null,
+      "published": "2026-11-18 15:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "社会主义恢心价值观",
+    "today": [
+      "11.18 | 002让平004让负 | 1000 | 5538"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002让平004让负",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5538.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "ca01d7003a424933af6ba81f49cf3131b21aa72f5c9864b343a84c93f3fb7291",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "让平",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让负",
+            "odds": null
+          }
+        ],
+        "raw": "002 让平 + 004 让负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 5538.0,
+        "unclear": [],
+        "printed": null,
+        "group": "传奇梅西",
+        "series": "中赔",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

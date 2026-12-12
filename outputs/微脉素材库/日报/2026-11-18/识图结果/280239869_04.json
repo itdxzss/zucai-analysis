@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280239869_04",
+    "group": "武杰",
+    "series": "十拿九稳",
+    "path": "原图/2026-11-18/280239869_04.jpg",
+    "title": "武杰",
+    "post_id": "280239869",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "3da91def665d756af9c6749451f8244a9b69f61f4e77b4836ed30104ed1f5cf1",
+    "duplicate_of": null,
+    "header": "半拿九煮",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平+负",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "raw": "001 平+负 + 002 胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1489.0,
+      "unclear": [],
+      "printed": null,
+      "group": "武杰",
+      "series": "十拿九稳",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280239869_04",
+      "images": [
+        "280239869_04"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "半拿九煮",
+    "today": [
+      "11月18号 | 001平+负 002胜 | 1000 | 1489 | 祝红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3da91def665d756af9c6749451f8244a9b69f61f4e77b4836ed30104ed1f5cf1",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "平+负",
+            "odds": null
+          },
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "001 平+负 + 002 胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1489.0,
+        "unclear": [],
+        "printed": null,
+        "group": "武杰",
+        "series": "十拿九稳",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280236584_01",
+    "group": "邢台金沙河",
+    "series": "2.0",
+    "path": "原图/2026-11-18/280236584_01.jpg",
+    "title": "金沙河，乐小星",
+    "post_id": "280236584",
+    "received": null,
+    "published": "2026-11-18 15:07",
+    "sha256": "337d5d17df7f07ce53f55b70b236013e8b9b1980a48581e299a80bfea814611f",
+    "duplicate_of": null,
+    "header": "邢台金沙河2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "raw": "001 负 + 002 胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2090.0,
+      "unclear": [],
+      "printed": null,
+      "group": "邢台金沙河",
+      "series": "2.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280236584_01",
+      "images": [
+        "280236584_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 15:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "邢台金沙河2.0",
+    "today": [
+      "11月18日 | 001负 | 002胜. | 1000 | 2090 | 待中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001负 | 002胜.",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2090.0,
+      "odds": null,
+      "printed": "待中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "337d5d17df7f07ce53f55b70b236013e8b9b1980a48581e299a80bfea814611f",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          },
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "001 负 + 002 胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2090.0,
+        "unclear": [],
+        "printed": null,
+        "group": "邢台金沙河",
+        "series": "2.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

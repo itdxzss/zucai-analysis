@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280236577_03",
+    "group": "威龙",
+    "series": "高赔",
+    "path": "原图/2026-11-18/280236577_03.jpg",
+    "title": "威龙，阿里云",
+    "post_id": "280236577",
+    "received": null,
+    "published": "2026-11-18 15:07",
+    "sha256": "36155e6eeaa0435a71af876a70a2839f50d12e613517d330bc17021db5443337",
+    "duplicate_of": null,
+    "header": "威龙高赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        }
+      ],
+      "raw": "001 平 + 004 让平",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 12560.0,
+      "unclear": [],
+      "printed": null,
+      "group": "威龙",
+      "series": "高赔",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280236577_03",
+      "images": [
+        "280236577_03"
+      ],
+      "received": null,
+      "published": "2026-11-18 15:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "威龙高赔",
+    "today": [
+      "11月18日 | 001平--004让平 | 1000 | 12560 | 待中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001平--004让平",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 12560.0,
+      "odds": null,
+      "printed": "待中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "36155e6eeaa0435a71af876a70a2839f50d12e613517d330bc17021db5443337",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "平",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "让平",
+            "odds": null
+          }
+        ],
+        "raw": "001 平 + 004 让平",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 12560.0,
+        "unclear": [],
+        "printed": null,
+        "group": "威龙",
+        "series": "高赔",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

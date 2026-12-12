@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280238544_01",
+    "group": "好运来",
+    "series": "好运来",
+    "path": "原图/2026-11-18/280238544_01.jpg",
+    "title": "旺旺，好运来",
+    "post_id": "280238544",
+    "received": null,
+    "published": "2026-11-18 16:19",
+    "sha256": "39b5a33158736568351b2d6258a89f11de72252081fa4fd8cee557599a3a9991",
+    "duplicate_of": null,
+    "header": "好运来",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "3/4球",
+          "odds": null
+        }
+      ],
+      "raw": "004 3/4球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1974.0,
+      "unclear": [],
+      "printed": null,
+      "group": "好运来",
+      "series": "好运来",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280238544_01",
+      "images": [
+        "280238544_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 16:19",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "好运来",
+    "today": [
+      "11.18 | 004 | 3/4球 | 1000 | 1974"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "39b5a33158736568351b2d6258a89f11de72252081fa4fd8cee557599a3a9991",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "selection": "3/4球",
+            "odds": null
+          }
+        ],
+        "raw": "004 3/4球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1974.0,
+        "unclear": [],
+        "printed": null,
+        "group": "好运来",
+        "series": "好运来",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

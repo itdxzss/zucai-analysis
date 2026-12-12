@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280306311_06",
+    "group": "豫西北",
+    "series": "高赔抄底单",
+    "path": "原图/2026-11-18/280306311_06.jpg",
+    "title": "阿里山，财鑫，豫西北",
+    "post_id": "280306311",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "9a9eaf5db4da36e55a6632fe2cf7badc9fd8551e0f8e56f67a590ad1c9b02af7",
+    "duplicate_of": null,
+    "header": "阿里山体彩 | 豫西北高赔抄底单",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        }
+      ],
+      "raw": "001 让平 + 003 平",
+      "odds": null,
+      "shown_stake": 100,
+      "shown_amount": 1089.0,
+      "unclear": [],
+      "printed": null,
+      "group": "豫西北",
+      "series": "高赔抄底单",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280306311_06",
+      "images": [
+        "280306311_06"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "阿里山体彩 | 豫西北高赔抄底单",
+    "today": [
+      "11月18号 | 001让平 | 003平 | 100 | 1089 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "9a9eaf5db4da36e55a6632fe2cf7badc9fd8551e0f8e56f67a590ad1c9b02af7",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "让平",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "平",
+            "odds": null
+          }
+        ],
+        "raw": "001 让平 + 003 平",
+        "odds": null,
+        "shown_stake": 100,
+        "shown_amount": 1089.0,
+        "unclear": [],
+        "printed": null,
+        "group": "豫西北",
+        "series": "高赔抄底单",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

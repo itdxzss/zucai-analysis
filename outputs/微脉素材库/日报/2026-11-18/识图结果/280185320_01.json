@@ -1,0 +1,65 @@
+{
+  "image": {
+    "id": "280185320_01",
+    "group": "竞胜",
+    "series": "总进球",
+    "path": "原图/2026-11-18/280185320_01.jpg",
+    "title": "竞胜",
+    "post_id": "280185320",
+    "received": null,
+    "published": "2026-11-18 17:50",
+    "sha256": "ac00da43862936d3d6908b836613b4d9980150b5ded90852da118afaa7c878a5",
+    "duplicate_of": null,
+    "header": "对阵表（F3） | 奖金查询（1",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "对阵表（F3） | 奖金查询（1",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ac00da43862936d3d6908b836613b4d9980150b5ded90852da118afaa7c878a5",
+    "plans": [
+      {
+        "group": "竞胜",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "001 2、3球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 200,
+        "shown_amount": 340,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "ticket_of": "280185323_06",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "280185323_06",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "280185323_06"
+}

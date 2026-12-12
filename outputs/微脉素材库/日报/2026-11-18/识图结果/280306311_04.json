@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280306311_04",
+    "group": "财鑫",
+    "series": "足球二串一",
+    "path": "原图/2026-11-18/280306311_04.jpg",
+    "title": "阿里山，财鑫，豫西北",
+    "post_id": "280306311",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "56b3079ae0ca531e7aeda0d8bb98cc04d93a11d9117258f151aec3d2cc2783cc",
+    "duplicate_of": null,
+    "header": "財鑫足球 二串一",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "raw": "002 胜 + 004 双平",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1915.0,
+      "unclear": [],
+      "printed": null,
+      "group": "财鑫",
+      "series": "足球二串一",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280306311_04",
+      "images": [
+        "280306311_04"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "財鑫足球 二串一",
+    "today": [
+      "11月18日 | 002胜 | 004双平 | 1000 | 1915 | 期待"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002胜 | 004双平",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1915.0,
+      "odds": null,
+      "printed": "期待",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "56b3079ae0ca531e7aeda0d8bb98cc04d93a11d9117258f151aec3d2cc2783cc",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "双平",
+            "odds": null
+          }
+        ],
+        "raw": "002 胜 + 004 双平",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1915.0,
+        "unclear": [],
+        "printed": null,
+        "group": "财鑫",
+        "series": "足球二串一",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

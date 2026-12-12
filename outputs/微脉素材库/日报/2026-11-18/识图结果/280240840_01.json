@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280240840_01",
+    "group": "抄底风暴",
+    "series": "双平",
+    "path": "原图/2026-11-18/280240840_01.jpg",
+    "title": "抄底风暴",
+    "post_id": "280240840",
+    "received": null,
+    "published": "2026-11-18 17:50",
+    "sha256": "d742b49d1360cfe9e62c4ba2d2631fa26e59550cd2f0e1d7da612a1e39d8e090",
+    "duplicate_of": null,
+    "header": "日期 | 今日推荐 | 原单周期 | 本期可中 | 中否",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "抄底风暴",
+      "series": "双平",
+      "sport": "足球",
+      "raw": "003 双平 + 004 平",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 5168,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280240840_01",
+      "images": [
+        "280240840_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "日期 | 今日推荐 | 原单周期 | 本期可中 | 中否",
+    "today": [
+      "11月18日 | 003双平004平 | 22期 | 5168 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d742b49d1360cfe9e62c4ba2d2631fa26e59550cd2f0e1d7da612a1e39d8e090",
+    "plans": [
+      {
+        "group": "抄底风暴",
+        "series": "双平",
+        "sport": "足球",
+        "raw": "003 双平 + 004 平",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 5168,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280310736_01",
+    "group": "凌云体育",
+    "series": "二串一",
+    "path": "原图/2026-11-18/280310736_01.jpg",
+    "title": "凌云",
+    "post_id": "280310736",
+    "received": null,
+    "published": "2026-11-18 19:32",
+    "sha256": "45ec089ad414246a2f92237dea77a6097b97951277aa608a4a18d3ae7faffbc7",
+    "duplicate_of": null,
+    "header": "Lingyun",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平+让负",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "raw": "002 让平+让负 + 004 双平",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2265.0,
+      "unclear": [],
+      "printed": null,
+      "group": "凌云体育",
+      "series": "二串一",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280310736_01",
+      "images": [
+        "280310736_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 19:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "Lingyun",
+    "today": [
+      "11.18 | 002让平+让负/004双平 | 1000 | 2265 | 凌云"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "45ec089ad414246a2f92237dea77a6097b97951277aa608a4a18d3ae7faffbc7",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让平+让负",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "双平",
+            "odds": null
+          }
+        ],
+        "raw": "002 让平+让负 + 004 双平",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2265.0,
+        "unclear": [],
+        "printed": null,
+        "group": "凌云体育",
+        "series": "二串一",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

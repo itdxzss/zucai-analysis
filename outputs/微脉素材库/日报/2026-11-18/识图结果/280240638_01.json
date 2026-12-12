@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280240638_01",
+    "group": "武神",
+    "series": "进球",
+    "path": "原图/2026-11-18/280240638_01.jpg",
+    "title": "武神",
+    "post_id": "280240638",
+    "received": null,
+    "published": "2026-11-18 17:45",
+    "sha256": "8438c2b6af256eeb671670a2221d4fe9c516ec23fc776bdad4ec6c1161fc371f",
+    "duplicate_of": null,
+    "header": "武神进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "2/3/4球",
+          "odds": null
+        }
+      ],
+      "raw": "003 2/3/4球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1300.0,
+      "unclear": [],
+      "printed": null,
+      "group": "武神",
+      "series": "进球",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280240638_01",
+      "images": [
+        "280240638_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:45",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "武神进球",
+    "today": [
+      "11月18日 | 003 | 2/3/4球 | 1000 | 1300 | 怼红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "8438c2b6af256eeb671670a2221d4fe9c516ec23fc776bdad4ec6c1161fc371f",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "selection": "2/3/4球",
+            "odds": null
+          }
+        ],
+        "raw": "003 2/3/4球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1300.0,
+        "unclear": [],
+        "printed": null,
+        "group": "武神",
+        "series": "进球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

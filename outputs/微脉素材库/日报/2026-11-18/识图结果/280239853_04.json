@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280239853_04",
+    "group": "连润",
+    "series": "足球3.0",
+    "path": "原图/2026-11-18/280239853_04.jpg",
+    "title": "连润",
+    "post_id": "280239853",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "e3ead79641d2facfd78aa14bf4e85df1ec8b44b011aedbe22dda44793237bdc6",
+    "duplicate_of": null,
+    "header": "连润足酥 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "一三球",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "raw": "001 一三球 + 004 让负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3083.0,
+      "unclear": [],
+      "printed": null,
+      "group": "连润",
+      "series": "足球3.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280239853_04",
+      "images": [
+        "280239853_04"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "连润足酥 | 3.0",
+    "today": [
+      "11.18 | 001一三球/004让负 | 1000 | 3083 | ？ | ？"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e3ead79641d2facfd78aa14bf4e85df1ec8b44b011aedbe22dda44793237bdc6",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "一三球",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让负",
+            "odds": null
+          }
+        ],
+        "raw": "001 一三球 + 004 让负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3083.0,
+        "unclear": [],
+        "printed": null,
+        "group": "连润",
+        "series": "足球3.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

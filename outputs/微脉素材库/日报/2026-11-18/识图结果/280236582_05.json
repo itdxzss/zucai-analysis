@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "280236582_05",
+    "group": "相遇",
+    "series": "进球",
+    "path": "原图/2026-11-18/280236582_05.jpg",
+    "title": "稳中，相遇，五月花",
+    "post_id": "280236582",
+    "received": null,
+    "published": "2026-11-18 15:07",
+    "sha256": "0a6112e26b19f64a88d7fac726b386b28c5db41d0de4eac10557d41a8706aede",
+    "duplicate_of": null,
+    "header": "10.7 | 003 | 2球 | 1000 | 3400 | 相遇",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "selection": "2球",
+          "odds": null
+        }
+      ],
+      "raw": "003 2球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3350.0,
+      "unclear": [],
+      "printed": null,
+      "group": "相遇",
+      "series": "进球",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280236582_05",
+      "images": [
+        "280236582_05"
+      ],
+      "received": null,
+      "published": "2026-11-18 15:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "10.7 | 003 | 2球 | 1000 | 3400 | 相遇",
+    "today": [
+      "11.18 | 003 | 2球 | 1000 | 3350 | 相遇"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0a6112e26b19f64a88d7fac726b386b28c5db41d0de4eac10557d41a8706aede",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "selection": "2球",
+            "odds": null
+          }
+        ],
+        "raw": "003 2球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3350.0,
+        "unclear": [],
+        "printed": null,
+        "group": "相遇",
+        "series": "进球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

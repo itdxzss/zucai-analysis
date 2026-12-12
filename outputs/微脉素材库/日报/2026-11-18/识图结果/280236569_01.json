@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280236569_01",
+    "group": "北哥",
+    "series": "总进球",
+    "path": "原图/2026-11-18/280236569_01.jpg",
+    "title": "北哥",
+    "post_id": "280236569",
+    "received": null,
+    "published": "2026-11-18 15:07",
+    "sha256": "ad721f5aaa804715085bcca9a808d6c5c68a946ea86e5f45500616c2ddcbda27",
+    "duplicate_of": null,
+    "header": "北哥总进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "三四球",
+          "odds": null
+        }
+      ],
+      "raw": "004 三四球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1970.0,
+      "unclear": [],
+      "printed": null,
+      "group": "北哥",
+      "series": "总进球",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280236569_01",
+      "images": [
+        "280236569_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 15:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "北哥总进球",
+    "today": [
+      "11月18日 | 004三四球 | 1000 | 1970 | 北哥"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ad721f5aaa804715085bcca9a808d6c5c68a946ea86e5f45500616c2ddcbda27",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "selection": "三四球",
+            "odds": null
+          }
+        ],
+        "raw": "004 三四球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1970.0,
+        "unclear": [],
+        "printed": null,
+        "group": "北哥",
+        "series": "总进球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

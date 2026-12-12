@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280184937_03",
+    "group": "小五",
+    "series": "足球进球",
+    "path": "原图/2026-11-18/280184937_03.jpg",
+    "title": "小五",
+    "post_id": "280184937",
+    "received": null,
+    "published": "2026-11-18 17:33",
+    "sha256": "447625fc0e1d907f06674f83acfc1f7840b809fd5decd0828338cccf0dfc4354",
+    "duplicate_of": null,
+    "header": "小.五足球 | 进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "三四球",
+          "odds": null
+        }
+      ],
+      "raw": "003 三四球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2040.0,
+      "unclear": [],
+      "printed": null,
+      "group": "小五",
+      "series": "足球进球",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280184937_03",
+      "images": [
+        "280184937_03"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "小.五足球 | 进球",
+    "today": [
+      "11月18日 | 003三四球 | 1000 | 2040 | 小五"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "447625fc0e1d907f06674f83acfc1f7840b809fd5decd0828338cccf0dfc4354",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "selection": "三四球",
+            "odds": null
+          }
+        ],
+        "raw": "003 三四球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2040.0,
+        "unclear": [],
+        "printed": null,
+        "group": "小五",
+        "series": "足球进球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

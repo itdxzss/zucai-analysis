@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280312110_01",
+    "group": "冰糖葫芦",
+    "series": "冰糖葫芦",
+    "path": "原图/2026-11-18/280312110_01.jpg",
+    "title": "冰糖葫芦",
+    "post_id": "280312110",
+    "received": null,
+    "published": "2026-11-18 20:32",
+    "sha256": "bc57868adb6db803988ae7d38a2a9104ff858e2b0c99cdafcc2888dd262c1910",
+    "duplicate_of": null,
+    "header": "日期 | 赛事推荐 | 投入 | 收入 | 结果 | 原单",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "raw": "001 负 + 003 胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2925.0,
+      "unclear": [],
+      "printed": null,
+      "group": "冰糖葫芦",
+      "series": "冰糖葫芦",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280312110_01",
+      "images": [
+        "280312110_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 20:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "日期 | 赛事推荐 | 投入 | 收入 | 结果 | 原单",
+    "today": [
+      "11.18 | 001负003胜 | 1000 | 2925 | 待开奖 | 第7期"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001负003胜",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2925.0,
+      "odds": null,
+      "printed": "待开奖第7期",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "bc57868adb6db803988ae7d38a2a9104ff858e2b0c99cdafcc2888dd262c1910",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "001 负 + 003 胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2925.0,
+        "unclear": [],
+        "printed": null,
+        "group": "冰糖葫芦",
+        "series": "冰糖葫芦",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

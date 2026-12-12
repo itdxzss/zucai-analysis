@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280307468_05",
+    "group": "热浪",
+    "series": "3.0",
+    "path": "原图/2026-11-18/280307468_05.jpg",
+    "title": "热浪系列",
+    "post_id": "280307468",
+    "received": null,
+    "published": "2026-11-18 17:50",
+    "sha256": "cdabd4fabf86bbc3097a531fba1a01f6cfea99d3c28568fe7ef9a5028e042d29",
+    "duplicate_of": null,
+    "header": "热浪 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "raw": "001 负 + 003 让负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3367.0,
+      "unclear": [],
+      "printed": null,
+      "group": "热浪",
+      "series": "3.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280307468_05",
+      "images": [
+        "280307468_05"
+      ],
+      "received": null,
+      "published": "2026-11-18 17:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "热浪 3.0",
+    "today": [
+      "11月18日 | 001负 003让负 | 22:00 | 1000 | 3367 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "cdabd4fabf86bbc3097a531fba1a01f6cfea99d3c28568fe7ef9a5028e042d29",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让负",
+            "odds": null
+          }
+        ],
+        "raw": "001 负 + 003 让负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3367.0,
+        "unclear": [],
+        "printed": null,
+        "group": "热浪",
+        "series": "3.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "image": {
+    "id": "280243720_02",
+    "group": "十三朝",
+    "series": "总进球2.0+",
+    "path": "原图/2026-11-18/280243720_02.jpg",
+    "title": "十三朝，大四喜",
+    "post_id": "280243720",
+    "received": null,
+    "published": "2026-11-18 19:32",
+    "sha256": "e9ebe4e0913ff374925fd530e6bc01b83d1490ff10b87cfc1c4c07f0ed5cabd3",
+    "duplicate_of": null,
+    "header": "十三朝",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "十三朝",
+      "series": "总进球2.0+",
+      "sport": "足球",
+      "raw": "001 2、4球",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "2、4球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 2.15,
+      "note": "依据原图当期行录入，场号补齐为三位。 表内仅见17日晚场，和原收17日场次不同，不代替原单也不补单。",
+      "printed": null,
+      "unclear": [],
+      "id": "280243720_02",
+      "images": [
+        "280243720_02",
+        "280188157_02"
+      ],
+      "received": null,
+      "published": "2026-11-18 19:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ],
+      "quotes": [
+        {
+          "id": "280243720_02",
+          "published": "2026-11-18 19:32",
+          "shown_stake": null,
+          "shown_amount": null,
+          "odds": 2.15
+        },
+        {
+          "id": "280188157_02",
+          "published": "2026-11-18 20:32",
+          "shown_stake": null,
+          "shown_amount": null,
+          "odds": 2.15
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "十三朝",
+    "today": [
+      "11月18日 | 001科里蒂巴总进球24 | 2.15 | 加油"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e9ebe4e0913ff374925fd530e6bc01b83d1490ff10b87cfc1c4c07f0ed5cabd3",
+    "plans": [
+      {
+        "group": "十三朝",
+        "series": "总进球2.0+",
+        "sport": "足球",
+        "raw": "001 2、4球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "2、4球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 2.15,
+        "note": "依据原图当期行录入，场号补齐为三位。 表内仅见17日晚场，和原收17日场次不同，不代替原单也不补单。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

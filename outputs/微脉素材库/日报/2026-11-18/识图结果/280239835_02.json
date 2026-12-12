@@ -1,0 +1,61 @@
+{
+  "image": {
+    "id": "280239835_02",
+    "group": "红火足球",
+    "series": "红火足球",
+    "path": "原图/2026-11-18/280239835_02.jpg",
+    "title": "红红火火",
+    "post_id": "280239835",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "158ba3053f152e1df14c408a16ed1afc394b82344e4785aaf402032d96b72912",
+    "duplicate_of": null,
+    "header": "红火足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "红火足球",
+    "today": [
+      "11.18 | 001三球 | 3.25 | 1,000 | 3,250"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "158ba3053f152e1df14c408a16ed1afc394b82344e4785aaf402032d96b72912",
+    "plans": [
+      {
+        "group": "红火足球",
+        "series": "红火足球",
+        "sport": "足球",
+        "raw": "001 3球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3250,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280238552_02"
+}

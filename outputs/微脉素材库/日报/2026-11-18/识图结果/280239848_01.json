@@ -1,0 +1,69 @@
+{
+  "image": {
+    "id": "280239848_01",
+    "group": "左岸",
+    "series": "半全场",
+    "path": "原图/2026-11-18/280239848_01.jpg",
+    "title": "左岸",
+    "post_id": "280239848",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "eb34f06d3e9702e356ae24bb16a523e3b55ab3ec26b8912b4ef3a63b1054e082",
+    "duplicate_of": null,
+    "header": "左岸 | 半全场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "左岸 | 半全场",
+    "today": [
+      "11.18 | 001 | 平平 平胜 平负 | 1000 | 1760"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "eb34f06d3e9702e356ae24bb16a523e3b55ab3ec26b8912b4ef3a63b1054e082",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "selection": "平平平胜平负",
+            "odds": null
+          }
+        ],
+        "raw": "001 平平平胜平负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1760.0,
+        "unclear": [],
+        "printed": null,
+        "group": "左岸",
+        "series": "半全场",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280238568_01"
+}

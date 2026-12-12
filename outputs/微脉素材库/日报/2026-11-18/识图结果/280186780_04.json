@@ -1,0 +1,98 @@
+{
+  "image": {
+    "id": "280186780_04",
+    "group": "亮剑",
+    "series": "篮球",
+    "path": "原图/2026-11-18/280186780_04.jpg",
+    "title": "亮剑",
+    "post_id": "280186780",
+    "received": null,
+    "published": "2026-11-18 18:59",
+    "sha256": "6b7414b19798c4ad09a10b83ab99e5ada488383cff95091a52508e71853e3412",
+    "duplicate_of": null,
+    "header": "10月17日 | 306主胜 | 307小分175.5 | 1000 | 1885 | 亮剑",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "10月17日 | 306主胜 | 307小分175.5 | 1000 | 1885 | 亮剑",
+    "today": [
+      "11月18日 | 311主负 | 308大分227.5 | 1000 | 1975 | 亮剑"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "6b7414b19798c4ad09a10b83ab99e5ada488383cff95091a52508e71853e3412",
+    "plans": [],
+    "basketball": {
+      "group": "亮剑",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "311 主负 + 308 大227.5",
+      "legs": [
+        {
+          "number": "311",
+          "selection": "主负"
+        },
+        {
+          "number": "308",
+          "selection": "大227.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1975,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "亮剑",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "311 主负 + 308 大227.5",
+    "legs": [
+      {
+        "number": "311",
+        "selection": "主负",
+        "mid": 2042867,
+        "score": "122:109",
+        "checked_lines": [],
+        "verdict": "命中"
+      },
+      {
+        "number": "308",
+        "selection": "大227.5",
+        "mid": 2042864,
+        "score": "103:99",
+        "checked_lines": [
+          227.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 1975,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "二串一",
+    "id": "basket-280186780_04",
+    "image_id": "280186780_04",
+    "images": [
+      "280186780_04"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-18",
+    "published": "2026-11-18 18:59",
+    "first_kickoff": "2026-11-19 08:30",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

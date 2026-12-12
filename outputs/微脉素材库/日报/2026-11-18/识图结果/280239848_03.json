@@ -1,0 +1,85 @@
+{
+  "image": {
+    "id": "280239848_03",
+    "group": "左岸",
+    "series": "单关",
+    "path": "原图/2026-11-18/280239848_03.jpg",
+    "title": "左岸",
+    "post_id": "280239848",
+    "received": null,
+    "published": "2026-11-18 17:04",
+    "sha256": "059fb76dd2f43aaa3ae4a0bf15517532c0060ae1263b006f4f200a7a190e53f1",
+    "duplicate_of": null,
+    "header": "左岸 | 单关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "左岸 | 单关",
+    "today": [
+      "11.18 | 004 | 平胜 | 1000 | 5350"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004 | 平胜",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5350.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "059fb76dd2f43aaa3ae4a0bf15517532c0060ae1263b006f4f200a7a190e53f1",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "平胜",
+            "odds": null
+          }
+        ],
+        "raw": "004 平胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 5350.0,
+        "unclear": [],
+        "printed": null,
+        "group": "左岸",
+        "series": "单关",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280238568_03"
+}

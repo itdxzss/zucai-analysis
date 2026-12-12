@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280236007_01",
+    "group": "鸿运当头",
+    "series": "总进球",
+    "path": "原图/2026-11-18/280236007_01.jpg",
+    "title": "鸿运当头",
+    "post_id": "280236007",
+    "received": null,
+    "published": "2026-11-18 14:42",
+    "sha256": "2036651ca5f37771915b7d162fd2bfc01292958f7d056cbefc519b2f8914421a",
+    "duplicate_of": null,
+    "header": "頭當運鴻",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "鸿运当头",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "002 3、4球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": null,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "shown_amount_text": "170-195",
+      "printed": null,
+      "unclear": [],
+      "id": "280236007_01",
+      "images": [
+        "280236007_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 14:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "頭當運鴻",
+    "today": [
+      "11.18 | 002进3.4球 | 100 | 170-195 | 鸿运当头"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2036651ca5f37771915b7d162fd2bfc01292958f7d056cbefc519b2f8914421a",
+    "plans": [
+      {
+        "group": "鸿运当头",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "002 3、4球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": null,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "shown_amount_text": "170-195",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ]
+}

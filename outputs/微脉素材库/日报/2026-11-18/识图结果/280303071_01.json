@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280303071_01",
+    "group": "江城子",
+    "series": "三四球",
+    "path": "原图/2026-11-18/280303071_01.jpg",
+    "title": "江城子",
+    "post_id": "280303071",
+    "received": null,
+    "published": "2026-11-18 15:07",
+    "sha256": "06a3bbfebdd63086535b43f5d436e506364631fc1f0cd370f608d6b44cc92d59",
+    "duplicate_of": null,
+    "header": "正会丰文核心母值递",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "三四球",
+          "odds": null
+        }
+      ],
+      "raw": "001 三四球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2028.0,
+      "unclear": [],
+      "printed": null,
+      "group": "江城子",
+      "series": "三四球",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280303071_01",
+      "images": [
+        "280303071_01"
+      ],
+      "received": null,
+      "published": "2026-11-18 15:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "正会丰文核心母值递",
+    "today": [
+      "11月18日 | 001三四球 | 1000 | 2028"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "06a3bbfebdd63086535b43f5d436e506364631fc1f0cd370f608d6b44cc92d59",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "selection": "三四球",
+            "odds": null
+          }
+        ],
+        "raw": "001 三四球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2028.0,
+        "unclear": [],
+        "printed": null,
+        "group": "江城子",
+        "series": "三四球",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

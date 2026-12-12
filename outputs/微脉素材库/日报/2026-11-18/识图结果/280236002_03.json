@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280236002_03",
+    "group": "红前串",
+    "series": "2.0",
+    "path": "原图/2026-11-18/280236002_03.jpg",
+    "title": "红豆，红前串",
+    "post_id": "280236002",
+    "received": null,
+    "published": "2026-11-18 14:42",
+    "sha256": "f6f14836a80715113af244e25dd44eabd18c16a71ae9eeb14ed8427344a005ac",
+    "duplicate_of": null,
+    "header": "红前串 | 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2.3球",
+          "odds": null
+        }
+      ],
+      "raw": "002 胜胜 + 004 2.3球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2580.0,
+      "unclear": [],
+      "printed": null,
+      "group": "红前串",
+      "series": "2.0",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280236002_03",
+      "images": [
+        "280236002_03"
+      ],
+      "received": null,
+      "published": "2026-11-18 14:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红前串 | 2.0",
+    "today": [
+      "11.18 | 002胜胜 004 2.3球 | 1000 | 2580"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f6f14836a80715113af244e25dd44eabd18c16a71ae9eeb14ed8427344a005ac",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜胜",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "2.3球",
+            "odds": null
+          }
+        ],
+        "raw": "002 胜胜 + 004 2.3球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2580.0,
+        "unclear": [],
+        "printed": null,
+        "group": "红前串",
+        "series": "2.0",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

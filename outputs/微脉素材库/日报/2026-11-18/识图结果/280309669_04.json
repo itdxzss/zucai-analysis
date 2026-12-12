@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280309669_04",
+    "group": "女主角",
+    "series": "让球二串",
+    "path": "原图/2026-11-18/280309669_04.jpg",
+    "title": "富贵，女主角，老凤祥，中国银行",
+    "post_id": "280309669",
+    "received": null,
+    "published": "2026-11-18 18:59",
+    "sha256": "abfd7783f7c6980977d5a35c125d376dd4b500ecdd6c7e68c724b63e9395fd2e",
+    "duplicate_of": null,
+    "header": "女主角5.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "raw": "002 让平 + 004 让负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 5430.0,
+      "unclear": [],
+      "printed": null,
+      "group": "女主角",
+      "series": "让球二串",
+      "note": "核对原图题头、当日行和前日原单。",
+      "id": "280309669_04",
+      "images": [
+        "280309669_04"
+      ],
+      "received": null,
+      "published": "2026-11-18 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "女主角5.0",
+    "today": [
+      "11.18 | 002让平004让负 | 1000 | 5430 | 女主角"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002让平004让负",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5430.0,
+      "odds": null,
+      "printed": "女主角",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "abfd7783f7c6980977d5a35c125d376dd4b500ecdd6c7e68c724b63e9395fd2e",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "让平",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让负",
+            "odds": null
+          }
+        ],
+        "raw": "002 让平 + 004 让负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 5430.0,
+        "unclear": [],
+        "printed": null,
+        "group": "女主角",
+        "series": "让球二串",
+        "note": "核对原图题头、当日行和前日原单。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}
