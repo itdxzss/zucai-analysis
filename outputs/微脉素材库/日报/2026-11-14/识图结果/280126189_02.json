@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280126189_02",
+    "group": "江湖",
+    "series": "足球",
+    "path": "原图/2026-11-14/280126189_02.jpg",
+    "title": "江湖，红牛",
+    "post_id": "280126189",
+    "received": null,
+    "published": "2026-11-14 19:44",
+    "sha256": "7499531db437165df904f9ae53dfd5478d1bdd51387414ead59227d715684aec",
+    "duplicate_of": null,
+    "header": "日期 | 方案 | 找入 | 收入 | 结果",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "江湖",
+      "series": "足球",
+      "sport": "足球",
+      "raw": "005 2、3球 + 006 让胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2910,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280126189_02",
+      "images": [
+        "280126189_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 19:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "日期 | 方案 | 找入 | 收入 | 结果",
+    "today": [
+      "11月14日 | 005 2-3球006让胜 | 1000 | 2910"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7499531db437165df904f9ae53dfd5478d1bdd51387414ead59227d715684aec",
+    "plans": [
+      {
+        "group": "江湖",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "005 2、3球 + 006 让胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2910,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "image": {
+    "id": "280119425_01",
+    "group": "耕耘足球A",
+    "series": "篮球",
+    "path": "原图/2026-11-14/280119425_01.jpg",
+    "title": "耕耘",
+    "post_id": "280119425",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "4e16cb06774ab8285e892ad6dba5f4cc8c21e0be8db2adfeff4046fd603cc9f0",
+    "duplicate_of": null,
+    "header": "耕耘足球 | A | （笠球）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "耕耘足球 | A | （笠球）",
+    "today": [
+      "11月14日 | 313 | 主胜 | 311（230.5）大分 | 2193"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4e16cb06774ab8285e892ad6dba5f4cc8c21e0be8db2adfeff4046fd603cc9f0",
+    "plans": [],
+    "basketball": {
+      "group": "耕耘足球A",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "313 主胜 + 311 大230.5",
+      "legs": [
+        {
+          "number": "313",
+          "selection": "主胜"
+        },
+        {
+          "number": "311",
+          "selection": "大230.5"
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 2193,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "耕耘足球A",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "313 主胜 + 311 大230.5",
+    "legs": [
+      {
+        "number": "313",
+        "selection": "主胜",
+        "mid": 2042798,
+        "score": "110:129",
+        "checked_lines": [],
+        "verdict": "命中"
+      },
+      {
+        "number": "311",
+        "selection": "大230.5",
+        "mid": 2042796,
+        "score": "117:127",
+        "checked_lines": [
+          230.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": null,
+    "shown_amount": 2193,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "二串一",
+    "id": "basket-280119425_01",
+    "image_id": "280119425_01",
+    "images": [
+      "280119425_01"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-14",
+    "published": "2026-11-14 15:49",
+    "first_kickoff": "2026-11-15 08:30",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "命中"
+  }
+}

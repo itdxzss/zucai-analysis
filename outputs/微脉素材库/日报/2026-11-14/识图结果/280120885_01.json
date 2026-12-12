@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280120885_01",
+    "group": "花园",
+    "series": "3.0",
+    "path": "原图/2026-11-14/280120885_01.jpg",
+    "title": "花园系列",
+    "post_id": "280120885",
+    "received": null,
+    "published": "2026-11-14 16:33",
+    "sha256": "0c1d581fe004037cdcc9a59a92e03dcfefc41b98e05a961e374c077b3a1dbb77",
+    "duplicate_of": null,
+    "header": "花园",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "花园",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "009 让负 + 015 让负",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "015",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2940,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280120885_01",
+      "images": [
+        "280120885_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 16:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "花园",
+    "today": [
+      "11月14 | 6009让负/6015让负 | 1000 | 2940 | 中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "6009让负/6015让负",
+      "legs": [
+        {
+          "number": "009",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "015",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2940.0,
+      "odds": null,
+      "printed": "中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "0c1d581fe004037cdcc9a59a92e03dcfefc41b98e05a961e374c077b3a1dbb77",
+    "plans": [
+      {
+        "group": "花园",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "009 让负 + 015 让负",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "015",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2940,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

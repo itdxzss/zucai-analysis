@@ -1,0 +1,184 @@
+{
+  "image": {
+    "id": "280043215_04",
+    "group": "十三朝",
+    "series": "中赔稳健版3.0",
+    "path": "原图/2026-11-14/280043215_04.jpg",
+    "title": "十三朝，大四喜",
+    "post_id": "280043215",
+    "received": null,
+    "published": "2026-11-14 21:40",
+    "sha256": "7d70761af41418e7d66c16e2f817b0986cad09fd5bbb03c0bd03b8e5bf9fc1ee",
+    "duplicate_of": null,
+    "header": "十三朝 | 中赔稳健版 3.D",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "十三朝",
+      "series": "中赔稳健版3.0",
+      "sport": "足球",
+      "raw": "006 平负/平平 + 005 胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "平负/平平",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ],
+            [
+              "HAFU",
+              "平平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。 图示赔率区间 2.32-2.76。",
+      "printed": null,
+      "unclear": [],
+      "id": "280043215_04-2",
+      "images": [
+        "280043215_04"
+      ],
+      "received": null,
+      "published": "2026-11-14 21:40",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "十三朝 | 中赔稳健版 3.D",
+    "today": [
+      "11月14早 | 003日本总进球24 | 004中国让平让负 | 2.58-3.69 | 加油",
+      "11月14晚 | 006格鲁吉亚半全场平负平平 | 005布雷达胜 | 2.32-2.76 | 加油"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7d70761af41418e7d66c16e2f817b0986cad09fd5bbb03c0bd03b8e5bf9fc1ee",
+    "plans": [
+      {
+        "group": "十三朝",
+        "series": "中赔稳健版3.0",
+        "sport": "足球",
+        "raw": "003 2、4球 + 004 让平/让负",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "2、4球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "让平/让负",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。 图示赔率区间 2.58-3.69。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "十三朝",
+        "series": "中赔稳健版3.0",
+        "sport": "足球",
+        "raw": "006 平负/平平 + 005 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平负/平平",
+            "main": [
+              [
+                "HAFU",
+                "平负"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。 图示赔率区间 2.32-2.76。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ],
+  "reference": "280124491_02"
+}

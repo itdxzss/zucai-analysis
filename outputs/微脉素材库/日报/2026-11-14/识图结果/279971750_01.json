@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "279971750_01",
+    "group": "天赐吉运",
+    "series": "3.0",
+    "path": "原图/2026-11-14/279971750_01.jpg",
+    "title": "天赐吉运",
+    "post_id": "279971750",
+    "received": null,
+    "published": "2026-11-14 19:03",
+    "sha256": "8a8da956060b8b21b0b38fce321b21f90cfb6e68899a056a118579a11ac8e349",
+    "duplicate_of": null,
+    "header": "天赐吉运3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "天赐吉运",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "005 让胜 + 013 负",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "013",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3337,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279971750_01",
+      "images": [
+        "279971750_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 19:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "天赐吉运3.0",
+    "today": [
+      "11月14日 | 005让胜 | 013负 | 1000 | 3337 | 天赐吉运"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005让胜 | 013负",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "013",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3337.0,
+      "odds": null,
+      "printed": "天赐吉运",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "8a8da956060b8b21b0b38fce321b21f90cfb6e68899a056a118579a11ac8e349",
+    "plans": [
+      {
+        "group": "天赐吉运",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "005 让胜 + 013 负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "013",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3337,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

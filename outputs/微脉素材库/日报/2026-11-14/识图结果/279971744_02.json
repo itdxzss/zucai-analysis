@@ -1,0 +1,79 @@
+{
+  "image": {
+    "id": "279971744_02",
+    "group": "女主角",
+    "series": "3.0",
+    "path": "原图/2026-11-14/279971744_02.jpg",
+    "title": "老凤祥，女主角，小新",
+    "post_id": "279971744",
+    "received": null,
+    "published": "2026-11-14 19:03",
+    "sha256": "696f6ec7247e7041a58e1509ac2cc5ee2259bb6858cc117e7df421c1f4524732",
+    "duplicate_of": null,
+    "header": "1Z8 | T800M900 | 000L | 0SEE",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "无当日方案",
+  "vision": {
+    "header": "1Z8 | T800M900 | 000L | 0SEE",
+    "today": [
+      "11.14 | 01双平012胜胜 | 1000 | 34200 | 女主角"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "696f6ec7247e7041a58e1509ac2cc5ee2259bb6858cc117e7df421c1f4524732",
+    "plans": [],
+    "superseded_by": "280126178_01",
+    "superseded_choices": [
+      {
+        "group": "女主角",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "001 双平 + 012 胜胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "012",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 34200,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "no_plan_reason": "表上只写01，19:44更正明确为011双平。",
+    "prior_reason": "逐图核对"
+  }
+}

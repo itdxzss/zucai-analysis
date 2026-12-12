@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280126184_02",
+    "group": "壹迪",
+    "series": "私房菜",
+    "path": "原图/2026-11-14/280126184_02.jpg",
+    "title": "红龙鱼，壹迪",
+    "post_id": "280126184",
+    "received": null,
+    "published": "2026-11-14 19:44",
+    "sha256": "28f5bbf89b01db2aa93f94672821c9294d043d60fcd7d1379e72e6e0f5cc3771",
+    "duplicate_of": null,
+    "header": "壹迪私房菜",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "壹迪",
+      "series": "私房菜",
+      "sport": "足球",
+      "raw": "011 2、3球 + 013 负",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "013",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2650,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280126184_02",
+      "images": [
+        "280126184_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 19:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "壹迪私房菜",
+    "today": [
+      "11/14 | 011 2/3球＋013负 | 1000 | 2650 | 平均优化 | 壹迪"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "28f5bbf89b01db2aa93f94672821c9294d043d60fcd7d1379e72e6e0f5cc3771",
+    "plans": [
+      {
+        "group": "壹迪",
+        "series": "私房菜",
+        "sport": "足球",
+        "raw": "011 2、3球 + 013 负",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "013",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2650,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

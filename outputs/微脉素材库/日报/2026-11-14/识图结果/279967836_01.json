@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "279967836_01",
+    "group": "云计算",
+    "series": "总进球",
+    "path": "原图/2026-11-14/279967836_01.jpg",
+    "title": "云计算，红中",
+    "post_id": "279967836",
+    "received": null,
+    "published": "2026-11-14 16:12",
+    "sha256": "23b3799269f50b2d1614a4689444fed6e8d4e422f38ce440096802b662d147ff",
+    "duplicate_of": null,
+    "header": "09月01日 | 008 （34） | 1000 | 2180.00 | 2",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "云计算",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "009 4、5、6球",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "4、5、6球",
+          "main": [
+            [
+              "TTG",
+              "4"
+            ],
+            [
+              "TTG",
+              "5"
+            ],
+            [
+              "TTG",
+              "6"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279967836_01",
+      "images": [
+        "279967836_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 16:12",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "09月01日 | 008 （34） | 1000 | 2180.00 | 2",
+    "today": [
+      "11月14日 | 009 （456） | 1000 | 2000.00"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "23b3799269f50b2d1614a4689444fed6e8d4e422f38ce440096802b662d147ff",
+    "plans": [
+      {
+        "group": "云计算",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "009 4、5、6球",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "4、5、6球",
+            "main": [
+              [
+                "TTG",
+                "4"
+              ],
+              [
+                "TTG",
+                "5"
+              ],
+              [
+                "TTG",
+                "6"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

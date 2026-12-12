@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280121718_02",
+    "group": "小闫甄选",
+    "series": "足球3.0",
+    "path": "原图/2026-11-14/280121718_02.jpg",
+    "title": "3.0抄底王，小闫甄选，有才哥",
+    "post_id": "280121718",
+    "received": null,
+    "published": "2026-11-14 16:50",
+    "sha256": "102b5ea48439a8006644adf6b86bb62dff38e68bbbcb22e8989673a03f6153e3",
+    "duplicate_of": null,
+    "header": "足球3。（ | O",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小闫甄选",
+      "series": "足球3.0",
+      "sport": "足球",
+      "raw": "007 胜胜 + 008 双平",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2700,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280121718_02",
+      "images": [
+        "280121718_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 16:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "足球3。（ | O",
+    "today": [
+      "11.14 | 6007胜胜6008双平 | 1000 | 2700 | 小闫"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "6007胜胜6008双平",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2700.0,
+      "odds": null,
+      "printed": "小闫",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "102b5ea48439a8006644adf6b86bb62dff38e68bbbcb22e8989673a03f6153e3",
+    "plans": [
+      {
+        "group": "小闫甄选",
+        "series": "足球3.0",
+        "sport": "足球",
+        "raw": "007 胜胜 + 008 双平",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2700,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280037864_05",
+    "group": "Miss张",
+    "series": "中档",
+    "path": "原图/2026-11-14/280037864_05.jpg",
+    "title": "miss张",
+    "post_id": "280037864",
+    "received": null,
+    "published": "2026-11-14 17:31",
+    "sha256": "b8edf32e2fd46ebeb811dbdfd934c710fd4b78dc300800c1448069e22c740f10",
+    "duplicate_of": null,
+    "header": "MISS张 中档",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "Miss张",
+      "series": "中档",
+      "sport": "足球",
+      "raw": "009 让负 + 013 让平",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "013",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5850,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280037864_05",
+      "images": [
+        "280037864_05"
+      ],
+      "received": null,
+      "published": "2026-11-14 17:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "MISS张 中档",
+    "today": [
+      "11月14日 | 009让负十013让平 | 1000 | 5850 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b8edf32e2fd46ebeb811dbdfd934c710fd4b78dc300800c1448069e22c740f10",
+    "plans": [
+      {
+        "group": "Miss张",
+        "series": "中档",
+        "sport": "足球",
+        "raw": "009 让负 + 013 让平",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "013",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5850,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

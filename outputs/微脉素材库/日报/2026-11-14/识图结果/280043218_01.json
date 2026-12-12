@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280043218_01",
+    "group": "世家",
+    "series": "二串一",
+    "path": "原图/2026-11-14/280043218_01.jpg",
+    "title": "世家",
+    "post_id": "280043218",
+    "received": null,
+    "published": "2026-11-14 21:40",
+    "sha256": "c32f88ed0dd21cec8c4ec2ab26e1a651a2d0061f19aa9e2ab7fdad5f47c7008a",
+    "duplicate_of": null,
+    "header": "生别Z | 的宇山3",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "世家",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "008 双平 + 009 让负",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3197,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280043218_01",
+      "images": [
+        "280043218_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 21:40",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "生别Z | 的宇山3",
+    "today": [
+      "11月14日 | 星期六 | 008双平 | 009让负 | 1000 | 3197"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c32f88ed0dd21cec8c4ec2ab26e1a651a2d0061f19aa9e2ab7fdad5f47c7008a",
+    "plans": [
+      {
+        "group": "世家",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "008 双平 + 009 让负",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3197,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

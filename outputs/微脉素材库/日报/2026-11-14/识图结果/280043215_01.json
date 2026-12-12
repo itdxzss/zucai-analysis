@@ -1,0 +1,168 @@
+{
+  "image": {
+    "id": "280043215_01",
+    "group": "大四喜",
+    "series": "赵总足球",
+    "path": "原图/2026-11-14/280043215_01.jpg",
+    "title": "十三朝，大四喜",
+    "post_id": "280043215",
+    "received": null,
+    "published": "2026-11-14 21:40",
+    "sha256": "9b72548d1c4dc03aec79999df5187c596366cde4001708f4660b576eaa4147e5",
+    "duplicate_of": null,
+    "header": "POINTHT",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大四喜",
+      "series": "赵总足球",
+      "sport": "足球",
+      "raw": "005 3、4球 + 011 让平/让负",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "让平/让负",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 26572,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280043215_01-2",
+      "images": [
+        "280043215_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 21:40",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "POINTHT",
+    "today": [
+      "11.14早 | 04半全场平胜平负 | 10000 | 39875 | 发财",
+      "11.14晚 | 005总进球三四 011让平让负 | 10000 | 26572 | 发财"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "9b72548d1c4dc03aec79999df5187c596366cde4001708f4660b576eaa4147e5",
+    "plans": [
+      {
+        "group": "大四喜",
+        "series": "赵总足球",
+        "sport": "足球",
+        "raw": "004 平胜/平负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 39875,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "大四喜",
+        "series": "赵总足球",
+        "sport": "足球",
+        "raw": "005 3、4球 + 011 让平/让负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "让平/让负",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 26572,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280124491_04"
+}

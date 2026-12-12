@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280120867_02",
+    "group": "雨花石",
+    "series": "3.0",
+    "path": "原图/2026-11-14/280120867_02.jpg",
+    "title": "雨花石，首发十四场",
+    "post_id": "280120867",
+    "received": null,
+    "published": "2026-11-14 16:33",
+    "sha256": "54d4b8d5502279e268a93f21b9754b24aa2c55e9809a10fd0f68a176f6eb1438",
+    "duplicate_of": null,
+    "header": "酮化",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "雨花石",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "008 双平 + 009 让负",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3072,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280120867_02",
+      "images": [
+        "280120867_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 16:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "酮化",
+    "today": [
+      "11月14号 | 008双平 | 009让负 | 1000 | 3072 | 要收"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "54d4b8d5502279e268a93f21b9754b24aa2c55e9809a10fd0f68a176f6eb1438",
+    "plans": [
+      {
+        "group": "雨花石",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "008 双平 + 009 让负",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3072,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280124491_09",
+    "group": "梦工厂",
+    "series": "2.0",
+    "path": "原图/2026-11-14/280124491_09.jpg",
+    "title": "十三朝，大四喜，小姐姐",
+    "post_id": "280124491",
+    "received": null,
+    "published": "2026-11-14 18:05",
+    "sha256": "bdbdb7108faa322f4e8ffdcbf050cd037ea65f9635cfc35d52692c140de694cb",
+    "duplicate_of": null,
+    "header": "梦工厂2.0%",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "梦工厂",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "006 2、3球 + 010 胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2400,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280124491_09",
+      "images": [
+        "280124491_09"
+      ],
+      "received": null,
+      "published": "2026-11-14 18:05",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "梦工厂2.0%",
+    "today": [
+      "11月14日 | 006（2/3）+010胜 | 1000 | 2400"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "bdbdb7108faa322f4e8ffdcbf050cd037ea65f9635cfc35d52692c140de694cb",
+    "plans": [
+      {
+        "group": "梦工厂",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "006 2、3球 + 010 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2400,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

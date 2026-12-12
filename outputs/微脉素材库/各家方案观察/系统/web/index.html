@@ -502,7 +502,7 @@ async function pageDay(date){
   const archived = T.archive.n>0 && T.archive.n===T.plans;
   const nOff = d.matches.filter(m => m.state === '已开奖').length, nFin = d.matches.filter(m => m.ft).length;
   let h = `<h1>每日收单</h1>
-  <p class="lead">足球实测只算赛前收到原图且已开奖的方案。补采的历史原图单独统计。${d.basketball_count ? '当天另有 <a href="#basketball">篮球 '+d.basketball_count+' 单</a>，两项合计 '+(T.plans+d.basketball_count)+' 单。' : ''}</p>
+  <p class="lead">足球实测只算赛前收到原图且已开奖的方案。补采的历史原图单独统计。${d.basketball_count ? '当天另有 <a href="#basketball='+date+'">篮球 '+d.basketball_count+' 单</a>，两项合计 '+(T.plans+d.basketball_count)+' 单。' : ''}</p>
   <div class="row"><button ${i >= days.length-1 ? 'disabled' : ''} onclick="go('day','${days[i+1]}')">← 前一天</button>
     <select onchange="go('day',this.value)">${days.map(x => `<option ${x===date?'selected':''}>${x}</option>`).join('')}</select>
     <button ${i <= 0 ? 'disabled' : ''} onclick="go('day','${days[i-1]}')">后一天 →</button></div>
@@ -765,8 +765,14 @@ async function pageRules(){
 }
 
 // ============ 导航 ============
-async function pageBasketball(){
-  const records=await api('/api/basketball');
+async function pageBasketball(date){
+  const all=await api('/api/basketball');
+  const dates=[...new Set(all.filter(r=>r.kind==='历史原帖').map(r=>r.date))].sort().reverse();
+  const selected=dates.includes(date)?date:'';
+  const records=selected?all.filter(r=>r.date===selected):all;
+  const picker='<div class="row"><label for="ballDay">原帖日期</label><select id="ballDay" onchange="go(&quot;basketball&quot;,this.value)"><option value="">全部日期</option>'+
+    dates.map(d=>'<option '+(d===selected?'selected':'')+'>'+esc(d)+'</option>').join('')+'</select>'+
+    (selected?'<a href="#day='+encodeURIComponent(selected)+'">返回当天收单</a>':'')+'</div>';
   const live=records.filter(r=>r.kind==='当日收单'), hist=records.filter(r=>r.kind==='历史自报');
   const field=v=>'<td>'+esc(v)+'</td>';
   const table=(hdr,rows)=>'<div class="wrap"><table><thead><tr>'+hdr.map(x=>'<th>'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(field).join('')+'</tr>').join('')+'</tbody></table></div>';
@@ -780,7 +786,7 @@ async function pageBasketball(){
   const teams=r=>r.matches.map(m=>m.number+' '+m.away+'（客） / '+m.home+'（主） '+m.kickoff).join('；');
   const lines=r=>r.legs.map((l,i)=>l.number+' '+(l.selection.startsWith('让')?'主队让分 '+r.matches[i].official_spread:'大小分 '+r.matches[i].official_total)).join('，');
   if(archive.length){
-    $('#view').innerHTML='<h1>篮球记录</h1><p class="lead">篮球已录 '+verified.length+' 单，另有 '+pending+' 张存疑。赛前发布 '+before.length+' 单，命中 '+bHits+' 单。迟到 '+(verified.length-before.length)+' 单。篮球和足球分开统计。图中分值按体彩当日历史分值和官方比分复核，比赛时间来自当日赛程图。迟到和存疑单不计入赛前回看。</p>'+
+    $('#view').innerHTML='<h1>篮球记录</h1>'+picker+'<p class="lead">篮球已录 '+verified.length+' 单，另有 '+pending+' 张存疑。赛前发布 '+before.length+' 单，命中 '+bHits+' 单。迟到 '+(verified.length-before.length)+' 单。篮球和足球分开统计。图中分值按体彩当日历史分值和官方比分复核，比赛时间来自当日赛程图。迟到和存疑单不计入赛前回看。</p>'+
       '<div class="box"><h2>历史原帖 · '+new Set(archive.map(r=>r.group)).size+' 家</h2>'+
       table(['原帖时间','家','篮球分项','图上选择','比分（客队在前）','图示投入 / 金额','发布时效','核对','原图编号','说明'],archive.map(r=>[r.published,r.group,r.subseries,r.raw,r.verdict==='待核对'?'场号待定':r.matches.map(m=>m.number+' '+m.away+' '+m.score+' '+m.home).join(' / '),(r.shown_stake??'—')+' / '+(r.shown_amount??'—'),r.post_elig,r.verdict,r.images.join(' / '),r.note]))+'</div>';
     if(!live.length&&!hist.length)return;
@@ -798,7 +804,7 @@ function route(){
   document.querySelectorAll('#srclist li').forEach(li => li.classList.toggle('on', p === 'one' && li.dataset.src === arg));
   window.scrollTo(0, 0);
   const f = {all: pageAll, day: () => pageDay(arg), live: pageLive, check: pageCheck, hist: pageHist,
-             one: () => pageOne(arg), watch: pageWatch, rules: pageRules, basketball: pageBasketball}[p] || pageAll;
+             one: () => pageOne(arg), watch: pageWatch, rules: pageRules, basketball: () => pageBasketball(arg)}[p] || pageAll;
   Promise.resolve(f()).catch(e => $('#view').innerHTML = `<div class="err">出错了：${esc(e.message)}</div>`);
 }
 

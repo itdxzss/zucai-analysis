@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280120888_04",
+    "group": "红烧肉",
+    "series": "红烧计划",
+    "path": "原图/2026-11-14/280120888_04.jpg",
+    "title": "财道，金项链，红烧肉",
+    "post_id": "280120888",
+    "received": null,
+    "published": "2026-11-14 16:33",
+    "sha256": "349eb7a6d62f1d45fff47ce44d7234471249e7f647141da4814272802956bdbd",
+    "duplicate_of": null,
+    "header": "紅烧肉",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红烧肉",
+      "series": "红烧计划",
+      "sport": "足球",
+      "raw": "006 平平/平负",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "平平/平负",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2176,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280120888_04",
+      "images": [
+        "280120888_04"
+      ],
+      "received": null,
+      "published": "2026-11-14 16:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "紅烧肉",
+    "today": [
+      "11.14 | 006平平/平负 | 1000 | 2176 | 待开奖"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006平平/平负",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平平/平负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2176.0,
+      "odds": null,
+      "printed": "待开奖",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "349eb7a6d62f1d45fff47ce44d7234471249e7f647141da4814272802956bdbd",
+    "plans": [
+      {
+        "group": "红烧肉",
+        "series": "红烧计划",
+        "sport": "足球",
+        "raw": "006 平平/平负",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平平/平负",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2176,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

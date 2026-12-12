@@ -1,0 +1,160 @@
+{
+  "image": {
+    "id": "280120864_02",
+    "group": "启航",
+    "series": "2.0",
+    "path": "原图/2026-11-14/280120864_02.jpg",
+    "title": "启航",
+    "post_id": "280120864",
+    "received": null,
+    "published": "2026-11-14 16:33",
+    "sha256": "79a566be862a2184169820d60cba65a64921bcf62b3a0b8854d219defc470075",
+    "duplicate_of": null,
+    "header": "航",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "启航",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "015 让负 + 016 负",
+      "legs": [
+        {
+          "number": "015",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "016",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2142,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280120864_02-2",
+      "images": [
+        "280120864_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 16:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "航",
+    "today": [
+      "11.14 | 001负 | 002胜 | 1000 | 2309 | 2",
+      "11.14 | 015让负 | 016负 | 1000 | 2142 | 启航"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "79a566be862a2184169820d60cba65a64921bcf62b3a0b8854d219defc470075",
+    "plans": [
+      {
+        "group": "启航",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "001 负 + 002 胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2309,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "启航",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "015 让负 + 016 负",
+        "legs": [
+          {
+            "number": "015",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "016",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2142,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "279962840_02"
+}

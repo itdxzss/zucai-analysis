@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280123550_01",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-14/280123550_01.jpg",
+    "title": "红警，老班长",
+    "post_id": "280123550",
+    "received": null,
+    "published": "2026-11-14 17:31",
+    "sha256": "7f9efa5a7d917090f640f2800112a9e7c84c4a16d9636af1ef9d971d6f9de98f",
+    "duplicate_of": null,
+    "header": "红警足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "无当日方案",
+  "vision": {
+    "header": "红警足球",
+    "today": [
+      "11月14日 | 007胜012胜 | 1000 | 3125 | 红警"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007胜012胜",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "012",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3125.0,
+      "odds": null,
+      "printed": "红警",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "7f9efa5a7d917090f640f2800112a9e7c84c4a16d9636af1ef9d971d6f9de98f",
+    "plans": [],
+    "superseded_by": "280126752_01",
+    "superseded_choices": [
+      {
+        "group": "红警",
+        "series": "足球3.0",
+        "sport": "足球",
+        "raw": "007 胜 + 012 胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "012",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3125,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "no_plan_reason": "原为007胜，20:26明确改为007让胜。",
+    "prior_reason": "逐图核对"
+  }
+}

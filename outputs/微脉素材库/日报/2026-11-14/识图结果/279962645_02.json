@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "279962645_02",
+    "group": "下酒菜",
+    "series": "3.0",
+    "path": "原图/2026-11-14/279962645_02.jpg",
+    "title": "下酒菜",
+    "post_id": "279962645",
+    "received": null,
+    "published": "2026-11-14 12:10",
+    "sha256": "d41c0f6b91376a02ac7a67f33bbafe505c665f4443dac8aeec724dfd330b6d99",
+    "duplicate_of": null,
+    "header": "下炳菜",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "下酒菜",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "013 负 + 008 双平",
+      "legs": [
+        {
+          "number": "013",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3140,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279962645_02",
+      "images": [
+        "279962645_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 12:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "下炳菜",
+    "today": [
+      "11.14 | 013主负+008双平 | 1000 | 3140 | 直接出"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d41c0f6b91376a02ac7a67f33bbafe505c665f4443dac8aeec724dfd330b6d99",
+    "plans": [
+      {
+        "group": "下酒菜",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "013 负 + 008 双平",
+        "legs": [
+          {
+            "number": "013",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3140,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

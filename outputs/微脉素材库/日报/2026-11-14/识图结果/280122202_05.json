@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280122202_05",
+    "group": "小牛",
+    "series": "篮球",
+    "path": "原图/2026-11-14/280122202_05.jpg",
+    "title": "小牛",
+    "post_id": "280122202",
+    "received": null,
+    "published": "2026-11-14 16:57",
+    "sha256": "1b2168dc77b9aa4a1dcbfe13fce0c187f820cf4e98ff9954e4f0e49816eea5aa",
+    "duplicate_of": null,
+    "header": "10月16日 | 302让胜｛-3.5｝ | 303小｛173.5｝ | 10000 | 2820",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "10月16日 | 302让胜｛-3.5｝ | 303小｛173.5｝ | 10000 | 2820",
+    "today": [
+      "11月14日 | 310小｛234.5｝ | 311小｛230.5｝ | 10000 | 2820"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "1b2168dc77b9aa4a1dcbfe13fce0c187f820cf4e98ff9954e4f0e49816eea5aa",
+    "plans": [],
+    "basketball": {
+      "group": "小牛",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "310 小234.5 + 311 小230.5",
+      "legs": [
+        {
+          "number": "310",
+          "selection": "小234.5"
+        },
+        {
+          "number": "311",
+          "selection": "小230.5"
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 2820,
+      "odds": null,
+      "note": "原图金额照录，投入和返还的比例异常，未改金额。",
+      "subseries": "大小分"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "小牛",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "310 小234.5 + 311 小230.5",
+    "legs": [
+      {
+        "number": "310",
+        "selection": "小234.5",
+        "mid": 2042795,
+        "score": "116:108",
+        "checked_lines": [
+          234.5
+        ],
+        "verdict": "命中"
+      },
+      {
+        "number": "311",
+        "selection": "小230.5",
+        "mid": 2042796,
+        "score": "117:127",
+        "checked_lines": [
+          230.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 10000,
+    "shown_amount": 2820,
+    "odds": null,
+    "note": "原图金额照录，投入和返还的比例异常，未改金额。",
+    "subseries": "大小分",
+    "id": "basket-280122202_05",
+    "image_id": "280122202_05",
+    "images": [
+      "280122202_05"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-14",
+    "published": "2026-11-14 16:57",
+    "first_kickoff": "2026-11-15 08:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280039046_04",
+    "group": "海尔兄弟",
+    "series": "半全场",
+    "path": "原图/2026-11-14/280039046_04.jpg",
+    "title": "公牛，胡总，海尔",
+    "post_id": "280039046",
+    "received": null,
+    "published": "2026-11-14 19:03",
+    "sha256": "53e7cbb53cba6ea36802d5715144f3a2ec9f55a5b2b0a4d3c1ba61f06170eafe",
+    "duplicate_of": null,
+    "header": "海尔兄弟半全汤 | 龙和",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "海尔兄弟",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "006 平平/平负",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "平平/平负",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 800,
+      "shown_amount": 1720,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280039046_04",
+      "images": [
+        "280039046_04"
+      ],
+      "received": null,
+      "published": "2026-11-14 19:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "海尔兄弟半全汤 | 龙和",
+    "today": [
+      "11月14日 | 六 | 006 | 平平/平负 | 平均优化 | 2150 | 800 | 1720 | 期持 | ？ | ？"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "53e7cbb53cba6ea36802d5715144f3a2ec9f55a5b2b0a4d3c1ba61f06170eafe",
+    "plans": [
+      {
+        "group": "海尔兄弟",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "006 平平/平负",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平平/平负",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 800,
+        "shown_amount": 1720,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

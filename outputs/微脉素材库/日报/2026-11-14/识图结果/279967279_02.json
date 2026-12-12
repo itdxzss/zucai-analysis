@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "279967279_02",
+    "group": "北哥",
+    "series": "半全场",
+    "path": "原图/2026-11-14/279967279_02.jpg",
+    "title": "北哥",
+    "post_id": "279967279",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "dcc063a057e5570221506380c7623b2a469fb88eae7f7b6ddea745abe6a0267a",
+    "duplicate_of": null,
+    "header": "北哥半全场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "北哥",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "011 胜胜",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2050,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279967279_02",
+      "images": [
+        "279967279_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "北哥半全场",
+    "today": [
+      "11月14日 | 011胜胜 | 1000 | 2050 | 抄底"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "011胜胜",
+      "legs": [
+        {
+          "number": "011",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2050.0,
+      "odds": null,
+      "printed": "抄底",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "dcc063a057e5570221506380c7623b2a469fb88eae7f7b6ddea745abe6a0267a",
+    "plans": [
+      {
+        "group": "北哥",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "011 胜胜",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2050,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "279969328_03",
+    "group": "超级前锋",
+    "series": "2.0",
+    "path": "原图/2026-11-14/279969328_03.jpg",
+    "title": "牛牛，超级前锋，拾光",
+    "post_id": "279969328",
+    "received": null,
+    "published": "2026-11-14 17:31",
+    "sha256": "86968d2aa6774c09b5288320b74ee4f6677230d9b112aef86dd5a3113208ccb1",
+    "duplicate_of": null,
+    "header": "超级前锋 | 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "超级前锋",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "014 胜胜",
+      "legs": [
+        {
+          "number": "014",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1850,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279969328_03",
+      "images": [
+        "279969328_03"
+      ],
+      "received": null,
+      "published": "2026-11-14 17:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "超级前锋 | 2.0",
+    "today": [
+      "11月14 | 014 胜胜 | 1000 | 1850 | 看好抄成"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "014胜胜",
+      "legs": [
+        {
+          "number": "014",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1850.0,
+      "odds": null,
+      "printed": "看好抄成",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "86968d2aa6774c09b5288320b74ee4f6677230d9b112aef86dd5a3113208ccb1",
+    "plans": [
+      {
+        "group": "超级前锋",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "014 胜胜",
+        "legs": [
+          {
+            "number": "014",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1850,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

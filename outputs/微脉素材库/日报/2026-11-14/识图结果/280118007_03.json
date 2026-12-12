@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280118007_03",
+    "group": "五月花",
+    "series": "半全场",
+    "path": "原图/2026-11-14/280118007_03.jpg",
+    "title": "稳中，相遇，五月花",
+    "post_id": "280118007",
+    "received": null,
+    "published": "2026-11-14 14:33",
+    "sha256": "7434b925ecfb4eb9fd440af90379c7d963757ebe3a23fe9e5d32252bfda80597",
+    "duplicate_of": null,
+    "header": "8.19 | 004半负 | 1000 | 5400 | 五月花",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "五月花",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "015 平胜",
+      "legs": [
+        {
+          "number": "015",
+          "selection": "平胜",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4600,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280118007_03",
+      "images": [
+        "280118007_03"
+      ],
+      "received": null,
+      "published": "2026-11-14 14:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "8.19 | 004半负 | 1000 | 5400 | 五月花",
+    "today": [
+      "11.14 | 015平胜 | 1000 | 4600 | 五月花"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "015平胜",
+      "legs": [
+        {
+          "number": "015",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4600.0,
+      "odds": null,
+      "printed": "五月花",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "7434b925ecfb4eb9fd440af90379c7d963757ebe3a23fe9e5d32252bfda80597",
+    "plans": [
+      {
+        "group": "五月花",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "015 平胜",
+        "legs": [
+          {
+            "number": "015",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4600,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

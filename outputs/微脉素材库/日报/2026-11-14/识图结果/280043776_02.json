@@ -1,0 +1,184 @@
+{
+  "image": {
+    "id": "280043776_02",
+    "group": "首发十四场",
+    "series": "二串一",
+    "path": "原图/2026-11-14/280043776_02.jpg",
+    "title": "首发十四场",
+    "post_id": "280043776",
+    "received": null,
+    "published": "2026-11-14 22:12",
+    "sha256": "9be5495656d727e7ef22ed38315d2353e9af04057c65010b248f79cc627952ba",
+    "duplicate_of": null,
+    "header": "首发十四场二串",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "首发十四场",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "014 胜 + 007 2、3、4球",
+      "legs": [
+        {
+          "number": "014",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "2、3、4球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1866,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280043776_02-2",
+      "images": [
+        "280043776_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 22:12",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "首发十四场二串",
+    "today": [
+      "11月14日 | 01进2/3/4球04胜 | 1000 | 1800 | 中",
+      "11月14日 | 014胜007进2/3/4球 | 1000 | 1866"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "9be5495656d727e7ef22ed38315d2353e9af04057c65010b248f79cc627952ba",
+    "plans": [
+      {
+        "group": "首发十四场",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "001 2、3、4球 + 004 胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "2、3、4球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1800,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "首发十四场",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "014 胜 + 007 2、3、4球",
+        "legs": [
+          {
+            "number": "014",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "2、3、4球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1866,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "279963130_01"
+}

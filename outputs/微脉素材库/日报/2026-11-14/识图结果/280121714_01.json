@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280121714_01",
+    "group": "少林足球",
+    "series": "3.0",
+    "path": "原图/2026-11-14/280121714_01.jpg",
+    "title": "少林足球",
+    "post_id": "280121714",
+    "received": null,
+    "published": "2026-11-14 16:50",
+    "sha256": "18d14841e19ef29031f2c87e6501db5c777a0db70c81b0dc01d2ed295d031901",
+    "duplicate_of": null,
+    "header": "买彩票",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "少林足球",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "016 3、4球 + 015 胜",
+      "legs": [
+        {
+          "number": "016",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "015",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3500,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280121714_01",
+      "images": [
+        "280121714_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 16:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "买彩票",
+    "today": [
+      "11月14日 | 016（3.4球）VS 015胜 | 1000 | 3500 | 中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "18d14841e19ef29031f2c87e6501db5c777a0db70c81b0dc01d2ed295d031901",
+    "plans": [
+      {
+        "group": "少林足球",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "016 3、4球 + 015 胜",
+        "legs": [
+          {
+            "number": "016",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "015",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3500,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

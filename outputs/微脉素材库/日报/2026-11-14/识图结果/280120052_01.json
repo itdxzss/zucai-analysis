@@ -1,0 +1,200 @@
+{
+  "image": {
+    "id": "280120052_01",
+    "group": "竞胜",
+    "series": "总进球",
+    "path": "原图/2026-11-14/280120052_01.jpg",
+    "title": "竞胜",
+    "post_id": "280120052",
+    "received": null,
+    "published": "2026-11-14 16:12",
+    "sha256": "6da46924877ec85706df291d79ea411f4ec8a2689b1338bcf960bc4a63477ec7",
+    "duplicate_of": null,
+    "header": "竟腔总进球 | 体形 北琳",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "竞胜",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "002 3、4球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 192,
+      "odds": null,
+      "note": "第二行004三选中重点博0或2球，1球为补充。",
+      "printed": null,
+      "unclear": [],
+      "id": "280120052_01-1",
+      "images": [
+        "280120052_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 16:12",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "timing_notes": [
+        "002 发布时间未早于开球"
+      ]
+    },
+    {
+      "group": "竞胜",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "004 0、2球 防1球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "0、2球 防1球",
+          "main": [
+            [
+              "TTG",
+              "0"
+            ],
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [
+            [
+              "TTG",
+              "1"
+            ]
+          ],
+          "odds": null,
+          "cover_text": "1球"
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 194,
+      "odds": null,
+      "note": "第二行004三选中重点博0或2球，1球为补充。",
+      "printed": null,
+      "unclear": [],
+      "id": "280120052_01-2",
+      "images": [
+        "280120052_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 16:12",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "竟腔总进球 | 体形 北琳",
+    "today": [
+      "11月14日 | 周六002大宫松鼠 3.4球 | 192 | 竞胜体育",
+      "11月14日 | 周六004中国 0.1.2球（博0.2） | 194 | 20:00截止"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "6da46924877ec85706df291d79ea411f4ec8a2689b1338bcf960bc4a63477ec7",
+    "plans": [
+      {
+        "group": "竞胜",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "002 3、4球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 192,
+        "odds": null,
+        "note": "第二行004三选中重点博0或2球，1球为补充。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "竞胜",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "004 0、2球 防1球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "0、2球 防1球",
+            "main": [
+              [
+                "TTG",
+                "0"
+              ],
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [
+              [
+                "TTG",
+                "1"
+              ]
+            ],
+            "odds": null,
+            "cover_text": "1球"
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 194,
+        "odds": null,
+        "note": "第二行004三选中重点博0或2球，1球为补充。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

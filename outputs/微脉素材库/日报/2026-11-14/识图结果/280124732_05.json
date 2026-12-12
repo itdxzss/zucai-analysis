@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280124732_05",
+    "group": "任姓小姐姐",
+    "series": "10.0抄底",
+    "path": "原图/2026-11-14/280124732_05.jpg",
+    "title": "任姓小姐姐",
+    "post_id": "280124732",
+    "received": null,
+    "published": "2026-11-14 18:11",
+    "sha256": "c8a06ac5884118234f9045efafba36a0270d735476e55d4d3524056e615026a1",
+    "duplicate_of": null,
+    "header": "小娟饭",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "任姓小姐姐",
+      "series": "10.0抄底",
+      "sport": "足球",
+      "raw": "006 平 + 007 平胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "平胜",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 11650,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280124732_05",
+      "images": [
+        "280124732_05"
+      ],
+      "received": null,
+      "published": "2026-11-14 18:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "小娟饭",
+    "today": [
+      "11月14日 | 006平007平胜 | 11650 | 原单间隔22期"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c8a06ac5884118234f9045efafba36a0270d735476e55d4d3524056e615026a1",
+    "plans": [
+      {
+        "group": "任姓小姐姐",
+        "series": "10.0抄底",
+        "sport": "足球",
+        "raw": "006 平 + 007 平胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 11650,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

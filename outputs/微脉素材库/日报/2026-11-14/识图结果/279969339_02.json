@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "279969339_02",
+    "group": "老张",
+    "series": "篮球",
+    "path": "原图/2026-11-14/279969339_02.jpg",
+    "title": "老张篮球，阿里山，财鑫，豫西北",
+    "post_id": "279969339",
+    "received": null,
+    "published": "2026-11-14 17:31",
+    "sha256": "05a7bd619fe31edc96466b9fa377b65ef4f3f2f5427c65b737704ed795d7bf2b",
+    "duplicate_of": null,
+    "header": "W伟哥体彩 | 老张篮球3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "W伟哥体彩 | 老张篮球3.0",
+    "today": [
+      "11月14日 | 312小分（228.5） 314大分（237.5） | 1000 | 2955 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "05a7bd619fe31edc96466b9fa377b65ef4f3f2f5427c65b737704ed795d7bf2b",
+    "plans": [],
+    "basketball": {
+      "group": "老张",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "312 小228.5 + 314 大237.5",
+      "legs": [
+        {
+          "number": "312",
+          "selection": "小228.5"
+        },
+        {
+          "number": "314",
+          "selection": "大237.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2955,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "3.0"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "老张",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "312 小228.5 + 314 大237.5",
+    "legs": [
+      {
+        "number": "312",
+        "selection": "小228.5",
+        "mid": 2042797,
+        "score": "117:137",
+        "checked_lines": [
+          228.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "314",
+        "selection": "大237.5",
+        "mid": 2042799,
+        "score": "117:106",
+        "checked_lines": [
+          237.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2955,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "3.0",
+    "id": "basket-279969339_02",
+    "image_id": "279969339_02",
+    "images": [
+      "279969339_02"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-14",
+    "published": "2026-11-14 17:31",
+    "first_kickoff": "2026-11-15 09:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

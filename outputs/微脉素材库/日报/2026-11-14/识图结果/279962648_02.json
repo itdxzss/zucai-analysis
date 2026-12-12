@@ -1,0 +1,152 @@
+{
+  "image": {
+    "id": "279962648_02",
+    "group": "红豆",
+    "series": "3.0",
+    "path": "原图/2026-11-14/279962648_02.jpg",
+    "title": "红豆",
+    "post_id": "279962648",
+    "received": null,
+    "published": "2026-11-14 12:10",
+    "sha256": "4ead183d8d6ab16499832d4852639453a7b553dc04deba9fd65b0bb46ae7e4ef",
+    "duplicate_of": null,
+    "header": "红豆3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红豆",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "001 负 + 002 2、3球",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3280,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279962648_02",
+      "images": [
+        "279962648_02",
+        "280036555_01",
+        "280043216_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 12:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "279962648_02",
+          "published": "2026-11-14 12:10",
+          "shown_stake": 1000,
+          "shown_amount": 3280,
+          "odds": null
+        },
+        {
+          "id": "280036555_01-1",
+          "published": "2026-11-14 16:12",
+          "shown_stake": 1000,
+          "shown_amount": 3280,
+          "odds": null
+        },
+        {
+          "id": "280043216_01-1",
+          "published": "2026-11-14 21:40",
+          "shown_stake": 1000,
+          "shown_amount": 3280,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红豆3.0",
+    "today": [
+      "11.14 | 001负 | 002 2.3球 | 1000 | 3280"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4ead183d8d6ab16499832d4852639453a7b553dc04deba9fd65b0bb46ae7e4ef",
+    "plans": [
+      {
+        "group": "红豆",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "001 负 + 002 2、3球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3280,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

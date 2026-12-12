@@ -1,0 +1,115 @@
+{
+  "image": {
+    "id": "280034094_01",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-14/280034094_01.jpg",
+    "title": "帽子戏法",
+    "post_id": "280034094",
+    "received": null,
+    "published": "2026-11-14 12:47",
+    "sha256": "d14681163a0bdd363db4b308ebdc7a2f668769a0703b4023f5596b902e28f993",
+    "duplicate_of": null,
+    "header": "帽子戏法 | 今日",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "扫盘留档",
+  "vision": {
+    "header": "帽子戏法 | 今日",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d14681163a0bdd363db4b308ebdc7a2f668769a0703b4023f5596b902e28f993",
+    "plans": [],
+    "also_shown": [
+      "280034094_02",
+      "280034094_03"
+    ],
+    "summary": [
+      {
+        "name": "帽子戏法",
+        "legs": [
+          {
+            "number": "014",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "014 3、4球"
+      },
+      {
+        "name": "帽子戏法",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "015",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "009 让负 + 015 让负"
+      }
+    ],
+    "sweep": {
+      "group": "帽子戏法",
+      "sport": "足球",
+      "items": {
+        "001": "负/平",
+        "002": "胜",
+        "003": "负",
+        "004": "胜",
+        "005": "胜/平",
+        "006": "胜/平",
+        "007": "胜",
+        "008": "胜/平",
+        "009": "胜/平",
+        "010": "胜",
+        "011": "胜",
+        "012": "胜",
+        "013": "负/平",
+        "014": "胜",
+        "015": "胜/平",
+        "016": "负"
+      },
+      "note": "底部014进球和009让负、015让负与同帖两张单表相符，仅登记一次。"
+    },
+    "prior_reason": "须核整页"
+  },
+  "summary_check": {
+    "同家选号相同": 2
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "279969339_03",
+    "group": "阿里山",
+    "series": "进球数",
+    "path": "原图/2026-11-14/279969339_03.jpg",
+    "title": "老张篮球，阿里山，财鑫，豫西北",
+    "post_id": "279969339",
+    "received": null,
+    "published": "2026-11-14 17:31",
+    "sha256": "5773d3f8660c3ec1b8952680db62141241cf5c1fd32f7648c1853079eeabe922",
+    "duplicate_of": null,
+    "header": "阿里山体彩 | 阿里山进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "阿里山",
+      "series": "进球数",
+      "sport": "足球",
+      "raw": "011 2、3球",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 335,
+      "odds": null,
+      "note": "011总进球2、3，看好2球，不另拆。",
+      "printed": null,
+      "unclear": [],
+      "id": "279969339_03",
+      "images": [
+        "279969339_03"
+      ],
+      "received": null,
+      "published": "2026-11-14 17:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "阿里山体彩 | 阿里山进球",
+    "today": [
+      "11月14| | 011 | 2球3球 | 2球 | 335 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "5773d3f8660c3ec1b8952680db62141241cf5c1fd32f7648c1853079eeabe922",
+    "plans": [
+      {
+        "group": "阿里山",
+        "series": "进球数",
+        "sport": "足球",
+        "raw": "011 2、3球",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 335,
+        "odds": null,
+        "note": "011总进球2、3，看好2球，不另拆。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

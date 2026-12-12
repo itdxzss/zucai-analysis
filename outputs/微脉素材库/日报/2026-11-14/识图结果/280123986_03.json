@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280123986_03",
+    "group": "武杰",
+    "series": "十拿九稳",
+    "path": "原图/2026-11-14/280123986_03.jpg",
+    "title": "武杰，专业抄底",
+    "post_id": "280123986",
+    "received": null,
+    "published": "2026-11-14 17:44",
+    "sha256": "2f5755ec34f6a2bef83c4e56631cc6f1341bbd548d7dba502df04568817c7067",
+    "duplicate_of": null,
+    "header": "半拿九煮",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "武杰",
+      "series": "十拿九稳",
+      "sport": "足球",
+      "raw": "010 胜 + 014 胜",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "014",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1690,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280123986_03",
+      "images": [
+        "280123986_03"
+      ],
+      "received": null,
+      "published": "2026-11-14 17:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "半拿九煮",
+    "today": [
+      "11月14号 | 010胜 014胜 | 1000 | 1690 | 祝红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2f5755ec34f6a2bef83c4e56631cc6f1341bbd548d7dba502df04568817c7067",
+    "plans": [
+      {
+        "group": "武杰",
+        "series": "十拿九稳",
+        "sport": "足球",
+        "raw": "010 胜 + 014 胜",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "014",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1690,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

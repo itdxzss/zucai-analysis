@@ -1,0 +1,73 @@
+{
+  "image": {
+    "id": "280039862_02",
+    "group": "专业抄底",
+    "series": "3.0",
+    "path": "原图/2026-11-14/280039862_02.jpg",
+    "title": "专业抄底",
+    "post_id": "280039862",
+    "received": null,
+    "published": "2026-11-14 19:44",
+    "sha256": "b0fb359c426c86cda6b736bef66c178fe183b5dc4e3cc3c8ae66313d8cb1a4c2",
+    "duplicate_of": null,
+    "header": "专业抄底 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "专业抄底 3.0",
+    "today": [
+      "11月14号 | 008胜 | 010让胜 | 1000 | 3535 | 抄底 | 第12期"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b0fb359c426c86cda6b736bef66c178fe183b5dc4e3cc3c8ae66313d8cb1a4c2",
+    "plans": [
+      {
+        "group": "专业抄底",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "008 胜 + 010 让胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3535,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280123986_05"
+}

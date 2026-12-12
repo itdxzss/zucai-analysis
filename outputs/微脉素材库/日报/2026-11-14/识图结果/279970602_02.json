@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "279970602_02",
+    "group": "廊坊李姑娘",
+    "series": "进球数",
+    "path": "原图/2026-11-14/279970602_02.jpg",
+    "title": "廊坊李姑娘，红日",
+    "post_id": "279970602",
+    "received": null,
+    "published": "2026-11-14 18:11",
+    "sha256": "b58f8c07719d6d8eb443bea261c08037b97bb46001e4cc9b9fedd572c1028b5c",
+    "duplicate_of": null,
+    "header": "流誼尖注与酸询",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "廊坊李姑娘",
+      "series": "进球数",
+      "sport": "足球",
+      "raw": "016 2、3球",
+      "legs": [
+        {
+          "number": "016",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1830,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279970602_02",
+      "images": [
+        "279970602_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 18:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "流誼尖注与酸询",
+    "today": [
+      "11.14日 | 6016场2.3球 | 1000 | 1830 | 李姑娘"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "6016场2.3球",
+      "legs": [
+        {
+          "number": "016",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2.3球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1830.0,
+      "odds": null,
+      "printed": "李姑娘",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "b58f8c07719d6d8eb443bea261c08037b97bb46001e4cc9b9fedd572c1028b5c",
+    "plans": [
+      {
+        "group": "廊坊李姑娘",
+        "series": "进球数",
+        "sport": "足球",
+        "raw": "016 2、3球",
+        "legs": [
+          {
+            "number": "016",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1830,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

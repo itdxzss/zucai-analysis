@@ -1,0 +1,98 @@
+{
+  "image": {
+    "id": "280043213_03",
+    "group": "巴萨俱乐部团队",
+    "series": "篮球",
+    "path": "原图/2026-11-14/280043213_03.jpg",
+    "title": "巴萨",
+    "post_id": "280043213",
+    "received": null,
+    "published": "2026-11-14 21:40",
+    "sha256": "59fcdf2c459c2f435556a158e9bf02f495aca42d000c04c0129d8c3db103203b",
+    "duplicate_of": null,
+    "header": "巴萨具乐部团队！ | 蓝球3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "巴萨具乐部团队！ | 蓝球3.0",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "59fcdf2c459c2f435556a158e9bf02f495aca42d000c04c0129d8c3db103203b",
+    "plans": [],
+    "basketball": {
+      "group": "巴萨俱乐部团队",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "310 小233.5 + 311 大230.5",
+      "legs": [
+        {
+          "number": "310",
+          "selection": "小233.5"
+        },
+        {
+          "number": "311",
+          "selection": "大230.5"
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 2960,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "3.0"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "巴萨俱乐部团队",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "310 小233.5 + 311 大230.5",
+    "legs": [
+      {
+        "number": "310",
+        "selection": "小233.5",
+        "mid": 2042795,
+        "score": "116:108",
+        "checked_lines": [
+          233.5
+        ],
+        "verdict": "命中"
+      },
+      {
+        "number": "311",
+        "selection": "大230.5",
+        "mid": 2042796,
+        "score": "117:127",
+        "checked_lines": [
+          230.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": null,
+    "shown_amount": 2960,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "3.0",
+    "id": "basket-280043213_03",
+    "image_id": "280043213_03",
+    "images": [
+      "280043213_03"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-14",
+    "published": "2026-11-14 21:40",
+    "first_kickoff": "2026-11-15 08:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "命中"
+  }
+}

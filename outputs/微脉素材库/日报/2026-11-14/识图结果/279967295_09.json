@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "279967295_09",
+    "group": "MVP",
+    "series": "篮球",
+    "path": "原图/2026-11-14/279967295_09.png",
+    "title": "长红235+三体+MVP+鸿运蚊子 水自流篮球\n 土里鳖半全 鸿运 焱帝",
+    "post_id": "279967295",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "19486fa6e1461c8c2ffcb6f72f49c92e0332ff8f01c801a9ccd5b8199a810353",
+    "duplicate_of": null,
+    "header": "MVP篮球3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "MVP篮球3.0",
+    "today": [
+      "11月14日 | 310小分233.5 | 311大分230.5 | 1000 | 2960 | MVP"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "19486fa6e1461c8c2ffcb6f72f49c92e0332ff8f01c801a9ccd5b8199a810353",
+    "plans": [],
+    "basketball": {
+      "group": "MVP",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "310 小233.5 + 311 大230.5",
+      "legs": [
+        {
+          "number": "310",
+          "selection": "小233.5"
+        },
+        {
+          "number": "311",
+          "selection": "大230.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2960,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "3.0"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "MVP",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "310 小233.5 + 311 大230.5",
+    "legs": [
+      {
+        "number": "310",
+        "selection": "小233.5",
+        "mid": 2042795,
+        "score": "116:108",
+        "checked_lines": [
+          233.5
+        ],
+        "verdict": "命中"
+      },
+      {
+        "number": "311",
+        "selection": "大230.5",
+        "mid": 2042796,
+        "score": "117:127",
+        "checked_lines": [
+          230.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2960,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "3.0",
+    "id": "basket-279967295_09",
+    "image_id": "279967295_09",
+    "images": [
+      "279967295_09"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-14",
+    "published": "2026-11-14 15:49",
+    "first_kickoff": "2026-11-15 08:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "命中"
+  }
+}

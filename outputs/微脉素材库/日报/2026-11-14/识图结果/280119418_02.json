@@ -1,0 +1,55 @@
+{
+  "image": {
+    "id": "280119418_02",
+    "group": "竞胜",
+    "series": "篮球",
+    "path": "原图/2026-11-14/280119418_02.jpg",
+    "title": "竞胜体育更新！",
+    "post_id": "280119418",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "0411f041b625e94db903c24e8c01b26ad96a84e13d60ca8f23529f4eede5f814",
+    "duplicate_of": null,
+    "header": "1.周六311达拉斯独行侠VS克利夫兰骑士",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球重复",
+  "vision": {
+    "header": "1.周六311达拉斯独行侠VS克利夫兰骑士",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0411f041b625e94db903c24e8c01b26ad96a84e13d60ca8f23529f4eede5f814",
+    "plans": [],
+    "ticket_of": "280119418_01",
+    "basketball": {
+      "group": "竞胜",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "311 让负-4.5 + 312 让负+4.5",
+      "legs": [
+        {
+          "number": "311",
+          "selection": "让负-4.5"
+        },
+        {
+          "number": "312",
+          "selection": "让负+4.5"
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 272,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "ticket_of": "280119418_01",
+      "subseries": "3.0"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "reference": "280119418_01"
+}

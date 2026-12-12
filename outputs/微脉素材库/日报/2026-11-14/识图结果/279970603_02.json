@@ -1,0 +1,73 @@
+{
+  "image": {
+    "id": "279970603_02",
+    "group": "浩哥",
+    "series": "自购",
+    "path": "原图/2026-11-14/279970603_02.jpg",
+    "title": "颖宝半场，浩哥",
+    "post_id": "279970603",
+    "received": null,
+    "published": "2026-11-14 18:11",
+    "sha256": "ec58f9a53888a9aa57bb802e6434108fdea5ba24a0024a8bb2ec5f7112296cc4",
+    "duplicate_of": null,
+    "header": "休彩： | 今子",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "休彩： | 今子",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ec58f9a53888a9aa57bb802e6434108fdea5ba24a0024a8bb2ec5f7112296cc4",
+    "plans": [
+      {
+        "group": "浩哥",
+        "series": "自购",
+        "sport": "足球",
+        "raw": "004 胜 + 014 胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "014",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 190,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "ticket_of": "279970603_01",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "279970603_01",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "279970603_01"
+}

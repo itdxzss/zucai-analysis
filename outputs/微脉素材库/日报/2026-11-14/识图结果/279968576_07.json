@@ -1,0 +1,144 @@
+{
+  "image": {
+    "id": "279968576_07",
+    "group": "大象",
+    "series": "10.0",
+    "path": "原图/2026-11-14/279968576_07.jpg",
+    "title": "大象",
+    "post_id": "279968576",
+    "received": null,
+    "published": "2026-11-14 16:50",
+    "sha256": "35d6372a2f5ed8643e1256d4e1140dda64f34977e01a7a5b884f70b4461b8318",
+    "duplicate_of": null,
+    "header": "大象",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大象",
+      "series": "10.0",
+      "sport": "足球",
+      "raw": "006 2球 + 015 2球",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "015",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 975,
+      "odds": null,
+      "note": "汇总的975与另图实票930不同，选择完全相同。",
+      "printed": null,
+      "unclear": [],
+      "id": "279968576_07",
+      "images": [
+        "279968576_07",
+        "279968576_08"
+      ],
+      "received": null,
+      "published": "2026-11-14 16:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "quotes": [
+        {
+          "id": "279968576_07",
+          "published": "2026-11-14 16:50",
+          "shown_stake": null,
+          "shown_amount": 975,
+          "odds": null
+        },
+        {
+          "id": "279968576_08",
+          "published": "2026-11-14 16:50",
+          "shown_stake": 100,
+          "shown_amount": 930,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大象",
+    "today": [
+      "11月14日 周六 | 006场2球 | 015场 | 2球 | 975 | 大象要收米"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "35d6372a2f5ed8643e1256d4e1140dda64f34977e01a7a5b884f70b4461b8318",
+    "plans": [
+      {
+        "group": "大象",
+        "series": "10.0",
+        "sport": "足球",
+        "raw": "006 2球 + 015 2球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "015",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 975,
+        "odds": null,
+        "note": "汇总的975与另图实票930不同，选择完全相同。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

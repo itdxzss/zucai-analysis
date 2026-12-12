@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280126178_01",
+    "group": "女主角",
+    "series": "3.0",
+    "path": "原图/2026-11-14/280126178_01.jpg",
+    "title": "老凤祥女主角，以此为准",
+    "post_id": "280126178",
+    "received": null,
+    "published": "2026-11-14 19:44",
+    "sha256": "2732cf237aad014b5b6146bdd643b876183bd9fdefda2a5741c2e980f59950e2",
+    "duplicate_of": null,
+    "header": "0.44 | 1000 | 5600",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "女主角",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "011 双平 + 012 胜胜",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "012",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": null,
+      "note": "原表01有歧义，19:44更正为011双平、012胜胜。更正贴没有新金额，未用旧表推算。",
+      "printed": null,
+      "unclear": [],
+      "id": "280126178_01",
+      "images": [
+        "280126178_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 19:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "replaces": "279971744_02"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "0.44 | 1000 | 5600",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2732cf237aad014b5b6146bdd643b876183bd9fdefda2a5741c2e980f59950e2",
+    "plans": [
+      {
+        "group": "女主角",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "011 双平 + 012 胜胜",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "012",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": null,
+        "note": "原表01有歧义，19:44更正为011双平、012胜胜。更正贴没有新金额，未用旧表推算。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "replaces": "279971744_02",
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

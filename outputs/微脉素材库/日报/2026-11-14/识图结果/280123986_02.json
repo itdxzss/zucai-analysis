@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280123986_02",
+    "group": "杰哥球探",
+    "series": "内部2串1推荐",
+    "path": "原图/2026-11-14/280123986_02.jpg",
+    "title": "武杰，专业抄底",
+    "post_id": "280123986",
+    "received": null,
+    "published": "2026-11-14 17:44",
+    "sha256": "61a2754783549c2a26c8dca20e08d8c500550bb2e1336696e2fd600a75c3a37a",
+    "duplicate_of": null,
+    "header": "𡘙哥 | 球茶",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "杰哥球探",
+      "series": "内部2串1推荐",
+      "sport": "足球",
+      "raw": "006 双平 + 010 胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2082,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280123986_02",
+      "images": [
+        "280123986_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 17:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "𡘙哥 | 球茶",
+    "today": [
+      "11月14号 | 006双平 010胜 | 1000 | 2082 | 祝红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "61a2754783549c2a26c8dca20e08d8c500550bb2e1336696e2fd600a75c3a37a",
+    "plans": [
+      {
+        "group": "杰哥球探",
+        "series": "内部2串1推荐",
+        "sport": "足球",
+        "raw": "006 双平 + 010 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2082,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

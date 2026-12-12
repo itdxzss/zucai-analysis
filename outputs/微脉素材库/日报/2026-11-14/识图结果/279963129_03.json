@@ -1,0 +1,101 @@
+{
+  "image": {
+    "id": "279963129_03",
+    "group": "小目标",
+    "series": "单关半全场",
+    "path": "原图/2026-11-14/279963129_03.jpg",
+    "title": "雷神，小目标",
+    "post_id": "279963129",
+    "received": null,
+    "published": "2026-11-14 12:30",
+    "sha256": "9c119929cda8a29727901e9964a0ccd1454329fec1e2971a40012423dd35c23e",
+    "duplicate_of": null,
+    "header": "小目标",
+    "confirmed": true,
+    "reported_series": [
+      "二串一"
+    ]
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小目标",
+      "series": "单关半全场",
+      "sport": "足球",
+      "raw": "008 平胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "平胜",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 520,
+      "odds": null,
+      "note": "原表本期只有008平胜，按当期单关另列。",
+      "printed": null,
+      "unclear": [],
+      "id": "279963129_03",
+      "images": [
+        "279963129_03"
+      ],
+      "received": null,
+      "published": "2026-11-14 12:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "小目标",
+    "today": [
+      "11月14日 | 6008平胜（半全场） | 100 | 520"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "9c119929cda8a29727901e9964a0ccd1454329fec1e2971a40012423dd35c23e",
+    "plans": [
+      {
+        "group": "小目标",
+        "series": "单关半全场",
+        "sport": "足球",
+        "raw": "008 平胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 520,
+        "odds": null,
+        "note": "原表本期只有008平胜，按当期单关另列。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "reported_series": [
+      "二串一"
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

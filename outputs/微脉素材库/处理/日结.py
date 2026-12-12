@@ -37,6 +37,7 @@ def verify(day):
         raise SystemExit("该日尚未完成识图和对账，保留进度")
     files = [folder / n for n in ("清单.csv", "识图复核.csv", "逐单核对.csv", "重发核对.csv", "待人工.csv", "每日小结.md")]
     files.append(receipt)
+    if day > DAY:files.append(folder/'前日逐单核对.csv')
     extra=("已跳过.csv","汇总逐项查重.csv","扫盘分场.csv","实票查重.csv","原待核逐图处理.csv","篮球核对.csv")
     files.extend(folder/n for n in extra)
     ball=OBS/"篮球记录"/(day+".json")

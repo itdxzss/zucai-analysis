@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "279971744_07",
+    "group": "小新",
+    "series": "10.0",
+    "path": "原图/2026-11-14/279971744_07.jpg",
+    "title": "老凤祥，女主角，小新",
+    "post_id": "279971744",
+    "received": null,
+    "published": "2026-11-14 19:03",
+    "sha256": "40c96a5e435d885e0d2ec3c42a036ba3afe77050f846bec8c562c8176121fd74",
+    "duplicate_of": null,
+    "header": "小新10.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小新",
+      "series": "10.0",
+      "sport": "足球",
+      "raw": "014 平 + 009 平",
+      "legs": [
+        {
+          "number": "014",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 18095,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279971744_07",
+      "images": [
+        "279971744_07"
+      ],
+      "received": null,
+      "published": "2026-11-14 19:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "小新10.0",
+    "today": [
+      "11/14 | 1000 | 18095"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "40c96a5e435d885e0d2ec3c42a036ba3afe77050f846bec8c562c8176121fd74",
+    "plans": [
+      {
+        "group": "小新",
+        "series": "10.0",
+        "sport": "足球",
+        "raw": "014 平 + 009 平",
+        "legs": [
+          {
+            "number": "014",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 18095,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280118007_01",
+    "group": "稳中",
+    "series": "半全场",
+    "path": "原图/2026-11-14/280118007_01.jpg",
+    "title": "稳中，相遇，五月花",
+    "post_id": "280118007",
+    "received": null,
+    "published": "2026-11-14 14:33",
+    "sha256": "69b17da108ece30114d21c43fe104498c00730a3de7466b2675fa182c051170b",
+    "duplicate_of": null,
+    "header": "y. | 000半肚 | 1000 | 4/20",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "稳中",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "006 平负",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "平负",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4750,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280118007_01",
+      "images": [
+        "280118007_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 14:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "y. | 000半肚 | 1000 | 4/20",
+    "today": [
+      "11.14 | 006平负 | 1000 | 4750 | 穆中球堆"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006平负",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4750.0,
+      "odds": null,
+      "printed": "穆中球堆",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "69b17da108ece30114d21c43fe104498c00730a3de7466b2675fa182c051170b",
+    "plans": [
+      {
+        "group": "稳中",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "006 平负",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平负",
+            "main": [
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4750,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

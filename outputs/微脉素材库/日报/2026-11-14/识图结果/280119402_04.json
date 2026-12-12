@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280119402_04",
+    "group": "柠檬",
+    "series": "柠檬",
+    "path": "原图/2026-11-14/280119402_04.jpg",
+    "title": "柠檬",
+    "post_id": "280119402",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "f5d8f587c4e66dc7f3b8e85bf100aed4cd6dc164366ef8ec7b57afcb225cfc01",
+    "duplicate_of": null,
+    "header": "柠檬",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "柠檬",
+      "series": "柠檬",
+      "sport": "足球",
+      "raw": "011 2、3球",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1768,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280119402_04",
+      "images": [
+        "280119402_04"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "柠檬",
+    "today": [
+      "11.14 | 011/2.3球 | 1000 | 1768"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "011/2.3球",
+      "legs": [
+        {
+          "number": "011",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2.3球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1768.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "f5d8f587c4e66dc7f3b8e85bf100aed4cd6dc164366ef8ec7b57afcb225cfc01",
+    "plans": [
+      {
+        "group": "柠檬",
+        "series": "柠檬",
+        "sport": "足球",
+        "raw": "011 2、3球",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1768,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

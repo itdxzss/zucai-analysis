@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280124731_01",
+    "group": "多宝",
+    "series": "二串一",
+    "path": "原图/2026-11-14/280124731_01.jpg",
+    "title": "多宝，南枝，青衣",
+    "post_id": "280124731",
+    "received": null,
+    "published": "2026-11-14 18:11",
+    "sha256": "7cff6bb7ce10aa62bcf614bde02e202d1ec6e2762ba9f9d3073e9c12707534a8",
+    "duplicate_of": null,
+    "header": "正球3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "多宝",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "004 让胜 + 007 胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2805,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280124731_01",
+      "images": [
+        "280124731_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 18:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "正球3.0",
+    "today": [
+      "11月14日 | 004i：胜007胜 | 1000 | 2805 | 要中奖了"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7cff6bb7ce10aa62bcf614bde02e202d1ec6e2762ba9f9d3073e9c12707534a8",
+    "plans": [
+      {
+        "group": "多宝",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "004 让胜 + 007 胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2805,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

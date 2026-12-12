@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280037865_06",
+    "group": "扫地僧",
+    "series": "足球",
+    "path": "原图/2026-11-14/280037865_06.jpg",
+    "title": "毒液，富贵，前程似锦，扫地僧",
+    "post_id": "280037865",
+    "received": null,
+    "published": "2026-11-14 17:31",
+    "sha256": "ecde69c4a59dbb7c2f8bc0c0f4daecec82c0f7fad0a84be80d517d0634dce6c3",
+    "duplicate_of": null,
+    "header": "扫地僧 | 足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "扫地僧",
+      "series": "足球",
+      "sport": "足球",
+      "raw": "006 负 + 007 胜胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3330,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280037865_06",
+      "images": [
+        "280037865_06"
+      ],
+      "received": null,
+      "published": "2026-11-14 17:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "扫地僧 | 足球",
+    "today": [
+      "11月14日 | 006负 007胜胜 | 1000 | 3330 | 收米"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006负007胜胜",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3330.0,
+      "odds": null,
+      "printed": "收米",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "ecde69c4a59dbb7c2f8bc0c0f4daecec82c0f7fad0a84be80d517d0634dce6c3",
+    "plans": [
+      {
+        "group": "扫地僧",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "006 负 + 007 胜胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3330,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

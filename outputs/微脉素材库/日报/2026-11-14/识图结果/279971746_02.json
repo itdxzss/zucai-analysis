@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "279971746_02",
+    "group": "和信",
+    "series": "抄底4.0-5.0",
+    "path": "原图/2026-11-14/279971746_02.jpg",
+    "title": "和信",
+    "post_id": "279971746",
+    "received": null,
+    "published": "2026-11-14 19:03",
+    "sha256": "bc31d20ab5cf86602d1383256ed83bff6ad539cf828a0b21696b7b5ef9cf7240",
+    "duplicate_of": null,
+    "header": "和信抄底 | （4.0-5.0） | 8信",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "和信",
+      "series": "抄底4.0-5.0",
+      "sport": "足球",
+      "raw": "012 让平 + 016 负",
+      "legs": [
+        {
+          "number": "012",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "016",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4220,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279971746_02",
+      "images": [
+        "279971746_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 19:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "和信抄底 | （4.0-5.0） | 8信",
+    "today": [
+      "11月14日 | 012让平016负 | 1000 | 4220 | 原单间隔15期 | 要收"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "012让平016负",
+      "legs": [
+        {
+          "number": "012",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "016",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4220.0,
+      "odds": null,
+      "printed": "原单间隔15期要收",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "bc31d20ab5cf86602d1383256ed83bff6ad539cf828a0b21696b7b5ef9cf7240",
+    "plans": [
+      {
+        "group": "和信",
+        "series": "抄底4.0-5.0",
+        "sport": "足球",
+        "raw": "012 让平 + 016 负",
+        "legs": [
+          {
+            "number": "012",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "016",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4220,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "image": {
+    "id": "280036551_04",
+    "group": "狼图腾",
+    "series": "3.0",
+    "path": "原图/2026-11-14/280036551_04.jpg",
+    "title": "狼图腾",
+    "post_id": "280036551",
+    "received": null,
+    "published": "2026-11-14 16:12",
+    "sha256": "4d07d497feb3e713c4ad9db9eb2b8c6cdd894cac7499e7e1173879d11b3a1567",
+    "duplicate_of": null,
+    "header": "狼图腾 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "狼图腾",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "008 胜 + 015 胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "015",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3460,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280036551_04-2",
+      "images": [
+        "280036551_04"
+      ],
+      "received": null,
+      "published": "2026-11-14 16:12",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "狼图腾 | 3.0",
+    "today": [
+      "11.14 | 001 2球 | 1000 | 3500 | 狼图腾",
+      "11.14 | 008胜 015胜 | 1000 | 3460"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4d07d497feb3e713c4ad9db9eb2b8c6cdd894cac7499e7e1173879d11b3a1567",
+    "plans": [
+      {
+        "group": "狼图腾",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "001 2球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3500,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "狼图腾",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "008 胜 + 015 胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "015",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3460,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280032612_03"
+}

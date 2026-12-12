@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280039854_03",
+    "group": "情人",
+    "series": "二串一",
+    "path": "原图/2026-11-14/280039854_03.jpg",
+    "title": "金蟾，桂花酿，情人",
+    "post_id": "280039854",
+    "received": null,
+    "published": "2026-11-14 19:44",
+    "sha256": "2da4610bbb2c0d5df70e56967f021b8d3d667b77adad7d2b69e1507b664530d4",
+    "duplicate_of": null,
+    "header": "人",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "情人",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "006 负 + 015 胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "015",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4100,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280039854_03",
+      "images": [
+        "280039854_03"
+      ],
+      "received": null,
+      "published": "2026-11-14 19:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "人",
+    "today": [
+      "11月14日 | 006负015胜 | 1000 | 4100 | 情人"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006负015胜",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "015",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4100.0,
+      "odds": null,
+      "printed": "情人",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "2da4610bbb2c0d5df70e56967f021b8d3d667b77adad7d2b69e1507b664530d4",
+    "plans": [
+      {
+        "group": "情人",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "006 负 + 015 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "015",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4100,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

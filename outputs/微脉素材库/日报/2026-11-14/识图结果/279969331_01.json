@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "279969331_01",
+    "group": "许指导",
+    "series": "篮球",
+    "path": "原图/2026-11-14/279969331_01.jpg",
+    "title": "许指导篮球",
+    "post_id": "279969331",
+    "received": null,
+    "published": "2026-11-14 17:31",
+    "sha256": "eb9dc6ef6462e8c764ade64ada9bd24944ac72d604ac07163e7904b438ba6767",
+    "duplicate_of": null,
+    "header": "许指子篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "许指子篮球",
+    "today": [
+      "11月14日 | 311让胜（-4.5）313让胜（-6.5） | 2.89 | 许指导"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "eb9dc6ef6462e8c764ade64ada9bd24944ac72d604ac07163e7904b438ba6767",
+    "plans": [],
+    "basketball": {
+      "group": "许指导",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "311 让胜-4.5 + 313 让胜-6.5",
+      "legs": [
+        {
+          "number": "311",
+          "selection": "让胜-4.5"
+        },
+        {
+          "number": "313",
+          "selection": "让胜-6.5"
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 2.89,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "混合"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "许指导",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "311 让胜-4.5 + 313 让胜-6.5",
+    "legs": [
+      {
+        "number": "311",
+        "selection": "让胜-4.5",
+        "mid": 2042796,
+        "score": "117:127",
+        "checked_lines": [
+          -4.5
+        ],
+        "verdict": "命中"
+      },
+      {
+        "number": "313",
+        "selection": "让胜-6.5",
+        "mid": 2042798,
+        "score": "110:129",
+        "checked_lines": [
+          -6.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": null,
+    "shown_amount": null,
+    "odds": 2.89,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "混合",
+    "id": "basket-279969331_01",
+    "image_id": "279969331_01",
+    "images": [
+      "279969331_01"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-14",
+    "published": "2026-11-14 17:31",
+    "first_kickoff": "2026-11-15 08:30",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "命中"
+  }
+}

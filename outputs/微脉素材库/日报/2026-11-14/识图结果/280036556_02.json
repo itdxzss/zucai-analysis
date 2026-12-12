@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280036556_02",
+    "group": "米兰",
+    "series": "专业抄底3.0（1）",
+    "path": "原图/2026-11-14/280036556_02.jpg",
+    "title": "米兰",
+    "post_id": "280036556",
+    "received": null,
+    "published": "2026-11-14 16:12",
+    "sha256": "5559d317bc09592b04c301a46a68b5fd33aa60fca07c588f1ecd543129f9c7e6",
+    "duplicate_of": null,
+    "header": "米兰专业抄底3.0（1）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "米兰",
+      "series": "专业抄底3.0（1）",
+      "sport": "足球",
+      "raw": "009 胜 + 016 让负",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "016",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 3420,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280036556_02",
+      "images": [
+        "280036556_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 16:12",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "米兰专业抄底3.0（1）",
+    "today": [
+      "11月14日 | 009胜016让负 | 3420 | 原单黑14 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "5559d317bc09592b04c301a46a68b5fd33aa60fca07c588f1ecd543129f9c7e6",
+    "plans": [
+      {
+        "group": "米兰",
+        "series": "专业抄底3.0（1）",
+        "sport": "足球",
+        "raw": "009 胜 + 016 让负",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "016",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 3420,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

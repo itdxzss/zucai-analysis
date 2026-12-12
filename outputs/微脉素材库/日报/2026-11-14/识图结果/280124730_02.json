@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280124730_02",
+    "group": "传奇",
+    "series": "足球推荐3.0",
+    "path": "原图/2026-11-14/280124730_02.jpg",
+    "title": "传奇，京诚",
+    "post_id": "280124730",
+    "received": null,
+    "published": "2026-11-14 18:11",
+    "sha256": "5f3db9e3ff11ec2e99a34733ee00ba7f65b19c4062ce239ed51a5b1519575014",
+    "duplicate_of": null,
+    "header": "传奇足球推荐3.0 | 视频号：传奇单关篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "传奇",
+      "series": "足球推荐3.0",
+      "sport": "足球",
+      "raw": "004 胜 + 008 3、4球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2700,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280124730_02",
+      "images": [
+        "280124730_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 18:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "传奇足球推荐3.0 | 视频号：传奇单关篮球",
+    "today": [
+      "11.14 | 004胜+008 | 34球 | 1000 | 2700 | 传奇"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "5f3db9e3ff11ec2e99a34733ee00ba7f65b19c4062ce239ed51a5b1519575014",
+    "plans": [
+      {
+        "group": "传奇",
+        "series": "足球推荐3.0",
+        "sport": "足球",
+        "raw": "004 胜 + 008 3、4球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2700,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

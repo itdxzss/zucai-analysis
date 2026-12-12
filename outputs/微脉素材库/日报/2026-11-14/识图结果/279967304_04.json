@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "279967304_04",
+    "group": "老崔",
+    "series": "低赔预测",
+    "path": "原图/2026-11-14/279967304_04.png",
+    "title": "老崔扫盘系列更新",
+    "post_id": "279967304",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "c52edf7e484c5e1d7563defe8d00b5f724cd9fbdeb8cd5815fe0cbf322747407",
+    "duplicate_of": null,
+    "header": "1960-00",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "老崔",
+      "series": "低赔预测",
+      "sport": "足球",
+      "raw": "010 胜胜 + 012 胜",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "012",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2320,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279967304_04",
+      "images": [
+        "279967304_04"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "1960-00",
+    "today": [
+      "11月14日 | 010胜胜+012胜 | 1000 | 2320 | 待吃肉"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "010胜胜+012胜",
+      "legs": [
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        },
+        {
+          "number": "012",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2320.0,
+      "odds": null,
+      "printed": "待吃肉",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "c52edf7e484c5e1d7563defe8d00b5f724cd9fbdeb8cd5815fe0cbf322747407",
+    "plans": [
+      {
+        "group": "老崔",
+        "series": "低赔预测",
+        "sport": "足球",
+        "raw": "010 胜胜 + 012 胜",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "012",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2320,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

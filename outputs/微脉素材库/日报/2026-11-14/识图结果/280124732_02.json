@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280124732_02",
+    "group": "任姓小姐姐",
+    "series": "10.0高赔",
+    "path": "原图/2026-11-14/280124732_02.jpg",
+    "title": "任姓小姐姐",
+    "post_id": "280124732",
+    "received": null,
+    "published": "2026-11-14 18:11",
+    "sha256": "01644e975c843c701bee917c6607ea2380da5ccc08387aa47d135ec2784d2e25",
+    "duplicate_of": null,
+    "header": "任姓小姐姐-10.0高赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "任姓小姐姐",
+      "series": "10.0高赔",
+      "sport": "足球",
+      "raw": "012 让平 + 016 让平",
+      "legs": [
+        {
+          "number": "012",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "016",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 11720,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280124732_02",
+      "images": [
+        "280124732_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 18:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "任姓小姐姐-10.0高赔",
+    "today": [
+      "11月14日 | 012让平 016让平 | 11720"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "01644e975c843c701bee917c6607ea2380da5ccc08387aa47d135ec2784d2e25",
+    "plans": [
+      {
+        "group": "任姓小姐姐",
+        "series": "10.0高赔",
+        "sport": "足球",
+        "raw": "012 让平 + 016 让平",
+        "legs": [
+          {
+            "number": "012",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "016",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 11720,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

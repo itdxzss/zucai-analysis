@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "279967286_02",
+    "group": "百灵鸟",
+    "series": "双球",
+    "path": "原图/2026-11-14/279967286_02.jpg",
+    "title": "百灵鸟，胜利",
+    "post_id": "279967286",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "1ad8d97273a9d7378861412fdd1e09cf9a905b673b6d434cfd98687f12374b21",
+    "duplicate_of": null,
+    "header": "百灵鸟双球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "百灵鸟",
+      "series": "双球",
+      "sport": "足球",
+      "raw": "005 3、4球",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1890,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279967286_02",
+      "images": [
+        "279967286_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "百灵鸟双球",
+    "today": [
+      "11月14日 | 005/34球 | 1000 | 1890"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005/34球",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "34球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1890.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "1ad8d97273a9d7378861412fdd1e09cf9a905b673b6d434cfd98687f12374b21",
+    "plans": [
+      {
+        "group": "百灵鸟",
+        "series": "双球",
+        "sport": "足球",
+        "raw": "005 3、4球",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1890,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

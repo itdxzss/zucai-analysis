@@ -240,13 +240,23 @@ def project(day,files,prior):
                 if amounts:
                     p['amount_notes']=amounts
                     record['amount_notes']=amounts
+                late=[msg for msg in checks if msg.endswith('发布时间未早于开球')]
+                if late and decision.get('archive_late'):
+                    p['timing_notes']=late
+                    checks=[msg for msg in checks if msg not in late]
                 checks=[msg for msg in checks if msg not in amounts]
             reasons+=checks
             if re.search('更正|改推|改单|作废|以此为准',r['标题']+p['raw']):
                 other=(decision or {}).get('same_as')
                 compare=fixed.get(other,{}).get('plans',[])
                 pair,conflict=merge([p,*[dict(x,id=other,images=[other]) for x in compare]],{n:m['mid'] for n,m in matches.items()}) if not reasons else ([],[])
-                if len(compare)!=1 or len(pair)!=1 or conflict:reasons.append('修订说明待核')
+                if len(compare)!=1 or len(pair)!=1 or conflict:
+                    old=(decision or {}).get('replaces')
+                    if old and old in records and fixed.get(old,{}).get('superseded_by')==k and not compare and not fixed[old]['plans']:
+                        p['replaces']=old
+                    elif not ((decision or {}).get('revision_other_source') and decision['revision_other_source']!=p['group']
+                              and decision['revision_other_source'] in r['标题'] and p['group'] in r['标题']):
+                        reasons.append('修订说明待核')
             proposed.append(p)
         record['issues']=sorted(set(reasons))
         if reasons:continue
@@ -282,14 +292,33 @@ def project(day,files,prior):
     reports=REVIEW/(day+'.回报.json')
     if reports.exists():
         originals={p['id']:(d['date'],p) for d in prior for p in d['plans']}
-        for k,v in read(reports).items():
-            old,ref=originals[v['previous']]
+        for key,v in read(reports).items():
+            k=v.get('image_id',key)
             im=images[k]
-            if (im['sha256']!=v['sha256'] or old!=v['previous_day'] or
-                im.get('group') not in (None,ref['group']) or im.get('series') not in (None,ref['series'])):
+            if im['sha256']!=v['sha256'] or v['previous_day']>=day:
+                raise ValueError('回报图片或日期不符 '+k)
+            if v.get('superseded_by'):
+                other=images[v['superseded_by']]
+                if other['published']<im['published']:raise ValueError('回报时间倒置 '+k)
+                continue
+            if v.get('sport')=='篮球':
+                previous_ball=read(OBS/'篮球记录'/(v['previous_day']+'.json'))
+                origin=next(x for x in previous_ball['rows'] if x['id']==v['previous'])
+                if origin['raw']!=v['previous_raw'] or origin['group']!=im.get('group'):
+                    raise ValueError('篮球回报不符 '+k)
+                continue
+            old,ref=originals[v['previous']]
+            reviewed=fixed.get(k,{}).get('reported_series',[])
+            if (old!=v['previous_day'] or im.get('group') not in (None,ref['group']) or
+                (im.get('series') not in (None,ref['series']) and ref['series'] not in reviewed)):
                 raise ValueError('回顾图与原帖冲突 '+k)
-            im.update(group=ref['group'],series=ref['series'])
-            doc['comparison_reports'].append(dict(id='ref-'+k,image_id=k,plan_id=ref['id'],date=old,
+            im.update(group=ref['group'])
+            series={p['series'] for p in fixed.get(k,{}).get('plans',[])}
+            if ref['series'] in reviewed:
+                im['reported_series']=reviewed
+            elif len(series)<2:im['series']=ref['series']
+            elif ref['series'] not in series:raise ValueError('回报栏不符 '+k)
+            doc['comparison_reports'].append(dict(id='ref-'+key,image_id=k,plan_id=ref['id'],date=old,
                 series=ref['series'],group=ref['group'],plan=v['previous_raw'],amount=v['shown_amount'],
                 result_printed=v['printed'],sweep_grade=v.get('self_grade')))
     check_doc(doc,set())
@@ -330,6 +359,8 @@ def run(day,prepare=False,online=False):
         if [d['date'] for d in prior]!=dates:raise ValueError('需按日期依次处理')
         official(dates,online)
         update()
+        import 前日核对
+        前日核对.compare(prior[-1],day,files,REVIEW/(day+'.回报.json'),folder,write_csv)
     离线读图.run(day)
     check_review()
     doc,records,known,prior_series=project(day,files,prior)
@@ -355,14 +386,25 @@ def run(day,prepare=False,online=False):
     write_csv(folder/'已跳过.csv',header,skipped)
     write_csv(folder/'识图复核.csv',header,audit)
     dup=[]
+    # 每行对应一份重复选号。一张图既可能重列早场，也可能增加晚场。
+    baskets=[r['basketball'] for r in records.values() if r.get('basketball')]
+    linked=set()
+    for p in doc['plans']+baskets:
+        orig=records[p['images'][0]]['image']
+        for k in p['images'][1:]:
+            r=records[k]
+            curr=r['image']
+            same=orig['sha256']==curr['sha256']
+            status='同图另有新增' if r['accepted'] else '原图重复' if same else '换图同选'
+            dup.append([orig['id'],orig['published'],orig['title'],k,curr['published'],curr['title'],
+                        status,p['group'],p.get('subseries',p['series']),p['raw'],'是' if same else '否'])
+            linked.add(k)
     for k,r in records.items():
-        if not r.get('reference') or not isinstance(r['reference'],str):continue
+        if k in linked or not isinstance(r.get('reference'),str):continue
         orig=records[r['reference']]['image']
         curr=r['image']
         dup.append([orig['id'],orig['published'],orig['title'],k,curr['published'],curr['title'],
                     r['status'],orig.get('group'),orig.get('series'),
-                    ' / '.join(p['raw'] for p in records[orig['id']]['accepted']) or
-                    records[orig['id']].get('basketball',{}).get('raw') or
                     records[orig['id']].get('review',{}).get('sweep',{}).get('group',''),
                     '是' if orig['sha256']==curr['sha256'] else '否'])
     write_csv(folder/'重发核对.csv',['首图','首次发帖','首帖标题','重发图','重发时间','重发标题','识别','家','系列','选号','同一文件'],dup)
@@ -370,9 +412,10 @@ def run(day,prepare=False,online=False):
     official([day],online)
     update()
     report_results(doc,folder,known,prior_series)
-    forwarded=sum(isinstance(r.get('reference'),str) for r in records.values())
+    forwarded=len({line[3] for line in dup})
+    mixed=sum(bool(records[key]['accepted']) for key in {line[3] for line in dup})
     text=(f"{day}　{len({r['帖子编号'] for r in rows})} 帖，{len(files)} 张图，足球 {len(doc['plans'])} 单，篮球已核 {ball} 单，"
-          f"重复图 {forwarded} 张，跳过 {len(skipped)} 张，待核 {len(pending)} 张，历史补采单列。\n")
+          f"{forwarded} 张含重发（其中 {mixed} 张另有新单），跳过 {len(skipped)} 张，待核 {len(pending)} 张，历史补采单列。\n")
     save(folder/'每日小结.md',text.encode())
     print(text)
 

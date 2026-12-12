@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280041442_02",
+    "group": "当家的",
+    "series": "篮球",
+    "path": "原图/2026-11-14/280041442_02.jpg",
+    "title": "当家的，狂人",
+    "post_id": "280041442",
+    "received": null,
+    "published": "2026-11-14 20:26",
+    "sha256": "f8604e144bb101e080bf73d9a3fd15f4034929c286b316a95a44caf9828d277e",
+    "duplicate_of": null,
+    "header": "OADNG",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "OADNG",
+    "today": [
+      "11月14日 | 313 （228.5） 小分 | 314 （237.5）大分 | 1000 | 2890 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f8604e144bb101e080bf73d9a3fd15f4034929c286b316a95a44caf9828d277e",
+    "plans": [],
+    "basketball": {
+      "group": "当家的",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "313 小228.5 + 314 大237.5",
+      "legs": [
+        {
+          "number": "313",
+          "selection": "小228.5"
+        },
+        {
+          "number": "314",
+          "selection": "大237.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2890,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "大小分"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "当家的",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "313 小228.5 + 314 大237.5",
+    "legs": [
+      {
+        "number": "313",
+        "selection": "小228.5",
+        "mid": 2042798,
+        "score": "110:129",
+        "checked_lines": [
+          228.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "314",
+        "selection": "大237.5",
+        "mid": 2042799,
+        "score": "117:106",
+        "checked_lines": [
+          237.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2890,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "大小分",
+    "id": "basket-280041442_02",
+    "image_id": "280041442_02",
+    "images": [
+      "280041442_02"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-14",
+    "published": "2026-11-14 20:26",
+    "first_kickoff": "2026-11-15 09:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

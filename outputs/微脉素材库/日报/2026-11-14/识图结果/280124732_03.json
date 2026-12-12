@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280124732_03",
+    "group": "任姓小姐姐",
+    "series": "3.0抄底",
+    "path": "原图/2026-11-14/280124732_03.jpg",
+    "title": "任姓小姐姐",
+    "post_id": "280124732",
+    "received": null,
+    "published": "2026-11-14 18:11",
+    "sha256": "004373b003ad5e50e55fdaac152273f184132ac9774f9a5a500228be74e49743",
+    "duplicate_of": null,
+    "header": "任",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "任姓小姐姐",
+      "series": "3.0抄底",
+      "sport": "足球",
+      "raw": "005 3、4球 + 009 让负",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 3263,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280124732_03",
+      "images": [
+        "280124732_03"
+      ],
+      "received": null,
+      "published": "2026-11-14 18:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "任",
+    "today": [
+      "11月14日 | 005进3.4球009让负 | 3263 | 原单间隔12期"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "004373b003ad5e50e55fdaac152273f184132ac9774f9a5a500228be74e49743",
+    "plans": [
+      {
+        "group": "任姓小姐姐",
+        "series": "3.0抄底",
+        "sport": "足球",
+        "raw": "005 3、4球 + 009 让负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 3263,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

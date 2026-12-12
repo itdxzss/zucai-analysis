@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "279967295_06",
+    "group": "三体",
+    "series": "进球",
+    "path": "原图/2026-11-14/279967295_06.png",
+    "title": "长红235+三体+MVP+鸿运蚊子 水自流篮球\n 土里鳖半全 鸿运 焱帝",
+    "post_id": "279967295",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "8235abd4eb1eb5d515120306464b1d702fac14f982ff069c05e1d21e86439b93",
+    "duplicate_of": null,
+    "header": "三体。进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "三体",
+      "series": "进球",
+      "sport": "足球",
+      "raw": "011 2、3球",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 16900,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279967295_06",
+      "images": [
+        "279967295_06"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "三体。进球",
+    "today": [
+      "11月14日 | 011二三球 | 1.69 | 10000 | 16900 | 长红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "8235abd4eb1eb5d515120306464b1d702fac14f982ff069c05e1d21e86439b93",
+    "plans": [
+      {
+        "group": "三体",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "011 2、3球",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 16900,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

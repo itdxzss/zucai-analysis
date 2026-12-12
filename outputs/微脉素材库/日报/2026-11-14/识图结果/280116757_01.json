@@ -1,0 +1,128 @@
+{
+  "image": {
+    "id": "280116757_01",
+    "group": "武神",
+    "series": "进球",
+    "path": "原图/2026-11-14/280116757_01.jpg",
+    "title": "武神进球",
+    "post_id": "280116757",
+    "received": null,
+    "published": "2026-11-14 12:30",
+    "sha256": "1e16e5e528cdb63f42aac287171ae13da248d901c60531a3e6251a8ed2539951",
+    "duplicate_of": null,
+    "header": "武神进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "武神",
+      "series": "进球",
+      "sport": "足球",
+      "raw": "002 2、3、4球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "2、3、4球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1350,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280116757_01",
+      "images": [
+        "280116757_01",
+        "280126183_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 12:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280116757_01",
+          "published": "2026-11-14 12:30",
+          "shown_stake": 1000,
+          "shown_amount": 1350,
+          "odds": null
+        },
+        {
+          "id": "280126183_01-1",
+          "published": "2026-11-14 19:44",
+          "shown_stake": 1000,
+          "shown_amount": 1350,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "武神进球",
+    "today": [
+      "11月14日 | 002 | 2/3/4球 | 1000 | 1350 | 怼红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "1e16e5e528cdb63f42aac287171ae13da248d901c60531a3e6251a8ed2539951",
+    "plans": [
+      {
+        "group": "武神",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "002 2、3、4球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "2、3、4球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1350,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

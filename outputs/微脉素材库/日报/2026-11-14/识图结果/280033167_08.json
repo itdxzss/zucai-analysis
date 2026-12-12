@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "280033167_08",
+    "group": "光明",
+    "series": "单关球",
+    "path": "原图/2026-11-14/280033167_08.jpg",
+    "title": "光明",
+    "post_id": "280033167",
+    "received": null,
+    "published": "2026-11-14 12:10",
+    "sha256": "81d336c100fe15c017aa0c6f44802092570a0514d13d7754533fc470af33f5eb",
+    "duplicate_of": null,
+    "header": "单关球2.3",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "光明",
+      "series": "单关球",
+      "sport": "足球",
+      "raw": "001 2球",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3500,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280033167_08",
+      "images": [
+        "280033167_08"
+      ],
+      "received": null,
+      "published": "2026-11-14 12:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "单关球2.3",
+    "today": [
+      "11月14日 | 001 | 2球 | 1000 | 3500 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "81d336c100fe15c017aa0c6f44802092570a0514d13d7754533fc470af33f5eb",
+    "plans": [
+      {
+        "group": "光明",
+        "series": "单关球",
+        "sport": "足球",
+        "raw": "001 2球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3500,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

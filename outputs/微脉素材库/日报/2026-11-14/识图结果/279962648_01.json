@@ -1,0 +1,136 @@
+{
+  "image": {
+    "id": "279962648_01",
+    "group": "红豆",
+    "series": "10.0",
+    "path": "原图/2026-11-14/279962648_01.jpg",
+    "title": "红豆",
+    "post_id": "279962648",
+    "received": null,
+    "published": "2026-11-14 12:10",
+    "sha256": "9b1919b4293e40f5ecc1190781d35a4454f2a2521e37fbc53a4d005a5d37aeaa",
+    "duplicate_of": null,
+    "header": "红豆 | 10.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红豆",
+      "series": "10.0",
+      "sport": "足球",
+      "raw": "001 2球 + 003 让平",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 12530,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279962648_01",
+      "images": [
+        "279962648_01",
+        "280043216_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 12:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "279962648_01",
+          "published": "2026-11-14 12:10",
+          "shown_stake": 1000,
+          "shown_amount": 12530,
+          "odds": null
+        },
+        {
+          "id": "280043216_02-1",
+          "published": "2026-11-14 21:40",
+          "shown_stake": 1000,
+          "shown_amount": 12530,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红豆 | 10.0",
+    "today": [
+      "11.14 | 001 | 2球 003iEY | 1000 | 12530"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "9b1919b4293e40f5ecc1190781d35a4454f2a2521e37fbc53a4d005a5d37aeaa",
+    "plans": [
+      {
+        "group": "红豆",
+        "series": "10.0",
+        "sport": "足球",
+        "raw": "001 2球 + 003 让平",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 12530,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

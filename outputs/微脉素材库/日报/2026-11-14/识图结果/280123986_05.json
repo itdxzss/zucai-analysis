@@ -1,0 +1,136 @@
+{
+  "image": {
+    "id": "280123986_05",
+    "group": "专业抄底",
+    "series": "3.0",
+    "path": "原图/2026-11-14/280123986_05.jpg",
+    "title": "武杰，专业抄底",
+    "post_id": "280123986",
+    "received": null,
+    "published": "2026-11-14 17:44",
+    "sha256": "c37e7faf1ffd6c1c23c7f5c76536df1263a90040c3fdb7f31234442b9644a657",
+    "duplicate_of": null,
+    "header": "专业抄底 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "专业抄底",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "008 胜 + 010 让胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3535,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280123986_05",
+      "images": [
+        "280123986_05",
+        "280039862_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 17:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280123986_05",
+          "published": "2026-11-14 17:44",
+          "shown_stake": 1000,
+          "shown_amount": 3535,
+          "odds": null
+        },
+        {
+          "id": "280039862_02",
+          "published": "2026-11-14 19:44",
+          "shown_stake": 1000,
+          "shown_amount": 3535,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "专业抄底 | 3.0",
+    "today": [
+      "11月14号 | 008胜 | 010让胜 | 1000 | 3535 | 抄底 | 第12期"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c37e7faf1ffd6c1c23c7f5c76536df1263a90040c3fdb7f31234442b9644a657",
+    "plans": [
+      {
+        "group": "专业抄底",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "008 胜 + 010 让胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3535,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

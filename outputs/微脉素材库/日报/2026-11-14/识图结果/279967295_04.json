@@ -1,0 +1,172 @@
+{
+  "image": {
+    "id": "279967295_04",
+    "group": "长红",
+    "series": "水自流3.0",
+    "path": "原图/2026-11-14/279967295_04.png",
+    "title": "长红235+三体+MVP+鸿运蚊子 水自流篮球\n 土里鳖半全 鸿运 焱帝",
+    "post_id": "279967295",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "0ec3ca0d8a0cc54a5d9cec8ee6c32aca89544a7153396efb54e03d99804900b9",
+    "duplicate_of": null,
+    "header": "长红水自流3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "长红",
+      "series": "水自流3.0",
+      "sport": "足球",
+      "raw": "009 让负 + 015 让负",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "015",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3120,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279967295_04",
+      "images": [
+        "279967295_04",
+        "279967295_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "279967295_04",
+          "published": "2026-11-14 15:49",
+          "shown_stake": 1000,
+          "shown_amount": 3120,
+          "odds": null
+        },
+        {
+          "id": "279967295_02",
+          "published": "2026-11-14 15:49",
+          "shown_stake": 100,
+          "shown_amount": 294,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "长红水自流3.0",
+    "today": [
+      "11月14日 | 009让负，015让负 | 1000 | 3120 | 长红"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "009让负,015让负",
+      "legs": [
+        {
+          "number": "009",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "015",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3120.0,
+      "odds": null,
+      "printed": "长红",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "0ec3ca0d8a0cc54a5d9cec8ee6c32aca89544a7153396efb54e03d99804900b9",
+    "plans": [
+      {
+        "group": "长红",
+        "series": "水自流3.0",
+        "sport": "足球",
+        "raw": "009 让负 + 015 让负",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "015",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3120,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

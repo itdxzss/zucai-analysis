@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "279967287_03",
+    "group": "传奇梅西",
+    "series": "半全场",
+    "path": "原图/2026-11-14/279967287_03.jpg",
+    "title": "梅西",
+    "post_id": "279967287",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "f31e8918d1729d5c67a225fdd2185bdc3b82af34f84a4602605e7e4bf2c12fd2",
+    "duplicate_of": null,
+    "header": "传奇-梅西 | 半全场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "传奇梅西",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "008 平负 + 010 胜胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "平负",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 13575,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279967287_03",
+      "images": [
+        "279967287_03"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "传奇-梅西 | 半全场",
+    "today": [
+      "11.14 | 008平负 | 010胜胜 | 1000 | 13575"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "008平负 | 010胜胜",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平负",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 13575.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "f31e8918d1729d5c67a225fdd2185bdc3b82af34f84a4602605e7e4bf2c12fd2",
+    "plans": [
+      {
+        "group": "传奇梅西",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "008 平负 + 010 胜胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "平负",
+            "main": [
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 13575,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

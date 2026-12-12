@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280120867_01",
+    "group": "雨花石",
+    "series": "2.0",
+    "path": "原图/2026-11-14/280120867_01.jpg",
+    "title": "雨花石，首发十四场",
+    "post_id": "280120867",
+    "received": null,
+    "published": "2026-11-14 16:33",
+    "sha256": "2c1b73bab03b49c3c69656639e6f5df0c69a4b036ad4ed2e3928cdba0f5c8e9f",
+    "duplicate_of": null,
+    "header": "日期 | 球队赛事 | 金额 | 回报 | 结果",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "雨花石",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "015 胜 + 016 负",
+      "legs": [
+        {
+          "number": "015",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "016",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2330,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280120867_01",
+      "images": [
+        "280120867_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 16:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "日期 | 球队赛事 | 金额 | 回报 | 结果",
+    "today": [
+      "11月14号 | 015胜 | 016负 | 1000 | 2330 | 要收"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2c1b73bab03b49c3c69656639e6f5df0c69a4b036ad4ed2e3928cdba0f5c8e9f",
+    "plans": [
+      {
+        "group": "雨花石",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "015 胜 + 016 负",
+        "legs": [
+          {
+            "number": "015",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "016",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2330,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

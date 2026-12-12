@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280126186_04",
+    "group": "星光",
+    "series": "篮球",
+    "path": "原图/2026-11-14/280126186_04.jpg",
+    "title": "星光",
+    "post_id": "280126186",
+    "received": null,
+    "published": "2026-11-14 19:44",
+    "sha256": "b22cff530fa542b6741cbba937ebe25b1148dea44f5887a467ef4b1720ea845c",
+    "duplicate_of": null,
+    "header": "7月29日 | 301让负（-2.5）302大分（156.5） | 1000 | 2890 | 2连中",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "7月29日 | 301让负（-2.5）302大分（156.5） | 1000 | 2890 | 2连中",
+    "today": [
+      "11月14日 | 306大分（176.5）307让負（44.5） | 106 | 2890"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b22cff530fa542b6741cbba937ebe25b1148dea44f5887a467ef4b1720ea845c",
+    "plans": [],
+    "basketball": {
+      "group": "星光",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "306 大176.5 + 307 让负+4.5",
+      "legs": [
+        {
+          "number": "306",
+          "selection": "大176.5"
+        },
+        {
+          "number": "307",
+          "selection": "让负+4.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2890,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "星光",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "306 大176.5 + 307 让负+4.5",
+    "legs": [
+      {
+        "number": "306",
+        "selection": "大176.5",
+        "mid": 2042791,
+        "score": "90:84",
+        "checked_lines": [
+          176.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "307",
+        "selection": "让负+4.5",
+        "mid": 2042792,
+        "score": "84:91",
+        "checked_lines": [
+          4.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2890,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "二串一",
+    "id": "basket-280126186_04",
+    "image_id": "280126186_04",
+    "images": [
+      "280126186_04"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-14",
+    "published": "2026-11-14 19:44",
+    "first_kickoff": "2026-11-15 02:30",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

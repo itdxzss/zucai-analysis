@@ -1,0 +1,101 @@
+{
+  "image": {
+    "id": "280039867_08",
+    "group": "可乐",
+    "series": "篮球",
+    "path": "原图/2026-11-14/280039867_08.jpg",
+    "title": "老球迷，大柒",
+    "post_id": "280039867",
+    "received": null,
+    "published": "2026-11-14 19:44",
+    "sha256": "48100c68ec84b36920d42174208cde5cf92e22c8ce6420af94d6ca34d48f9a05",
+    "duplicate_of": null,
+    "header": "可乐然货",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "可乐然货",
+    "today": [
+      "2026年11月14日 | 304（1.5）让负313（7.5分）让负 | 1000 | 2720 | 可乐"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "48100c68ec84b36920d42174208cde5cf92e22c8ce6420af94d6ca34d48f9a05",
+    "plans": [],
+    "basketball": {
+      "group": "可乐",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "304 让负1.5 + 313 让负7.5",
+      "legs": [
+        {
+          "number": "304",
+          "selection": "让负1.5"
+        },
+        {
+          "number": "313",
+          "selection": "让负7.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2720,
+      "odds": null,
+      "note": "两场均未明示让分正负号，只以体彩相符的分值逐项核算。",
+      "subseries": "二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "可乐",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "304 让负1.5 + 313 让负7.5",
+    "legs": [
+      {
+        "number": "304",
+        "selection": "让负1.5",
+        "mid": 2042789,
+        "score": "85:71",
+        "checked_lines": [
+          -1.5,
+          1.5
+        ],
+        "verdict": "命中"
+      },
+      {
+        "number": "313",
+        "selection": "让负7.5",
+        "mid": 2042798,
+        "score": "110:129",
+        "checked_lines": [
+          -7.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2720,
+    "odds": null,
+    "note": "两场均未明示让分正负号，只以体彩相符的分值逐项核算。",
+    "subseries": "二串一",
+    "id": "basket-280039867_08",
+    "image_id": "280039867_08",
+    "images": [
+      "280039867_08"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-14",
+    "published": "2026-11-14 19:44",
+    "first_kickoff": "2026-11-15 01:30",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

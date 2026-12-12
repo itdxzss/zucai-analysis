@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280125063_02",
+    "group": "一触即发",
+    "series": "3.0",
+    "path": "原图/2026-11-14/280125063_02.jpg",
+    "title": "一触即发，重炮",
+    "post_id": "280125063",
+    "received": null,
+    "published": "2026-11-14 18:25",
+    "sha256": "102cff1398fb6f72a0ce173afeadf483089e6ac10e85b3e5da87516233d3c6e6",
+    "duplicate_of": null,
+    "header": "一触即发",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "一触即发",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "008 让负 + 009 让负",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2940,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280125063_02",
+      "images": [
+        "280125063_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 18:25",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "一触即发",
+    "today": [
+      "11月14日 | 6008让负 | 6009让负 | 1000 | 2940"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "6008让负 | 6009让负",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2940.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "102cff1398fb6f72a0ce173afeadf483089e6ac10e85b3e5da87516233d3c6e6",
+    "plans": [
+      {
+        "group": "一触即发",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "008 让负 + 009 让负",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2940,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "image": {
+    "id": "279967294_01",
+    "group": "白茶彩吧",
+    "series": "白茶彩吧",
+    "path": "原图/2026-11-14/279967294_01.jpg",
+    "title": "白茶彩吧",
+    "post_id": "279967294",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "8978c7082b17b5b248250eb62ec7abf4719588c847846158d5513991dda1ff85",
+    "duplicate_of": null,
+    "header": "白茶彩吧",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "白茶彩吧",
+      "series": "白茶彩吧",
+      "sport": "足球",
+      "raw": "003 3、4球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 2.06,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279967294_01",
+      "images": [
+        "279967294_01",
+        "280126755_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ],
+      "quotes": [
+        {
+          "id": "279967294_01",
+          "published": "2026-11-14 15:49",
+          "shown_stake": null,
+          "shown_amount": null,
+          "odds": 2.06
+        },
+        {
+          "id": "280126755_01-1",
+          "published": "2026-11-14 20:26",
+          "shown_stake": null,
+          "shown_amount": null,
+          "odds": 2.06
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "白茶彩吧",
+    "today": [
+      "11月14日 | 003 34球 | 2.06"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "8978c7082b17b5b248250eb62ec7abf4719588c847846158d5513991dda1ff85",
+    "plans": [
+      {
+        "group": "白茶彩吧",
+        "series": "白茶彩吧",
+        "sport": "足球",
+        "raw": "003 3、4球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 2.06,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

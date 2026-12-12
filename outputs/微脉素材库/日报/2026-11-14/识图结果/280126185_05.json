@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280126185_05",
+    "group": "星象",
+    "series": "篮球",
+    "path": "原图/2026-11-14/280126185_05.jpg",
+    "title": "星象",
+    "post_id": "280126185",
+    "received": null,
+    "published": "2026-11-14 19:44",
+    "sha256": "075fd0616ea1e38ce91da1d39aad7c999d5dd792d0958d173ae65370e0a24f16",
+    "duplicate_of": null,
+    "header": "星象篮球中赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "星象篮球中赔",
+    "today": [
+      "11月14日 | 311社3.5分负 | 3313让75分货 | 1000 | 2970."
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "075fd0616ea1e38ce91da1d39aad7c999d5dd792d0958d173ae65370e0a24f16",
+    "plans": [],
+    "basketball": {
+      "group": "星象",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "311 让负3.5 + 313 让负7.5",
+      "legs": [
+        {
+          "number": "311",
+          "selection": "让负3.5"
+        },
+        {
+          "number": "313",
+          "selection": "让负7.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2970,
+      "odds": null,
+      "note": "原图未写让分正负，按绝对值逐一匹配体彩同场盘。",
+      "subseries": "中赔"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "星象",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "311 让负3.5 + 313 让负7.5",
+    "legs": [
+      {
+        "number": "311",
+        "selection": "让负3.5",
+        "mid": 2042796,
+        "score": "117:127",
+        "checked_lines": [
+          -3.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "313",
+        "selection": "让负7.5",
+        "mid": 2042798,
+        "score": "110:129",
+        "checked_lines": [
+          -7.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2970,
+    "odds": null,
+    "note": "原图未写让分正负，按绝对值逐一匹配体彩同场盘。",
+    "subseries": "中赔",
+    "id": "basket-280126185_05",
+    "image_id": "280126185_05",
+    "images": [
+      "280126185_05"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-14",
+    "published": "2026-11-14 19:44",
+    "first_kickoff": "2026-11-15 08:30",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

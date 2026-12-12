@@ -1,0 +1,148 @@
+{
+  "image": {
+    "id": "280033169_01",
+    "group": "星光",
+    "series": "足球",
+    "path": "原图/2026-11-14/280033169_01.jpg",
+    "title": "星光，红冠",
+    "post_id": "280033169",
+    "received": null,
+    "published": "2026-11-14 12:10",
+    "sha256": "157e1f6a7d5e86d87dddf573b1ae2ff7592c3e821dd4cfda15c260d7217a0c1e",
+    "duplicate_of": null,
+    "header": "会主义核心价值观",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "星光",
+      "series": "足球",
+      "sport": "足球",
+      "raw": "001 平胜/平负",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "平胜/平负",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280033169_01",
+      "images": [
+        "280033169_01",
+        "280126183_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 12:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280033169_01",
+          "published": "2026-11-14 12:10",
+          "shown_stake": 1000,
+          "shown_amount": 3000,
+          "odds": null
+        },
+        {
+          "id": "280126183_02-1",
+          "published": "2026-11-14 19:44",
+          "shown_stake": 1000,
+          "shown_amount": 3000,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "会主义核心价值观",
+    "today": [
+      "11月14日 | 001平胜/平负 | 1000 | 3000 | 星光"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001平胜/平负",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜/平负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3000.0,
+      "odds": null,
+      "printed": "星光",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "157e1f6a7d5e86d87dddf573b1ae2ff7592c3e821dd4cfda15c260d7217a0c1e",
+    "plans": [
+      {
+        "group": "星光",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "001 平胜/平负",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

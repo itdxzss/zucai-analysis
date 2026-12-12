@@ -1,0 +1,134 @@
+{
+  "image": {
+    "id": "279970603_01",
+    "group": "浩哥",
+    "series": "自购",
+    "path": "原图/2026-11-14/279970603_01.jpg",
+    "title": "颖宝半场，浩哥",
+    "post_id": "279970603",
+    "received": null,
+    "published": "2026-11-14 18:11",
+    "sha256": "37b0dbe26aa4fe4ffc1f9883f385b1e76cf86815173009e55b42a836f0f42627",
+    "duplicate_of": null,
+    "header": "浩哥自购",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "浩哥",
+      "series": "自购",
+      "sport": "足球",
+      "raw": "004 胜 + 014 胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "014",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 19000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279970603_01",
+      "images": [
+        "279970603_01",
+        "279970603_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 18:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "279970603_01",
+          "published": "2026-11-14 18:11",
+          "shown_stake": 10000,
+          "shown_amount": 19000,
+          "odds": null
+        },
+        {
+          "id": "279970603_02",
+          "published": "2026-11-14 18:11",
+          "shown_stake": 100,
+          "shown_amount": 190,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "浩哥自购",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "37b0dbe26aa4fe4ffc1f9883f385b1e76cf86815173009e55b42a836f0f42627",
+    "plans": [
+      {
+        "group": "浩哥",
+        "series": "自购",
+        "sport": "足球",
+        "raw": "004 胜 + 014 胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "014",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 19000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

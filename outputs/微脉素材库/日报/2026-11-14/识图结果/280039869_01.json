@@ -1,0 +1,85 @@
+{
+  "image": {
+    "id": "280039869_01",
+    "group": "毒液",
+    "series": "单关",
+    "path": "原图/2026-11-14/280039869_01.jpg",
+    "title": "毒液",
+    "post_id": "280039869",
+    "received": null,
+    "published": "2026-11-14 19:44",
+    "sha256": "082ef87c3d45addbf98a81eebc2d3266cb041ccc6a3439994d32133c777a7839",
+    "duplicate_of": null,
+    "header": "毒液论球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "毒液论球",
+    "today": [
+      "11月14日 | 006平 | 1000 | 2950 | 毒液"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006平",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2950.0,
+      "odds": null,
+      "printed": "毒液",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "082ef87c3d45addbf98a81eebc2d3266cb041ccc6a3439994d32133c777a7839",
+    "plans": [
+      {
+        "group": "毒液",
+        "series": "单关",
+        "sport": "足球",
+        "raw": "006 平",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2950,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280037865_01"
+}

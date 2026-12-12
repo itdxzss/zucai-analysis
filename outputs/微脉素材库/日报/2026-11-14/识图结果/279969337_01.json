@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "279969337_01",
+    "group": "稻草人",
+    "series": "3.0",
+    "path": "原图/2026-11-14/279969337_01.jpg",
+    "title": "稻草人",
+    "post_id": "279969337",
+    "received": null,
+    "published": "2026-11-14 17:31",
+    "sha256": "8ba64a4edf5a4b9a073b2855dbb352082cc255e9c6f417f7841ad14dd90b0c08",
+    "duplicate_of": null,
+    "header": "3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "稻草人",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "010 胜 + 014 3、4球",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "014",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2500,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279969337_01",
+      "images": [
+        "279969337_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 17:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "3.0",
+    "today": [
+      "11月14日 | 010胜014/34球 | 1000 | 2500 | 定海神针"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "010胜014/34球",
+      "legs": [
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "014",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "34球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2500.0,
+      "odds": null,
+      "printed": "定海神针",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "8ba64a4edf5a4b9a073b2855dbb352082cc255e9c6f417f7841ad14dd90b0c08",
+    "plans": [
+      {
+        "group": "稻草人",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "010 胜 + 014 3、4球",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "014",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2500,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280037174_02",
+    "group": "和信大帝",
+    "series": "3.0",
+    "path": "原图/2026-11-14/280037174_02.jpg",
+    "title": "和信",
+    "post_id": "280037174",
+    "received": null,
+    "published": "2026-11-14 16:50",
+    "sha256": "99b35249e43131d50ead36b626bbfd0e005a8ea1fd2eee61600337602cb91fe3",
+    "duplicate_of": null,
+    "header": "和信大帝（3.0）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "和信大帝",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "015 让负 + 011 2、3球",
+      "legs": [
+        {
+          "number": "015",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2870,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280037174_02",
+      "images": [
+        "280037174_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 16:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "和信大帝（3.0）",
+    "today": [
+      "11月14日 | 015让负/011（2球3球） | 1000 | 2870 | 阶红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "99b35249e43131d50ead36b626bbfd0e005a8ea1fd2eee61600337602cb91fe3",
+    "plans": [
+      {
+        "group": "和信大帝",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "015 让负 + 011 2、3球",
+        "legs": [
+          {
+            "number": "015",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2870,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

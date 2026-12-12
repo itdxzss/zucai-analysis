@@ -1,0 +1,142 @@
+{
+  "image": {
+    "id": "280037865_01",
+    "group": "毒液",
+    "series": "单关",
+    "path": "原图/2026-11-14/280037865_01.jpg",
+    "title": "毒液，富贵，前程似锦，扫地僧",
+    "post_id": "280037865",
+    "received": null,
+    "published": "2026-11-14 17:31",
+    "sha256": "ea78b7e79b10cd270aed8d3959c9c73bc0f3d19e08e694d7d4b6f1f126bf3c71",
+    "duplicate_of": null,
+    "header": "毒液论球",
+    "confirmed": true,
+    "reported_series": [
+      "二串一"
+    ]
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "毒液",
+      "series": "单关",
+      "sport": "足球",
+      "raw": "006 平",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2950,
+      "odds": null,
+      "note": "上一行是毒液003让平、004胜，回报指向13日原单。本期只写006平，另列单关。",
+      "printed": null,
+      "unclear": [],
+      "id": "280037865_01",
+      "images": [
+        "280037865_01",
+        "280039869_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 17:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280037865_01",
+          "published": "2026-11-14 17:31",
+          "shown_stake": 1000,
+          "shown_amount": 2950,
+          "odds": null
+        },
+        {
+          "id": "280039869_01",
+          "published": "2026-11-14 19:44",
+          "shown_stake": 1000,
+          "shown_amount": 2950,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "毒液论球",
+    "today": [
+      "11月14日 | 006平 | 1000 | 2950 | 毒液"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006平",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2950.0,
+      "odds": null,
+      "printed": "毒液",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "ea78b7e79b10cd270aed8d3959c9c73bc0f3d19e08e694d7d4b6f1f126bf3c71",
+    "plans": [
+      {
+        "group": "毒液",
+        "series": "单关",
+        "sport": "足球",
+        "raw": "006 平",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2950,
+        "odds": null,
+        "note": "上一行是毒液003让平、004胜，回报指向13日原单。本期只写006平，另列单关。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "reported_series": [
+      "二串一"
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

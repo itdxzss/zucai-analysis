@@ -1,0 +1,98 @@
+{
+  "image": {
+    "id": "279969339_01",
+    "group": "老张",
+    "series": "篮球",
+    "path": "原图/2026-11-14/279969339_01.jpg",
+    "title": "老张篮球，阿里山，财鑫，豫西北",
+    "post_id": "279969339",
+    "received": null,
+    "published": "2026-11-14 17:31",
+    "sha256": "331356f7681ea8c88afa9d06a7a6846ff9b55fc1935b0c4e4b7ccb65ffea2e6e",
+    "duplicate_of": null,
+    "header": "V伟哥体彩.老张篮球 单关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "V伟哥体彩.老张篮球 单关",
+    "today": [
+      "11月14日 | 313小分（228.5）310负 | 1000 | 1835 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "331356f7681ea8c88afa9d06a7a6846ff9b55fc1935b0c4e4b7ccb65ffea2e6e",
+    "plans": [],
+    "basketball": {
+      "group": "老张",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "313 小228.5 + 310 主负",
+      "legs": [
+        {
+          "number": "313",
+          "selection": "小228.5"
+        },
+        {
+          "number": "310",
+          "selection": "主负"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1835,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "混合二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "老张",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "313 小228.5 + 310 主负",
+    "legs": [
+      {
+        "number": "313",
+        "selection": "小228.5",
+        "mid": 2042798,
+        "score": "110:129",
+        "checked_lines": [
+          228.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "310",
+        "selection": "主负",
+        "mid": 2042795,
+        "score": "116:108",
+        "checked_lines": [],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 1835,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "混合二串一",
+    "id": "basket-279969339_01",
+    "image_id": "279969339_01",
+    "images": [
+      "279969339_01"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-14",
+    "published": "2026-11-14 17:31",
+    "first_kickoff": "2026-11-15 08:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

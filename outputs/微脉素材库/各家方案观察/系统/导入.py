@@ -194,7 +194,11 @@ def load_current(con):
                 JOIN sources src ON src.id=s.source_id
                 JOIN images i ON i.sale_date=? AND i.seq=? AND i.source_name=src.name WHERE p.id=?
                 """, (day, r["image_id"], r["plan_id"])).fetchone()
-            if (not match or tuple(match) != (r["date"], r["series"], r["series"]) or r["date"] >= day):
+            multi = {p["series"] for p in doc["plans"] if r["image_id"] in p["images"] and p["group"] == r["group"]}
+            reported = next(i for i in doc["images"] if i["id"] == r["image_id"]).get("reported_series", [])
+            valid_series = match and (match[2] == r["series"] or r["series"] in reported or
+                (match[2] is None and len(multi) >= 2 and r["series"] in multi))
+            if (not valid_series or tuple(match)[:2] != (r["date"], r["series"]) or r["date"] >= day):
                 raise ValueError(f"回顾记录的原单、日期或原图不匹配 {r['id']}")
             con.execute("INSERT INTO comparison_reports VALUES(?,?,?,?,?,?,?,?,?)",
                         (r["id"], r["plan_id"], day, r["image_id"], r["plan"], r.get("stake"),

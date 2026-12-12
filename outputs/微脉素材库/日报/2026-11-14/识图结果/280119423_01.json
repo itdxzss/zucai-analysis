@@ -1,0 +1,77 @@
+{
+  "image": {
+    "id": "280119423_01",
+    "group": "天赋吉运",
+    "series": "3.0",
+    "path": "原图/2026-11-14/280119423_01.jpg",
+    "title": "老湾吉运",
+    "post_id": "280119423",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "714848d73612764f352dcf0c9e6257c1c2de921dc31a754f9a4d07fbf39ed72d",
+    "duplicate_of": null,
+    "header": "小计：O注1倍0元",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "小计：O注1倍0元",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "714848d73612764f352dcf0c9e6257c1c2de921dc31a754f9a4d07fbf39ed72d",
+    "plans": [
+      {
+        "group": "天赋吉运",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "007 3、4球 + 013 负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "013",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 200,
+        "shown_amount": 689,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "ticket_of": "280119423_02",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "280119423_02",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "280119423_02"
+}

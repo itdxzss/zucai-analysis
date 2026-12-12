@@ -1,0 +1,821 @@
+{
+  "image": {
+    "id": "280119391_01",
+    "group": "指路明灯",
+    "series": null,
+    "path": "原图/2026-11-14/280119391_01.jpg",
+    "title": "明灯",
+    "post_id": "280119391",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "1463d6024089e5312503f80d4b9cf64097d2da48156cfe7602ec756a2f632861",
+    "duplicate_of": null,
+    "header": "11月14日 鸿运当头-指路明灯",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "指路明灯",
+      "series": "独胆",
+      "sport": "足球",
+      "raw": "006 让胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 1.47,
+      "note": "按图下方的逐项编号独立登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280119391_01-1",
+      "images": [
+        "280119391_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    },
+    {
+      "group": "指路明灯",
+      "series": "低配",
+      "sport": "足球",
+      "raw": "006 让胜 + 014 胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "014",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 197,
+      "odds": null,
+      "note": "按图下方的逐项编号独立登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280119391_01-2",
+      "images": [
+        "280119391_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    },
+    {
+      "group": "指路明灯",
+      "series": "中配",
+      "sport": "足球",
+      "raw": "008 让负 + 014 胜胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "014",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 312,
+      "odds": null,
+      "note": "按图下方的逐项编号独立登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280119391_01-3",
+      "images": [
+        "280119391_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    },
+    {
+      "group": "指路明灯",
+      "series": "中配",
+      "sport": "足球",
+      "raw": "008 让负 + 009 双平",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 344,
+      "odds": null,
+      "note": "按图下方的逐项编号独立登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280119391_01-4",
+      "images": [
+        "280119391_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    },
+    {
+      "group": "指路明灯",
+      "series": "双平",
+      "sport": "足球",
+      "raw": "009 双平 + 015 双平",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "015",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 104,
+      "shown_amount": 341,
+      "odds": null,
+      "note": "按图下方的逐项编号独立登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280119391_01-5",
+      "images": [
+        "280119391_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    },
+    {
+      "group": "指路明灯",
+      "series": "进球",
+      "sport": "足球",
+      "raw": "009 2、3球 + 015 2、3球",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "015",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 104,
+      "shown_amount": 494,
+      "odds": null,
+      "note": "按图下方的逐项编号独立登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280119391_01-6",
+      "images": [
+        "280119391_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    },
+    {
+      "group": "指路明灯",
+      "series": "半场",
+      "sport": "足球",
+      "raw": "015 平平/平胜",
+      "legs": [
+        {
+          "number": "015",
+          "selection": "平平/平胜",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 268,
+      "odds": null,
+      "note": "按图下方的逐项编号独立登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280119391_01-7",
+      "images": [
+        "280119391_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    },
+    {
+      "group": "指路明灯",
+      "series": "半场",
+      "sport": "足球",
+      "raw": "009 平平/平胜",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "平平/平胜",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 390,
+      "odds": null,
+      "note": "按图下方的逐项编号独立登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280119391_01-8",
+      "images": [
+        "280119391_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    },
+    {
+      "group": "指路明灯",
+      "series": "博单",
+      "sport": "足球",
+      "raw": "009 2:1/1:1 + 015 2:1/1:1",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "2:1/1:1",
+          "main": [
+            [
+              "CRS",
+              "2:1"
+            ],
+            [
+              "CRS",
+              "1:1"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "015",
+          "selection": "2:1/1:1",
+          "main": [
+            [
+              "CRS",
+              "2:1"
+            ],
+            [
+              "CRS",
+              "1:1"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 104,
+      "shown_amount": 1820,
+      "odds": null,
+      "note": "按图下方的逐项编号独立登记。",
+      "printed": null,
+      "unclear": [],
+      "id": "280119391_01-9",
+      "images": [
+        "280119391_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "11月14日 鸿运当头-指路明灯",
+    "today": [
+      "11月14日 鸿运当头-指路明灯",
+      "2026年11月14日 13时44分54秒 成功保存备份点 详情"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "1463d6024089e5312503f80d4b9cf64097d2da48156cfe7602ec756a2f632861",
+    "plans": [
+      {
+        "group": "指路明灯",
+        "series": "独胆",
+        "sport": "足球",
+        "raw": "006 让胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 1.47,
+        "note": "按图下方的逐项编号独立登记。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "指路明灯",
+        "series": "低配",
+        "sport": "足球",
+        "raw": "006 让胜 + 014 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "014",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 197,
+        "odds": null,
+        "note": "按图下方的逐项编号独立登记。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "指路明灯",
+        "series": "中配",
+        "sport": "足球",
+        "raw": "008 让负 + 014 胜胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "014",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 312,
+        "odds": null,
+        "note": "按图下方的逐项编号独立登记。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "指路明灯",
+        "series": "中配",
+        "sport": "足球",
+        "raw": "008 让负 + 009 双平",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 344,
+        "odds": null,
+        "note": "按图下方的逐项编号独立登记。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "指路明灯",
+        "series": "双平",
+        "sport": "足球",
+        "raw": "009 双平 + 015 双平",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "015",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 104,
+        "shown_amount": 341,
+        "odds": null,
+        "note": "按图下方的逐项编号独立登记。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "指路明灯",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "009 2、3球 + 015 2、3球",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "015",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 104,
+        "shown_amount": 494,
+        "odds": null,
+        "note": "按图下方的逐项编号独立登记。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "指路明灯",
+        "series": "半场",
+        "sport": "足球",
+        "raw": "015 平平/平胜",
+        "legs": [
+          {
+            "number": "015",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 268,
+        "odds": null,
+        "note": "按图下方的逐项编号独立登记。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "指路明灯",
+        "series": "半场",
+        "sport": "足球",
+        "raw": "009 平平/平胜",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 390,
+        "odds": null,
+        "note": "按图下方的逐项编号独立登记。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "指路明灯",
+        "series": "博单",
+        "sport": "足球",
+        "raw": "009 2:1/1:1 + 015 2:1/1:1",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "2:1/1:1",
+            "main": [
+              [
+                "CRS",
+                "2:1"
+              ],
+              [
+                "CRS",
+                "1:1"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "015",
+            "selection": "2:1/1:1",
+            "main": [
+              [
+                "CRS",
+                "2:1"
+              ],
+              [
+                "CRS",
+                "1:1"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 104,
+        "shown_amount": 1820,
+        "odds": null,
+        "note": "按图下方的逐项编号独立登记。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "sweep": {
+      "group": "指路明灯",
+      "sport": "足球",
+      "items": {
+        "001": "平负",
+        "002": "胜",
+        "003": "平负",
+        "004": "胜",
+        "005": "胜",
+        "006": "让胜",
+        "007": "胜",
+        "008": "让负",
+        "009": "双平",
+        "010": "胜",
+        "011": "胜",
+        "012": "胜",
+        "013": "平负",
+        "014": "胜",
+        "015": "双平",
+        "016": "负"
+      },
+      "note": "首选和参考比分只存档，下方9项单列。"
+    },
+    "prior_reason": "须核整页"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

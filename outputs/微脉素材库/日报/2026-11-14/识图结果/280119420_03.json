@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280119420_03",
+    "group": "高速公路",
+    "series": "足球",
+    "path": "原图/2026-11-14/280119420_03.jpg",
+    "title": "龙吟，特殊指数，高速公路",
+    "post_id": "280119420",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "cc83b9112e5125374dcfa828734b5b44c16e2fc6daf86a0bba3fdc280894bc8a",
+    "duplicate_of": null,
+    "header": "高速公路足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "高速公路",
+      "series": "足球",
+      "sport": "足球",
+      "raw": "009 让负 + 015 2、3球",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "015",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2900,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280119420_03",
+      "images": [
+        "280119420_03"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "高速公路足球",
+    "today": [
+      "11月14日 | 009让负一015 2.3球 | 1000 | 2900 | ETC"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "cc83b9112e5125374dcfa828734b5b44c16e2fc6daf86a0bba3fdc280894bc8a",
+    "plans": [
+      {
+        "group": "高速公路",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "009 让负 + 015 2、3球",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "015",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2900,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

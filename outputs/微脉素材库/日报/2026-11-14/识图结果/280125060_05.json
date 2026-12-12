@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280125060_05",
+    "group": "超级狐狸",
+    "series": "超级狐狸",
+    "path": "原图/2026-11-14/280125060_05.jpg",
+    "title": "炫彩篮球，蓝钻，狐狸",
+    "post_id": "280125060",
+    "received": null,
+    "published": "2026-11-14 18:25",
+    "sha256": "eb156abac4aaecee6224d618e55263431d38f3723a4508c166313568dfd6199d",
+    "duplicate_of": null,
+    "header": "超级狐狸",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "超级狐狸",
+      "series": "超级狐狸",
+      "sport": "足球",
+      "raw": "013 让平 + 015 负",
+      "legs": [
+        {
+          "number": "013",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "015",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 11660,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280125060_05",
+      "images": [
+        "280125060_05"
+      ],
+      "received": null,
+      "published": "2026-11-14 18:25",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "超级狐狸",
+    "today": [
+      "11月14日 | 013让平015负 | 1000 | 11660 | 直接打"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "013让平015负",
+      "legs": [
+        {
+          "number": "013",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "015",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 11660.0,
+      "odds": null,
+      "printed": "直接打",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "eb156abac4aaecee6224d618e55263431d38f3723a4508c166313568dfd6199d",
+    "plans": [
+      {
+        "group": "超级狐狸",
+        "series": "超级狐狸",
+        "sport": "足球",
+        "raw": "013 让平 + 015 负",
+        "legs": [
+          {
+            "number": "013",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "015",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 11660,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "image": {
+    "id": "279963129_05",
+    "group": "雷神",
+    "series": "二串一",
+    "path": "原图/2026-11-14/279963129_05.jpg",
+    "title": "雷神，小目标",
+    "post_id": "279963129",
+    "received": null,
+    "published": "2026-11-14 12:30",
+    "sha256": "de78a1122edfcb4b95efb40408ad0b250e9396bc0390230b91204bf2cc9f9661",
+    "duplicate_of": null,
+    "header": "雷神",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "雷神",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "001 负 + 002 3、4球",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 200,
+      "shown_amount": 684,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279963129_05",
+      "images": [
+        "279963129_05",
+        "280036275_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 12:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "279963129_05",
+          "published": "2026-11-14 12:30",
+          "shown_stake": 200,
+          "shown_amount": 684,
+          "odds": null
+        },
+        {
+          "id": "280036275_02-1",
+          "published": "2026-11-14 15:51",
+          "shown_stake": 200,
+          "shown_amount": 684,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "雷神",
+    "today": [
+      "11月14日 | 早6001负6002三日球 | 13:00 | 200 | 684"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "de78a1122edfcb4b95efb40408ad0b250e9396bc0390230b91204bf2cc9f9661",
+    "plans": [
+      {
+        "group": "雷神",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "001 负 + 002 3、4球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 200,
+        "shown_amount": 684,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

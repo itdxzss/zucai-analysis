@@ -1,0 +1,170 @@
+{
+  "image": {
+    "id": "279967289_02",
+    "group": "平局哥",
+    "series": "3*4",
+    "path": "原图/2026-11-14/279967289_02.jpg",
+    "title": "平局哥",
+    "post_id": "279967289",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "5e8fab61731350b47934a53e1f4ad941f6f0ad6e5daf3b8768a16d49c66eb615",
+    "duplicate_of": null,
+    "header": "博 | 3*4",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "平局哥",
+      "series": "3*4",
+      "sport": "足球",
+      "raw": "012 让平 + 013 让平 + 015 平",
+      "legs": [
+        {
+          "number": "012",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "013",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "015",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": null,
+      "note": "同帖平局哥实票，3串4只算一个方案。 同图组实票投入400，最高返还7180。",
+      "minimum_hits": 2,
+      "printed": null,
+      "unclear": [],
+      "id": "279967289_02",
+      "images": [
+        "279967289_02",
+        "279967289_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "quotes": [
+        {
+          "id": "279967289_02",
+          "published": "2026-11-14 15:49",
+          "shown_stake": null,
+          "shown_amount": null,
+          "odds": null
+        },
+        {
+          "id": "279967289_01",
+          "published": "2026-11-14 15:49",
+          "shown_stake": 400,
+          "shown_amount": 7180,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "博 | 3*4",
+    "today": [
+      "11月14日 | 星期六 | 012让平013让平015平"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "5e8fab61731350b47934a53e1f4ad941f6f0ad6e5daf3b8768a16d49c66eb615",
+    "plans": [
+      {
+        "group": "平局哥",
+        "series": "3*4",
+        "sport": "足球",
+        "raw": "012 让平 + 013 让平 + 015 平",
+        "legs": [
+          {
+            "number": "012",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "013",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "015",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": null,
+        "note": "同帖平局哥实票，3串4只算一个方案。 同图组实票投入400，最高返还7180。",
+        "minimum_hits": 2,
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

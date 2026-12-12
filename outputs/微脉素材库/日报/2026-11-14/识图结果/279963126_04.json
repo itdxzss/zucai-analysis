@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "279963126_04",
+    "group": "神灯妹妹",
+    "series": "篮球",
+    "path": "原图/2026-11-14/279963126_04.jpg",
+    "title": "神灯妹妹",
+    "post_id": "279963126",
+    "received": null,
+    "published": "2026-11-14 12:30",
+    "sha256": "0ce3c3a0c589bec4943324ad2c0df90db73b2a1d08c4575e3157b41cb36dc223",
+    "duplicate_of": null,
+    "header": "神灯妹妹篮球3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "神灯妹妹篮球3.0",
+    "today": [
+      "11.14号 | 6305让负-9.5串6310让胜+10.5 | 1000 | 3060 | 必中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0ce3c3a0c589bec4943324ad2c0df90db73b2a1d08c4575e3157b41cb36dc223",
+    "plans": [],
+    "basketball": {
+      "group": "神灯妹妹",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "305 让负-9.5 + 310 让胜+10.5",
+      "legs": [
+        {
+          "number": "305",
+          "selection": "让负-9.5"
+        },
+        {
+          "number": "310",
+          "selection": "让胜+10.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3060,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "神灯妹妹",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "305 让负-9.5 + 310 让胜+10.5",
+    "legs": [
+      {
+        "number": "305",
+        "selection": "让负-9.5",
+        "mid": 2042790,
+        "score": "78:97",
+        "checked_lines": [
+          -9.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "310",
+        "selection": "让胜+10.5",
+        "mid": 2042795,
+        "score": "116:108",
+        "checked_lines": [
+          10.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 3060,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "二串一",
+    "id": "basket-279963126_04",
+    "image_id": "279963126_04",
+    "images": [
+      "279963126_04"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-14",
+    "published": "2026-11-14 12:30",
+    "first_kickoff": "2026-11-15 01:30",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

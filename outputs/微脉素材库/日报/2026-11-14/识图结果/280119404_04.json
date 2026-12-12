@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280119404_04",
+    "group": "彤宝",
+    "series": "足球半全场",
+    "path": "原图/2026-11-14/280119404_04.jpg",
+    "title": "彤宝＋星巴克",
+    "post_id": "280119404",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "1762a7a07902249b9f2be44f03b24f6f159fed210f2a34188db638c13eb0193a",
+    "duplicate_of": null,
+    "header": "彤宝",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "彤宝",
+      "series": "足球半全场",
+      "sport": "足球",
+      "raw": "013 平胜/平负",
+      "legs": [
+        {
+          "number": "013",
+          "selection": "平胜/平负",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 3150,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280119404_04",
+      "images": [
+        "280119404_04"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "彤宝",
+    "today": [
+      "11月14日 | 013罗马尼亚vs波兰 | 平胜/平负 | 3150 | 彤宝"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "1762a7a07902249b9f2be44f03b24f6f159fed210f2a34188db638c13eb0193a",
+    "plans": [
+      {
+        "group": "彤宝",
+        "series": "足球半全场",
+        "sport": "足球",
+        "raw": "013 平胜/平负",
+        "legs": [
+          {
+            "number": "013",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 3150,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "image": {
+    "id": "279969327_01",
+    "group": "任性小小余",
+    "series": "进球数",
+    "path": "原图/2026-11-14/279969327_01.jpg",
+    "title": "任性小小余",
+    "post_id": "279969327",
+    "received": null,
+    "published": "2026-11-14 17:31",
+    "sha256": "bc40b53ef7003099a35432270b590e42ebb84898d7a1bc3b3087d39e1d07a8aa",
+    "duplicate_of": null,
+    "header": "体彩 | 元彩",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "体彩 | 元彩",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "bc40b53ef7003099a35432270b590e42ebb84898d7a1bc3b3087d39e1d07a8aa",
+    "plans": [
+      {
+        "group": "任性小小余",
+        "series": "进球数",
+        "sport": "足球",
+        "raw": "008 3、4球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 212.5,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "ticket_of": "279969327_05",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "279969327_05",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "279969327_05"
+}

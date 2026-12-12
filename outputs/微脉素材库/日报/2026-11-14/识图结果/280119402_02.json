@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280119402_02",
+    "group": "柠檬",
+    "series": "3.0",
+    "path": "原图/2026-11-14/280119402_02.jpg",
+    "title": "柠檬",
+    "post_id": "280119402",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "b7466197ac02addabc6e2e19c93e562a2146d00e729965987c6c4e51d17f76c6",
+    "duplicate_of": null,
+    "header": "柠檬3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "柠檬",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "008 平/负 + 013 负",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "平/负",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "013",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 280,
+      "odds": null,
+      "note": "原图008平+负013负，前一场两个选项，后一场主负。",
+      "printed": null,
+      "unclear": [],
+      "id": "280119402_02",
+      "images": [
+        "280119402_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "柠檬3.0",
+    "today": [
+      "11.14. | 008平+负013负 | 100 | 280"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b7466197ac02addabc6e2e19c93e562a2146d00e729965987c6c4e51d17f76c6",
+    "plans": [
+      {
+        "group": "柠檬",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "008 平/负 + 013 负",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "平/负",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "013",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 280,
+        "odds": null,
+        "note": "原图008平+负013负，前一场两个选项，后一场主负。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

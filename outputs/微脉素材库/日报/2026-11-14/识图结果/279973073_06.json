@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "279973073_06",
+    "group": "福建大风车",
+    "series": "二串一",
+    "path": "原图/2026-11-14/279973073_06.jpg",
+    "title": "非你莫属，大风车",
+    "post_id": "279973073",
+    "received": null,
+    "published": "2026-11-14 20:03",
+    "sha256": "07d64efd7ccadc7808fc3453dee69e086ad6474e7e81f9fc9b674c4434597b0c",
+    "duplicate_of": null,
+    "header": "9月1日 | 007胜 | 008让负 | 1000 | 2070 | 大风车",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "福建大风车",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "011 双平 + 016 负",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "016",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2160,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279973073_06",
+      "images": [
+        "279973073_06"
+      ],
+      "received": null,
+      "published": "2026-11-14 20:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "9月1日 | 007胜 | 008让负 | 1000 | 2070 | 大风车",
+    "today": [
+      "11月14日 | 六 | 011平/让平 | 016负 | 1000 | 2160 | 要红单"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "07d64efd7ccadc7808fc3453dee69e086ad6474e7e81f9fc9b674c4434597b0c",
+    "plans": [
+      {
+        "group": "福建大风车",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "011 双平 + 016 负",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "016",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2160,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

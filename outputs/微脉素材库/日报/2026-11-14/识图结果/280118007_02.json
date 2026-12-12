@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "280118007_02",
+    "group": "相遇",
+    "series": "进球",
+    "path": "原图/2026-11-14/280118007_02.jpg",
+    "title": "稳中，相遇，五月花",
+    "post_id": "280118007",
+    "received": null,
+    "published": "2026-11-14 14:33",
+    "sha256": "f2a899e1603c3ec241fa6f9fd08c002d7a947605b4bdc8fc7599558e1a90c34e",
+    "duplicate_of": null,
+    "header": "10.7 | 003 | 2球 | 1000 | 3400 | 相遇",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "相遇",
+      "series": "进球",
+      "sport": "足球",
+      "raw": "011 2球",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3450,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280118007_02",
+      "images": [
+        "280118007_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 14:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "10.7 | 003 | 2球 | 1000 | 3400 | 相遇",
+    "today": [
+      "11.14 | 011 | 2球 | 1000 | 3450 | 相遇"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f2a899e1603c3ec241fa6f9fd08c002d7a947605b4bdc8fc7599558e1a90c34e",
+    "plans": [
+      {
+        "group": "相遇",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "011 2球",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3450,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

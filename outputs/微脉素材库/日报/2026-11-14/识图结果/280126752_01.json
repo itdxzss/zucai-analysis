@@ -1,0 +1,121 @@
+{
+  "image": {
+    "id": "280126752_01",
+    "group": "红警",
+    "series": "足球3.0",
+    "path": "原图/2026-11-14/280126752_01.jpg",
+    "title": "红警以此为准",
+    "post_id": "280126752",
+    "received": null,
+    "published": "2026-11-14 20:26",
+    "sha256": "c57f8be8966d44b8f71786a53495a021b1f42e7f1b5645c1b9bc7e11bb2e6d29",
+    "duplicate_of": null,
+    "header": "红警足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红警",
+      "series": "足球3.0",
+      "sport": "足球",
+      "raw": "007 让胜 + 012 胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "012",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3125,
+      "odds": null,
+      "note": "更正后007让胜和012胜，以20:26更正帖为准。",
+      "printed": null,
+      "unclear": [],
+      "id": "280126752_01",
+      "images": [
+        "280126752_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 20:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "replaces": "280123550_01"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红警足球",
+    "today": [
+      "11月14日 | 007让胜生012胜 | 1000 | 3125 | 红警"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c57f8be8966d44b8f71786a53495a021b1f42e7f1b5645c1b9bc7e11bb2e6d29",
+    "plans": [
+      {
+        "group": "红警",
+        "series": "足球3.0",
+        "sport": "足球",
+        "raw": "007 让胜 + 012 胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "012",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3125,
+        "odds": null,
+        "note": "更正后007让胜和012胜，以20:26更正帖为准。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "replaces": "280123550_01",
+    "prior_reason": "逐图核对"
+  }
+}

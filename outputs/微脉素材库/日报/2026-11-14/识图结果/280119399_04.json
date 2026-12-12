@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280119399_04",
+    "group": "先知",
+    "series": "二串2.0",
+    "path": "原图/2026-11-14/280119399_04.jpg",
+    "title": "先知",
+    "post_id": "280119399",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "ed6b522ddaa7732db18ede77c008406016eac7ea89925b0583e96031f7fd4cde",
+    "duplicate_of": null,
+    "header": "洗派",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "先知",
+      "series": "二串2.0",
+      "sport": "足球",
+      "raw": "006 让胜 + 010 胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1930,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280119399_04",
+      "images": [
+        "280119399_04"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "洗派",
+    "today": [
+      "11月14日 | 006让胜＋010胜 | 1000 | 1930 | 先知 | 23:00开赛"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006让胜+010胜",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1930.0,
+      "odds": null,
+      "printed": "先知23:00开赛",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "ed6b522ddaa7732db18ede77c008406016eac7ea89925b0583e96031f7fd4cde",
+    "plans": [
+      {
+        "group": "先知",
+        "series": "二串2.0",
+        "sport": "足球",
+        "raw": "006 让胜 + 010 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1930,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

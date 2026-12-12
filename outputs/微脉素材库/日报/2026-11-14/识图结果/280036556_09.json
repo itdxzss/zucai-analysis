@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280036556_09",
+    "group": "米兰",
+    "series": "篮球",
+    "path": "原图/2026-11-14/280036556_09.jpg",
+    "title": "米兰",
+    "post_id": "280036556",
+    "received": null,
+    "published": "2026-11-14 16:12",
+    "sha256": "188a58d64eede9d2416edd4330a5705255809931b276103fabf6e125945238b6",
+    "duplicate_of": null,
+    "header": "米兰篮球 | 抄底2.0/3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "米兰篮球 | 抄底2.0/3.0",
+    "today": [
+      "11月14日 | 303小（191.5）307大（167.5） | 2890 | 原单黑13 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "188a58d64eede9d2416edd4330a5705255809931b276103fabf6e125945238b6",
+    "plans": [],
+    "basketball": {
+      "group": "米兰",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "303 小191.5 + 307 大167.5",
+      "legs": [
+        {
+          "number": "303",
+          "selection": "小191.5"
+        },
+        {
+          "number": "307",
+          "selection": "大167.5"
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 2890,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "抄底2.0/3.0"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "米兰",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "303 小191.5 + 307 大167.5",
+    "legs": [
+      {
+        "number": "303",
+        "selection": "小191.5",
+        "mid": 2042788,
+        "score": "110:119",
+        "checked_lines": [
+          191.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "307",
+        "selection": "大167.5",
+        "mid": 2042792,
+        "score": "84:91",
+        "checked_lines": [
+          167.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": null,
+    "shown_amount": 2890,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "抄底2.0/3.0",
+    "id": "basket-280036556_09",
+    "image_id": "280036556_09",
+    "images": [
+      "280036556_09"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-14",
+    "published": "2026-11-14 16:12",
+    "first_kickoff": "2026-11-15 01:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

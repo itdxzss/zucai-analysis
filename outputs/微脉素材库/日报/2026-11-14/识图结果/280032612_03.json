@@ -1,0 +1,112 @@
+{
+  "image": {
+    "id": "280032612_03",
+    "group": "狼图腾",
+    "series": "3.0",
+    "path": "原图/2026-11-14/280032612_03.jpg",
+    "title": "狼图腾",
+    "post_id": "280032612",
+    "received": null,
+    "published": "2026-11-14 11:46",
+    "sha256": "3720fb5316045587fc313504e240a87aab65f314eef6e26f09c774f55008704a",
+    "duplicate_of": null,
+    "header": "狼图腾 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "狼图腾",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "001 2球",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3500,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280032612_03",
+      "images": [
+        "280032612_03",
+        "280036551_04"
+      ],
+      "received": null,
+      "published": "2026-11-14 11:46",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280032612_03",
+          "published": "2026-11-14 11:46",
+          "shown_stake": 1000,
+          "shown_amount": 3500,
+          "odds": null
+        },
+        {
+          "id": "280036551_04-1",
+          "published": "2026-11-14 16:12",
+          "shown_stake": 1000,
+          "shown_amount": 3500,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "狼图腾 | 3.0",
+    "today": [
+      "11.14 | 001 2球 | 1000 | 3500"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3720fb5316045587fc313504e240a87aab65f314eef6e26f09c774f55008704a",
+    "plans": [
+      {
+        "group": "狼图腾",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "001 2球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3500,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "279967382_02",
+    "group": "东升竞彩",
+    "series": "足球2.0",
+    "path": "原图/2026-11-14/279967382_02.jpg",
+    "title": "东升",
+    "post_id": "279967382",
+    "received": null,
+    "published": "2026-11-14 15:52",
+    "sha256": "92364638dfdee70b9fda5c830a76a98490f6d1742ac48c699d860fa8b41f97e1",
+    "duplicate_of": null,
+    "header": "东升竞彩",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "东升竞彩",
+      "series": "足球2.0",
+      "sport": "足球",
+      "raw": "013 负 + 014 胜",
+      "legs": [
+        {
+          "number": "013",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "014",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2117,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279967382_02",
+      "images": [
+        "279967382_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:52",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "东升竞彩",
+    "today": [
+      "11月14日 | 013负/014胜 | 1000 | 2117 | 祝中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "013负/014胜",
+      "legs": [
+        {
+          "number": "013",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "014",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2117.0,
+      "odds": null,
+      "printed": "祝中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "92364638dfdee70b9fda5c830a76a98490f6d1742ac48c699d860fa8b41f97e1",
+    "plans": [
+      {
+        "group": "东升竞彩",
+        "series": "足球2.0",
+        "sport": "足球",
+        "raw": "013 负 + 014 胜",
+        "legs": [
+          {
+            "number": "013",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "014",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2117,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

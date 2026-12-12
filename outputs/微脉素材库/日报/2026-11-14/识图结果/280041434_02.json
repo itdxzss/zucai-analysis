@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280041434_02",
+    "group": "小神童",
+    "series": "低赔",
+    "path": "原图/2026-11-14/280041434_02.jpg",
+    "title": "小神童，神兽",
+    "post_id": "280041434",
+    "received": null,
+    "published": "2026-11-14 20:26",
+    "sha256": "cdfa37ef3554891d6ccbfc3800f4527a3c9666aef4c533dd416ffddac88701e9",
+    "duplicate_of": null,
+    "header": "小神童低赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小神童",
+      "series": "低赔",
+      "sport": "足球",
+      "raw": "013 负 + 014 胜",
+      "legs": [
+        {
+          "number": "013",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "014",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2030,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280041434_02",
+      "images": [
+        "280041434_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 20:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "小神童低赔",
+    "today": [
+      "11月14日 | 013负 | 014胜 | 1000 | 2030"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "013负 | 014胜",
+      "legs": [
+        {
+          "number": "013",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "014",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2030.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "cdfa37ef3554891d6ccbfc3800f4527a3c9666aef4c533dd416ffddac88701e9",
+    "plans": [
+      {
+        "group": "小神童",
+        "series": "低赔",
+        "sport": "足球",
+        "raw": "013 负 + 014 胜",
+        "legs": [
+          {
+            "number": "013",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "014",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2030,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

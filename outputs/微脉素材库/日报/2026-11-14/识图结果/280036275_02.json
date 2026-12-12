@@ -1,0 +1,171 @@
+{
+  "image": {
+    "id": "280036275_02",
+    "group": "雷神",
+    "series": "二串一",
+    "path": "原图/2026-11-14/280036275_02.jpg",
+    "title": "雷神",
+    "post_id": "280036275",
+    "received": null,
+    "published": "2026-11-14 15:51",
+    "sha256": "635f74c22e22a8bb1adf6556954daee43471be86aac072ad6218e418eee2e2d2",
+    "duplicate_of": null,
+    "header": "雷神34 | O",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "雷神",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "011 胜 + 015 平平/平胜",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "015",
+          "selection": "平平/平胜",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 200,
+      "shown_amount": 721,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280036275_02-2",
+      "images": [
+        "280036275_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:51",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "雷神34 | O",
+    "today": [
+      "11月14日 | 早6001负6002三日芽 | 13:00 | 200 | 684"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "635f74c22e22a8bb1adf6556954daee43471be86aac072ad6218e418eee2e2d2",
+    "plans": [
+      {
+        "group": "雷神",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "001 负 + 002 3、4球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 200,
+        "shown_amount": 684,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "雷神",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "011 胜 + 015 平平/平胜",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "015",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 200,
+        "shown_amount": 721,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "279963129_05"
+}

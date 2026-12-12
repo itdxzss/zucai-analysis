@@ -1,0 +1,73 @@
+{
+  "image": {
+    "id": "279967295_01",
+    "group": "长红",
+    "series": "水自流2.0",
+    "path": "原图/2026-11-14/279967295_01.jpg",
+    "title": "长红235+三体+MVP+鸿运蚊子 水自流篮球\n 土里鳖半全 鸿运 焱帝",
+    "post_id": "279967295",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "6278fc2b2513248591de8e09810b104a466318e7c6efce7931ffc84010a931da",
+    "duplicate_of": null,
+    "header": "米约",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "米约",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "6278fc2b2513248591de8e09810b104a466318e7c6efce7931ffc84010a931da",
+    "plans": [
+      {
+        "group": "长红",
+        "series": "水自流2.0",
+        "sport": "足球",
+        "raw": "007 胜 + 008 让负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 194,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "ticket_of": "279967295_03",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "279967295_03",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "279967295_03"
+}

@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "279969339_05",
+    "group": "财鑫",
+    "series": "足球二串一",
+    "path": "原图/2026-11-14/279969339_05.jpg",
+    "title": "老张篮球，阿里山，财鑫，豫西北",
+    "post_id": "279969339",
+    "received": null,
+    "published": "2026-11-14 17:31",
+    "sha256": "b918f01a45b11bb66a6e5dd929d50830aab71fb6cbabb49da8faf6fa61a040e9",
+    "duplicate_of": null,
+    "header": "财鑫足球 二串一",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "财鑫",
+      "series": "足球二串一",
+      "sport": "足球",
+      "raw": "012 胜 + 013 负",
+      "legs": [
+        {
+          "number": "012",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "013",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2015,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279969339_05",
+      "images": [
+        "279969339_05"
+      ],
+      "received": null,
+      "published": "2026-11-14 17:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "财鑫足球 二串一",
+    "today": [
+      "11月14日 | 012胜 | 013负 | 1000 | 2015 | 期待"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "012胜 | 013负",
+      "legs": [
+        {
+          "number": "012",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "013",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2015.0,
+      "odds": null,
+      "printed": "期待",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "b918f01a45b11bb66a6e5dd929d50830aab71fb6cbabb49da8faf6fa61a040e9",
+    "plans": [
+      {
+        "group": "财鑫",
+        "series": "足球二串一",
+        "sport": "足球",
+        "raw": "012 胜 + 013 负",
+        "legs": [
+          {
+            "number": "012",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "013",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2015,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

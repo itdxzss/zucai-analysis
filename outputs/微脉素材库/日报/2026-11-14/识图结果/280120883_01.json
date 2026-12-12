@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280120883_01",
+    "group": "拾利",
+    "series": "2.0",
+    "path": "原图/2026-11-14/280120883_01.jpg",
+    "title": "拾利",
+    "post_id": "280120883",
+    "received": null,
+    "published": "2026-11-14 16:33",
+    "sha256": "ee78726ceec44a3c01a368ae2422769668c5786477b33147589ae97f630f425f",
+    "duplicate_of": null,
+    "header": "利20",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "拾利",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "012 胜 + 013 负",
+      "legs": [
+        {
+          "number": "012",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "013",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2060,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280120883_01",
+      "images": [
+        "280120883_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 16:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "利20",
+    "today": [
+      "11月14 | 012胜 | 013负 | 1000 | 2060 | 拾利"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "012胜 | 013负",
+      "legs": [
+        {
+          "number": "012",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "013",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2060.0,
+      "odds": null,
+      "printed": "拾利",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "ee78726ceec44a3c01a368ae2422769668c5786477b33147589ae97f630f425f",
+    "plans": [
+      {
+        "group": "拾利",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "012 胜 + 013 负",
+        "legs": [
+          {
+            "number": "012",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "013",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2060,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "image": {
+    "id": "280126179_01",
+    "group": "辰彩",
+    "series": "篮球",
+    "path": "原图/2026-11-14/280126179_01.jpg",
+    "title": "辰彩篮球，阳光里",
+    "post_id": "280126179",
+    "received": null,
+    "published": "2026-11-14 19:44",
+    "sha256": "8d5faa487b558988f27ed16735889201c470ac770c0f4eb58f240e325a55b821",
+    "duplicate_of": null,
+    "header": "辰彩篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "辰彩篮球",
+    "today": [
+      "11月14日 | 311肚312负 | 1000 | 2010"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "8d5faa487b558988f27ed16735889201c470ac770c0f4eb58f240e325a55b821",
+    "plans": [],
+    "basketball": {
+      "group": "辰彩",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "311 主胜 + 312 主负",
+      "legs": [
+        {
+          "number": "311",
+          "selection": "主胜"
+        },
+        {
+          "number": "312",
+          "selection": "主负"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2010,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "辰彩",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "311 主胜 + 312 主负",
+    "legs": [
+      {
+        "number": "311",
+        "selection": "主胜",
+        "mid": 2042796,
+        "score": "117:127",
+        "checked_lines": [],
+        "verdict": "命中"
+      },
+      {
+        "number": "312",
+        "selection": "主负",
+        "mid": 2042797,
+        "score": "117:137",
+        "checked_lines": [],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2010,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "二串一",
+    "id": "basket-280126179_01",
+    "image_id": "280126179_01",
+    "images": [
+      "280126179_01"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-14",
+    "published": "2026-11-14 19:44",
+    "first_kickoff": "2026-11-15 08:30",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

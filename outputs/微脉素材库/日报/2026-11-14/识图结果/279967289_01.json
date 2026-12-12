@@ -1,0 +1,86 @@
+{
+  "image": {
+    "id": "279967289_01",
+    "group": "平局哥",
+    "series": "3*4",
+    "path": "原图/2026-11-14/279967289_01.jpg",
+    "title": "平局哥",
+    "post_id": "279967289",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "77f6ce7dfaf7a13abfe781f516f0e55b4f1d3d5bd53c721c5e9acd3940a5f0d3",
+    "duplicate_of": null,
+    "header": "恭喜发财 祝君中奖",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "恭喜发财 祝君中奖",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "77f6ce7dfaf7a13abfe781f516f0e55b4f1d3d5bd53c721c5e9acd3940a5f0d3",
+    "plans": [
+      {
+        "group": "平局哥",
+        "series": "3*4",
+        "sport": "足球",
+        "raw": "012 让平 + 013 让平 + 015 平",
+        "legs": [
+          {
+            "number": "012",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "013",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "015",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 400,
+        "shown_amount": 7180,
+        "odds": null,
+        "note": "票面3串4，至少中两场。与同帖博3*4相同。",
+        "minimum_hits": 2,
+        "ticket_of": "279967289_02",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "279967289_02",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "279967289_02"
+}

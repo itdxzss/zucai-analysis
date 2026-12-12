@@ -1,0 +1,118 @@
+{
+  "image": {
+    "id": "279963129_06",
+    "group": "雷神",
+    "series": "单关",
+    "path": "原图/2026-11-14/279963129_06.jpg",
+    "title": "雷神，小目标",
+    "post_id": "279963129",
+    "received": null,
+    "published": "2026-11-14 12:30",
+    "sha256": "a765cee2a6ff6425df0890ca2e3f06d7d126b28049ae970f04a83bbc95016ec0",
+    "duplicate_of": null,
+    "header": "雷神单关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "雷神",
+      "series": "单关",
+      "sport": "足球",
+      "raw": "002 胜胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1000,
+      "odds": null,
+      "note": "金额格写1000，晚间更新为2000，选号未变。",
+      "printed": null,
+      "unclear": [],
+      "id": "279963129_06",
+      "images": [
+        "279963129_06",
+        "280036275_04"
+      ],
+      "received": null,
+      "published": "2026-11-14 12:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "赔率超出复核范围 (1,1000]"
+      ],
+      "quotes": [
+        {
+          "id": "279963129_06",
+          "published": "2026-11-14 12:30",
+          "shown_stake": 1000,
+          "shown_amount": 1000,
+          "odds": null
+        },
+        {
+          "id": "280036275_04-1",
+          "published": "2026-11-14 15:51",
+          "shown_stake": 1000,
+          "shown_amount": 2000,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "雷神单关",
+    "today": [
+      "11月14日 | 6002胜往 | 13:00 | 1000 | 1000"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a765cee2a6ff6425df0890ca2e3f06d7d126b28049ae970f04a83bbc95016ec0",
+    "plans": [
+      {
+        "group": "雷神",
+        "series": "单关",
+        "sport": "足球",
+        "raw": "002 胜胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1000,
+        "odds": null,
+        "note": "金额格写1000，晚间更新为2000，选号未变。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "赔率超出复核范围 (1,1000]"
+  ]
+}

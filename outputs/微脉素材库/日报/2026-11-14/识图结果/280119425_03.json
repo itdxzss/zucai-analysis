@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280119425_03",
+    "group": "耕耘足球A",
+    "series": "2.0",
+    "path": "原图/2026-11-14/280119425_03.jpg",
+    "title": "耕耘",
+    "post_id": "280119425",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "0745a11e3c1f6aa7413c5439e677052ca8d175fedd56afcb94a7a4f3262ea4ae",
+    "duplicate_of": null,
+    "header": "耕耘足 | 球 | A",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "耕耘足球A",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "010 胜 + 011 2、3球",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 2162,
+      "odds": null,
+      "note": "原图支出100、收益2162，疑似少一个零，保留原数。",
+      "printed": null,
+      "unclear": [],
+      "id": "280119425_03",
+      "images": [
+        "280119425_03"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "耕耘足 | 球 | A",
+    "today": [
+      "11月14日 | 010 | 主胜 | 011 | 2、3球 | 100 | 2162"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0745a11e3c1f6aa7413c5439e677052ca8d175fedd56afcb94a7a4f3262ea4ae",
+    "plans": [
+      {
+        "group": "耕耘足球A",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "010 胜 + 011 2、3球",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 2162,
+        "odds": null,
+        "note": "原图支出100、收益2162，疑似少一个零，保留原数。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

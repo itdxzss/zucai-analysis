@@ -1,0 +1,112 @@
+{
+  "image": {
+    "id": "280032612_04",
+    "group": "狼图腾",
+    "series": "2.0",
+    "path": "原图/2026-11-14/280032612_04.jpg",
+    "title": "狼图腾",
+    "post_id": "280032612",
+    "received": null,
+    "published": "2026-11-14 11:46",
+    "sha256": "b3eb1518abb859aec8e862ada4e7aa3e223d485f27d5d7765c91de2f0bc3ad95",
+    "duplicate_of": null,
+    "header": "很图腾 | 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "狼图腾",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "001 负负",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "负负",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2800,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280032612_04",
+      "images": [
+        "280032612_04",
+        "280036551_03"
+      ],
+      "received": null,
+      "published": "2026-11-14 11:46",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280032612_04",
+          "published": "2026-11-14 11:46",
+          "shown_stake": 1000,
+          "shown_amount": 2800,
+          "odds": null
+        },
+        {
+          "id": "280036551_03-1",
+          "published": "2026-11-14 16:12",
+          "shown_stake": 1000,
+          "shown_amount": 2800,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "很图腾 | 2.0",
+    "today": [
+      "11.14 | 0011 | 1000 | 2800"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b3eb1518abb859aec8e862ada4e7aa3e223d485f27d5d7765c91de2f0bc3ad95",
+    "plans": [
+      {
+        "group": "狼图腾",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "001 负负",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "负负",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2800,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

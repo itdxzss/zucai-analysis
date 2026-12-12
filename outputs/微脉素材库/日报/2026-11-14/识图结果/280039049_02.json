@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280039049_02",
+    "group": "抄底风暴",
+    "series": "双平",
+    "path": "原图/2026-11-14/280039049_02.png",
+    "title": "抄底风暴",
+    "post_id": "280039049",
+    "received": null,
+    "published": "2026-11-14 19:03",
+    "sha256": "1c5af36eeff0bcba3d590f3f7372256c029dd89fb0c4c6f2c31e8551050431ff",
+    "duplicate_of": null,
+    "header": "底",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "抄底风暴",
+      "series": "双平",
+      "sport": "足球",
+      "raw": "011 让平 + 013 双平",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "013",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 5580,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280039049_02",
+      "images": [
+        "280039049_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 19:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "底",
+    "today": [
+      "11月14日 | 011让平013双平 | 18期 | 5580 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "1c5af36eeff0bcba3d590f3f7372256c029dd89fb0c4c6f2c31e8551050431ff",
+    "plans": [
+      {
+        "group": "抄底风暴",
+        "series": "双平",
+        "sport": "足球",
+        "raw": "011 让平 + 013 双平",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "013",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 5580,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

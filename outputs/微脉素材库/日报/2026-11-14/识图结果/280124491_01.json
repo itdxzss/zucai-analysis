@@ -1,0 +1,142 @@
+{
+  "image": {
+    "id": "280124491_01",
+    "group": "十三朝",
+    "series": "高赔梦想版10.0+",
+    "path": "原图/2026-11-14/280124491_01.jpg",
+    "title": "十三朝，大四喜，小姐姐",
+    "post_id": "280124491",
+    "received": null,
+    "published": "2026-11-14 18:05",
+    "sha256": "be59e5ded8a54baf28b265f98bffb0c9e8a54304b26e44178e3c6ff48125f7eb",
+    "duplicate_of": null,
+    "header": "十三朝",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "十三朝",
+      "series": "高赔梦想版10.0+",
+      "sport": "足球",
+      "raw": "003 2球 + 004 让平",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 13.86,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280124491_01",
+      "images": [
+        "280124491_01",
+        "280043215_03"
+      ],
+      "received": null,
+      "published": "2026-11-14 18:05",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ],
+      "quotes": [
+        {
+          "id": "280124491_01",
+          "published": "2026-11-14 18:05",
+          "shown_stake": null,
+          "shown_amount": null,
+          "odds": 13.86
+        },
+        {
+          "id": "280043215_03-1",
+          "published": "2026-11-14 21:40",
+          "shown_stake": null,
+          "shown_amount": null,
+          "odds": 13.86
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "十三朝",
+    "today": [
+      "11月14早 | 003日本总进球2 | 004中国让平 | 13.86 | 加油"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "be59e5ded8a54baf28b265f98bffb0c9e8a54304b26e44178e3c6ff48125f7eb",
+    "plans": [
+      {
+        "group": "十三朝",
+        "series": "高赔梦想版10.0+",
+        "sport": "足球",
+        "raw": "003 2球 + 004 让平",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 13.86,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

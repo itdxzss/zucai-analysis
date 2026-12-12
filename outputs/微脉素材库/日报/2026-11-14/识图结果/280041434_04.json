@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280041434_04",
+    "group": "神兽姐",
+    "series": "青龙",
+    "path": "原图/2026-11-14/280041434_04.jpg",
+    "title": "小神童，神兽",
+    "post_id": "280041434",
+    "received": null,
+    "published": "2026-11-14 20:26",
+    "sha256": "95a4a0b797be0f1c288b283b500a098764cf121795a8b4e0ab66fb68934fc33f",
+    "duplicate_of": null,
+    "header": "9月4日 | 五 | 009平/让平、011负 | 1000 | 2110 | 4",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "神兽姐",
+      "series": "青龙",
+      "sport": "足球",
+      "raw": "006 让胜 + 007 胜胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2235,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280041434_04",
+      "images": [
+        "280041434_04"
+      ],
+      "received": null,
+      "published": "2026-11-14 20:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "9月4日 | 五 | 009平/让平、011负 | 1000 | 2110 | 4",
+    "today": [
+      "11月14日 | 六 | 006让胜、 | 007胜胜 | 1000 | 2235 | 盼红"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006让胜、 | 007胜胜",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2235.0,
+      "odds": null,
+      "printed": "盼红",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "95a4a0b797be0f1c288b283b500a098764cf121795a8b4e0ab66fb68934fc33f",
+    "plans": [
+      {
+        "group": "神兽姐",
+        "series": "青龙",
+        "sport": "足球",
+        "raw": "006 让胜 + 007 胜胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2235,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

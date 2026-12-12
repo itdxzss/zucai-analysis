@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280119417_01",
+    "group": "紫渊笔记",
+    "series": "紫渊笔记",
+    "path": "原图/2026-11-14/280119417_01.jpg",
+    "title": "紫渊笔记",
+    "post_id": "280119417",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "2f7372c62db38fd5f1fbf3cffa53f29585776a9ae5837f43f768bd28ba7e0a8a",
+    "duplicate_of": null,
+    "header": "紫渊笔记",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "紫渊笔记",
+      "series": "紫渊笔记",
+      "sport": "足球",
+      "raw": "013 负 + 014 胜",
+      "legs": [
+        {
+          "number": "013",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "014",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2200,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280119417_01",
+      "images": [
+        "280119417_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "紫渊笔记",
+    "today": [
+      "11月14日 | 013负 | 014胜 | 1000 | 2200 | 紫渊"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "013负 | 014胜",
+      "legs": [
+        {
+          "number": "013",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "014",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2200.0,
+      "odds": null,
+      "printed": "紫渊",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "2f7372c62db38fd5f1fbf3cffa53f29585776a9ae5837f43f768bd28ba7e0a8a",
+    "plans": [
+      {
+        "group": "紫渊笔记",
+        "series": "紫渊笔记",
+        "sport": "足球",
+        "raw": "013 负 + 014 胜",
+        "legs": [
+          {
+            "number": "013",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "014",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2200,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

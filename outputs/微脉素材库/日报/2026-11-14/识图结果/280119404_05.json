@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280119404_05",
+    "group": "彤宝",
+    "series": "足球总进球",
+    "path": "原图/2026-11-14/280119404_05.jpg",
+    "title": "彤宝＋星巴克",
+    "post_id": "280119404",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "196e8f2b8cd3f7d128684ab492bf92c846c4e309e7e0b4bffacd2e5ba3a214c9",
+    "duplicate_of": null,
+    "header": "彤宝",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "彤宝",
+      "series": "足球总进球",
+      "sport": "足球",
+      "raw": "013 1、3球",
+      "legs": [
+        {
+          "number": "013",
+          "selection": "1、3球",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 2200,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280119404_05",
+      "images": [
+        "280119404_05"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "彤宝",
+    "today": [
+      "11月14日 | 013罗马尼亚vs波兰 | 1/3球 | 2200 | 彤宝"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "196e8f2b8cd3f7d128684ab492bf92c846c4e309e7e0b4bffacd2e5ba3a214c9",
+    "plans": [
+      {
+        "group": "彤宝",
+        "series": "足球总进球",
+        "sport": "足球",
+        "raw": "013 1、3球",
+        "legs": [
+          {
+            "number": "013",
+            "selection": "1、3球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 2200,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

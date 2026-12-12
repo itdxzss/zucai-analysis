@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "279970602_01",
+    "group": "廊坊李姑娘",
+    "series": "2.0",
+    "path": "原图/2026-11-14/279970602_01.jpg",
+    "title": "廊坊李姑娘，红日",
+    "post_id": "279970602",
+    "received": null,
+    "published": "2026-11-14 18:11",
+    "sha256": "15b93f406a85aa3b04fc12506fb0d65d673ccaa4f6d1ff5ad7e21cfe7de8b811",
+    "duplicate_of": null,
+    "header": "碗鸿张注与皆询",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "廊坊李姑娘",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "010 胜 + 011 胜",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1750,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279970602_01",
+      "images": [
+        "279970602_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 18:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "碗鸿张注与皆询",
+    "today": [
+      "11.14日 | 6010胜6011胜 | 1000 | 1750 | 李姑娘"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "6010胜6011胜",
+      "legs": [
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "011",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1750.0,
+      "odds": null,
+      "printed": "李姑娘",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "15b93f406a85aa3b04fc12506fb0d65d673ccaa4f6d1ff5ad7e21cfe7de8b811",
+    "plans": [
+      {
+        "group": "廊坊李姑娘",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "010 胜 + 011 胜",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1750,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "279973071_03",
+    "group": "见证鸿哥",
+    "series": "稳胆",
+    "path": "原图/2026-11-14/279973071_03.jpg",
+    "title": "鸿哥，CC",
+    "post_id": "279973071",
+    "received": null,
+    "published": "2026-11-14 20:03",
+    "sha256": "4aae8703ca39a6192e885fe0179a785c984392e2ac6fe751e369ceeb81398dea",
+    "duplicate_of": null,
+    "header": "见证鸿哥 | 稳胆",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "见证鸿哥",
+      "series": "稳胆",
+      "sport": "足球",
+      "raw": "011 胜",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1400,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279973071_03",
+      "images": [
+        "279973071_03"
+      ],
+      "received": null,
+      "published": "2026-11-14 20:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "见证鸿哥 | 稳胆",
+    "today": [
+      "11.14 | 011M | 1000 | 1400 | 追五连鸿"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4aae8703ca39a6192e885fe0179a785c984392e2ac6fe751e369ceeb81398dea",
+    "plans": [
+      {
+        "group": "见证鸿哥",
+        "series": "稳胆",
+        "sport": "足球",
+        "raw": "011 胜",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1400,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

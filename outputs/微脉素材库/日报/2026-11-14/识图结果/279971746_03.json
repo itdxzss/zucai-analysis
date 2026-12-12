@@ -1,0 +1,120 @@
+{
+  "image": {
+    "id": "279971746_03",
+    "group": "和信",
+    "series": "抄底高赔",
+    "path": "原图/2026-11-14/279971746_03.jpg",
+    "title": "和信",
+    "post_id": "279971746",
+    "received": null,
+    "published": "2026-11-14 19:03",
+    "sha256": "0ffb21a2eca076ffa8724a3fe4aa2fba314f8cdfc0cb15698825609e7d1f221e",
+    "duplicate_of": null,
+    "header": "和信抄底（高赔）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "和信",
+      "series": "抄底高赔",
+      "sport": "足球",
+      "raw": "005 让平 + 015 2球",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "015",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 11010,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279971746_03",
+      "images": [
+        "279971746_03"
+      ],
+      "received": null,
+      "published": "2026-11-14 19:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "和信抄底（高赔）",
+    "today": [
+      "11月14日 | 005让平015二球 | 1000 | 11010 | 原单间隔35期 | 要收"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0ffb21a2eca076ffa8724a3fe4aa2fba314f8cdfc0cb15698825609e7d1f221e",
+    "plans": [
+      {
+        "group": "和信",
+        "series": "抄底高赔",
+        "sport": "足球",
+        "raw": "005 让平 + 015 2球",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "015",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 11010,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "also_shown_in": "279971746_04",
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280119385_05",
+    "group": "聚宝盆",
+    "series": "5.0+",
+    "path": "原图/2026-11-14/280119385_05.jpg",
+    "title": "聚宝盆系列更新",
+    "post_id": "280119385",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "50f7478908ed1342e1ae6162f0519c961a122019568d44e0600ce3bb515595a2",
+    "duplicate_of": null,
+    "header": "聚宝盆 | 聚宝盆",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "聚宝盆",
+      "series": "5.0+",
+      "sport": "足球",
+      "raw": "005 让胜 + 008 平",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 8100,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280119385_05",
+      "images": [
+        "280119385_05"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "聚宝盆 | 聚宝盆",
+    "today": [
+      "2026.11.14 | 005让胜 | 008平 | 1000 | 8100 | 22:00截止"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005让胜 | 008平",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 8100.0,
+      "odds": null,
+      "printed": "22:00截止",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "50f7478908ed1342e1ae6162f0519c961a122019568d44e0600ce3bb515595a2",
+    "plans": [
+      {
+        "group": "聚宝盆",
+        "series": "5.0+",
+        "sport": "足球",
+        "raw": "005 让胜 + 008 平",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 8100,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

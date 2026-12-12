@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280123550_02",
+    "group": "红警",
+    "series": "足球2.0",
+    "path": "原图/2026-11-14/280123550_02.jpg",
+    "title": "红警，老班长",
+    "post_id": "280123550",
+    "received": null,
+    "published": "2026-11-14 17:31",
+    "sha256": "ed7de1be20fc749f3c9021921fc1fdda181db914939189c831abebb25843860e",
+    "duplicate_of": null,
+    "header": "红警足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红警",
+      "series": "足球2.0",
+      "sport": "足球",
+      "raw": "004 胜 + 014 胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "014",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1900,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280123550_02",
+      "images": [
+        "280123550_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 17:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红警足球",
+    "today": [
+      "11月14日 | 004胜014胜 | 1000 | 1900 | 红警"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004胜014胜",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "014",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1900.0,
+      "odds": null,
+      "printed": "红警",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "ed7de1be20fc749f3c9021921fc1fdda181db914939189c831abebb25843860e",
+    "plans": [
+      {
+        "group": "红警",
+        "series": "足球2.0",
+        "sport": "足球",
+        "raw": "004 胜 + 014 胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "014",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1900,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

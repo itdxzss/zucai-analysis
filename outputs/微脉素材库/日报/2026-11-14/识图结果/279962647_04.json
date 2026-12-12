@@ -1,0 +1,120 @@
+{
+  "image": {
+    "id": "279962647_04",
+    "group": "红前串",
+    "series": "进",
+    "path": "原图/2026-11-14/279962647_04.jpg",
+    "title": "红前串",
+    "post_id": "279962647",
+    "received": null,
+    "published": "2026-11-14 12:10",
+    "sha256": "f96d09aeb84bebe375bfe3f406bab4411a7ccd5dbd4cbae489199e221c80c61b",
+    "duplicate_of": null,
+    "header": "红前串 | 进",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红前串",
+      "series": "进",
+      "sport": "足球",
+      "raw": "002 3、4球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1960,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279962647_04",
+      "images": [
+        "279962647_04",
+        "280036553_03"
+      ],
+      "received": null,
+      "published": "2026-11-14 12:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "279962647_04",
+          "published": "2026-11-14 12:10",
+          "shown_stake": 1000,
+          "shown_amount": 1960,
+          "odds": null
+        },
+        {
+          "id": "280036553_03-1",
+          "published": "2026-11-14 16:12",
+          "shown_stake": 1000,
+          "shown_amount": 1960,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红前串 | 进",
+    "today": [
+      "11.14 | 002 | 3.4球 | 1000 | 1960"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f96d09aeb84bebe375bfe3f406bab4411a7ccd5dbd4cbae489199e221c80c61b",
+    "plans": [
+      {
+        "group": "红前串",
+        "series": "进",
+        "sport": "足球",
+        "raw": "002 3、4球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1960,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

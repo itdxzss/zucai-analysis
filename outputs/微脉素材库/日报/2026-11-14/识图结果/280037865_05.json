@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280037865_05",
+    "group": "前程似锦",
+    "series": "3.0",
+    "path": "原图/2026-11-14/280037865_05.jpg",
+    "title": "毒液，富贵，前程似锦，扫地僧",
+    "post_id": "280037865",
+    "received": null,
+    "published": "2026-11-14 17:31",
+    "sha256": "522a2c0ed0401e694140e335cbc59b66e76141b599356f38a02889e4e38c5d4d",
+    "duplicate_of": null,
+    "header": "前程似锦",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "前程似锦",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "010 让胜 + 014 3、4球",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "014",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3610,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280037865_05",
+      "images": [
+        "280037865_05"
+      ],
+      "received": null,
+      "published": "2026-11-14 17:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "前程似锦",
+    "today": [
+      "11.14 | 010让胜 0143.4球 | 1000 | 3610 | 要收米"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "522a2c0ed0401e694140e335cbc59b66e76141b599356f38a02889e4e38c5d4d",
+    "plans": [
+      {
+        "group": "前程似锦",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "010 让胜 + 014 3、4球",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "014",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3610,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

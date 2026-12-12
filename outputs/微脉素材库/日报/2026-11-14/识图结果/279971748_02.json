@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "279971748_02",
+    "group": "热浪",
+    "series": "单关",
+    "path": "原图/2026-11-14/279971748_02.jpg",
+    "title": "热浪",
+    "post_id": "279971748",
+    "received": null,
+    "published": "2026-11-14 19:03",
+    "sha256": "fe0cc91a2953b9eb2f8fc91882c23ab5d0e12746a5b230517de4ef1ea6b61df1",
+    "duplicate_of": null,
+    "header": "热浪单关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "热浪",
+      "series": "单关",
+      "sport": "足球",
+      "raw": "006 胜平",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "胜平",
+          "main": [
+            [
+              "HAFU",
+              "胜平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1563,
+      "shown_amount": 16000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279971748_02",
+      "images": [
+        "279971748_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 19:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "热浪单关",
+    "today": [
+      "11月14日 | 006 胜平 | 23:00 | 1563 | 16000 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "fe0cc91a2953b9eb2f8fc91882c23ab5d0e12746a5b230517de4ef1ea6b61df1",
+    "plans": [
+      {
+        "group": "热浪",
+        "series": "单关",
+        "sport": "足球",
+        "raw": "006 胜平",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "胜平",
+            "main": [
+              [
+                "HAFU",
+                "胜平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1563,
+        "shown_amount": 16000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

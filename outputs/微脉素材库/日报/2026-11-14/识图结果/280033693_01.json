@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280033693_01",
+    "group": "章鱼哥",
+    "series": "5.0",
+    "path": "原图/2026-11-14/280033693_01.jpg",
+    "title": "章鱼哥，左岸",
+    "post_id": "280033693",
+    "received": null,
+    "published": "2026-11-14 12:30",
+    "sha256": "92eb8c1f9b5eb1fa311f11cf8fbeebf56f25da8adc4f690e4cde77a3e9ff260a",
+    "duplicate_of": null,
+    "header": "章鱼哥 | 5.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "章鱼哥",
+      "series": "5.0",
+      "sport": "足球",
+      "raw": "010 让平 + 012 胜",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "012",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5200,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280033693_01",
+      "images": [
+        "280033693_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 12:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "章鱼哥 | 5.0",
+    "today": [
+      "11.14 | 010让平 012胜 | 1000 | 5200"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "010让平012胜",
+      "legs": [
+        {
+          "number": "010",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "012",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5200.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "92eb8c1f9b5eb1fa311f11cf8fbeebf56f25da8adc4f690e4cde77a3e9ff260a",
+    "plans": [
+      {
+        "group": "章鱼哥",
+        "series": "5.0",
+        "sport": "足球",
+        "raw": "010 让平 + 012 胜",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "012",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5200,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

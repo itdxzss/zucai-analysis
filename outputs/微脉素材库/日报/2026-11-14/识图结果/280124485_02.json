@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280124485_02",
+    "group": "好运鸿鲤",
+    "series": "私家菜",
+    "path": "原图/2026-11-14/280124485_02.jpg",
+    "title": "好运鸿鲤",
+    "post_id": "280124485",
+    "received": null,
+    "published": "2026-11-14 18:05",
+    "sha256": "d6aa8698ce4f6bc0d4f342ba61b378f0f4ed9bc09279f145053d00057aaa9f3a",
+    "duplicate_of": null,
+    "header": "好运鸿鲤 | 私家菜",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "好运鸿鲤",
+      "series": "私家菜",
+      "sport": "足球",
+      "raw": "010 胜胜 + 015 让负",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "015",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2900,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280124485_02",
+      "images": [
+        "280124485_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 18:05",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "好运鸿鲤 | 私家菜",
+    "today": [
+      "11月14日 | 010胜胜015让负 | 1000 | 2900 | 好运鸿鲤"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "010胜胜015让负",
+      "legs": [
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        },
+        {
+          "number": "015",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2900.0,
+      "odds": null,
+      "printed": "好运鸿鲤",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "d6aa8698ce4f6bc0d4f342ba61b378f0f4ed9bc09279f145053d00057aaa9f3a",
+    "plans": [
+      {
+        "group": "好运鸿鲤",
+        "series": "私家菜",
+        "sport": "足球",
+        "raw": "010 胜胜 + 015 让负",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "015",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2900,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

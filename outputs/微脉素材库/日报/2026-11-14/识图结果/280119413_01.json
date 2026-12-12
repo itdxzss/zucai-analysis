@@ -1,0 +1,125 @@
+{
+  "image": {
+    "id": "280119413_01",
+    "group": "MVP竞技",
+    "series": "足球单关",
+    "path": "原图/2026-11-14/280119413_01.jpg",
+    "title": "MVP竞技",
+    "post_id": "280119413",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "bb2b592e2097f0ce3e958a141b5912fb68e7f8d9054f7e9f60e2b4c853ea63fb",
+    "duplicate_of": null,
+    "header": "Most Valuable Player",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "MVP竞技",
+      "series": "足球单关",
+      "sport": "足球",
+      "raw": "013 胜胜/胜平/平平/平胜",
+      "legs": [
+        {
+          "number": "013",
+          "selection": "胜胜/胜平/平平/平胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ],
+            [
+              "HAFU",
+              "胜平"
+            ],
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 1.98,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280119413_01",
+      "images": [
+        "280119413_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "Most Valuable Player",
+    "today": [
+      "11月14日 | 6013罗马尼亚胜胜/胜平/平平/平胜 | 1.98"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "bb2b592e2097f0ce3e958a141b5912fb68e7f8d9054f7e9f60e2b4c853ea63fb",
+    "plans": [
+      {
+        "group": "MVP竞技",
+        "series": "足球单关",
+        "sport": "足球",
+        "raw": "013 胜胜/胜平/平平/平胜",
+        "legs": [
+          {
+            "number": "013",
+            "selection": "胜胜/胜平/平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ],
+              [
+                "HAFU",
+                "胜平"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 1.98,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

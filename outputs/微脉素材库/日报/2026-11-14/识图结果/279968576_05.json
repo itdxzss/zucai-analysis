@@ -1,0 +1,120 @@
+{
+  "image": {
+    "id": "279968576_05",
+    "group": "大象",
+    "series": "半全场",
+    "path": "原图/2026-11-14/279968576_05.jpg",
+    "title": "大象",
+    "post_id": "279968576",
+    "received": null,
+    "published": "2026-11-14 16:50",
+    "sha256": "e928b9f1c5cc4300c733e6a028a33a1769ce32a1d79a386ce2510c30af2700d4",
+    "duplicate_of": null,
+    "header": "大象",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大象",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "012 平胜",
+      "legs": [
+        {
+          "number": "012",
+          "selection": "平胜",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 3800,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279968576_05",
+      "images": [
+        "279968576_05",
+        "279968576_06"
+      ],
+      "received": null,
+      "published": "2026-11-14 16:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "quotes": [
+        {
+          "id": "279968576_05",
+          "published": "2026-11-14 16:50",
+          "shown_stake": null,
+          "shown_amount": 3800,
+          "odds": null
+        },
+        {
+          "id": "279968576_06",
+          "published": "2026-11-14 16:50",
+          "shown_stake": 1000,
+          "shown_amount": 3800,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大象",
+    "today": [
+      "11月14日 周六 | 012场 | 瑞典 | 平胜 | 3800 | 大象要收米"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e928b9f1c5cc4300c733e6a028a33a1769ce32a1d79a386ce2510c30af2700d4",
+    "plans": [
+      {
+        "group": "大象",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "012 平胜",
+        "legs": [
+          {
+            "number": "012",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 3800,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "image": {
+    "id": "279967382_01",
+    "group": "东升竞彩",
+    "series": "攻防进球",
+    "path": "原图/2026-11-14/279967382_01.jpg",
+    "title": "东升",
+    "post_id": "279967382",
+    "received": null,
+    "published": "2026-11-14 15:52",
+    "sha256": "995bee13d60a8ba40bfbe6c762eea7f01fb3e24b0dec54d50212646f3630baf4",
+    "duplicate_of": null,
+    "header": "东升竞彩攻防进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "东升竞彩",
+      "series": "攻防进球",
+      "sport": "足球",
+      "raw": "007 4、5球 防3球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "4、5球 防3球",
+          "main": [
+            [
+              "TTG",
+              "4"
+            ],
+            [
+              "TTG",
+              "5"
+            ]
+          ],
+          "cover": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "odds": null,
+          "cover_text": "3球"
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 177,
+      "odds": null,
+      "note": "上方表格与红框主攻4、5球，防3球。",
+      "printed": null,
+      "unclear": [],
+      "id": "279967382_01",
+      "images": [
+        "279967382_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:52",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "东升竞彩攻防进球",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "995bee13d60a8ba40bfbe6c762eea7f01fb3e24b0dec54d50212646f3630baf4",
+    "plans": [
+      {
+        "group": "东升竞彩",
+        "series": "攻防进球",
+        "sport": "足球",
+        "raw": "007 4、5球 防3球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "4、5球 防3球",
+            "main": [
+              [
+                "TTG",
+                "4"
+              ],
+              [
+                "TTG",
+                "5"
+              ]
+            ],
+            "cover": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "odds": null,
+            "cover_text": "3球"
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 177,
+        "odds": null,
+        "note": "上方表格与红框主攻4、5球，防3球。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

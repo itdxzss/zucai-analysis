@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280039864_01",
+    "group": "福星",
+    "series": "3.0",
+    "path": "原图/2026-11-14/280039864_01.jpg",
+    "title": "福星，八方足球",
+    "post_id": "280039864",
+    "received": null,
+    "published": "2026-11-14 19:44",
+    "sha256": "d2e1708bed7113e5b27c7ddd5a5f6e5ea167b0cb957fd3df76b3192129c39845",
+    "duplicate_of": null,
+    "header": "0月30日 | 01Z员员024让贝 | 1000 | 5120 | 橫星籽吧",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "福星",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "010 让胜 + 015 让负",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "015",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3060,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280039864_01",
+      "images": [
+        "280039864_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 19:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "0月30日 | 01Z员员024让贝 | 1000 | 5120 | 橫星籽吧",
+    "today": [
+      "11月14日 | 010让胜015让负 | 1000 | 3060 | 要中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "010让胜015让负",
+      "legs": [
+        {
+          "number": "010",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "015",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3060.0,
+      "odds": null,
+      "printed": "要中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "d2e1708bed7113e5b27c7ddd5a5f6e5ea167b0cb957fd3df76b3192129c39845",
+    "plans": [
+      {
+        "group": "福星",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "010 让胜 + 015 让负",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "015",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3060,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

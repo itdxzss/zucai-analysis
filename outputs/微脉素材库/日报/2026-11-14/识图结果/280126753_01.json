@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280126753_01",
+    "group": "德莱文",
+    "series": "体育",
+    "path": "原图/2026-11-14/280126753_01.jpg",
+    "title": "德莱文",
+    "post_id": "280126753",
+    "received": null,
+    "published": "2026-11-14 20:26",
+    "sha256": "dc8605faf63e942df15f4a1c3f8e9929b0a0c2eabfce9ee7a806a4349de0d571",
+    "duplicate_of": null,
+    "header": "德莱文体育",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "德莱文",
+      "series": "体育",
+      "sport": "足球",
+      "raw": "008 胜 + 013 双平",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "013",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3420,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280126753_01",
+      "images": [
+        "280126753_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 20:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "德莱文体育",
+    "today": [
+      "11月14日 | 008胜013双平 | 1000 | 3420 | 德莱文"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "008胜013双平",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "013",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3420.0,
+      "odds": null,
+      "printed": "德莱文",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "dc8605faf63e942df15f4a1c3f8e9929b0a0c2eabfce9ee7a806a4349de0d571",
+    "plans": [
+      {
+        "group": "德莱文",
+        "series": "体育",
+        "sport": "足球",
+        "raw": "008 胜 + 013 双平",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "013",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3420,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

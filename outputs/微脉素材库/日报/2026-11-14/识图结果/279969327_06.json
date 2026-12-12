@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "279969327_06",
+    "group": "任性小小余",
+    "series": "半全场",
+    "path": "原图/2026-11-14/279969327_06.jpg",
+    "title": "任性小小余",
+    "post_id": "279969327",
+    "received": null,
+    "published": "2026-11-14 17:31",
+    "sha256": "bcc67c4ffcff399c9cda8253f8c49e647ea929aa7036326e7dba12eec12aa51b",
+    "duplicate_of": null,
+    "header": "任性小小余 | 半全场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "任性小小余",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "011 平胜/平负",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "平胜/平负",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 3000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279969327_06",
+      "images": [
+        "279969327_06"
+      ],
+      "received": null,
+      "published": "2026-11-14 17:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "任性小小余 | 半全场",
+    "today": [
+      "11月14日 | 011、平胜/平负 | 3000 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "bcc67c4ffcff399c9cda8253f8c49e647ea929aa7036326e7dba12eec12aa51b",
+    "plans": [
+      {
+        "group": "任性小小余",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "011 平胜/平负",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 3000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

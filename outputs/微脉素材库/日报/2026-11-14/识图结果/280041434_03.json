@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280041434_03",
+    "group": "神兽姐",
+    "series": "麒麟",
+    "path": "原图/2026-11-14/280041434_03.jpg",
+    "title": "小神童，神兽",
+    "post_id": "280041434",
+    "received": null,
+    "published": "2026-11-14 20:26",
+    "sha256": "c06313d54e4042090a530a9a2abe87aff6e848d0cc4b62f1b28f6405e8eab2e5",
+    "duplicate_of": null,
+    "header": "5月24日 | 日 | 01 | 4球） | 4560 | 神兽姐",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "神兽姐",
+      "series": "麒麟",
+      "sport": "足球",
+      "raw": "008 让负 + 011 让负",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4045,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280041434_03",
+      "images": [
+        "280041434_03"
+      ],
+      "received": null,
+      "published": "2026-11-14 20:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "5月24日 | 日 | 01 | 4球） | 4560 | 神兽姐",
+    "today": [
+      "11月14日 | 六 | 008让负、011让负 | 1000 | 4045 | 盼红"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "008让负、011让负",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "011",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4045.0,
+      "odds": null,
+      "printed": "盼红",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "c06313d54e4042090a530a9a2abe87aff6e848d0cc4b62f1b28f6405e8eab2e5",
+    "plans": [
+      {
+        "group": "神兽姐",
+        "series": "麒麟",
+        "sport": "足球",
+        "raw": "008 让负 + 011 让负",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4045,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

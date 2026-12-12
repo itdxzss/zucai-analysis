@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "279965600_05",
+    "group": "连润",
+    "series": "单双球",
+    "path": "原图/2026-11-14/279965600_05.jpg",
+    "title": "连润",
+    "post_id": "279965600",
+    "received": null,
+    "published": "2026-11-14 14:33",
+    "sha256": "3c7b4572ee990a20ba0c2675ea8451efe8d4bcad4c4d425ab58ab6306a641617",
+    "duplicate_of": null,
+    "header": "夺单双球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "连润",
+      "series": "单双球",
+      "sport": "足球",
+      "raw": "007 3、5、7球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "3、5、7球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "5"
+            ],
+            [
+              "TTG",
+              "7+"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": null,
+      "odds": 1.862,
+      "note": "图示平均优化，1.862为图示系数，未写奖金。",
+      "printed": null,
+      "unclear": [],
+      "id": "279965600_05",
+      "images": [
+        "279965600_05"
+      ],
+      "received": null,
+      "published": "2026-11-14 14:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "夺单双球",
+    "today": [
+      "11.14 | 007三五七球 | 1.862"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3c7b4572ee990a20ba0c2675ea8451efe8d4bcad4c4d425ab58ab6306a641617",
+    "plans": [
+      {
+        "group": "连润",
+        "series": "单双球",
+        "sport": "足球",
+        "raw": "007 3、5、7球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "3、5、7球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "5"
+              ],
+              [
+                "TTG",
+                "7+"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": null,
+        "odds": 1.862,
+        "note": "图示平均优化，1.862为图示系数，未写奖金。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

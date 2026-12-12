@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280036275_01",
+    "group": "雷神",
+    "series": "半全场3.0",
+    "path": "原图/2026-11-14/280036275_01.jpg",
+    "title": "雷神",
+    "post_id": "280036275",
+    "received": null,
+    "published": "2026-11-14 15:51",
+    "sha256": "f24d178a1cefed16724eff4b85a4c44da8a20c064797be23cf7821ba335349f1",
+    "duplicate_of": null,
+    "header": "雷神半全场3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "雷神",
+      "series": "半全场3.0",
+      "sport": "足球",
+      "raw": "015 平胜/平负",
+      "legs": [
+        {
+          "number": "015",
+          "selection": "平胜/平负",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 281,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280036275_01-2",
+      "images": [
+        "280036275_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:51",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "雷神半全场3.0",
+    "today": [
+      "11月14日 | 早6001平胜/平鱼 | 13:00 | 100 | 290 | 3"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f24d178a1cefed16724eff4b85a4c44da8a20c064797be23cf7821ba335349f1",
+    "plans": [
+      {
+        "group": "雷神",
+        "series": "半全场3.0",
+        "sport": "足球",
+        "raw": "001 平胜/平负",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 290,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "雷神",
+        "series": "半全场3.0",
+        "sport": "足球",
+        "raw": "015 平胜/平负",
+        "legs": [
+          {
+            "number": "015",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 281,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "279963129_02"
+}

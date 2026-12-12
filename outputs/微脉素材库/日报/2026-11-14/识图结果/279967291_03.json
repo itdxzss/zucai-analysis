@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "279967291_03",
+    "group": "威龙",
+    "series": "高赔",
+    "path": "原图/2026-11-14/279967291_03.jpg",
+    "title": "威龙 阿里云",
+    "post_id": "279967291",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "2d033eefd5fd4d366d96cb895256870bebafec5f24d6f73ffbfc92b74a63dfde",
+    "duplicate_of": null,
+    "header": "威龙高赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "威龙",
+      "series": "高赔",
+      "sport": "足球",
+      "raw": "012 让平 + 016 让平",
+      "legs": [
+        {
+          "number": "012",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "016",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 11725,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279967291_03",
+      "images": [
+        "279967291_03"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "威龙高赔",
+    "today": [
+      "11月14日 | 012让平--016让平 | 1000 | 11725 | 待中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "012让平--016让平",
+      "legs": [
+        {
+          "number": "012",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "016",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 11725.0,
+      "odds": null,
+      "printed": "待中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "2d033eefd5fd4d366d96cb895256870bebafec5f24d6f73ffbfc92b74a63dfde",
+    "plans": [
+      {
+        "group": "威龙",
+        "series": "高赔",
+        "sport": "足球",
+        "raw": "012 让平 + 016 让平",
+        "legs": [
+          {
+            "number": "012",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "016",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 11725,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

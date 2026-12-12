@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280125071_03",
+    "group": "辉哥",
+    "series": "看球",
+    "path": "原图/2026-11-14/280125071_03.jpg",
+    "title": "辉哥",
+    "post_id": "280125071",
+    "received": null,
+    "published": "2026-11-14 18:25",
+    "sha256": "f6bba61f9baa90a814a6ac51e3c074cfc404a0a081d4fa148064de3f75f14b7a",
+    "duplicate_of": null,
+    "header": "辉哥看球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "辉哥",
+      "series": "看球",
+      "sport": "足球",
+      "raw": "006 1、2球 + 008 让负",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "1、2球",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3350,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280125071_03",
+      "images": [
+        "280125071_03"
+      ],
+      "received": null,
+      "published": "2026-11-14 18:25",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "辉哥看球",
+    "today": [
+      "11月14日 | 006 1/2球 | 008让负 | 1000 | 3350 | 看好"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f6bba61f9baa90a814a6ac51e3c074cfc404a0a081d4fa148064de3f75f14b7a",
+    "plans": [
+      {
+        "group": "辉哥",
+        "series": "看球",
+        "sport": "足球",
+        "raw": "006 1、2球 + 008 让负",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "1、2球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3350,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

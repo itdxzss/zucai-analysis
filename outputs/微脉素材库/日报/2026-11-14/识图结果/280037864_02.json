@@ -1,0 +1,101 @@
+{
+  "image": {
+    "id": "280037864_02",
+    "group": "张姐",
+    "series": "独胆",
+    "path": "原图/2026-11-14/280037864_02.jpg",
+    "title": "miss张",
+    "post_id": "280037864",
+    "received": null,
+    "published": "2026-11-14 17:31",
+    "sha256": "76fb86614d6469f6ef80570155f7313ab1969be3a466a060c75ec3965e9cd453",
+    "duplicate_of": null,
+    "header": "张姐独胆",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "张姐",
+      "series": "独胆",
+      "sport": "足球",
+      "raw": "009 让负",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 1.73,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280037864_02",
+      "images": [
+        "280037864_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 17:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "张姐独胆",
+    "today": [
+      "11月14日 | 009瓦尔韦克VS登博思 | 让负1.73 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "76fb86614d6469f6ef80570155f7313ab1969be3a466a060c75ec3965e9cd453",
+    "plans": [
+      {
+        "group": "张姐",
+        "series": "独胆",
+        "sport": "足球",
+        "raw": "009 让负",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 1.73,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

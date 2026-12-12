@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280119400_02",
+    "group": "人工智能",
+    "series": "中赔",
+    "path": "原图/2026-11-14/280119400_02.jpg",
+    "title": "皇冠，人工智能",
+    "post_id": "280119400",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "43174921efaa156f65a7c36e49d7f1ea89a252d28da85db01f0e322774eea216",
+    "duplicate_of": null,
+    "header": "人工智能",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "人工智能",
+      "series": "中赔",
+      "sport": "足球",
+      "raw": "012 胜 + 013 让胜",
+      "legs": [
+        {
+          "number": "012",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "013",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2540,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280119400_02",
+      "images": [
+        "280119400_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "人工智能",
+    "today": [
+      "11月14日 | 012胜 | 013让胜 | 1000 | 2540 | 直接打"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "012胜 | 013让胜",
+      "legs": [
+        {
+          "number": "012",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "013",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2540.0,
+      "odds": null,
+      "printed": "直接打",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "43174921efaa156f65a7c36e49d7f1ea89a252d28da85db01f0e322774eea216",
+    "plans": [
+      {
+        "group": "人工智能",
+        "series": "中赔",
+        "sport": "足球",
+        "raw": "012 胜 + 013 让胜",
+        "legs": [
+          {
+            "number": "012",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "013",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2540,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

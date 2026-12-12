@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280039854_02",
+    "group": "金蟾献宝",
+    "series": "混合二串",
+    "path": "原图/2026-11-14/280039854_02.jpg",
+    "title": "金蟾，桂花酿，情人",
+    "post_id": "280039854",
+    "received": null,
+    "published": "2026-11-14 19:44",
+    "sha256": "ba6f8ee99a4eaaacf9061e9a23d358adb0230eb7cfac9136a557c6d97fe3adaf",
+    "duplicate_of": null,
+    "header": "金蟾献宝",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "金蟾献宝",
+      "series": "混合二串",
+      "sport": "足球",
+      "raw": "015 平 + 016 负",
+      "legs": [
+        {
+          "number": "015",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "016",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4200,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280039854_02",
+      "images": [
+        "280039854_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 19:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "金蟾献宝",
+    "today": [
+      "11月14日 | 015平016负 | 1000 | 4200 | 金蟾"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "015平016负",
+      "legs": [
+        {
+          "number": "015",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "016",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4200.0,
+      "odds": null,
+      "printed": "金蟾",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "ba6f8ee99a4eaaacf9061e9a23d358adb0230eb7cfac9136a557c6d97fe3adaf",
+    "plans": [
+      {
+        "group": "金蟾献宝",
+        "series": "混合二串",
+        "sport": "足球",
+        "raw": "015 平 + 016 负",
+        "legs": [
+          {
+            "number": "015",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "016",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4200,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

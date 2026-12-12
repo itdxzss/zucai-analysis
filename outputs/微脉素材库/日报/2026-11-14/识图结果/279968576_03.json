@@ -1,0 +1,120 @@
+{
+  "image": {
+    "id": "279968576_03",
+    "group": "大象",
+    "series": "单场进球数",
+    "path": "原图/2026-11-14/279968576_03.jpg",
+    "title": "大象",
+    "post_id": "279968576",
+    "received": null,
+    "published": "2026-11-14 16:50",
+    "sha256": "3676a6ddd845dbf62e8480f3d40d8b4dde81692a54dbed22d78c5cf0e3c56ed3",
+    "duplicate_of": null,
+    "header": "大象 | 單釣進球數",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大象",
+      "series": "单场进球数",
+      "sport": "足球",
+      "raw": "006 2球",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 3000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279968576_03",
+      "images": [
+        "279968576_03",
+        "279968576_04"
+      ],
+      "received": null,
+      "published": "2026-11-14 16:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "quotes": [
+        {
+          "id": "279968576_03",
+          "published": "2026-11-14 16:50",
+          "shown_stake": null,
+          "shown_amount": 3000,
+          "odds": null
+        },
+        {
+          "id": "279968576_04",
+          "published": "2026-11-14 16:50",
+          "shown_stake": 1000,
+          "shown_amount": 3000,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大象 | 單釣進球數",
+    "today": [
+      "11月14日 周六 | 006场 | 格鲁吉亚 | 2球 | 3000 | 大象要收米"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3676a6ddd845dbf62e8480f3d40d8b4dde81692a54dbed22d78c5cf0e3c56ed3",
+    "plans": [
+      {
+        "group": "大象",
+        "series": "单场进球数",
+        "sport": "足球",
+        "raw": "006 2球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 3000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

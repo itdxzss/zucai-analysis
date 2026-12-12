@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280037171_04",
+    "group": "豫北老弟",
+    "series": "半全场",
+    "path": "原图/2026-11-14/280037171_04.jpg",
+    "title": "豫北小老弟",
+    "post_id": "280037171",
+    "received": null,
+    "published": "2026-11-14 16:50",
+    "sha256": "9ea7c32d99d1b088c3584f63b4b7ea2f6b35e3303dc745ce45d612b59b9bca43",
+    "duplicate_of": null,
+    "header": "豫北小老弟聊球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "豫北老弟",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "010 平胜/平负",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "平胜/平负",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3300,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280037171_04",
+      "images": [
+        "280037171_04"
+      ],
+      "received": null,
+      "published": "2026-11-14 16:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "豫北小老弟聊球",
+    "today": [
+      "11月14日 | 六 | 010平胜、 | 平负 | 1000 | 3300 | 豫北小苐"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "010平胜、 | 平负",
+      "legs": [
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜、平负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3300.0,
+      "odds": null,
+      "printed": "豫北小苐",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "9ea7c32d99d1b088c3584f63b4b7ea2f6b35e3303dc745ce45d612b59b9bca43",
+    "plans": [
+      {
+        "group": "豫北老弟",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "010 平胜/平负",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3300,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

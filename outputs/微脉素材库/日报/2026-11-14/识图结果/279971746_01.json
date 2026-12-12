@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "279971746_01",
+    "group": "和信",
+    "series": "抄底3.0",
+    "path": "原图/2026-11-14/279971746_01.jpg",
+    "title": "和信",
+    "post_id": "279971746",
+    "received": null,
+    "published": "2026-11-14 19:03",
+    "sha256": "3ae5c354747cabf3992142450273cc46770f85238e115f69f322dc0439e9f4f2",
+    "duplicate_of": null,
+    "header": "和信秘底（3.0） | B个",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "和信",
+      "series": "抄底3.0",
+      "sport": "足球",
+      "raw": "006 负 + 013 负",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "013",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3350,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279971746_01",
+      "images": [
+        "279971746_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 19:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "和信秘底（3.0） | B个",
+    "today": [
+      "11月14日 | 006负013负 | 1000 | 3350 | 原单第29期 | 祝红"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006负013负",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "013",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3350.0,
+      "odds": null,
+      "printed": "原单第29期祝红",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "3ae5c354747cabf3992142450273cc46770f85238e115f69f322dc0439e9f4f2",
+    "plans": [
+      {
+        "group": "和信",
+        "series": "抄底3.0",
+        "sport": "足球",
+        "raw": "006 负 + 013 负",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "013",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3350,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

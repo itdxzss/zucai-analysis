@@ -1,0 +1,98 @@
+{
+  "image": {
+    "id": "279969327_04",
+    "group": "任性小小余",
+    "series": "篮球",
+    "path": "原图/2026-11-14/279969327_04.jpg",
+    "title": "任性小小余",
+    "post_id": "279969327",
+    "received": null,
+    "published": "2026-11-14 17:31",
+    "sha256": "a7e5780d28acff3199e27dc5afc1fb05b5a33dc06db93dfed2a65aa420746209",
+    "duplicate_of": null,
+    "header": "任性小小余 | 篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "任性小小余 | 篮球",
+    "today": [
+      "11月14日 | 305主胜，310让分+10.5胜 | 1000 | 1820 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a7e5780d28acff3199e27dc5afc1fb05b5a33dc06db93dfed2a65aa420746209",
+    "plans": [],
+    "basketball": {
+      "group": "任性小小余",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "305 主胜 + 310 让胜+10.5",
+      "legs": [
+        {
+          "number": "305",
+          "selection": "主胜"
+        },
+        {
+          "number": "310",
+          "selection": "让胜+10.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1820,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "混合二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "任性小小余",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "305 主胜 + 310 让胜+10.5",
+    "legs": [
+      {
+        "number": "305",
+        "selection": "主胜",
+        "mid": 2042790,
+        "score": "78:97",
+        "checked_lines": [],
+        "verdict": "命中"
+      },
+      {
+        "number": "310",
+        "selection": "让胜+10.5",
+        "mid": 2042795,
+        "score": "116:108",
+        "checked_lines": [
+          10.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 1820,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "混合二串一",
+    "id": "basket-279969327_04",
+    "image_id": "279969327_04",
+    "images": [
+      "279969327_04"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-14",
+    "published": "2026-11-14 17:31",
+    "first_kickoff": "2026-11-15 01:30",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "命中"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280032613_01",
+    "group": "喜鹊",
+    "series": "喜鹊报喜",
+    "path": "原图/2026-11-14/280032613_01.jpg",
+    "title": "喜鹊，小刀割肉，小白篮球",
+    "post_id": "280032613",
+    "received": null,
+    "published": "2026-11-14 11:46",
+    "sha256": "df0d83e14fa8a90a0ee6c3ca420f42ef15d83e56f8f4b11f4d5f033fd8f6e11b",
+    "duplicate_of": null,
+    "header": "喜鹊报喜",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "喜鹊",
+      "series": "喜鹊报喜",
+      "sport": "足球",
+      "raw": "007 胜胜 + 008 双平",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2775,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280032613_01",
+      "images": [
+        "280032613_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 11:46",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "喜鹊报喜",
+    "today": [
+      "11月14日 | 007胜胜008双平 | 1000 | 2775 | 要报喜"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007胜胜008双平",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2775.0,
+      "odds": null,
+      "printed": "要报喜",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "df0d83e14fa8a90a0ee6c3ca420f42ef15d83e56f8f4b11f4d5f033fd8f6e11b",
+    "plans": [
+      {
+        "group": "喜鹊",
+        "series": "喜鹊报喜",
+        "sport": "足球",
+        "raw": "007 胜胜 + 008 双平",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2775,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "image": {
+    "id": "280120867_04",
+    "group": "首发十四场",
+    "series": "进球",
+    "path": "原图/2026-11-14/280120867_04.jpg",
+    "title": "雨花石，首发十四场",
+    "post_id": "280120867",
+    "received": null,
+    "published": "2026-11-14 16:33",
+    "sha256": "de61fe58f4585c3f466d4c6e08e05b8b5d774e8f0519bcc563c56d36738c232e",
+    "duplicate_of": null,
+    "header": "首发十四场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "首发十四场",
+      "series": "进球",
+      "sport": "足球",
+      "raw": "003 2、3球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1880,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280120867_04-2",
+      "images": [
+        "280120867_04",
+        "280043776_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 16:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280120867_04-2",
+          "published": "2026-11-14 16:33",
+          "shown_stake": 1000,
+          "shown_amount": 1880,
+          "odds": null
+        },
+        {
+          "id": "280043776_01-2",
+          "published": "2026-11-14 22:12",
+          "shown_stake": 1000,
+          "shown_amount": 1880,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "首发十四场",
+    "today": [
+      "11月14日001湘南海洋2/3球 | 均 | 1000 | 1650",
+      "11月14日003日本2/3球 | 均 | 1000 | 1880"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "de61fe58f4585c3f466d4c6e08e05b8b5d774e8f0519bcc563c56d36738c232e",
+    "plans": [
+      {
+        "group": "首发十四场",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "001 2、3球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1650,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "首发十四场",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "003 2、3球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1880,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "279963130_02"
+}

@@ -1,0 +1,65 @@
+{
+  "image": {
+    "id": "280039862_01",
+    "group": "专业抄底",
+    "series": "进球",
+    "path": "原图/2026-11-14/280039862_01.jpg",
+    "title": "专业抄底",
+    "post_id": "280039862",
+    "received": null,
+    "published": "2026-11-14 19:44",
+    "sha256": "08738fcde1d71affa9810100497c74f5829ac087468f045ba1e27a26811bb108",
+    "duplicate_of": null,
+    "header": "专业抄底进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "专业抄底进球",
+    "today": [
+      "11月14号 | 6004 | 二球三球 | 1000 | 1750 | 抄底 | 第5期"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "08738fcde1d71affa9810100497c74f5829ac087468f045ba1e27a26811bb108",
+    "plans": [
+      {
+        "group": "专业抄底",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "004 2、3球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1750,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280123986_06"
+}

@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280124730_03",
+    "group": "传奇",
+    "series": "总进球",
+    "path": "原图/2026-11-14/280124730_03.jpg",
+    "title": "传奇，京诚",
+    "post_id": "280124730",
+    "received": null,
+    "published": "2026-11-14 18:11",
+    "sha256": "ec3a431369a3d660274f3fc51bdbd71c27a461ba493034ea8618756bf7c2c026",
+    "duplicate_of": null,
+    "header": "傳奇",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "传奇",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "008 3、4球",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1900,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280124730_03",
+      "images": [
+        "280124730_03"
+      ],
+      "received": null,
+      "published": "2026-11-14 18:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "傳奇",
+    "today": [
+      "11.14 | 008 3/4球 | 1000 | 1900 | 传奇"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ec3a431369a3d660274f3fc51bdbd71c27a461ba493034ea8618756bf7c2c026",
+    "plans": [
+      {
+        "group": "传奇",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "008 3、4球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1900,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

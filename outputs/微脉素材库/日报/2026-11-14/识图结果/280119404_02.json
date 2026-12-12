@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280119404_02",
+    "group": "星巴克",
+    "series": "3.0",
+    "path": "原图/2026-11-14/280119404_02.jpg",
+    "title": "彤宝＋星巴克",
+    "post_id": "280119404",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "5c5c3f448628755119bbd8f8429573fe2c0d3cc85ca30fea2f77462e8c5f6a68",
+    "duplicate_of": null,
+    "header": "星巴克3.0税生國以",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "星巴克",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "005 胜 + 006 负",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3110,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280119404_02",
+      "images": [
+        "280119404_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 15:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "星巴克3.0税生國以",
+    "today": [
+      "11月14 | 005胜/006负 | 1000 | 3110 | 星巴克"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005胜/006负",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3110.0,
+      "odds": null,
+      "printed": "星巴克",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "5c5c3f448628755119bbd8f8429573fe2c0d3cc85ca30fea2f77462e8c5f6a68",
+    "plans": [
+      {
+        "group": "星巴克",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "005 胜 + 006 负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3110,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

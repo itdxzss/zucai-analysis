@@ -1,0 +1,98 @@
+{
+  "image": {
+    "id": "280120867_05",
+    "group": "首发十四场",
+    "series": "篮球",
+    "path": "原图/2026-11-14/280120867_05.jpg",
+    "title": "雨花石，首发十四场",
+    "post_id": "280120867",
+    "received": null,
+    "published": "2026-11-14 16:33",
+    "sha256": "68a4d7146b3bace3cd9d279857a7afebe16efebf07d90948f382b8e3c26c778f",
+    "duplicate_of": null,
+    "header": "首发十四场篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "首发十四场篮球",
+    "today": [
+      "11月14日 | 301大分203.5-302胜 | 1000 | 2240"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "68a4d7146b3bace3cd9d279857a7afebe16efebf07d90948f382b8e3c26c778f",
+    "plans": [],
+    "basketball": {
+      "group": "首发十四场",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "301 大203.5 + 302 主胜",
+      "legs": [
+        {
+          "number": "301",
+          "selection": "大203.5"
+        },
+        {
+          "number": "302",
+          "selection": "主胜"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2240,
+      "odds": null,
+      "note": "按原帖16:33记载，301场16:30已开球。",
+      "subseries": "二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "首发十四场",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "301 大203.5 + 302 主胜",
+    "legs": [
+      {
+        "number": "301",
+        "selection": "大203.5",
+        "mid": 2042786,
+        "score": "95:102",
+        "checked_lines": [
+          203.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "302",
+        "selection": "主胜",
+        "mid": 2042787,
+        "score": "100:111",
+        "checked_lines": [],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2240,
+    "odds": null,
+    "note": "按原帖16:33记载，301场16:30已开球。",
+    "subseries": "二串一",
+    "id": "basket-280120867_05",
+    "image_id": "280120867_05",
+    "images": [
+      "280120867_05"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-14",
+    "published": "2026-11-14 16:33",
+    "first_kickoff": "2026-11-14 16:30",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "迟到",
+    "verdict": "未中"
+  }
+}

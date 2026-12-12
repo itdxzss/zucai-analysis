@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280120871_01",
+    "group": "唐门",
+    "series": "二串一",
+    "path": "原图/2026-11-14/280120871_01.jpg",
+    "title": "唐门",
+    "post_id": "280120871",
+    "received": null,
+    "published": "2026-11-14 16:33",
+    "sha256": "3fa41e8e33eaf1b27cf0579e9858897ef310eded88ec488e9eac9eef06a6bc43",
+    "duplicate_of": null,
+    "header": "唐门",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "唐门",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "008 胜 + 010 让胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3535,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280120871_01",
+      "images": [
+        "280120871_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 16:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "唐门",
+    "today": [
+      "11月14日 | 008胜010让胜 | 1000 | 3535 | 唐门"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "008胜010让胜",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3535.0,
+      "odds": null,
+      "printed": "唐门",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "3fa41e8e33eaf1b27cf0579e9858897ef310eded88ec488e9eac9eef06a6bc43",
+    "plans": [
+      {
+        "group": "唐门",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "008 胜 + 010 让胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3535,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

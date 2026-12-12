@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280120054_03",
+    "group": "策划团队",
+    "series": "5倍王炸",
+    "path": "原图/2026-11-14/280120054_03.jpg",
+    "title": "策划",
+    "post_id": "280120054",
+    "received": null,
+    "published": "2026-11-14 16:12",
+    "sha256": "97bac950426fca82f85a3c538b0b1814e66d376f84d4013771bfec3ddae2cfb3",
+    "duplicate_of": null,
+    "header": "惊喜不断 好运连连 时时在线第～",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "策划团队",
+      "series": "5倍王炸",
+      "sport": "足球",
+      "raw": "015 让平 + 011 2、3球",
+      "legs": [
+        {
+          "number": "015",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5800,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280120054_03",
+      "images": [
+        "280120054_03"
+      ],
+      "received": null,
+      "published": "2026-11-14 16:12",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "惊喜不断 好运连连 时时在线第～",
+    "today": [
+      "11月14日 | 015让平- | -011的2.3球 | 1000 | 5800 | 策划分析师"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "97bac950426fca82f85a3c538b0b1814e66d376f84d4013771bfec3ddae2cfb3",
+    "plans": [
+      {
+        "group": "策划团队",
+        "series": "5倍王炸",
+        "sport": "足球",
+        "raw": "015 让平 + 011 2、3球",
+        "legs": [
+          {
+            "number": "015",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5800,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

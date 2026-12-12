@@ -1,0 +1,73 @@
+{
+  "image": {
+    "id": "280119385_09",
+    "group": "聚宝盆",
+    "series": "350倍+",
+    "path": "原图/2026-11-14/280119385_09.jpg",
+    "title": "聚宝盆系列更新",
+    "post_id": "280119385",
+    "received": null,
+    "published": "2026-11-14 15:49",
+    "sha256": "55147ceee6da67f7a8a0a0547ec73f12c9cfab79b9f539050c0f62f73662ac1e",
+    "duplicate_of": null,
+    "header": "中 | 收米",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "中 | 收米",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "55147ceee6da67f7a8a0a0547ec73f12c9cfab79b9f539050c0f62f73662ac1e",
+    "plans": [
+      {
+        "group": "聚宝盆",
+        "series": "350倍+",
+        "sport": "足球",
+        "raw": "005 4:2 + 011 3:2",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "4:2",
+            "main": [
+              [
+                "CRS",
+                "4:2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "3:2",
+            "main": [
+              [
+                "CRS",
+                "3:2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10,
+        "shown_amount": 6600,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "ticket_of": "280119385_08",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "280119385_08",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "280119385_08"
+}

@@ -1,0 +1,185 @@
+{
+  "image": {
+    "id": "280120890_05",
+    "group": "红塔山",
+    "series": "3.0",
+    "path": "原图/2026-11-14/280120890_05.jpg",
+    "title": "光明",
+    "post_id": "280120890",
+    "received": null,
+    "published": "2026-11-14 16:33",
+    "sha256": "6315458833d3b4eb106ebcb23beb894df8dc555705e168aea792a0f538b457e5",
+    "duplicate_of": null,
+    "header": "红塔山3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红塔山",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "015 双平 + 009 双平",
+      "legs": [
+        {
+          "number": "015",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3200,
+      "odds": null,
+      "note": "上方009胜004让负与13日原单相同，虽写11.14但早帖未见，存作疑似旧单。只收当日早晚两行。",
+      "printed": null,
+      "unclear": [],
+      "id": "280120890_05-2",
+      "images": [
+        "280120890_05"
+      ],
+      "received": null,
+      "published": "2026-11-14 16:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红塔山3.0",
+    "today": [
+      "11.14 | 009胜004让负 | 1000 | 3120",
+      "11.14 | 002双平001双平 | 1000 | 3320"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "6315458833d3b4eb106ebcb23beb894df8dc555705e168aea792a0f538b457e5",
+    "plans": [
+      {
+        "group": "红塔山",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "002 双平 + 001 双平",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "001",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3320,
+        "odds": null,
+        "note": "上方009胜004让负与13日原单相同，虽写11.14但早帖未见，存作疑似旧单。只收当日早晚两行。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "红塔山",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "015 双平 + 009 双平",
+        "legs": [
+          {
+            "number": "015",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3200,
+        "odds": null,
+        "note": "上方009胜004让负与13日原单相同，虽写11.14但早帖未见，存作疑似旧单。只收当日早晚两行。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "possible_old": "279897559_04",
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280033167_07"
+}

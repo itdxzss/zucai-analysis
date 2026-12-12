@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "279963129_04",
+    "group": "雷神",
+    "series": "2.0",
+    "path": "原图/2026-11-14/279963129_04.jpg",
+    "title": "雷神，小目标",
+    "post_id": "279963129",
+    "received": null,
+    "published": "2026-11-14 12:30",
+    "sha256": "2d2b3161a9cb1bc396aaa44f8c88d0eecb83585131ffa63d11c98bcfa3cdd5b2",
+    "duplicate_of": null,
+    "header": "雷神2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "雷神",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "007 胜胜 + 011 胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2100,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279963129_04",
+      "images": [
+        "279963129_04"
+      ],
+      "received": null,
+      "published": "2026-11-14 12:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "雷神2.0",
+    "today": [
+      "11月14日 | 6007胜胜6011年 | 1000 | 2100"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2d2b3161a9cb1bc396aaa44f8c88d0eecb83585131ffa63d11c98bcfa3cdd5b2",
+    "plans": [
+      {
+        "group": "雷神",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "007 胜胜 + 011 胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2100,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

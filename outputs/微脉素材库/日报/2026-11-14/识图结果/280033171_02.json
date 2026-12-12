@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280033171_02",
+    "group": "百亩良田",
+    "series": "5.0",
+    "path": "原图/2026-11-14/280033171_02.jpg",
+    "title": "百亩良田",
+    "post_id": "280033171",
+    "received": null,
+    "published": "2026-11-14 12:10",
+    "sha256": "d74e5bd53b70765b4be3a89f04b21d4c757d262e0c0b370dd5ae16da4a6425a4",
+    "duplicate_of": null,
+    "header": "百亩良田",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "百亩良田",
+      "series": "5.0",
+      "sport": "足球",
+      "raw": "010 胜 + 013 让平",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "013",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4480,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280033171_02",
+      "images": [
+        "280033171_02"
+      ],
+      "received": null,
+      "published": "2026-11-14 12:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "百亩良田",
+    "today": [
+      "11月14日 | 010胜 013让平 | 1000 | 4480 | 丰收丰收"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "010胜013让平",
+      "legs": [
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "013",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4480.0,
+      "odds": null,
+      "printed": "丰收丰收",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "d74e5bd53b70765b4be3a89f04b21d4c757d262e0c0b370dd5ae16da4a6425a4",
+    "plans": [
+      {
+        "group": "百亩良田",
+        "series": "5.0",
+        "sport": "足球",
+        "raw": "010 胜 + 013 让平",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "013",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4480,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

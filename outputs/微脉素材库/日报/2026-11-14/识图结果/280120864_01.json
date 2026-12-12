@@ -1,0 +1,98 @@
+{
+  "image": {
+    "id": "280120864_01",
+    "group": "启航",
+    "series": "篮球",
+    "path": "原图/2026-11-14/280120864_01.jpg",
+    "title": "启航",
+    "post_id": "280120864",
+    "received": null,
+    "published": "2026-11-14 16:33",
+    "sha256": "df66025ed55cb0d912b8725d81d8b3226872c31fc3ef0ade5e4687d388dcd8f4",
+    "duplicate_of": null,
+    "header": "烏航篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "烏航篮球",
+    "today": [
+      "11.14 | 312 （228.5）小 | 308负 | 1000 | 2210 | 后 | 航"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "df66025ed55cb0d912b8725d81d8b3226872c31fc3ef0ade5e4687d388dcd8f4",
+    "plans": [],
+    "basketball": {
+      "group": "启航",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "312 小228.5 + 308 主负",
+      "legs": [
+        {
+          "number": "312",
+          "selection": "小228.5"
+        },
+        {
+          "number": "308",
+          "selection": "主负"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2210,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "启航",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "312 小228.5 + 308 主负",
+    "legs": [
+      {
+        "number": "312",
+        "selection": "小228.5",
+        "mid": 2042797,
+        "score": "117:137",
+        "checked_lines": [
+          228.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "308",
+        "selection": "主负",
+        "mid": 2042793,
+        "score": "95:77",
+        "checked_lines": [],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2210,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "二串一",
+    "id": "basket-280120864_01",
+    "image_id": "280120864_01",
+    "images": [
+      "280120864_01"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-14",
+    "published": "2026-11-14 16:33",
+    "first_kickoff": "2026-11-15 03:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

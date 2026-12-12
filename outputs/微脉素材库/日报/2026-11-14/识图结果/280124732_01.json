@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280124732_01",
+    "group": "任姓小姐姐",
+    "series": "5.0中赔",
+    "path": "原图/2026-11-14/280124732_01.jpg",
+    "title": "任姓小姐姐",
+    "post_id": "280124732",
+    "received": null,
+    "published": "2026-11-14 18:11",
+    "sha256": "9265219b94d6fb73607d448c5c64a57713261e9633f2092bd0386b04fb1e6cf7",
+    "duplicate_of": null,
+    "header": "任姓小姐姐-5.0中赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "任姓小姐姐",
+      "series": "5.0中赔",
+      "sport": "足球",
+      "raw": "011 2、3球 + 015 2球",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "015",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 5143,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280124732_01",
+      "images": [
+        "280124732_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 18:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "任姓小姐姐-5.0中赔",
+    "today": [
+      "11月14日 | 011进2.3球015进2球 | 5143"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "9265219b94d6fb73607d448c5c64a57713261e9633f2092bd0386b04fb1e6cf7",
+    "plans": [
+      {
+        "group": "任姓小姐姐",
+        "series": "5.0中赔",
+        "sport": "足球",
+        "raw": "011 2、3球 + 015 2球",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "015",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 5143,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

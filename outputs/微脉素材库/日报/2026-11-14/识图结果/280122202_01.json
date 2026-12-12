@@ -1,0 +1,125 @@
+{
+  "image": {
+    "id": "280122202_01",
+    "group": "小牛",
+    "series": "进球混合",
+    "path": "原图/2026-11-14/280122202_01.jpg",
+    "title": "小牛",
+    "post_id": "280122202",
+    "received": null,
+    "published": "2026-11-14 16:57",
+    "sha256": "7b1b4db2a43502a2909307280b9c1ebfb7467efd9ccf454c6df342dbcdd1cd5e",
+    "duplicate_of": null,
+    "header": "日QTAAT | 口 | T0 | aaaaT | 00870",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小牛",
+      "series": "进球混合",
+      "sport": "足球",
+      "raw": "014 2球 + 012 3、4球",
+      "legs": [
+        {
+          "number": "014",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "012",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 60300,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280122202_01",
+      "images": [
+        "280122202_01"
+      ],
+      "received": null,
+      "published": "2026-11-14 16:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "日QTAAT | 口 | T0 | aaaaT | 00870",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7b1b4db2a43502a2909307280b9c1ebfb7467efd9ccf454c6df342dbcdd1cd5e",
+    "plans": [
+      {
+        "group": "小牛",
+        "series": "进球混合",
+        "sport": "足球",
+        "raw": "014 2球 + 012 3、4球",
+        "legs": [
+          {
+            "number": "014",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "012",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 60300,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

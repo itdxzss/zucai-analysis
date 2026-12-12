@@ -1,0 +1,156 @@
+{
+  "image": {
+    "id": "280034094_03",
+    "group": "帽子戏法",
+    "series": "3.0",
+    "path": "原图/2026-11-14/280034094_03.jpg",
+    "title": "帽子戏法",
+    "post_id": "280034094",
+    "received": null,
+    "published": "2026-11-14 12:47",
+    "sha256": "51e82929d7de714583d95ac1b85f36f4ed672b4d15fb5039998f4f7503947dfd",
+    "duplicate_of": null,
+    "header": "帽子戏法3.D | 祝启",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "帽子戏法",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "009 让负 + 015 让负",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "015",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3240,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280034094_03",
+      "images": [
+        "280034094_03"
+      ],
+      "received": null,
+      "published": "2026-11-14 12:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "帽子戏法3.D | 祝启",
+    "today": [
+      "11.14 | 009让负 | 015让负 | 1000 | 3240 | 祝红"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "009让负 | 015让负",
+      "legs": [
+        {
+          "number": "009",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "015",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3240.0,
+      "odds": null,
+      "printed": "祝红",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "51e82929d7de714583d95ac1b85f36f4ed672b4d15fb5039998f4f7503947dfd",
+    "plans": [
+      {
+        "group": "帽子戏法",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "009 让负 + 015 让负",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "015",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3240,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "also_shown_in": "280034094_01",
+    "prior_reason": "逐图核对"
+  }
+}
