@@ -1,0 +1,144 @@
+{
+  "image": {
+    "id": "279979250_02",
+    "group": "高速公路",
+    "series": "足球",
+    "path": "原图/2026-11-15/279979250_02.jpg",
+    "title": "龙吟，特殊指数，高速公路",
+    "post_id": "279979250",
+    "received": null,
+    "published": "2026-11-15 12:17",
+    "sha256": "95638799fedc50fccea2d8d7ce7add2b2ef21ae837262d2d6ebd7ab9872b9ec6",
+    "duplicate_of": null,
+    "header": "高速公路足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "高速公路",
+      "series": "足球",
+      "sport": "足球",
+      "raw": "001 2、3球 + 004 胜",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2900,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279979250_02",
+      "images": [
+        "279979250_02",
+        "280056593_02"
+      ],
+      "received": null,
+      "published": "2026-11-15 12:17",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "279979250_02",
+          "published": "2026-11-15 12:17",
+          "shown_stake": 1000,
+          "shown_amount": 2900,
+          "odds": null
+        },
+        {
+          "id": "280056593_02-1",
+          "published": "2026-11-15 18:50",
+          "shown_stake": 1000,
+          "shown_amount": 2900,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "高速公路足球",
+    "today": [
+      "11月15日 | 001 2.3球一004胜 | 1000 | 2900 | ETC"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "95638799fedc50fccea2d8d7ce7add2b2ef21ae837262d2d6ebd7ab9872b9ec6",
+    "plans": [
+      {
+        "group": "高速公路",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "001 2、3球 + 004 胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2900,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

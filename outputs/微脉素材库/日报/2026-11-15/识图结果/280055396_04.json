@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280055396_04",
+    "group": "小牛",
+    "series": "胜平负二串",
+    "path": "原图/2026-11-15/280055396_04.jpg",
+    "title": "小牛",
+    "post_id": "280055396",
+    "received": null,
+    "published": "2026-11-15 18:16",
+    "sha256": "56e6c853307452932b2a7525fda4bfc329523c3ec3e8b696c270425f1dbd2bd3",
+    "duplicate_of": null,
+    "header": "10月15日 | 002让胜 | 006让胜 | 遗漏14 | 29600 | 收米",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小牛",
+      "series": "胜平负二串",
+      "sport": "足球",
+      "raw": "010 胜 + 011 让负",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 28200,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280055396_04",
+      "images": [
+        "280055396_04"
+      ],
+      "received": null,
+      "published": "2026-11-15 18:16",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "10月15日 | 002让胜 | 006让胜 | 遗漏14 | 29600 | 收米",
+    "today": [
+      "11月15日 | 010胜 | 011让负 | 遗漏15 | 28200"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "56e6c853307452932b2a7525fda4bfc329523c3ec3e8b696c270425f1dbd2bd3",
+    "plans": [
+      {
+        "group": "小牛",
+        "series": "胜平负二串",
+        "sport": "足球",
+        "raw": "010 胜 + 011 让负",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 28200,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

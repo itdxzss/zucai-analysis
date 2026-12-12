@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280138534_04",
+    "group": "鹰眼",
+    "series": "5.0",
+    "path": "原图/2026-11-15/280138534_04.jpg",
+    "title": "鹰眼",
+    "post_id": "280138534",
+    "received": null,
+    "published": "2026-11-15 18:50",
+    "sha256": "86950c02a2dad86f59dc00f5829a048ac10099c48c89964154e0cb3c034cbca3",
+    "duplicate_of": null,
+    "header": "鹰眼",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "鹰眼",
+      "series": "5.0",
+      "sport": "足球",
+      "raw": "007 平 + 009 胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 432,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280138534_04",
+      "images": [
+        "280138534_04"
+      ],
+      "received": null,
+      "published": "2026-11-15 18:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "鹰眼",
+    "today": [
+      "11月15日 | 007平+009胜 | 100 | 432 | 祝红"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007平+009胜",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 432.0,
+      "odds": null,
+      "printed": "祝红",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "86950c02a2dad86f59dc00f5829a048ac10099c48c89964154e0cb3c034cbca3",
+    "plans": [
+      {
+        "group": "鹰眼",
+        "series": "5.0",
+        "sport": "足球",
+        "raw": "007 平 + 009 胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 432,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

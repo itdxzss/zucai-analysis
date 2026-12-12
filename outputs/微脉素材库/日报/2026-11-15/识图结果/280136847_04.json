@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280136847_04",
+    "group": "飞跃",
+    "series": "3.0",
+    "path": "原图/2026-11-15/280136847_04.jpg",
+    "title": "飞虎队，老彩民，飞跃",
+    "post_id": "280136847",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "4e46ea22b3fddc13e6e60a34f586ce87ff00b281216ce11090db076fe0b48f68",
+    "duplicate_of": null,
+    "header": "态应快定保丛否",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "飞跃",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "007 负 + 011 双平",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3425,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280136847_04",
+      "images": [
+        "280136847_04"
+      ],
+      "received": null,
+      "published": "2026-11-15 17:29",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "态应快定保丛否",
+    "today": [
+      "11月15日 | 007负.011双平 | 1000 | 3425 | 待中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007负.011双平",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "011",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3425.0,
+      "odds": null,
+      "printed": "待中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "4e46ea22b3fddc13e6e60a34f586ce87ff00b281216ce11090db076fe0b48f68",
+    "plans": [
+      {
+        "group": "飞跃",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "007 负 + 011 双平",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3425,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

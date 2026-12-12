@@ -1,0 +1,124 @@
+{
+  "image": {
+    "id": "280055388_01",
+    "group": "胜利",
+    "series": "精选足球3.0",
+    "path": "原图/2026-11-15/280055388_01.jpg",
+    "title": "胜利以此为准",
+    "post_id": "280055388",
+    "received": null,
+    "published": "2026-11-15 18:16",
+    "sha256": "ba719a405993909ffd947bf9936a0dd19ae707c8d3d677e6295ae20e96322723",
+    "duplicate_of": null,
+    "header": "胜利",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "胜利",
+      "series": "精选足球3.0",
+      "sport": "足球",
+      "raw": "011 平",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3450,
+      "odds": null,
+      "note": "原图010平，注明更正的后帖明确为011平。",
+      "printed": null,
+      "unclear": [],
+      "id": "280055388_01",
+      "images": [
+        "280055388_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 18:16",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "replaces": "280055382_04"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "胜利",
+    "today": [
+      "11月15日 | 011平 | 1000 | 3450 | 期待胜利"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "011平",
+      "legs": [
+        {
+          "number": "011",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3450.0,
+      "odds": null,
+      "printed": "期待胜利",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "ba719a405993909ffd947bf9936a0dd19ae707c8d3d677e6295ae20e96322723",
+    "plans": [
+      {
+        "group": "胜利",
+        "series": "精选足球3.0",
+        "sport": "足球",
+        "raw": "011 平",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3450,
+        "odds": null,
+        "note": "原图010平，注明更正的后帖明确为011平。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "replaces": "280055382_04",
+    "prior_reason": "逐图核对"
+  },
+  "check_against": [
+    "280055382_04"
+  ]
+}

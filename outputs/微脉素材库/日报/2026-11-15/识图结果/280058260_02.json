@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280058260_02",
+    "group": "阳光里",
+    "series": "二串一",
+    "path": "原图/2026-11-15/280058260_02.jpg",
+    "title": "阳光里",
+    "post_id": "280058260",
+    "received": null,
+    "published": "2026-11-15 19:34",
+    "sha256": "11f7fb2bbbb5783706158738f1cb151c3edf05daa29ab0ce1c2ecd30d14bd88c",
+    "duplicate_of": null,
+    "header": "10月10日 | 019胜胜 | 028胜 | 1000 | 2000 | 3",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "阳光里",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "009 胜 + 011 让负",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2100,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280058260_02",
+      "images": [
+        "280058260_02"
+      ],
+      "received": null,
+      "published": "2026-11-15 19:34",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "10月10日 | 019胜胜 | 028胜 | 1000 | 2000 | 3",
+    "today": [
+      "11月15日 | 009胜 | 011让负 | 1000 | 2100"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "009胜 | 011让负",
+      "legs": [
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "011",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2100.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "11f7fb2bbbb5783706158738f1cb151c3edf05daa29ab0ce1c2ecd30d14bd88c",
+    "plans": [
+      {
+        "group": "阳光里",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "009 胜 + 011 让负",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2100,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

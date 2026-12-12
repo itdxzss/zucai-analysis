@@ -1,0 +1,98 @@
+{
+  "image": {
+    "id": "280055395_04",
+    "group": "启航",
+    "series": "篮球",
+    "path": "原图/2026-11-15/280055395_04.jpg",
+    "title": "启航",
+    "post_id": "280055395",
+    "received": null,
+    "published": "2026-11-15 18:16",
+    "sha256": "eaff5c265eae8ad1bbbc981af3c63490991029a5dd11e1cd69dc9b0a7d970706",
+    "duplicate_of": null,
+    "header": "烏航篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "烏航篮球",
+    "today": [
+      "11.15 | 301（+1.5） 让胜 | 312胜 | 1000 | 2013 | 2",
+      "11.15 | 309胜 | 312胜 | 1000 | 1904 | 启航"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "eaff5c265eae8ad1bbbc981af3c63490991029a5dd11e1cd69dc9b0a7d970706",
+    "plans": [],
+    "basketball": {
+      "group": "启航",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "309 主胜 + 312 主胜",
+      "legs": [
+        {
+          "number": "309",
+          "selection": "主胜"
+        },
+        {
+          "number": "312",
+          "selection": "主胜"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1904,
+      "odds": null,
+      "note": "早单重复展示。早版有14日记录，晚版删去了14日一行。未据此改动旧单。",
+      "subseries": "二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "启航",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "309 主胜 + 312 主胜",
+    "legs": [
+      {
+        "number": "309",
+        "selection": "主胜",
+        "mid": 2042808,
+        "score": "84:76",
+        "checked_lines": [],
+        "verdict": "未中"
+      },
+      {
+        "number": "312",
+        "selection": "主胜",
+        "mid": 2042811,
+        "score": "124:131",
+        "checked_lines": [],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 1904,
+    "odds": null,
+    "note": "早单重复展示。早版有14日记录，晚版删去了14日一行。未据此改动旧单。",
+    "subseries": "二串一",
+    "id": "basket-280055395_04",
+    "image_id": "280055395_04",
+    "images": [
+      "280055395_04",
+      "279987850_01"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-15",
+    "published": "2026-11-15 18:16",
+    "first_kickoff": "2026-11-16 01:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

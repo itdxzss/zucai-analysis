@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280058252_02",
+    "group": "多宝",
+    "series": "高赔二串",
+    "path": "原图/2026-11-15/280058252_02.jpg",
+    "title": "多宝",
+    "post_id": "280058252",
+    "received": null,
+    "published": "2026-11-15 19:34",
+    "sha256": "f918c8a2522def82feaa122c77d138a94532553efb8c4975eabdb1dc8ebf0d13",
+    "duplicate_of": null,
+    "header": "日期 | 场次 | 投入 | 收益 | 结果",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "多宝",
+      "series": "高赔二串",
+      "sport": "足球",
+      "raw": "007 平 + 010 平",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 11915,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280058252_02",
+      "images": [
+        "280058252_02"
+      ],
+      "received": null,
+      "published": "2026-11-15 19:34",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "日期 | 场次 | 投入 | 收益 | 结果",
+    "today": [
+      "11月15日 | 007平010平 | 1000 | 11915 | 要收米了"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007平010平",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 11915.0,
+      "odds": null,
+      "printed": "要收米了",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "f918c8a2522def82feaa122c77d138a94532553efb8c4975eabdb1dc8ebf0d13",
+    "plans": [
+      {
+        "group": "多宝",
+        "series": "高赔二串",
+        "sport": "足球",
+        "raw": "007 平 + 010 平",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 11915,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

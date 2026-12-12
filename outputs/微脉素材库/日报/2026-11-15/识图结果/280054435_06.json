@@ -1,0 +1,98 @@
+{
+  "image": {
+    "id": "280054435_06",
+    "group": "定海神针",
+    "series": "篮球",
+    "path": "原图/2026-11-15/280054435_06.jpg",
+    "title": "定海神针",
+    "post_id": "280054435",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "ba1d483efbc750550dc80235da46a3dcf4d5e69716d6606d5398e5d6fdb6abab",
+    "duplicate_of": null,
+    "header": "定嗨神针 -篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "定嗨神针 -篮球",
+    "today": [
+      "11月15日 | 312大分【222.5】310主胜 | 1000 | 1880 | 定海神针"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ba1d483efbc750550dc80235da46a3dcf4d5e69716d6606d5398e5d6fdb6abab",
+    "plans": [],
+    "basketball": {
+      "group": "定海神针",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "312 大222.5 + 310 主胜",
+      "legs": [
+        {
+          "number": "312",
+          "selection": "大222.5"
+        },
+        {
+          "number": "310",
+          "selection": "主胜"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1880,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "混合"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "定海神针",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "312 大222.5 + 310 主胜",
+    "legs": [
+      {
+        "number": "312",
+        "selection": "大222.5",
+        "mid": 2042811,
+        "score": "124:131",
+        "checked_lines": [
+          222.5
+        ],
+        "verdict": "命中"
+      },
+      {
+        "number": "310",
+        "selection": "主胜",
+        "mid": 2042809,
+        "score": "79:111",
+        "checked_lines": [],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 1880,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "混合",
+    "id": "basket-280054435_06",
+    "image_id": "280054435_06",
+    "images": [
+      "280054435_06"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-15",
+    "published": "2026-11-15 17:29",
+    "first_kickoff": "2026-11-16 01:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "命中"
+  }
+}

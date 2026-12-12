@@ -1,0 +1,160 @@
+{
+  "image": {
+    "id": "280056579_03",
+    "group": "牛头",
+    "series": "3.0",
+    "path": "原图/2026-11-15/280056579_03.jpg",
+    "title": "红豆，牛头",
+    "post_id": "280056579",
+    "received": null,
+    "published": "2026-11-15 18:50",
+    "sha256": "9347b7a3695ced77a74ee5f4ea6d875b9a3121a6b32e2692d267b786d77382c2",
+    "duplicate_of": null,
+    "header": "牛头3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "牛头",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "008 让负 + 011 让负",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2972,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280056579_03-2",
+      "images": [
+        "280056579_03"
+      ],
+      "received": null,
+      "published": "2026-11-15 18:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "牛头3.0",
+    "today": [
+      "11月15日 | 002胜.004胜 | 1000 | 2805 | 【中奖】",
+      "11月15日 | 008让负.011让负 | 1000 | 2972 | 必胜"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "9347b7a3695ced77a74ee5f4ea6d875b9a3121a6b32e2692d267b786d77382c2",
+    "plans": [
+      {
+        "group": "牛头",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "002 胜 + 004 胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2805,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "牛头",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "008 让负 + 011 让负",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2972,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "279979033_01"
+}

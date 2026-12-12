@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "279980466_02",
+    "group": "五月花",
+    "series": "二串一",
+    "path": "原图/2026-11-15/279980466_02.jpg",
+    "title": "五月花，相遇，稳中",
+    "post_id": "279980466",
+    "received": null,
+    "published": "2026-11-15 13:12",
+    "sha256": "2170de454348bf81e7d411e490e57afb90fce67a0899d4ac84f821072ecd49b7",
+    "duplicate_of": null,
+    "header": "8.19 | 006胜007负 | 1000 | 3600 | 五月花",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "五月花",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "007 让胜 + 008 让负",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279980466_02",
+      "images": [
+        "279980466_02"
+      ],
+      "received": null,
+      "published": "2026-11-15 13:12",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "8.19 | 006胜007负 | 1000 | 3600 | 五月花",
+    "today": [
+      "11.15 | 007让胜008让负 | 1000 | 3000 | 五月花"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007让胜008让负",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3000.0,
+      "odds": null,
+      "printed": "五月花",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "2170de454348bf81e7d411e490e57afb90fce67a0899d4ac84f821072ecd49b7",
+    "plans": [
+      {
+        "group": "五月花",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "007 让胜 + 008 让负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

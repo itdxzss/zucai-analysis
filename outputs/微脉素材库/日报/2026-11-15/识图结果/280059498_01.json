@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280059498_01",
+    "group": "金迪体育",
+    "series": "二串一",
+    "path": "原图/2026-11-15/280059498_01.jpg",
+    "title": "金迪",
+    "post_id": "280059498",
+    "received": null,
+    "published": "2026-11-15 20:07",
+    "sha256": "f1d2c2dac7b982004f155b4bd263546ff13d9273d5a5e45e5ab4b376989fc1df",
+    "duplicate_of": null,
+    "header": "金迪体育",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "金迪体育",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "007 双平 + 009 胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2300,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280059498_01",
+      "images": [
+        "280059498_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 20:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "金迪体育",
+    "today": [
+      "11月15日 | 007双平009胜 | 1000 | 2300 | 金迪体育"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007双平009胜",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2300.0,
+      "odds": null,
+      "printed": "金迪体育",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "f1d2c2dac7b982004f155b4bd263546ff13d9273d5a5e45e5ab4b376989fc1df",
+    "plans": [
+      {
+        "group": "金迪体育",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "007 双平 + 009 胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2300,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280134825_04",
+    "group": "先知",
+    "series": "二串2.0",
+    "path": "原图/2026-11-15/280134825_04.jpg",
+    "title": "先知",
+    "post_id": "280134825",
+    "received": null,
+    "published": "2026-11-15 16:31",
+    "sha256": "a138df6568ee13aef15ed543ed34c45445552e1996664d7a9fdf7ecfecd6c281",
+    "duplicate_of": null,
+    "header": "日期 | 二串2.0推荐 | 投入 | 可中 | 中/香 | 备注",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "先知",
+      "series": "二串2.0",
+      "sport": "足球",
+      "raw": "007 让胜 + 011 胜/平",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "胜/平",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ],
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2020,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280134825_04",
+      "images": [
+        "280134825_04"
+      ],
+      "received": null,
+      "published": "2026-11-15 16:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "日期 | 二串2.0推荐 | 投入 | 可中 | 中/香 | 备注",
+    "today": [
+      "11月15日 | 007i胜+011胜.平 | 1000 | 2020 | 先知 | 23:00开赛"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a138df6568ee13aef15ed543ed34c45445552e1996664d7a9fdf7ecfecd6c281",
+    "plans": [
+      {
+        "group": "先知",
+        "series": "二串2.0",
+        "sport": "足球",
+        "raw": "007 让胜 + 011 胜/平",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "胜/平",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ],
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2020,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

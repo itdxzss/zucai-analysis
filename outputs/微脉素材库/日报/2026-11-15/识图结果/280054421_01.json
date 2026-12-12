@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280054421_01",
+    "group": "京诚",
+    "series": "二串一",
+    "path": "原图/2026-11-15/280054421_01.jpg",
+    "title": "传奇，京诚",
+    "post_id": "280054421",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "9e7eddd911206ebc4e4fab5fca90d265da191afc55f9e7101f38487426e3762f",
+    "duplicate_of": null,
+    "header": "京诚",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "京诚",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "007 让胜 + 010 胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2700,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280054421_01",
+      "images": [
+        "280054421_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 17:29",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "京诚",
+    "today": [
+      "11/15 | 007让胜+010胜 | 1000 | 2700 | 京诚"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007让胜+010胜",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2700.0,
+      "odds": null,
+      "printed": "京诚",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "9e7eddd911206ebc4e4fab5fca90d265da191afc55f9e7101f38487426e3762f",
+    "plans": [
+      {
+        "group": "京诚",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "007 让胜 + 010 胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2700,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

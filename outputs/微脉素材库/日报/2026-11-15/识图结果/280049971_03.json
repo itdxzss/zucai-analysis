@@ -1,0 +1,120 @@
+{
+  "image": {
+    "id": "280049971_03",
+    "group": "毒液",
+    "series": "总进球",
+    "path": "原图/2026-11-15/280049971_03.jpg",
+    "title": "毒液",
+    "post_id": "280049971",
+    "received": null,
+    "published": "2026-11-15 12:48",
+    "sha256": "01d74860995827b8c9eab71ee8c32cbd591d96bacf2772ec294d45090edba546",
+    "duplicate_of": null,
+    "header": "毒液尬辣",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "毒液",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "001 1、2球",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "1、2球",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2225,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280049971_03",
+      "images": [
+        "280049971_03",
+        "280056601_02"
+      ],
+      "received": null,
+      "published": "2026-11-15 12:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280049971_03",
+          "published": "2026-11-15 12:48",
+          "shown_stake": 1000,
+          "shown_amount": 2225,
+          "odds": null
+        },
+        {
+          "id": "280056601_02-1",
+          "published": "2026-11-15 18:50",
+          "shown_stake": 1000,
+          "shown_amount": 2225,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "毒液尬辣",
+    "today": [
+      "11月15日 | 001一二球 | 1000 | 2225 | 毒液"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "01d74860995827b8c9eab71ee8c32cbd591d96bacf2772ec294d45090edba546",
+    "plans": [
+      {
+        "group": "毒液",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "001 1、2球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "1、2球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2225,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

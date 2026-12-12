@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280054418_04",
+    "group": "鸿运当头",
+    "series": "让平二串",
+    "path": "原图/2026-11-15/280054418_04.jpg",
+    "title": "鸿运当头",
+    "post_id": "280054418",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "cfb10991068eb14d52c48c701f3ef316a238ba5e0d06524a2a6e3f2b49891aee",
+    "duplicate_of": null,
+    "header": "頭當運鴻",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "鸿运当头",
+      "series": "让平二串",
+      "sport": "足球",
+      "raw": "006 让平 + 009 让平",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 1173,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280054418_04",
+      "images": [
+        "280054418_04"
+      ],
+      "received": null,
+      "published": "2026-11-15 17:29",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "頭當運鴻",
+    "today": [
+      "11. 15 | 006让平009让平 | 100 | 1173 | 鸿运当头"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006让平009让平",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 1173.0,
+      "odds": null,
+      "printed": "鸿运当头",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "cfb10991068eb14d52c48c701f3ef316a238ba5e0d06524a2a6e3f2b49891aee",
+    "plans": [
+      {
+        "group": "鸿运当头",
+        "series": "让平二串",
+        "sport": "足球",
+        "raw": "006 让平 + 009 让平",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 1173,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

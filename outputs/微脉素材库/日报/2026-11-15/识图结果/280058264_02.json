@@ -1,0 +1,132 @@
+{
+  "image": {
+    "id": "280058264_02",
+    "group": "红冠",
+    "series": "三球",
+    "path": "原图/2026-11-15/280058264_02.jpg",
+    "title": "星光，红冠",
+    "post_id": "280058264",
+    "received": null,
+    "published": "2026-11-15 19:34",
+    "sha256": "5529e3434fe9f41e3c5321742d7f6782c9a0d7af2554c1f7e5721e17e4da1c85",
+    "duplicate_of": null,
+    "header": "红冠",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红冠",
+      "series": "三球",
+      "sport": "足球",
+      "raw": "009 3球",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "3球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 3350,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280058264_02-2",
+      "images": [
+        "280058264_02"
+      ],
+      "received": null,
+      "published": "2026-11-15 19:34",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红冠",
+    "today": [
+      "11月15日 | 7002 | 3400 | 7",
+      "11月15日 | 7009 | 3350 | 中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "5529e3434fe9f41e3c5321742d7f6782c9a0d7af2554c1f7e5721e17e4da1c85",
+    "plans": [
+      {
+        "group": "红冠",
+        "series": "三球",
+        "sport": "足球",
+        "raw": "002 3球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3400,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "红冠",
+        "series": "三球",
+        "sport": "足球",
+        "raw": "009 3球",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 3350,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ],
+  "reference": "280049204_02"
+}

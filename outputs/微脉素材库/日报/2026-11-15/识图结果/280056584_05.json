@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280056584_05",
+    "group": "少林足球",
+    "series": "方丈高赔",
+    "path": "原图/2026-11-15/280056584_05.jpg",
+    "title": "智能团队，百亩良田，少林足球",
+    "post_id": "280056584",
+    "received": null,
+    "published": "2026-11-15 18:50",
+    "sha256": "fc7e0a1b8c4bd205d046987232492b2d20a30def51f6cdf668e9707d0d8ce5f7",
+    "duplicate_of": null,
+    "header": "少林足球 | 之方夾高赠",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "少林足球",
+      "series": "方丈高赔",
+      "sport": "足球",
+      "raw": "009 让平 + 010 平",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 12400,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280056584_05",
+      "images": [
+        "280056584_05"
+      ],
+      "received": null,
+      "published": "2026-11-15 18:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "少林足球 | 之方夾高赠",
+    "today": [
+      "11月15号 | 009让平010平 | 1000 | 12400 | 少林寺"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "fc7e0a1b8c4bd205d046987232492b2d20a30def51f6cdf668e9707d0d8ce5f7",
+    "plans": [
+      {
+        "group": "少林足球",
+        "series": "方丈高赔",
+        "sport": "足球",
+        "raw": "009 让平 + 010 平",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 12400,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

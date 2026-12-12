@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280136865_01",
+    "group": "阿里山",
+    "series": "进球数",
+    "path": "原图/2026-11-15/280136865_01.jpg",
+    "title": "阿里山，财鑫，豫西北",
+    "post_id": "280136865",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "48ffac815faeb351e72654f72bf1a02071a4a5e3131c04f2d767dedd7eb00fdc",
+    "duplicate_of": null,
+    "header": "画奥山体彩 阿里山进球多",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "阿里山",
+      "series": "进球数",
+      "sport": "足球",
+      "raw": "007 2、3球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 330,
+      "odds": null,
+      "note": "原帖2、3球，重点2球，不另拆。",
+      "printed": null,
+      "unclear": [],
+      "id": "280136865_01",
+      "images": [
+        "280136865_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 17:29",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "画奥山体彩 阿里山进球多",
+    "today": [
+      "11月15日 | 007 | 2球3球 | 2球 | 330 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "48ffac815faeb351e72654f72bf1a02071a4a5e3131c04f2d767dedd7eb00fdc",
+    "plans": [
+      {
+        "group": "阿里山",
+        "series": "进球数",
+        "sport": "足球",
+        "raw": "007 2、3球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 330,
+        "odds": null,
+        "note": "原帖2、3球，重点2球，不另拆。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

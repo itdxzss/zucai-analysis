@@ -1,0 +1,124 @@
+{
+  "image": {
+    "id": "280134822_01",
+    "group": "狼图腾",
+    "series": "单关",
+    "path": "原图/2026-11-15/280134822_01.jpg",
+    "title": "狼图腾",
+    "post_id": "280134822",
+    "received": null,
+    "published": "2026-11-15 16:31",
+    "sha256": "ad0689354e8a738ee532133555e05dbcb1a6710404173b45465ff94afe70b83a",
+    "duplicate_of": null,
+    "header": "狼图腾",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "狼图腾",
+      "series": "单关",
+      "sport": "足球",
+      "raw": "010 平胜",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "平胜",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4600,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280134822_01-2",
+      "images": [
+        "280134822_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 16:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "狼图腾",
+    "today": [
+      "11.15 | 001 | 平胜 | 1000 | 5500 | 7",
+      "11.15 | 010 | 平胜 | 1000 | 4600"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ad0689354e8a738ee532133555e05dbcb1a6710404173b45465ff94afe70b83a",
+    "plans": [
+      {
+        "group": "狼图腾",
+        "series": "单关",
+        "sport": "足球",
+        "raw": "001 平胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5500,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "狼图腾",
+        "series": "单关",
+        "sport": "足球",
+        "raw": "010 平胜",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4600,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280048726_03"
+}

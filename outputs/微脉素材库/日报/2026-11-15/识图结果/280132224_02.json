@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280132224_02",
+    "group": "东方明珠",
+    "series": "足球",
+    "path": "原图/2026-11-15/280132224_02.jpg",
+    "title": "东方明珠",
+    "post_id": "280132224",
+    "received": null,
+    "published": "2026-11-15 14:10",
+    "sha256": "e567298ed6e8312f36261f762a106752384443c18bb61e6732809a833bd1f9be",
+    "duplicate_of": null,
+    "header": "东方明珠",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "东方明珠",
+      "series": "足球",
+      "sport": "足球",
+      "raw": "005 负 + 007 让胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 31400,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280132224_02",
+      "images": [
+        "280132224_02"
+      ],
+      "received": null,
+      "published": "2026-11-15 14:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "东方明珠",
+    "today": [
+      "11月15日 | 7005负+7007让胜 | 10000 | 31400 | 东方明珠"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "7005负+7007让胜",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 31400.0,
+      "odds": null,
+      "printed": "东方明珠",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "e567298ed6e8312f36261f762a106752384443c18bb61e6732809a833bd1f9be",
+    "plans": [
+      {
+        "group": "东方明珠",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "005 负 + 007 让胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 31400,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

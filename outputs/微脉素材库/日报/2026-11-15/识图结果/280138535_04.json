@@ -1,0 +1,188 @@
+{
+  "image": {
+    "id": "280138535_04",
+    "group": "红塔山",
+    "series": "3.0",
+    "path": "原图/2026-11-15/280138535_04.jpg",
+    "title": "光明",
+    "post_id": "280138535",
+    "received": null,
+    "published": "2026-11-15 18:50",
+    "sha256": "27b05697619861122450e78ab08217dee2b561a91c9ba6be370cded6518c7abe",
+    "duplicate_of": null,
+    "header": "红塔山3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红塔山",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "011 平",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3450,
+      "odds": null,
+      "note": "14日晚单未在此表重列，按14日原单保留。 14日晚单不再显示，未据此删除。",
+      "printed": null,
+      "unclear": [],
+      "id": "280138535_04-2",
+      "images": [
+        "280138535_04"
+      ],
+      "received": null,
+      "published": "2026-11-15 18:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红塔山3.0",
+    "today": [
+      "11.15 | 002双平004双平 | 1000 | 3280 | 中奖"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002双平004双平",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3280.0,
+      "odds": null,
+      "printed": "中奖",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "27b05697619861122450e78ab08217dee2b561a91c9ba6be370cded6518c7abe",
+    "plans": [
+      {
+        "group": "红塔山",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "002 双平 + 004 双平",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3280,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "红塔山",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "011 平",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3450,
+        "odds": null,
+        "note": "14日晚单未在此表重列，按14日原单保留。 14日晚单不再显示，未据此删除。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "review_note": "14日晚单不再显示，未据此删除。",
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "279979028_05"
+}

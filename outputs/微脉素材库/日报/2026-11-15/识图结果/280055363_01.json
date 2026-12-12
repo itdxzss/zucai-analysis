@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280055363_01",
+    "group": "超级狐狸",
+    "series": "超级狐狸",
+    "path": "原图/2026-11-15/280055363_01.jpg",
+    "title": "半只狐狸",
+    "post_id": "280055363",
+    "received": null,
+    "published": "2026-11-15 18:16",
+    "sha256": "47712fa3cb1c4474cde0f5b0fce7dde7d572bc0460277cca5b5435e12f48134f",
+    "duplicate_of": null,
+    "header": "超级狐狸",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "超级狐狸",
+      "series": "超级狐狸",
+      "sport": "足球",
+      "raw": "005 让平 + 007 平",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 12220,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280055363_01",
+      "images": [
+        "280055363_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 18:16",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "超级狐狸",
+    "today": [
+      "11月15日 | 005i007平 | 1000 | 12220"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "47712fa3cb1c4474cde0f5b0fce7dde7d572bc0460277cca5b5435e12f48134f",
+    "plans": [
+      {
+        "group": "超级狐狸",
+        "series": "超级狐狸",
+        "sport": "足球",
+        "raw": "005 让平 + 007 平",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 12220,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

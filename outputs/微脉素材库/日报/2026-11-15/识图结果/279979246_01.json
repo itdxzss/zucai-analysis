@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "279979246_01",
+    "group": "北哥",
+    "series": "2.0赔率",
+    "path": "原图/2026-11-15/279979246_01.jpg",
+    "title": "北哥",
+    "post_id": "279979246",
+    "received": null,
+    "published": "2026-11-15 12:17",
+    "sha256": "8e5431444a45338b0ba5d763235365de98eefa2c7b2e3bc8d3b26a206a0c5a64",
+    "duplicate_of": null,
+    "header": "北哥2.0赔率",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "北哥",
+      "series": "2.0赔率",
+      "sport": "足球",
+      "raw": "002 胜 + 009 胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1982,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279979246_01",
+      "images": [
+        "279979246_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 12:17",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "北哥2.0赔率",
+    "today": [
+      "11月15日 | 002胜009胜 | 1000 | 1982 | 北哥"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002胜009胜",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1982.0,
+      "odds": null,
+      "printed": "北哥",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "8e5431444a45338b0ba5d763235365de98eefa2c7b2e3bc8d3b26a206a0c5a64",
+    "plans": [
+      {
+        "group": "北哥",
+        "series": "2.0赔率",
+        "sport": "足球",
+        "raw": "002 胜 + 009 胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1982,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

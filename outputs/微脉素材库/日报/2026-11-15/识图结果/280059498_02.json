@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280059498_02",
+    "group": "金迪体育",
+    "series": "二串一",
+    "path": "原图/2026-11-15/280059498_02.jpg",
+    "title": "金迪",
+    "post_id": "280059498",
+    "received": null,
+    "published": "2026-11-15 20:07",
+    "sha256": "189907950f26cc516f009779b4a674135a5dd660638232e879dbba46bf2bf565",
+    "duplicate_of": null,
+    "header": "金迪体育",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "金迪体育",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "007 双平 + 011 2、3球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280059498_02",
+      "images": [
+        "280059498_02"
+      ],
+      "received": null,
+      "published": "2026-11-15 20:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "金迪体育",
+    "today": [
+      "11月15日 | 007双平011二三球 | 1000 | 3000 | 金迪体育"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "189907950f26cc516f009779b4a674135a5dd660638232e879dbba46bf2bf565",
+    "plans": [
+      {
+        "group": "金迪体育",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "007 双平 + 011 2、3球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

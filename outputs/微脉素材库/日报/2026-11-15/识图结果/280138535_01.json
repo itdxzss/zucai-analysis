@@ -1,0 +1,159 @@
+{
+  "image": {
+    "id": "280138535_01",
+    "group": "光明",
+    "series": "高赔",
+    "path": "原图/2026-11-15/280138535_01.jpg",
+    "title": "光明",
+    "post_id": "280138535",
+    "received": null,
+    "published": "2026-11-15 18:50",
+    "sha256": "2fb6035e5f535342c69c7d8fc8ff84eee726fd513307f921eefe1ac3c009d179",
+    "duplicate_of": null,
+    "header": "光明高 | 赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "光明",
+      "series": "高赔",
+      "sport": "足球",
+      "raw": "011 平 + 009 让平",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 1180,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。 早图002平、003胜，晚图改列011平、009让平，早场已结束。保留两笔不同场次，首笔仍用早图。",
+      "printed": null,
+      "unclear": [],
+      "id": "280138535_01",
+      "images": [
+        "280138535_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 18:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "光明高 | 赔",
+    "today": [
+      "11.15 | 011平009让平 | 100 | 1180 | 要中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "011平009让平",
+      "legs": [
+        {
+          "number": "011",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 1180.0,
+      "odds": null,
+      "printed": "要中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "2fb6035e5f535342c69c7d8fc8ff84eee726fd513307f921eefe1ac3c009d179",
+    "plans": [
+      {
+        "group": "光明",
+        "series": "高赔",
+        "sport": "足球",
+        "raw": "011 平 + 009 让平",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 1180,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。 早图002平、003胜，晚图改列011平、009让平，早场已结束。保留两笔不同场次，首笔仍用早图。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "review_note": "早图002平、003胜，晚图改列011平、009让平，早场已结束。保留两笔不同场次，首笔仍用早图。",
+    "prior_reason": "逐图核对"
+  },
+  "check_against": [
+    "279979028_01"
+  ]
+}

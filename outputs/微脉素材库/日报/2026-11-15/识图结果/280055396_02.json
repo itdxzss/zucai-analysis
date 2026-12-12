@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280055396_02",
+    "group": "小牛",
+    "series": "进球混合",
+    "path": "原图/2026-11-15/280055396_02.jpg",
+    "title": "小牛",
+    "post_id": "280055396",
+    "received": null,
+    "published": "2026-11-15 18:16",
+    "sha256": "6004077bed8fee2f4926aa56e5f41d8165f78f2acff55f41adfd236cd4e9d7d2",
+    "duplicate_of": null,
+    "header": "10月16日 | 010平 | 006胜 | 10000 | 55440",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小牛",
+      "series": "进球混合",
+      "sport": "足球",
+      "raw": "007 负 + 011 负",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 56500,
+      "odds": null,
+      "note": "沿用同一张蓝表原系列，14日为014两球、012三四球。15日本期改为两场客胜。",
+      "printed": null,
+      "unclear": [],
+      "id": "280055396_02",
+      "images": [
+        "280055396_02"
+      ],
+      "received": null,
+      "published": "2026-11-15 18:16",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "10月16日 | 010平 | 006胜 | 10000 | 55440",
+    "today": [
+      "11月15日 | 日 | 007负 | 011负 | 10000 | 56500"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007负 | 011负",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "011",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 56500.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "6004077bed8fee2f4926aa56e5f41d8165f78f2acff55f41adfd236cd4e9d7d2",
+    "plans": [
+      {
+        "group": "小牛",
+        "series": "进球混合",
+        "sport": "足球",
+        "raw": "007 负 + 011 负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 56500,
+        "odds": null,
+        "note": "沿用同一张蓝表原系列，14日为014两球、012三四球。15日本期改为两场客胜。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

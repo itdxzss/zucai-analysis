@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280136831_06",
+    "group": "左岸",
+    "series": "3.0",
+    "path": "原图/2026-11-15/280136831_06.jpg",
+    "title": "章鱼哥，左岸",
+    "post_id": "280136831",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "c0034a3d731e9ce2a54e72b43da04a11d72ea6835107c4e9a638b79200a4362b",
+    "duplicate_of": null,
+    "header": "左岸 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "左岸",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "007 负 + 011 让负",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3130,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280136831_06",
+      "images": [
+        "280136831_06"
+      ],
+      "received": null,
+      "published": "2026-11-15 17:29",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "左岸 | 3.0",
+    "today": [
+      "11.15 | 007负 011让负 | 1000 | 3130"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007负011让负",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "011",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3130.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "c0034a3d731e9ce2a54e72b43da04a11d72ea6835107c4e9a638b79200a4362b",
+    "plans": [
+      {
+        "group": "左岸",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "007 负 + 011 让负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3130,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

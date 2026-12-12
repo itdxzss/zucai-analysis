@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "279983574_01",
+    "group": "名仕",
+    "series": "二串一",
+    "path": "原图/2026-11-15/279983574_01.jpg",
+    "title": "名仕，威龙，阿里云",
+    "post_id": "279983574",
+    "received": null,
+    "published": "2026-11-15 16:26",
+    "sha256": "4e621cdd17bf166b13f9002a2abcbd1910ebfa625feb18854d77a16ac3fce68b",
+    "duplicate_of": null,
+    "header": "仕",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "名仕",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "005 平 + 007 平平/平负",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "平平/平负",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 8450,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279983574_01",
+      "images": [
+        "279983574_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 16:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "仕",
+    "today": [
+      "11月15号 | 周日 | 005平007平平 平负 | 8450 | 关注"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4e621cdd17bf166b13f9002a2abcbd1910ebfa625feb18854d77a16ac3fce68b",
+    "plans": [
+      {
+        "group": "名仕",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "005 平 + 007 平平/平负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "平平/平负",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 8450,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

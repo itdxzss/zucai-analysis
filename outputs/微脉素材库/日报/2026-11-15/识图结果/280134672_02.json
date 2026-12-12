@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280134672_02",
+    "group": "小姐姐",
+    "series": "自购",
+    "path": "原图/2026-11-15/280134672_02.jpg",
+    "title": "小姐姐",
+    "post_id": "280134672",
+    "received": null,
+    "published": "2026-11-15 16:26",
+    "sha256": "aaccaf05fac57c241124f5e51ada4051cad4968330f248ca511561584dff7f0f",
+    "duplicate_of": null,
+    "header": "小姐姐目购",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小姐姐",
+      "series": "自购",
+      "sport": "足球",
+      "raw": "007 负 + 011 让负",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3130,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280134672_02",
+      "images": [
+        "280134672_02"
+      ],
+      "received": null,
+      "published": "2026-11-15 16:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "小姐姐目购",
+    "today": [
+      "11月15日 | 007负 011让负 | 1000 | 3130"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007负011让负",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "011",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3130.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "aaccaf05fac57c241124f5e51ada4051cad4968330f248ca511561584dff7f0f",
+    "plans": [
+      {
+        "group": "小姐姐",
+        "series": "自购",
+        "sport": "足球",
+        "raw": "007 负 + 011 让负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3130,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

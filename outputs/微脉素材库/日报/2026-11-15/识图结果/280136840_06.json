@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280136840_06",
+    "group": "颖宝",
+    "series": "半全场",
+    "path": "原图/2026-11-15/280136840_06.jpg",
+    "title": "上岸，王老五，白茶彩吧，颖宝半全场",
+    "post_id": "280136840",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "94310e86e4ba6533d83eaa61ece3cc772f8c83406e1e1e1db99581d11d9e5a6b",
+    "duplicate_of": null,
+    "header": "颖宝半全场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "颖宝",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "005 胜胜/负负",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "胜胜/负负",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ],
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280136840_06",
+      "images": [
+        "280136840_06"
+      ],
+      "received": null,
+      "published": "2026-11-15 17:29",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "颖宝半全场",
+    "today": [
+      "11.15 | 005胜胜负负 | 1000 | 2000 | 颖宝半全场"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "94310e86e4ba6533d83eaa61ece3cc772f8c83406e1e1e1db99581d11d9e5a6b",
+    "plans": [
+      {
+        "group": "颖宝",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "005 胜胜/负负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "胜胜/负负",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ],
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

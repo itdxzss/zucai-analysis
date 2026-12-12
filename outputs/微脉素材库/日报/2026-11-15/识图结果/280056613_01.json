@@ -1,0 +1,43 @@
+{
+  "image": {
+    "id": "280056613_01",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-15/280056613_01.jpg",
+    "title": "课代表",
+    "post_id": "280056613",
+    "received": null,
+    "published": "2026-11-15 18:50",
+    "sha256": "6aec077c1f05e8aa0010ff81ca72963de94a81b42dfa01d2be0237670ec4a6ad",
+    "duplicate_of": null,
+    "header": "像表 | 课代表11.14赛事分析",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "扫盘留档",
+  "vision": {
+    "header": "像表 | 课代表11.14赛事分析",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "6aec077c1f05e8aa0010ff81ca72963de94a81b42dfa01d2be0237670ec4a6ad",
+    "plans": [],
+    "sweep": {
+      "group": "课代表",
+      "sport": "足球",
+      "items": {
+        "006": "让胜/平",
+        "007": "负/让平",
+        "009": "胜/让平",
+        "010": "让负/平",
+        "011": "让负/平"
+      },
+      "note": "逐场方向只作扫盘存档，不拆成独立方案。"
+    },
+    "prior_reason": "须核整页"
+  }
+}

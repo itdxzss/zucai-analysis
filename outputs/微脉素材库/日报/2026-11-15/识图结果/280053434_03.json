@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280053434_03",
+    "group": "米兰",
+    "series": "专业抄底3.0（1）",
+    "path": "原图/2026-11-15/280053434_03.jpg",
+    "title": "米兰",
+    "post_id": "280053434",
+    "received": null,
+    "published": "2026-11-15 16:26",
+    "sha256": "2f0c1d5b9bf0996ef2384e9e5d0c62fb5b2abf010ec9d6a2bec782f11a3f49a1",
+    "duplicate_of": null,
+    "header": "米兰专业抄底3.0（1）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "米兰",
+      "series": "专业抄底3.0（1）",
+      "sport": "足球",
+      "raw": "007 负 + 011 让负",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 3260,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280053434_03",
+      "images": [
+        "280053434_03"
+      ],
+      "received": null,
+      "published": "2026-11-15 16:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "米兰专业抄底3.0（1）",
+    "today": [
+      "11月15日 | 007负011让负 | 3260 | 原单黑10 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2f0c1d5b9bf0996ef2384e9e5d0c62fb5b2abf010ec9d6a2bec782f11a3f49a1",
+    "plans": [
+      {
+        "group": "米兰",
+        "series": "专业抄底3.0（1）",
+        "sport": "足球",
+        "raw": "007 负 + 011 让负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 3260,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

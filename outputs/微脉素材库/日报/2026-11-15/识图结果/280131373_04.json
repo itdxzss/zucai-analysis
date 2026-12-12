@@ -1,0 +1,128 @@
+{
+  "image": {
+    "id": "280131373_04",
+    "group": "启航",
+    "series": "总进球",
+    "path": "原图/2026-11-15/280131373_04.jpg",
+    "title": "启航",
+    "post_id": "280131373",
+    "received": null,
+    "published": "2026-11-15 12:27",
+    "sha256": "f04569c85ff69b67ec879c938f689b90e5af8f5027631a9f9d378b69359c9c30",
+    "duplicate_of": null,
+    "header": "系航",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "启航",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "001 3、4球",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2240,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280131373_04",
+      "images": [
+        "280131373_04",
+        "280055395_02",
+        "279987850_04"
+      ],
+      "received": null,
+      "published": "2026-11-15 12:27",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280131373_04",
+          "published": "2026-11-15 12:27",
+          "shown_stake": 1000,
+          "shown_amount": 2240,
+          "odds": null
+        },
+        {
+          "id": "280055395_02-1",
+          "published": "2026-11-15 18:16",
+          "shown_stake": 1000,
+          "shown_amount": 2240,
+          "odds": null
+        },
+        {
+          "id": "279987850_04-1",
+          "published": "2026-11-15 19:34",
+          "shown_stake": 1000,
+          "shown_amount": 2240,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "系航",
+    "today": [
+      "11.15 | 001 | 3.4球 | 1000 | 2240 | 启航"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f04569c85ff69b67ec879c938f689b90e5af8f5027631a9f9d378b69359c9c30",
+    "plans": [
+      {
+        "group": "启航",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "001 3、4球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2240,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

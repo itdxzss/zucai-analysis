@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280136831_01",
+    "group": "章鱼哥",
+    "series": "单关",
+    "path": "原图/2026-11-15/280136831_01.jpg",
+    "title": "章鱼哥，左岸",
+    "post_id": "280136831",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "96531dfd5e1482004e28bf195e9e214d5bf07aaa742339ce405239ae3ea35da9",
+    "duplicate_of": null,
+    "header": "章鱼哥 | 单关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "章鱼哥",
+      "series": "单关",
+      "sport": "足球",
+      "raw": "006 平负",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "平负",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280136831_01",
+      "images": [
+        "280136831_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 17:29",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "章鱼哥 | 单关",
+    "today": [
+      "11.15 | 006 | 平负 | 1000 | 5000"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006 | 平负",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5000.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "96531dfd5e1482004e28bf195e9e214d5bf07aaa742339ce405239ae3ea35da9",
+    "plans": [
+      {
+        "group": "章鱼哥",
+        "series": "单关",
+        "sport": "足球",
+        "raw": "006 平负",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平负",
+            "main": [
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

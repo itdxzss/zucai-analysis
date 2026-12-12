@@ -1,0 +1,61 @@
+{
+  "image": {
+    "id": "280134670_06",
+    "group": "大象",
+    "series": "半全场",
+    "path": "原图/2026-11-15/280134670_06.jpg",
+    "title": "大象",
+    "post_id": "280134670",
+    "received": null,
+    "published": "2026-11-15 16:26",
+    "sha256": "56a28316efc1038b7447157281fba40c252021e8d785f43504dc82ea07fbe8b4",
+    "duplicate_of": null,
+    "header": "金额：1000元 | 结束金额： | 4200元",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "金额：1000元 | 结束金额： | 4200元",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "56a28316efc1038b7447157281fba40c252021e8d785f43504dc82ea07fbe8b4",
+    "plans": [
+      {
+        "group": "大象",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "006 平平",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平平",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4200,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "ticket_of": "280134670_05",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "280134670_05",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "280134670_05"
+}

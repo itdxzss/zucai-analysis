@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280049972_05",
+    "group": "星巴克",
+    "series": "3.0",
+    "path": "原图/2026-11-15/280049972_05.jpg",
+    "title": "彤宝，星巴克",
+    "post_id": "280049972",
+    "received": null,
+    "published": "2026-11-15 12:48",
+    "sha256": "7d614177f8e6d0aa7f9c1609c035b6ab6ed0770ad4d214d7313d3a1b7c8ccb94",
+    "duplicate_of": null,
+    "header": "星巴克3.0 生國队",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "星巴克",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "005 负 + 007 2、3球",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3460,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280049972_05",
+      "images": [
+        "280049972_05"
+      ],
+      "received": null,
+      "published": "2026-11-15 12:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "星巴克3.0 生國队",
+    "today": [
+      "11月15 | 005负/007进球23 | 1000 | 3460 | 星巴克"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7d614177f8e6d0aa7f9c1609c035b6ab6ed0770ad4d214d7313d3a1b7c8ccb94",
+    "plans": [
+      {
+        "group": "星巴克",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "005 负 + 007 2、3球",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3460,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

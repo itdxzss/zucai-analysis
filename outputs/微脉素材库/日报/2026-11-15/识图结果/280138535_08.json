@@ -1,0 +1,107 @@
+{
+  "image": {
+    "id": "280138535_08",
+    "group": "光明",
+    "series": "比分4.0",
+    "path": "原图/2026-11-15/280138535_08.jpg",
+    "title": "光明",
+    "post_id": "280138535",
+    "received": null,
+    "published": "2026-11-15 18:50",
+    "sha256": "33cdfa092cdd592abf0f49d9cdb0cf99f91778ce1d33ac2ab721d7ff70697db2",
+    "duplicate_of": null,
+    "header": "比分 | 4.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "光明",
+      "series": "比分4.0",
+      "sport": "足球",
+      "raw": "011 1:1/2:2",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "1:1/2:2",
+          "main": [
+            [
+              "CRS",
+              "1:1"
+            ],
+            [
+              "CRS",
+              "2:2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4280,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。 比分早图为002，晚图改列011，均为1:1或2:2。早场已结束，原单未覆盖。",
+      "printed": null,
+      "unclear": [],
+      "id": "280138535_08",
+      "images": [
+        "280138535_08"
+      ],
+      "received": null,
+      "published": "2026-11-15 18:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "比分 | 4.0",
+    "today": [
+      "11.15 | 011 | 1.1...2.2 | 1000 | 4280 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "33cdfa092cdd592abf0f49d9cdb0cf99f91778ce1d33ac2ab721d7ff70697db2",
+    "plans": [
+      {
+        "group": "光明",
+        "series": "比分4.0",
+        "sport": "足球",
+        "raw": "011 1:1/2:2",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "1:1/2:2",
+            "main": [
+              [
+                "CRS",
+                "1:1"
+              ],
+              [
+                "CRS",
+                "2:2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4280,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。 比分早图为002，晚图改列011，均为1:1或2:2。早场已结束，原单未覆盖。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "review_note": "比分早图为002，晚图改列011，均为1:1或2:2。早场已结束，原单未覆盖。",
+    "prior_reason": "逐图核对"
+  },
+  "check_against": [
+    "279979028_04"
+  ]
+}

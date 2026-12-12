@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "280132587_01",
+    "group": "摩西",
+    "series": "摩西",
+    "path": "原图/2026-11-15/280132587_01.jpg",
+    "title": "红红火火",
+    "post_id": "280132587",
+    "received": null,
+    "published": "2026-11-15 14:38",
+    "sha256": "0bfa847e5eb8f8602741a96f510e81560a35b8fa4c200ad01bd0929b8eb57977",
+    "duplicate_of": null,
+    "header": "摩西",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "摩西",
+      "series": "摩西",
+      "sport": "足球",
+      "raw": "009 平胜",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "平胜",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280132587_01",
+      "images": [
+        "280132587_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 14:38",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "摩西",
+    "today": [
+      "11.15 | 009平胜 | 4.00 | 1,000 | 4,000"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0bfa847e5eb8f8602741a96f510e81560a35b8fa4c200ad01bd0929b8eb57977",
+    "plans": [
+      {
+        "group": "摩西",
+        "series": "摩西",
+        "sport": "足球",
+        "raw": "009 平胜",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280057209_01",
+    "group": "红橘子",
+    "series": "抄底",
+    "path": "原图/2026-11-15/280057209_01.jpg",
+    "title": "红橘子抄底",
+    "post_id": "280057209",
+    "received": null,
+    "published": "2026-11-15 19:05",
+    "sha256": "c5fb80453c8bf12079320b7c34d14897e1cc0862e99c9c90b10274b2f16d819b",
+    "duplicate_of": null,
+    "header": "红橘子足球抄底",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红橘子",
+      "series": "抄底",
+      "sport": "足球",
+      "raw": "007 胜 + 009 3、4球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3003,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280057209_01",
+      "images": [
+        "280057209_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 19:05",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红橘子足球抄底",
+    "today": [
+      "11月15日 | 1007胜、009（34）球 | 1000 | 3003 | 红橘子"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c5fb80453c8bf12079320b7c34d14897e1cc0862e99c9c90b10274b2f16d819b",
+    "plans": [
+      {
+        "group": "红橘子",
+        "series": "抄底",
+        "sport": "足球",
+        "raw": "007 胜 + 009 3、4球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3003,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

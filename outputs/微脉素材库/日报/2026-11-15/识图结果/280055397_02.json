@@ -1,0 +1,169 @@
+{
+  "image": {
+    "id": "280055397_02",
+    "group": "神之一手",
+    "series": "中赔",
+    "path": "原图/2026-11-15/280055397_02.jpg",
+    "title": "神之一手",
+    "post_id": "280055397",
+    "received": null,
+    "published": "2026-11-15 18:16",
+    "sha256": "55ccbcc54ddcf73df33c3d041488faa27fc74c4a9ff53fbb1684de3a2f2bd02d",
+    "duplicate_of": null,
+    "header": "6月3日 | 003双平004让平 | 1000 | 5084 | 中奖",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "神之一手",
+      "series": "中赔",
+      "sport": "足球",
+      "raw": "005 胜 + 010 双平",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5480,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。 旧行不再列14日选号，保留原单。",
+      "printed": null,
+      "unclear": [],
+      "id": "280055397_02-2",
+      "images": [
+        "280055397_02"
+      ],
+      "received": null,
+      "published": "2026-11-15 18:16",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "6月3日 | 003双平004让平 | 1000 | 5084 | 中奖",
+    "today": [
+      "11月15日 | 003胜004让负 | 1000 | 4870 | 44",
+      "11月15日 | 005胜010双平 | 1000 | 5480"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "55ccbcc54ddcf73df33c3d041488faa27fc74c4a9ff53fbb1684de3a2f2bd02d",
+    "plans": [
+      {
+        "group": "神之一手",
+        "series": "中赔",
+        "sport": "足球",
+        "raw": "003 胜 + 004 让负",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4870,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "神之一手",
+        "series": "中赔",
+        "sport": "足球",
+        "raw": "005 胜 + 010 双平",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5480,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。 旧行不再列14日选号，保留原单。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "review_note": "旧行不再列14日选号，保留原单。",
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280050881_02"
+}

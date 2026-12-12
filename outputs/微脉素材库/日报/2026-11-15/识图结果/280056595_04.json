@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280056595_04",
+    "group": "任姓小姐姐",
+    "series": "5.0抄底",
+    "path": "原图/2026-11-15/280056595_04.jpg",
+    "title": "任姓小姐姐",
+    "post_id": "280056595",
+    "received": null,
+    "published": "2026-11-15 18:50",
+    "sha256": "b72aff5ea5bb51c3b585f8d2d5fc194ab739b0aa0ef0e6c22d04e6ae8e76ae70",
+    "duplicate_of": null,
+    "header": "任姓小姐姐5.0抄底",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "任姓小姐姐",
+      "series": "5.0抄底",
+      "sport": "足球",
+      "raw": "006 平 + 007 2、3球",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 4752,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280056595_04",
+      "images": [
+        "280056595_04"
+      ],
+      "received": null,
+      "published": "2026-11-15 18:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "任姓小姐姐5.0抄底",
+    "today": [
+      "11月15日 | 006平007进2.3球 | 4752 | 原单间隔13期"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b72aff5ea5bb51c3b585f8d2d5fc194ab739b0aa0ef0e6c22d04e6ae8e76ae70",
+    "plans": [
+      {
+        "group": "任姓小姐姐",
+        "series": "5.0抄底",
+        "sport": "足球",
+        "raw": "006 平 + 007 2、3球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 4752,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

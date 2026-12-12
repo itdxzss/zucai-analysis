@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "279981922_02",
+    "group": "天赋吉运",
+    "series": "3.0",
+    "path": "原图/2026-11-15/279981922_02.jpg",
+    "title": "天赋吉运",
+    "post_id": "279981922",
+    "received": null,
+    "published": "2026-11-15 14:38",
+    "sha256": "4d82b8a991469806fa902acfe220355b6bc67b7120f97d56dc142a8c7cba5843",
+    "duplicate_of": null,
+    "header": "gome",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "天赋吉运",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "007 让胜 + 009 3、4球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3530,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279981922_02",
+      "images": [
+        "279981922_02"
+      ],
+      "received": null,
+      "published": "2026-11-15 14:38",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "gome",
+    "today": [
+      "11月15日 | 7007让胜+7009（3/4球） | 1000 | 3530 | 吉运来"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4d82b8a991469806fa902acfe220355b6bc67b7120f97d56dc142a8c7cba5843",
+    "plans": [
+      {
+        "group": "天赋吉运",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "007 让胜 + 009 3、4球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3530,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

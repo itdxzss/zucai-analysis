@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280048723_01",
+    "group": "小刀割肉",
+    "series": "小刀割肉",
+    "path": "原图/2026-11-15/280048723_01.jpg",
+    "title": "小刀割肉，喜鹊，江城子",
+    "post_id": "280048723",
+    "received": null,
+    "published": "2026-11-15 12:02",
+    "sha256": "69adde5499d0de45ed5bec22471a7d9bb98e1990aa004576b508e21181d37e63",
+    "duplicate_of": null,
+    "header": "小刀割肉",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小刀割肉",
+      "series": "小刀割肉",
+      "sport": "足球",
+      "raw": "009 胜/平 + 011 双平",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "胜/平",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ],
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 18500,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280048723_01",
+      "images": [
+        "280048723_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 12:02",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "小刀割肉",
+    "today": [
+      "11.15 | 009胜＋平011双平 | 10000 | 18500"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "69adde5499d0de45ed5bec22471a7d9bb98e1990aa004576b508e21181d37e63",
+    "plans": [
+      {
+        "group": "小刀割肉",
+        "series": "小刀割肉",
+        "sport": "足球",
+        "raw": "009 胜/平 + 011 双平",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "胜/平",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ],
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 18500,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

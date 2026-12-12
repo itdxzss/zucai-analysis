@@ -1,0 +1,86 @@
+{
+  "image": {
+    "id": "279981039_05",
+    "group": "猴子俱乐部",
+    "series": "篮球",
+    "path": "原图/2026-11-15/279981039_05.jpg",
+    "title": "猴子",
+    "post_id": "279981039",
+    "received": null,
+    "published": "2026-11-15 13:42",
+    "sha256": "0e90db8f649e25b8a69a195e3c2ea26b0a5cfa2e102a18bb9b51e02312f3d00d",
+    "duplicate_of": null,
+    "header": "猴子俱乐部 | （篮球单关）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "猴子俱乐部 | （篮球单关）",
+    "today": [
+      "11月15 | 日 | 320 出霆v国王+全好 | 222.5 | 小 | 1000 | 1445 | 裝子足球蔬球"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0e90db8f649e25b8a69a195e3c2ea26b0a5cfa2e102a18bb9b51e02312f3d00d",
+    "plans": [],
+    "basketball": {
+      "group": "猴子俱乐部",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "320 小222.5",
+      "legs": [
+        {
+          "number": "320",
+          "selection": "小222.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1445,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "单关"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "猴子俱乐部",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "320 小222.5",
+    "legs": [
+      {
+        "number": "320",
+        "selection": "小222.5",
+        "mid": 2042819,
+        "score": "125:103",
+        "checked_lines": [
+          222.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 1445,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "单关",
+    "id": "basket-279981039_05",
+    "image_id": "279981039_05",
+    "images": [
+      "279981039_05"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-15",
+    "published": "2026-11-15 13:42",
+    "first_kickoff": "2026-11-16 10:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

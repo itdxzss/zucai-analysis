@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280059490_02",
+    "group": "福建大风车",
+    "series": "二串一",
+    "path": "原图/2026-11-15/280059490_02.jpg",
+    "title": "大风车",
+    "post_id": "280059490",
+    "received": null,
+    "published": "2026-11-15 20:07",
+    "sha256": "f7443d2e929eded836f3fb309ba9d3bbc74879090312b62b4335d3654c182420",
+    "duplicate_of": null,
+    "header": "8月19日 | 三 | 003平/让平 | 007让负 | 1000 | 2110. | 大风车",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "福建大风车",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "009 让平/让负 + 011 让负",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "让平/让负",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2300,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280059490_02",
+      "images": [
+        "280059490_02"
+      ],
+      "received": null,
+      "published": "2026-11-15 20:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "8月19日 | 三 | 003平/让平 | 007让负 | 1000 | 2110. | 大风车",
+    "today": [
+      "11月15日 | 日 | 009让平/让负 | 011让负 | 1000 | 2300 | 要红单"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f7443d2e929eded836f3fb309ba9d3bbc74879090312b62b4335d3654c182420",
+    "plans": [
+      {
+        "group": "福建大风车",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "009 让平/让负 + 011 让负",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "让平/让负",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2300,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280057197_04",
+    "group": "夜战八方",
+    "series": "总进球",
+    "path": "原图/2026-11-15/280057197_04.jpg",
+    "title": "八方",
+    "post_id": "280057197",
+    "received": null,
+    "published": "2026-11-15 19:05",
+    "sha256": "2ededc79e050ddfa01a54f561f00c69465054e91fe74d2f2747ad5ee4277d73b",
+    "duplicate_of": null,
+    "header": "夜战八方",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "夜战八方",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "006 2、3球",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1875,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280057197_04",
+      "images": [
+        "280057197_04"
+      ],
+      "received": null,
+      "published": "2026-11-15 19:05",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "夜战八方",
+    "today": [
+      "11.15 | 006拉脱维亚（2.3球） | 1000 | 1875 | 八方"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2ededc79e050ddfa01a54f561f00c69465054e91fe74d2f2747ad5ee4277d73b",
+    "plans": [
+      {
+        "group": "夜战八方",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "006 2、3球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1875,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "image": {
+    "id": "280050623_01",
+    "group": "竞胜",
+    "series": "总进球",
+    "path": "原图/2026-11-15/280050623_01.jpg",
+    "title": "竞胜",
+    "post_id": "280050623",
+    "received": null,
+    "published": "2026-11-15 13:12",
+    "sha256": "8304bfd06024a7d9a59cd439ad3c723e37752a528f8a17e2fed46e823b8462c5",
+    "duplicate_of": null,
+    "header": "低你",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "竞胜",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "002 4、5、6、7球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "4、5、6、7球",
+          "main": [
+            [
+              "TTG",
+              "4"
+            ],
+            [
+              "TTG",
+              "5"
+            ],
+            [
+              "TTG",
+              "6"
+            ],
+            [
+              "TTG",
+              "7+"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 185,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280050623_01",
+      "images": [
+        "280050623_01",
+        "280054430_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 13:12",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "quotes": [
+        {
+          "id": "280050623_01",
+          "published": "2026-11-15 13:12",
+          "shown_stake": null,
+          "shown_amount": 185,
+          "odds": null
+        },
+        {
+          "id": "280054430_01-1",
+          "published": "2026-11-15 17:29",
+          "shown_stake": null,
+          "shown_amount": 185,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "低你",
+    "today": [
+      "11月15日 | 周日002鹿岛鹿角4.5.6.7球 | 185 | 14:00截止"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "8304bfd06024a7d9a59cd439ad3c723e37752a528f8a17e2fed46e823b8462c5",
+    "plans": [
+      {
+        "group": "竞胜",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "002 4、5、6、7球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "4、5、6、7球",
+            "main": [
+              [
+                "TTG",
+                "4"
+              ],
+              [
+                "TTG",
+                "5"
+              ],
+              [
+                "TTG",
+                "6"
+              ],
+              [
+                "TTG",
+                "7+"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 185,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

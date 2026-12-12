@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "279983210_06",
+    "group": "老崔",
+    "series": "比分单挑",
+    "path": "原图/2026-11-15/279983210_06.jpg",
+    "title": "老崔",
+    "post_id": "279983210",
+    "received": null,
+    "published": "2026-11-15 16:04",
+    "sha256": "be74f7423aca4cbddd137d76d5263279c487c9d20474bc7b459141417d899f0b",
+    "duplicate_of": null,
+    "header": "1960 -00",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "老崔",
+      "series": "比分单挑",
+      "sport": "足球",
+      "raw": "009 2:1",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "2:1",
+          "main": [
+            [
+              "CRS",
+              "2:1"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 6500,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279983210_06",
+      "images": [
+        "279983210_06"
+      ],
+      "received": null,
+      "published": "2026-11-15 16:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "1960 -00",
+    "today": [
+      "11月15日 | 009 | 2:1 | 1000 | 6500 | 待吃肉"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "be74f7423aca4cbddd137d76d5263279c487c9d20474bc7b459141417d899f0b",
+    "plans": [
+      {
+        "group": "老崔",
+        "series": "比分单挑",
+        "sport": "足球",
+        "raw": "009 2:1",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "2:1",
+            "main": [
+              [
+                "CRS",
+                "2:1"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 6500,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

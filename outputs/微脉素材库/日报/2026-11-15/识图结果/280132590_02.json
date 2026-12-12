@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280132590_02",
+    "group": "长红",
+    "series": "水自流3.0",
+    "path": "原图/2026-11-15/280132590_02.jpg",
+    "title": "长红",
+    "post_id": "280132590",
+    "received": null,
+    "published": "2026-11-15 14:38",
+    "sha256": "2b895904567b38afd93e6448c40915fbb6c84721fc0c3d964f46433b385cc060",
+    "duplicate_of": null,
+    "header": "长红水自流3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "长红",
+      "series": "水自流3.0",
+      "sport": "足球",
+      "raw": "005 让胜 + 007 2、3球",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2820,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280132590_02",
+      "images": [
+        "280132590_02"
+      ],
+      "received": null,
+      "published": "2026-11-15 14:38",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "长红水自流3.0",
+    "today": [
+      "11月15日 | 005让胜，007二三球 | 1000 | 2820 | 长红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2b895904567b38afd93e6448c40915fbb6c84721fc0c3d964f46433b385cc060",
+    "plans": [
+      {
+        "group": "长红",
+        "series": "水自流3.0",
+        "sport": "足球",
+        "raw": "005 让胜 + 007 2、3球",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2820,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

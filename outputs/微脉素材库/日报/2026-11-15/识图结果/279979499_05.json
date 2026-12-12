@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "279979499_05",
+    "group": "红橘子",
+    "series": "10.0",
+    "path": "原图/2026-11-15/279979499_05.jpg",
+    "title": "红橘子",
+    "post_id": "279979499",
+    "received": null,
+    "published": "2026-11-15 12:31",
+    "sha256": "3af4c9f186561ba72034fa81d1944c33d23463895126340e1ad1aec044c97e83",
+    "duplicate_of": null,
+    "header": "红橘子10.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红橘子",
+      "series": "10.0",
+      "sport": "足球",
+      "raw": "001 平 + 006 平",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 9240,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279979499_05",
+      "images": [
+        "279979499_05"
+      ],
+      "received": null,
+      "published": "2026-11-15 12:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红橘子10.0",
+    "today": [
+      "11月15日 | 001平、006平 | 1000 | 9240 | 红橘子"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001平、006平",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 9240.0,
+      "odds": null,
+      "printed": "红橘子",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "3af4c9f186561ba72034fa81d1944c33d23463895126340e1ad1aec044c97e83",
+    "plans": [
+      {
+        "group": "红橘子",
+        "series": "10.0",
+        "sport": "足球",
+        "raw": "001 平 + 006 平",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 9240,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "280136847_01",
+    "group": "老彩民",
+    "series": "总进球3.0",
+    "path": "原图/2026-11-15/280136847_01.jpg",
+    "title": "飞虎队，老彩民，飞跃",
+    "post_id": "280136847",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "12c02d1564b68cf4d615b3471cb8ec169b6e1b1da208ef7f12c53696a66142ee",
+    "duplicate_of": null,
+    "header": "老彩民。",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "老彩民",
+      "series": "总进球3.0",
+      "sport": "足球",
+      "raw": "009 3球",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "3球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3250,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280136847_01",
+      "images": [
+        "280136847_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 17:29",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "老彩民。",
+    "today": [
+      "11月15日"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "12c02d1564b68cf4d615b3471cb8ec169b6e1b1da208ef7f12c53696a66142ee",
+    "plans": [
+      {
+        "group": "老彩民",
+        "series": "总进球3.0",
+        "sport": "足球",
+        "raw": "009 3球",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3250,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

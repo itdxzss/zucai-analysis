@@ -1,0 +1,172 @@
+{
+  "image": {
+    "id": "280050881_02",
+    "group": "神之一手",
+    "series": "中赔",
+    "path": "原图/2026-11-15/280050881_02.jpg",
+    "title": "神之一手",
+    "post_id": "280050881",
+    "received": null,
+    "published": "2026-11-15 13:23",
+    "sha256": "8493288b7dea8b54bd40d6c6feb36aa3d7aea9139dab6e599982f3f486fb99b7",
+    "duplicate_of": null,
+    "header": "7月1日 | 080让平2球081平 | 1000 | 5203 | 中奖",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "神之一手",
+      "series": "中赔",
+      "sport": "足球",
+      "raw": "003 胜 + 004 让负",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4870,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280050881_02",
+      "images": [
+        "280050881_02",
+        "280055397_02"
+      ],
+      "received": null,
+      "published": "2026-11-15 13:23",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280050881_02",
+          "published": "2026-11-15 13:23",
+          "shown_stake": 1000,
+          "shown_amount": 4870,
+          "odds": null
+        },
+        {
+          "id": "280055397_02-1",
+          "published": "2026-11-15 18:16",
+          "shown_stake": 1000,
+          "shown_amount": 4870,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "7月1日 | 080让平2球081平 | 1000 | 5203 | 中奖",
+    "today": [
+      "11月15日 | 003胜004让负 | 1000 | 4870"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003胜004让负",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4870.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "8493288b7dea8b54bd40d6c6feb36aa3d7aea9139dab6e599982f3f486fb99b7",
+    "plans": [
+      {
+        "group": "神之一手",
+        "series": "中赔",
+        "sport": "足球",
+        "raw": "003 胜 + 004 让负",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4870,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

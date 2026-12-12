@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280134656_06",
+    "group": "当家的",
+    "series": "篮球",
+    "path": "原图/2026-11-15/280134656_06.jpg",
+    "title": "行者，当家的",
+    "post_id": "280134656",
+    "received": null,
+    "published": "2026-11-15 16:26",
+    "sha256": "7623f92061568fc802b1c9eccf5eb4ab503f5b4cc79c5bf2a3826c2f74251c6f",
+    "duplicate_of": null,
+    "header": "LIP EONTROL",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "LIP EONTROL",
+    "today": [
+      "11月15日 | 316 （218.5） 小分 | 319（231.5）大分 | 1000 | 2890 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7623f92061568fc802b1c9eccf5eb4ab503f5b4cc79c5bf2a3826c2f74251c6f",
+    "plans": [],
+    "basketball": {
+      "group": "当家的",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "316 小218.5 + 319 大231.5",
+      "legs": [
+        {
+          "number": "316",
+          "selection": "小218.5"
+        },
+        {
+          "number": "319",
+          "selection": "大231.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2890,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "大小分"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "当家的",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "316 小218.5 + 319 大231.5",
+    "legs": [
+      {
+        "number": "316",
+        "selection": "小218.5",
+        "mid": 2042815,
+        "score": "112:108",
+        "checked_lines": [
+          218.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "319",
+        "selection": "大231.5",
+        "mid": 2042818,
+        "score": "113:106",
+        "checked_lines": [
+          231.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2890,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "大小分",
+    "id": "basket-280134656_06",
+    "image_id": "280134656_06",
+    "images": [
+      "280134656_06"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-15",
+    "published": "2026-11-15 16:26",
+    "first_kickoff": "2026-11-16 07:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

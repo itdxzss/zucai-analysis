@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280058252_01",
+    "group": "多宝",
+    "series": "二串一",
+    "path": "原图/2026-11-15/280058252_01.jpg",
+    "title": "多宝",
+    "post_id": "280058252",
+    "received": null,
+    "published": "2026-11-15 19:34",
+    "sha256": "8b3ca9cb0dad027b7a35f599e47dcf9aec5602f6ec4cc9ca0cb9f3053999bbcc",
+    "duplicate_of": null,
+    "header": "日期 | 推荐场次 | 投入 | 中奖金额 | 结果",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "多宝",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "007 让胜 + 010 让负",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280058252_01",
+      "images": [
+        "280058252_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 19:34",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "日期 | 推荐场次 | 投入 | 中奖金额 | 结果",
+    "today": [
+      "11月15日 | 007让胜010让负 | 1000 | 3000 | 要中奖了"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007让胜010让负",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3000.0,
+      "odds": null,
+      "printed": "要中奖了",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "8b3ca9cb0dad027b7a35f599e47dcf9aec5602f6ec4cc9ca0cb9f3053999bbcc",
+    "plans": [
+      {
+        "group": "多宝",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "007 让胜 + 010 让负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

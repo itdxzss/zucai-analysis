@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280048723_03",
+    "group": "江城子",
+    "series": "三四球",
+    "path": "原图/2026-11-15/280048723_03.jpg",
+    "title": "小刀割肉，喜鹊，江城子",
+    "post_id": "280048723",
+    "received": null,
+    "published": "2026-11-15 12:02",
+    "sha256": "e98db6ace769d7a7918031b1e8d27a7c5d9784861a98e4685e5ecdbf5d072b32",
+    "duplicate_of": null,
+    "header": "江城子",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "江城子",
+      "series": "三四球",
+      "sport": "足球",
+      "raw": "003 3、4球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1965,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280048723_03",
+      "images": [
+        "280048723_03"
+      ],
+      "received": null,
+      "published": "2026-11-15 12:02",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "江城子",
+    "today": [
+      "11月15日 | 003三四球 | 1000 | 1965"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e98db6ace769d7a7918031b1e8d27a7c5d9784861a98e4685e5ecdbf5d072b32",
+    "plans": [
+      {
+        "group": "江城子",
+        "series": "三四球",
+        "sport": "足球",
+        "raw": "003 3、4球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1965,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280055361_05",
+    "group": "射穿球网",
+    "series": "2.0",
+    "path": "原图/2026-11-15/280055361_05.jpg",
+    "title": "小闫甄选，射穿球网",
+    "post_id": "280055361",
+    "received": null,
+    "published": "2026-11-15 18:16",
+    "sha256": "2604371d38b22b546db9acc424b680e0c01bf82087d061e1952361e482d3af40",
+    "duplicate_of": null,
+    "header": "射穿球网 | 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "射穿球网",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "010 胜 + 009 胜",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2400,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280055361_05",
+      "images": [
+        "280055361_05"
+      ],
+      "received": null,
+      "published": "2026-11-15 18:16",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "射穿球网 | 2.0",
+    "today": [
+      "11.15 | 010胜009胜 | 1000 | 2400"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "010胜009胜",
+      "legs": [
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2400.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "2604371d38b22b546db9acc424b680e0c01bf82087d061e1952361e482d3af40",
+    "plans": [
+      {
+        "group": "射穿球网",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "010 胜 + 009 胜",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2400,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

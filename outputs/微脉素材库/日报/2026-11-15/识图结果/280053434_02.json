@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280053434_02",
+    "group": "十倍幸运",
+    "series": "十倍幸运",
+    "path": "原图/2026-11-15/280053434_02.jpg",
+    "title": "米兰",
+    "post_id": "280053434",
+    "received": null,
+    "published": "2026-11-15 16:26",
+    "sha256": "48de6c7996ae70b1d0e571951ae00b8229ff20f6377d80cfef555d25bac2640a",
+    "duplicate_of": null,
+    "header": "十倍幸运",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "十倍幸运",
+      "series": "十倍幸运",
+      "sport": "足球",
+      "raw": "011 平",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3550,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280053434_02",
+      "images": [
+        "280053434_02"
+      ],
+      "received": null,
+      "published": "2026-11-15 16:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "十倍幸运",
+    "today": [
+      "11月15日 | 011平 | 1000 | 3550 | 要中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "011平",
+      "legs": [
+        {
+          "number": "011",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3550.0,
+      "odds": null,
+      "printed": "要中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "48de6c7996ae70b1d0e571951ae00b8229ff20f6377d80cfef555d25bac2640a",
+    "plans": [
+      {
+        "group": "十倍幸运",
+        "series": "十倍幸运",
+        "sport": "足球",
+        "raw": "011 平",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3550,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

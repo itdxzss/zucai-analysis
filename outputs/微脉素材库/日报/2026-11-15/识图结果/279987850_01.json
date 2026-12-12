@@ -1,0 +1,56 @@
+{
+  "image": {
+    "id": "279987850_01",
+    "group": "启航",
+    "series": "篮球",
+    "path": "原图/2026-11-15/279987850_01.jpg",
+    "title": "启航",
+    "post_id": "279987850",
+    "received": null,
+    "published": "2026-11-15 19:34",
+    "sha256": "676280dbe7dd7a823b886b44d8c4c53b67e29566d6759c6bfe27a71878b43030",
+    "duplicate_of": null,
+    "header": "社会主义核心价值观",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球重复",
+  "vision": {
+    "header": "社会主义核心价值观",
+    "today": [
+      "11.15 | 301（+1.5） 让胜 | 312胜 | 1000 | 2013 | 2",
+      "11.15 | 309胜 | 312胜 | 1000 | 1904 | 启航"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "676280dbe7dd7a823b886b44d8c4c53b67e29566d6759c6bfe27a71878b43030",
+    "plans": [],
+    "basketball": {
+      "group": "启航",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "309 主胜 + 312 主胜",
+      "legs": [
+        {
+          "number": "309",
+          "selection": "主胜"
+        },
+        {
+          "number": "312",
+          "selection": "主胜"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1904,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "reference": "280055395_04"
+}

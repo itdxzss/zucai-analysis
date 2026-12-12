@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280133013_01",
+    "group": "利柏",
+    "series": "利柏足球",
+    "path": "原图/2026-11-15/280133013_01.jpg",
+    "title": "利柏",
+    "post_id": "280133013",
+    "received": null,
+    "published": "2026-11-15 15:06",
+    "sha256": "cbe169032217244c5a3b719622911cd306359022c4897c74bc8ac8c60ef8096c",
+    "duplicate_of": null,
+    "header": "利柏足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "利柏",
+      "series": "利柏足球",
+      "sport": "足球",
+      "raw": "007 平负",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "平负",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280133013_01",
+      "images": [
+        "280133013_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 15:06",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "利柏足球",
+    "today": [
+      "11/15 | 007平负 | 1000 | 5000 | 利柏"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007平负",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5000.0,
+      "odds": null,
+      "printed": "利柏",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "cbe169032217244c5a3b719622911cd306359022c4897c74bc8ac8c60ef8096c",
+    "plans": [
+      {
+        "group": "利柏",
+        "series": "利柏足球",
+        "sport": "足球",
+        "raw": "007 平负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "平负",
+            "main": [
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

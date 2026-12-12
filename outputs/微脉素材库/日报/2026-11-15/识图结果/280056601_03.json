@@ -1,0 +1,67 @@
+{
+  "image": {
+    "id": "280056601_03",
+    "group": "毒液",
+    "series": "半全场",
+    "path": "原图/2026-11-15/280056601_03.jpg",
+    "title": "毒液",
+    "post_id": "280056601",
+    "received": null,
+    "published": "2026-11-15 18:50",
+    "sha256": "5278e982c120e5a349b5336f3ad096f563e8948a594b764a05c919cfbfb42312",
+    "duplicate_of": null,
+    "header": "燾液论球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "燾液论球",
+    "today": [
+      "11月15日 | 001平胜平平 | 1000 | 2313 | 毒液"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "5278e982c120e5a349b5336f3ad096f563e8948a594b764a05c919cfbfb42312",
+    "plans": [
+      {
+        "group": "毒液",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "001 平胜/平平",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "平胜/平平",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2313,
+        "odds": null,
+        "note": "重复列出早场，末行写11月16日，未计入。 最后一行标11月16日，仅核对15日首发，不提前录入。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "review_note": "最后一行标11月16日，仅核对15日首发，不提前录入。",
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280049971_04"
+}

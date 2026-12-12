@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280056605_03",
+    "group": "策划团队",
+    "series": "10倍王炸",
+    "path": "原图/2026-11-15/280056605_03.jpg",
+    "title": "策划",
+    "post_id": "280056605",
+    "received": null,
+    "published": "2026-11-15 18:50",
+    "sha256": "10015e423fcd2f8c11e1e944f172e85374171166de2473ce46483dd418cfd3dc",
+    "duplicate_of": null,
+    "header": "策划团队",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "策划团队",
+      "series": "10倍王炸",
+      "sport": "足球",
+      "raw": "007 平 + 010 平",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 12000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280056605_03",
+      "images": [
+        "280056605_03"
+      ],
+      "received": null,
+      "published": "2026-11-15 18:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "策划团队",
+    "today": [
+      "11月15日 | 007平 | 010平 | 1000 | 12000 | 策划分析师"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007平 | 010平",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 12000.0,
+      "odds": null,
+      "printed": "策划分析师",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "10015e423fcd2f8c11e1e944f172e85374171166de2473ce46483dd418cfd3dc",
+    "plans": [
+      {
+        "group": "策划团队",
+        "series": "10倍王炸",
+        "sport": "足球",
+        "raw": "007 平 + 010 平",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 12000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

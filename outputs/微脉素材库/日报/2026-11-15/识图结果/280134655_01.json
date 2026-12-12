@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280134655_01",
+    "group": "冰糖葫芦",
+    "series": "冰糖葫芦",
+    "path": "原图/2026-11-15/280134655_01.jpg",
+    "title": "冰糖葫芦",
+    "post_id": "280134655",
+    "received": null,
+    "published": "2026-11-15 16:26",
+    "sha256": "7059875787ca9d9f775ac0dec990c10284ccaf4c4cafa3932c562729a78f9525",
+    "duplicate_of": null,
+    "header": "冰糖蒟芹，",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "冰糖葫芦",
+      "series": "冰糖葫芦",
+      "sport": "足球",
+      "raw": "010 胜 + 011 让负",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2755,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280134655_01",
+      "images": [
+        "280134655_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 16:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "冰糖蒟芹，",
+    "today": [
+      "11.15 | 010胜011让负 | 1000 | 2755 | 待开奖 | 第4期"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "010胜011让负",
+      "legs": [
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "011",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2755.0,
+      "odds": null,
+      "printed": "待开奖第4期",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "7059875787ca9d9f775ac0dec990c10284ccaf4c4cafa3932c562729a78f9525",
+    "plans": [
+      {
+        "group": "冰糖葫芦",
+        "series": "冰糖葫芦",
+        "sport": "足球",
+        "raw": "010 胜 + 011 让负",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2755,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "image": {
+    "id": "279987850_02",
+    "group": "启航",
+    "series": "2.0",
+    "path": "原图/2026-11-15/279987850_02.jpg",
+    "title": "启航",
+    "post_id": "279987850",
+    "received": null,
+    "published": "2026-11-15 19:34",
+    "sha256": "3cb8685191da26d2ed086bfe0ebbcfeb96eeb62db63b2a02c43e30c1a88a783c",
+    "duplicate_of": null,
+    "header": "社会主义核心价值观",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "社会主义核心价值观",
+    "today": [
+      "11.15 | 004平平平胜平负 | 1000 | 2050 | 1",
+      "11.15 | 011胜 | 1000 | 2030 | 启航"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3cb8685191da26d2ed086bfe0ebbcfeb96eeb62db63b2a02c43e30c1a88a783c",
+    "plans": [
+      {
+        "group": "启航",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "004 平平/平胜/平负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "平平/平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2050,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "启航",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "011 胜",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2030,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280131373_01"
+}

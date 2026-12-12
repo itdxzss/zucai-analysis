@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280136865_06",
+    "group": "豫西北",
+    "series": "单双球升级版",
+    "path": "原图/2026-11-15/280136865_06.jpg",
+    "title": "阿里山，财鑫，豫西北",
+    "post_id": "280136865",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "51c3c033d2a54ed1d576f224379030d69b72d05d1bd63a712fc45ade85e472d5",
+    "duplicate_of": null,
+    "header": "同里山体彩 | 豫西北单双球升级版",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "豫西北",
+      "series": "单双球升级版",
+      "sport": "足球",
+      "raw": "006 1、3球",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "1、3球",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1935,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280136865_06",
+      "images": [
+        "280136865_06"
+      ],
+      "received": null,
+      "published": "2026-11-15 17:29",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "同里山体彩 | 豫西北单双球升级版",
+    "today": [
+      "11月15日 | 006拉脱维亚 | 1/3球 | 1000 | 1935 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "51c3c033d2a54ed1d576f224379030d69b72d05d1bd63a712fc45ade85e472d5",
+    "plans": [
+      {
+        "group": "豫西北",
+        "series": "单双球升级版",
+        "sport": "足球",
+        "raw": "006 1、3球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "1、3球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1935,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280056617_01",
+    "group": "抄底风暴",
+    "series": "篮球",
+    "path": "原图/2026-11-15/280056617_01.png",
+    "title": "抄底风暴",
+    "post_id": "280056617",
+    "received": null,
+    "published": "2026-11-15 18:50",
+    "sha256": "1053e643da9192f11686493e4c974e9807bd1b8766eb99d3fbbfc1de27571a33",
+    "duplicate_of": null,
+    "header": "日期 | 今日推荐 | 原单周期 | 本期可中 | 中否",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "日期 | 今日推荐 | 原单周期 | 本期可中 | 中否",
+    "today": [
+      "11月15日 | 316小218.5/320大222.5 | 第15期 | 2880 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "1053e643da9192f11686493e4c974e9807bd1b8766eb99d3fbbfc1de27571a33",
+    "plans": [],
+    "basketball": {
+      "group": "抄底风暴",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "316 小218.5 + 320 大222.5",
+      "legs": [
+        {
+          "number": "316",
+          "selection": "小218.5"
+        },
+        {
+          "number": "320",
+          "selection": "大222.5"
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 2880,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "大小分"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "抄底风暴",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "316 小218.5 + 320 大222.5",
+    "legs": [
+      {
+        "number": "316",
+        "selection": "小218.5",
+        "mid": 2042815,
+        "score": "112:108",
+        "checked_lines": [
+          218.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "320",
+        "selection": "大222.5",
+        "mid": 2042819,
+        "score": "125:103",
+        "checked_lines": [
+          222.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": null,
+    "shown_amount": 2880,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "大小分",
+    "id": "basket-280056617_01",
+    "image_id": "280056617_01",
+    "images": [
+      "280056617_01"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-15",
+    "published": "2026-11-15 18:50",
+    "first_kickoff": "2026-11-16 07:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

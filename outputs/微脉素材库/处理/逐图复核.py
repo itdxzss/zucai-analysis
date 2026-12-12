@@ -33,8 +33,12 @@ def compare(doc,records,folder,write):
         counts=Counter()
         for j,t in enumerate(v['summary'],1):
             n=t['name']
+            # “牛总2.0”里的 2.0 是系列，不能把“.0”当成系列去匹配另一家“牛总2”。
             g=next((x for x in sorted(set(short)|set(names),key=len,reverse=True) if n.startswith(x)
-                    and re.fullmatch(r'(?:[0-9.]+倍?|单关|半全场|比分|方丈高赔|3号)?',n[len(x):])),n)
+                    and (re.fullmatch(r'(?:[0-9]+(?:\.[0-9]+)?倍?|单关|半全场|比分|方丈高赔|3号)?',n[len(x):])
+                         or any(n==x+p['series'] for p in names.get(x,[])))),n)
+            if t.get('verified_group') in names:
+                g=t['verified_group']
             g=short.get(g,g)
             eq=[p for p in names[g] if picks(p)==picks(t)]
             ref='、'.join(p['id'] for p in eq)

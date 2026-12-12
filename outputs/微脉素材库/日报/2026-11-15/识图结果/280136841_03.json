@@ -1,0 +1,73 @@
+{
+  "image": {
+    "id": "280136841_03",
+    "group": "任性小小余",
+    "series": "低赔",
+    "path": "原图/2026-11-15/280136841_03.jpg",
+    "title": "任性小小余",
+    "post_id": "280136841",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "0ab7bf4d0b35f2408b0b3efa4eb02161c7efb48c6be55a277421b5931c2910f8",
+    "duplicate_of": null,
+    "header": "体彩",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "体彩",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0ab7bf4d0b35f2408b0b3efa4eb02161c7efb48c6be55a277421b5931c2910f8",
+    "plans": [
+      {
+        "group": "任性小小余",
+        "series": "低赔",
+        "sport": "足球",
+        "raw": "009 胜 + 011 让负",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 229,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "ticket_of": "280136841_08",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "280136841_08",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "280136841_08"
+}

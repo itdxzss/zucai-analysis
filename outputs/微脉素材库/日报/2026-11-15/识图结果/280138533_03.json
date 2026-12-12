@@ -1,0 +1,172 @@
+{
+  "image": {
+    "id": "280138533_03",
+    "group": "红前串",
+    "series": "3.0",
+    "path": "原图/2026-11-15/280138533_03.jpg",
+    "title": "红前串",
+    "post_id": "280138533",
+    "received": null,
+    "published": "2026-11-15 18:50",
+    "sha256": "f910ce2390c97261a6b23a73931e7b0de18d70031c11d769eb9c568815970d7d",
+    "duplicate_of": null,
+    "header": "红前串",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红前串",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "010 3、4球 + 011 让负",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3050,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280138533_03-2",
+      "images": [
+        "280138533_03"
+      ],
+      "received": null,
+      "published": "2026-11-15 18:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红前串",
+    "today": [
+      "11.15 | 003 | 2.3球 004胜 | 1000 | 3300 | 红前串",
+      "11.15 | 010 3.4球 011让负 | 1000 | 3050"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f910ce2390c97261a6b23a73931e7b0de18d70031c11d769eb9c568815970d7d",
+    "plans": [
+      {
+        "group": "红前串",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "003 2、3球 + 004 胜",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3300,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "红前串",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "010 3、4球 + 011 让负",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3050,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280048725_05"
+}

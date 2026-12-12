@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280056578_03",
+    "group": "亮剑",
+    "series": "二串一",
+    "path": "原图/2026-11-15/280056578_03.jpg",
+    "title": "亮剑",
+    "post_id": "280056578",
+    "received": null,
+    "published": "2026-11-15 18:50",
+    "sha256": "eb0b0d3b9d064e42da1eef88c8eaca08f474ba58bc3d5a604f4fb1a8799b95c0",
+    "duplicate_of": null,
+    "header": "IE！",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "亮剑",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "011 让负 + 010 让平/让负",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "让平/让负",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2345,
+      "odds": null,
+      "note": "010让平、让负两选。",
+      "printed": null,
+      "unclear": [],
+      "id": "280056578_03",
+      "images": [
+        "280056578_03"
+      ],
+      "received": null,
+      "published": "2026-11-15 18:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "IE！",
+    "today": [
+      "11月15日 | 011让负010让平负 | 1000 | 2345 | 亮剑"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "eb0b0d3b9d064e42da1eef88c8eaca08f474ba58bc3d5a604f4fb1a8799b95c0",
+    "plans": [
+      {
+        "group": "亮剑",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "011 让负 + 010 让平/让负",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "让平/让负",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2345,
+        "odds": null,
+        "note": "010让平、让负两选。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

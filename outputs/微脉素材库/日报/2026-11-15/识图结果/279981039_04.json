@@ -1,0 +1,156 @@
+{
+  "image": {
+    "id": "279981039_04",
+    "group": "猴子俱乐部",
+    "series": "单关",
+    "path": "原图/2026-11-15/279981039_04.jpg",
+    "title": "猴子",
+    "post_id": "279981039",
+    "received": null,
+    "published": "2026-11-15 13:42",
+    "sha256": "7ae8f65398b70a93d778732e83a6d2e01b63983497bc1e06b4410d8c8b382849",
+    "duplicate_of": null,
+    "header": "猴子俱乐部 | （单关）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "猴子俱乐部",
+      "series": "单关",
+      "sport": "足球",
+      "raw": "010 胜",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1610,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279981039_04-1",
+      "images": [
+        "279981039_04"
+      ],
+      "received": null,
+      "published": "2026-11-15 13:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    },
+    {
+      "group": "猴子俱乐部",
+      "series": "单关",
+      "sport": "足球",
+      "raw": "011 负",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3120,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279981039_04-2",
+      "images": [
+        "279981039_04"
+      ],
+      "received": null,
+      "published": "2026-11-15 13:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "猴子俱乐部 | （单关）",
+    "today": [
+      "11月15 | 日 | 010 西班牙vs英格兰 | 1000 | 1610 | 猴子足球篮球",
+      "11月15 | 日 | 011比利时vs意大利 | 1000 | 3120 | 猴子足球篮球"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7ae8f65398b70a93d778732e83a6d2e01b63983497bc1e06b4410d8c8b382849",
+    "plans": [
+      {
+        "group": "猴子俱乐部",
+        "series": "单关",
+        "sport": "足球",
+        "raw": "010 胜",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1610,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "猴子俱乐部",
+        "series": "单关",
+        "sport": "足球",
+        "raw": "011 负",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3120,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

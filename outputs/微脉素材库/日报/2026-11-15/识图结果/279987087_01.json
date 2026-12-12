@@ -1,0 +1,161 @@
+{
+  "image": {
+    "id": "279987087_01",
+    "group": "大柒",
+    "series": "混合二串一",
+    "path": "原图/2026-11-15/279987087_01.jpg",
+    "title": "大柒",
+    "post_id": "279987087",
+    "received": null,
+    "published": "2026-11-15 19:05",
+    "sha256": "5b41cd3e88fd76f86568a3722c7b97fbc9b66473b9faa7c227747c1848c92bef",
+    "duplicate_of": null,
+    "header": "大森足球",
+    "confirmed": true,
+    "reported_series": [
+      "半全场"
+    ]
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大柒",
+      "series": "混合二串一",
+      "sport": "足球",
+      "raw": "006 让胜 + 011 让负",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2480,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279987087_01",
+      "images": [
+        "279987087_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 19:05",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大森足球",
+    "today": [
+      "11月15日 | 006让胜011让负 | 1000 | 2480 | 大柒"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006让胜011让负",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "011",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2480.0,
+      "odds": null,
+      "printed": "大柒",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "5b41cd3e88fd76f86568a3722c7b97fbc9b66473b9faa7c227747c1848c92bef",
+    "plans": [
+      {
+        "group": "大柒",
+        "series": "混合二串一",
+        "sport": "足球",
+        "raw": "006 让胜 + 011 让负",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2480,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "reported_series": [
+      "半全场"
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

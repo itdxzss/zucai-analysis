@@ -1,0 +1,196 @@
+{
+  "image": {
+    "id": "279979028_05",
+    "group": "红塔山",
+    "series": "3.0",
+    "path": "原图/2026-11-15/279979028_05.jpg",
+    "title": "光明",
+    "post_id": "279979028",
+    "received": null,
+    "published": "2026-11-15 12:02",
+    "sha256": "5cac2711476afc9f4b025c804393e0e596ee801fa67b9d19703505b0c20b0c0e",
+    "duplicate_of": null,
+    "header": "红塔山3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红塔山",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "002 双平 + 004 双平",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3280,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279979028_05",
+      "images": [
+        "279979028_05",
+        "280138535_04"
+      ],
+      "received": null,
+      "published": "2026-11-15 12:02",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "279979028_05",
+          "published": "2026-11-15 12:02",
+          "shown_stake": 1000,
+          "shown_amount": 3280,
+          "odds": null
+        },
+        {
+          "id": "280138535_04-1",
+          "published": "2026-11-15 18:50",
+          "shown_stake": 1000,
+          "shown_amount": 3280,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红塔山3.0",
+    "today": [
+      "11.15 | 002双平004双平 | 1000 | 3280"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002双平004双平",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3280.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "5cac2711476afc9f4b025c804393e0e596ee801fa67b9d19703505b0c20b0c0e",
+    "plans": [
+      {
+        "group": "红塔山",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "002 双平 + 004 双平",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3280,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

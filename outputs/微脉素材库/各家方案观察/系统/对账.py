@@ -184,10 +184,15 @@ def main():
         raise SystemExit("对账未通过")
     lt = 取数.live_stats(取数.live_plans(con), unit)
     print("对账通过：库与原件重算一致。")
-    print(f"自报：{total['decided']} 期已判，命中率 {(total['hit_rate'] or 0)*100:.2f}%，"
+    def rate(stats):
+        return "—" if stats["hit_rate"] is None else f"{stats['hit_rate']:.2%}"
+
+    print(f"自报 {total['decided']} 期已判，命中率 {rate(total)}，"
           f"按图示金额模拟净额 {total['net_lo'] if total['net_lo'] is not None else '待核'}（元），待判 {total['pending']} 行。")
-    print(f"所有已录方案 {lt['plans']} 单，历史原帖 {lt['archive']['n']} 单，实测赛前 {lt['pre']} 单，已判 {lt['decided']} 单，"
-          f"中 {lt['hits']}，仅防守 {lt['cover']}，挂 {lt['miss']}。")
+    print(f"已录足球方案 {lt['plans']} 单，其中历史原帖 {lt['archive']['n']} 单。")
+    for label, stats in (("原帖实测", lt["archive"]), ("现场实测", lt)):
+        print(f"{label} 已判 {stats['decided']} 单，命中 {stats['hits']}，仅防守 {stats['cover']}，"
+              f"未中 {stats['miss']}，命中率 {rate(stats)}。另有迟到 {stats['late']} 单。")
 
 
 if __name__ == "__main__":

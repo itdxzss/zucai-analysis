@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "280132218_02",
+    "group": "传奇梅西",
+    "series": "单关",
+    "path": "原图/2026-11-15/280132218_02.jpg",
+    "title": "传奇梅西",
+    "post_id": "280132218",
+    "received": null,
+    "published": "2026-11-15 14:10",
+    "sha256": "213b2b32cb105086567d6e396aae9ca2c318e340e3998b8b1285b18952ee8807",
+    "duplicate_of": null,
+    "header": "每西 | 单关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "传奇梅西",
+      "series": "单关",
+      "sport": "足球",
+      "raw": "007 平负",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "平负",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280132218_02",
+      "images": [
+        "280132218_02"
+      ],
+      "received": null,
+      "published": "2026-11-15 14:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "每西 | 单关",
+    "today": [
+      "11.15. | 007平负 | 1000 | 5000"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "213b2b32cb105086567d6e396aae9ca2c318e340e3998b8b1285b18952ee8807",
+    "plans": [
+      {
+        "group": "传奇梅西",
+        "series": "单关",
+        "sport": "足球",
+        "raw": "007 平负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "平负",
+            "main": [
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

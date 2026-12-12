@@ -1,0 +1,101 @@
+{
+  "image": {
+    "id": "280054423_03",
+    "group": "张姐",
+    "series": "独胆",
+    "path": "原图/2026-11-15/280054423_03.jpg",
+    "title": "Miss张",
+    "post_id": "280054423",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "828a0f4702a0ec5b64de32b3d9a0d12c096083b9b7c863a1f0dbd8bcfc8c773f",
+    "duplicate_of": null,
+    "header": "张姐独胆",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "张姐",
+      "series": "独胆",
+      "sport": "足球",
+      "raw": "007 让胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 1.63,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280054423_03",
+      "images": [
+        "280054423_03"
+      ],
+      "received": null,
+      "published": "2026-11-15 17:29",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "张姐独胆",
+    "today": [
+      "11月15日 | 007塞浦路斯VS黑山 | 让胜1.63 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "828a0f4702a0ec5b64de32b3d9a0d12c096083b9b7c863a1f0dbd8bcfc8c773f",
+    "plans": [
+      {
+        "group": "张姐",
+        "series": "独胆",
+        "sport": "足球",
+        "raw": "007 让胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 1.63,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

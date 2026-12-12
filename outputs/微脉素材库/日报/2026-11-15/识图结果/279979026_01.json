@@ -1,0 +1,98 @@
+{
+  "image": {
+    "id": "279979026_01",
+    "group": "小白",
+    "series": "篮球",
+    "path": "原图/2026-11-15/279979026_01.jpg",
+    "title": "小白篮球",
+    "post_id": "279979026",
+    "received": null,
+    "published": "2026-11-15 12:02",
+    "sha256": "d9995c87005ab03e302f82cfbbe9ff1ff391d8b00689913d5fd317c020cfbeb4",
+    "duplicate_of": null,
+    "header": "小白篮球 | （3.0） 大小分",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "小白篮球 | （3.0） 大小分",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d9995c87005ab03e302f82cfbbe9ff1ff391d8b00689913d5fd317c020cfbeb4",
+    "plans": [],
+    "basketball": {
+      "group": "小白",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "301 大185.5 + 302 小189.5",
+      "legs": [
+        {
+          "number": "301",
+          "selection": "大185.5"
+        },
+        {
+          "number": "302",
+          "selection": "小189.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2890,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "3.0大小分"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "小白",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "301 大185.5 + 302 小189.5",
+    "legs": [
+      {
+        "number": "301",
+        "selection": "大185.5",
+        "mid": 2042800,
+        "score": "104:92",
+        "checked_lines": [
+          185.5
+        ],
+        "verdict": "命中"
+      },
+      {
+        "number": "302",
+        "selection": "小189.5",
+        "mid": 2042801,
+        "score": "97:111",
+        "checked_lines": [
+          189.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2890,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "3.0大小分",
+    "id": "basket-279979026_01",
+    "image_id": "279979026_01",
+    "images": [
+      "279979026_01"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-15",
+    "published": "2026-11-15 12:02",
+    "first_kickoff": "2026-11-15 14:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

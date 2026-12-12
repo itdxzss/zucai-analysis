@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "279983574_06",
+    "group": "威龙",
+    "series": "中赔",
+    "path": "原图/2026-11-15/279983574_06.jpg",
+    "title": "名仕，威龙，阿里云",
+    "post_id": "279983574",
+    "received": null,
+    "published": "2026-11-15 16:26",
+    "sha256": "4afd13c9242aee539f55d8f05c98fca54d78b11f73be0db9a9604bdac3247fb5",
+    "duplicate_of": null,
+    "header": "威龙中赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "威龙",
+      "series": "中赔",
+      "sport": "足球",
+      "raw": "006 平/负 + 007 平",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "平/负",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4200,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279983574_06",
+      "images": [
+        "279983574_06"
+      ],
+      "received": null,
+      "published": "2026-11-15 16:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "威龙中赔",
+    "today": [
+      "11月15日 | 006平/负--007平 | 1000 | 4200 | 待中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4afd13c9242aee539f55d8f05c98fca54d78b11f73be0db9a9604bdac3247fb5",
+    "plans": [
+      {
+        "group": "威龙",
+        "series": "中赔",
+        "sport": "足球",
+        "raw": "006 平/负 + 007 平",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平/负",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4200,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

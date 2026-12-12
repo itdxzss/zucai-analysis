@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280056584_01",
+    "group": "智能团队",
+    "series": "3.0",
+    "path": "原图/2026-11-15/280056584_01.jpg",
+    "title": "智能团队，百亩良田，少林足球",
+    "post_id": "280056584",
+    "received": null,
+    "published": "2026-11-15 18:50",
+    "sha256": "a02dc750bac0b210691439d67fddb52ba8acc73b2ef283f6db877d1b61f13fa2",
+    "duplicate_of": null,
+    "header": "智能团队",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "智能团队",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "007 负 + 011 双平",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3300,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280056584_01",
+      "images": [
+        "280056584_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 18:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "智能团队",
+    "today": [
+      "11月15号 | 007负 | 011双平 | 1000 | 3300 | 马到成功"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a02dc750bac0b210691439d67fddb52ba8acc73b2ef283f6db877d1b61f13fa2",
+    "plans": [
+      {
+        "group": "智能团队",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "007 负 + 011 双平",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3300,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

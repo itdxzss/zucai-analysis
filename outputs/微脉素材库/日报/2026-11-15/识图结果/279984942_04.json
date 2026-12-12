@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "279984942_04",
+    "group": "东升竞彩",
+    "series": "半全场2.0",
+    "path": "原图/2026-11-15/279984942_04.jpg",
+    "title": "东升体育",
+    "post_id": "279984942",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "8c8f1557df0893b28e9bbff409936301dcf16fd4eb5f5e5253cd6ada1c4e6914",
+    "duplicate_of": null,
+    "header": "东升竞彩会配2。",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "东升竞彩",
+      "series": "半全场2.0",
+      "sport": "足球",
+      "raw": "006 平负/负负",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "平负/负负",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ],
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2130,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279984942_04",
+      "images": [
+        "279984942_04"
+      ],
+      "received": null,
+      "published": "2026-11-15 17:29",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "东升竞彩会配2。",
+    "today": [
+      "11月15日 | 006/平负/负负 | 1000 | 2130 | 祝中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006/平负/负负",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ],
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平负/负负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2130.0,
+      "odds": null,
+      "printed": "祝中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "8c8f1557df0893b28e9bbff409936301dcf16fd4eb5f5e5253cd6ada1c4e6914",
+    "plans": [
+      {
+        "group": "东升竞彩",
+        "series": "半全场2.0",
+        "sport": "足球",
+        "raw": "006 平负/负负",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平负/负负",
+            "main": [
+              [
+                "HAFU",
+                "平负"
+              ],
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2130,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

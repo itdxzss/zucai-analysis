@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280055382_01",
+    "group": "百灵鸟",
+    "series": "单挑进球",
+    "path": "原图/2026-11-15/280055382_01.jpg",
+    "title": "百灵鸟，胜利",
+    "post_id": "280055382",
+    "received": null,
+    "published": "2026-11-15 18:16",
+    "sha256": "e191c12f69ea71b371e6149922e8215ea4817a25384f6a4309ee54cbf93ed34c",
+    "duplicate_of": null,
+    "header": "百灵鸟单挑",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "百灵鸟",
+      "series": "单挑进球",
+      "sport": "足球",
+      "raw": "009 3球",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "3球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3250,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280055382_01",
+      "images": [
+        "280055382_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 18:16",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "百灵鸟单挑",
+    "today": [
+      "11月15日 | 009/3球 | 1000 | 3250"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "009/3球",
+      "legs": [
+        {
+          "number": "009",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "3球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3250.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "e191c12f69ea71b371e6149922e8215ea4817a25384f6a4309ee54cbf93ed34c",
+    "plans": [
+      {
+        "group": "百灵鸟",
+        "series": "单挑进球",
+        "sport": "足球",
+        "raw": "009 3球",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3250,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280049972_02",
+    "group": "彤宝",
+    "series": "足球总进球",
+    "path": "原图/2026-11-15/280049972_02.jpg",
+    "title": "彤宝，星巴克",
+    "post_id": "280049972",
+    "received": null,
+    "published": "2026-11-15 12:48",
+    "sha256": "3093084b3eebce438b08ad5bf7ad3d765a8d5292e473aec0919b9fe5cf7423ae",
+    "duplicate_of": null,
+    "header": "彤宝",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "彤宝",
+      "series": "足球总进球",
+      "sport": "足球",
+      "raw": "011 1、3球",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "1、3球",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2250,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280049972_02",
+      "images": [
+        "280049972_02"
+      ],
+      "received": null,
+      "published": "2026-11-15 12:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "彤宝",
+    "today": [
+      "11月15日 | 011比利时v5意大利 | 1/3球 | 2250 | 彤宝"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3093084b3eebce438b08ad5bf7ad3d765a8d5292e473aec0919b9fe5cf7423ae",
+    "plans": [
+      {
+        "group": "彤宝",
+        "series": "足球总进球",
+        "sport": "足球",
+        "raw": "011 1、3球",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "1、3球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2250,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

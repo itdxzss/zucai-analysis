@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "279987087_03",
+    "group": "大柒",
+    "series": "二串一",
+    "path": "原图/2026-11-15/279987087_03.jpg",
+    "title": "大柒",
+    "post_id": "279987087",
+    "received": null,
+    "published": "2026-11-15 19:05",
+    "sha256": "deb40fcf8120f99807c576448d7f22498b5fb42af2c8da3db4c2a4bb5e477ccd",
+    "duplicate_of": null,
+    "header": "大柒足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大柒",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "007 让胜 + 011 负",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4760,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279987087_03",
+      "images": [
+        "279987087_03"
+      ],
+      "received": null,
+      "published": "2026-11-15 19:05",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大柒足球",
+    "today": [
+      "11月15日 | 007让胜 | 011负 | 1000 | 4760 | 大柒"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007让胜 | 011负",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "011",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4760.0,
+      "odds": null,
+      "printed": "大柒",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "deb40fcf8120f99807c576448d7f22498b5fb42af2c8da3db4c2a4bb5e477ccd",
+    "plans": [
+      {
+        "group": "大柒",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "007 让胜 + 011 负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4760,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "image": {
+    "id": "280048724_01",
+    "group": "木易",
+    "series": "半全场",
+    "path": "原图/2026-11-15/280048724_01.jpg",
+    "title": "木易",
+    "post_id": "280048724",
+    "received": null,
+    "published": "2026-11-15 12:02",
+    "sha256": "f6b0ba9a9a7099e8be135287bd83fa6c613a884c6345fcb9bcce499eb9879682",
+    "duplicate_of": null,
+    "header": "木易心水",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "木易",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "001 平平/平胜",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "平平/平胜",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2415,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280048724_01",
+      "images": [
+        "280048724_01",
+        "280053438_02"
+      ],
+      "received": null,
+      "published": "2026-11-15 12:02",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280048724_01",
+          "published": "2026-11-15 12:02",
+          "shown_stake": 1000,
+          "shown_amount": 2415,
+          "odds": null
+        },
+        {
+          "id": "280053438_02-1",
+          "published": "2026-11-15 16:26",
+          "shown_stake": 1000,
+          "shown_amount": 2415,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "木易心水",
+    "today": [
+      "11.15第一轮 | 001町田泽维 | 平平/平胜 | 1000 | 2415 | 吃肉",
+      "11.15第轮"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f6b0ba9a9a7099e8be135287bd83fa6c613a884c6345fcb9bcce499eb9879682",
+    "plans": [
+      {
+        "group": "木易",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "001 平平/平胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2415,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

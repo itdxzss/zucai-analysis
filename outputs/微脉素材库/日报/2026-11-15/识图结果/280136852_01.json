@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280136852_01",
+    "group": "新起点",
+    "series": "3.0",
+    "path": "原图/2026-11-15/280136852_01.jpg",
+    "title": "幻影，新起点",
+    "post_id": "280136852",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "41e2e0b6e3c5eeb57dd1a479011e2db72a0f5bdd06ffd6e9f918a744546516b3",
+    "duplicate_of": null,
+    "header": "新起点 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "新起点",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "010 双平 + 011 胜",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3530,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280136852_01",
+      "images": [
+        "280136852_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 17:29",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "新起点 | 3.0",
+    "today": [
+      "11月15号 | 010双平011胜 | 1000 | 3530 | 看好"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "41e2e0b6e3c5eeb57dd1a479011e2db72a0f5bdd06ffd6e9f918a744546516b3",
+    "plans": [
+      {
+        "group": "新起点",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "010 双平 + 011 胜",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3530,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

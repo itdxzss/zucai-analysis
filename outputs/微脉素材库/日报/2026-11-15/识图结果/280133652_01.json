@@ -1,0 +1,101 @@
+{
+  "image": {
+    "id": "280133652_01",
+    "group": "唐门",
+    "series": "单关",
+    "path": "原图/2026-11-15/280133652_01.jpg",
+    "title": "唐门",
+    "post_id": "280133652",
+    "received": null,
+    "published": "2026-11-15 15:44",
+    "sha256": "c1c210933d7381eaae526c86ff4d483d541cb426cbd9509b70d0ace4938810f6",
+    "duplicate_of": null,
+    "header": "唐门",
+    "confirmed": true,
+    "reported_series": [
+      "二串一"
+    ]
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "唐门",
+      "series": "单关",
+      "sport": "足球",
+      "raw": "011 平",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3550,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280133652_01",
+      "images": [
+        "280133652_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 15:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "唐门",
+    "today": [
+      "11月15日 | 单关 011平 | 1000 | 3550 | 唐门"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c1c210933d7381eaae526c86ff4d483d541cb426cbd9509b70d0ace4938810f6",
+    "plans": [
+      {
+        "group": "唐门",
+        "series": "单关",
+        "sport": "足球",
+        "raw": "011 平",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3550,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "reported_series": [
+      "二串一"
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

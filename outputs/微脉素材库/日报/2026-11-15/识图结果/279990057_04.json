@@ -1,0 +1,139 @@
+{
+  "image": {
+    "id": "279990057_04",
+    "group": "巴萨俱乐部团队",
+    "series": "2.0",
+    "path": "原图/2026-11-15/279990057_04.jpg",
+    "title": "巴萨",
+    "post_id": "279990057",
+    "received": null,
+    "published": "2026-11-15 22:05",
+    "sha256": "966adc1d1316e9378ef280385aa32ea4b1b6df373dcd830eaa1f125a1e543aa6",
+    "duplicate_of": null,
+    "header": "巴萨具乐部团队 | 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "巴萨俱乐部团队",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "009 胜 + 007 双平",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 2315,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279990057_04",
+      "images": [
+        "279990057_04"
+      ],
+      "received": null,
+      "published": "2026-11-15 22:05",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "timing_notes": [
+        "007 发布时间未早于开球"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "巴萨具乐部团队 | 2.0",
+    "today": [
+      "11月15日 | 009胜 | 007双平 | 2315元 | 巴萨具乐部"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "966adc1d1316e9378ef280385aa32ea4b1b6df373dcd830eaa1f125a1e543aa6",
+    "plans": [
+      {
+        "group": "巴萨俱乐部团队",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "009 胜 + 007 双平",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 2315,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

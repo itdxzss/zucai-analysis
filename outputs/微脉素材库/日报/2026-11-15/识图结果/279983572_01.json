@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "279983572_01",
+    "group": "单刀",
+    "series": "中高倍",
+    "path": "原图/2026-11-15/279983572_01.jpg",
+    "title": "单刀",
+    "post_id": "279983572",
+    "received": null,
+    "published": "2026-11-15 16:26",
+    "sha256": "3d0d92327f4f874d37a53e515d885ce87cb68556d3cf7a4165d242180adc0798",
+    "duplicate_of": null,
+    "header": "单刀",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "单刀",
+      "series": "中高倍",
+      "sport": "足球",
+      "raw": "006 平 + 009 胜胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5889,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279983572_01",
+      "images": [
+        "279983572_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 16:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "单刀",
+    "today": [
+      "11.15 | 006平 | 009胜胜 | 1000 | 5889 | 单刀"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006平 | 009胜胜",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5889.0,
+      "odds": null,
+      "printed": "单刀",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "3d0d92327f4f874d37a53e515d885ce87cb68556d3cf7a4165d242180adc0798",
+    "plans": [
+      {
+        "group": "单刀",
+        "series": "中高倍",
+        "sport": "足球",
+        "raw": "006 平 + 009 胜胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5889,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

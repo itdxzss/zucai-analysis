@@ -1,0 +1,179 @@
+{
+  "image": {
+    "id": "280056621_02",
+    "group": "路哥",
+    "series": "说球3.0",
+    "path": "原图/2026-11-15/280056621_02.jpg",
+    "title": "海尔，路哥",
+    "post_id": "280056621",
+    "received": null,
+    "published": "2026-11-15 18:50",
+    "sha256": "1c681cfd1f1c12c1cf0eb2eccd1481bc7e30bbeaa8bbee48fbad0f4c43a8c7a8",
+    "duplicate_of": null,
+    "header": "路哥说球3.0推荐",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "路哥",
+      "series": "说球3.0",
+      "sport": "足球",
+      "raw": "010 双平 + 011 双平",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3220,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280056621_02",
+      "images": [
+        "280056621_02"
+      ],
+      "received": null,
+      "published": "2026-11-15 18:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "路哥说球3.0推荐",
+    "today": [
+      "11.15日 | 7010双平7011双平 | 1000 | 3220 | 路哥"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "7010双平7011双平",
+      "legs": [
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "011",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3220.0,
+      "odds": null,
+      "printed": "路哥",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "1c681cfd1f1c12c1cf0eb2eccd1481bc7e30bbeaa8bbee48fbad0f4c43a8c7a8",
+    "plans": [
+      {
+        "group": "路哥",
+        "series": "说球3.0",
+        "sport": "足球",
+        "raw": "010 双平 + 011 双平",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3220,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

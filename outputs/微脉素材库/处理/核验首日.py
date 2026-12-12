@@ -52,7 +52,16 @@ def main():
     stored=live_plans(db,date=DAY)
     assert len(stored)==len(plans)
     stats=live_stats(stored,1000)
-    assert stats['decided']==0
+    assert stats['decided']==0 and stats['hit_rate'] is None
+    # 原帖回看有结果时，不能用现场收图的空值代替 0%。
+    archived=stats['archive']
+    judged=[p for p in stored if p['published'] < p['first_kickoff'] and p['basis']=='官方开奖'
+            and p['verdict'] in ('命中','未中','仅防守')]
+    assert archived['decided']==len(judged)
+    assert archived['hits']==sum(p['verdict']=='命中' for p in judged)
+    ali=live_stats([p for p in stored if p['source']=='阿里山'],1000)['archive']
+    assert (ali['decided'],ali['hits'],ali['hit_rate'])==(1,0,0)
+    assert live_stats([],1000)['archive']['hit_rate'] is None
     cov=coverage(db)
     # 同名 3.0 在不同来源中各自保留。
     for group in ('红豆','单刀','狼图腾'):

@@ -136,6 +136,8 @@ def live_plans(con, source=None, date=None):
             legs[r["plan_id"]].append(dict(r))
     for p in plans:
         p["legs"] = legs.get(p["id"], [])
+        if p["elig"] == "历史原帖":
+            p["post_result"] = post_result(p)
         p["verdict"] = p["verdict"] or "待开奖"
         lv = (p["leg_verdicts"] or "").split(",")
         for leg, v in zip(p["legs"], lv):
@@ -145,38 +147,52 @@ def live_plans(con, source=None, date=None):
     return plans
 
 
+def post_result(p):
+    """只读原帖判定。导入时已核过原图编号、散列和同一方案的最早发布时间。"""
+    if not p.get("image_ids") or not p.get("published") or not p.get("first_kickoff"):
+        return "待核对"
+    if p.get("post_elig") != "赛前":
+        return p.get("post_elig") or "时间待证"
+    if p["verdict"] in ("待开奖", "无效"):
+        return p["verdict"]
+    if p.get("basis") == "官方开奖" and p["verdict"] in ("命中", "仅防守", "未中"):
+        return p["verdict"]
+    return "待核对"
+
+
 def live_stats(plans, unit):
-    pre = [p for p in plans if p["elig"] == "赛前"]
-    archive = [p for p in plans if p["elig"]=="历史原帖"]
-    valid = [p for p in archive if p.get("post_elig")=="赛前" and p.get("basis")=="官方开奖"
-             and p["verdict"] in ("命中","仅防守","未中")]
-    won = sum(p["verdict"]=="命中" for p in valid)
-    c = Counter(p["verdict"] for p in pre)
+    # 现场收图与历史原帖分别汇总。保留原有现场字段供对账及观察名单使用。
+    live = _stats(plans, unit, "elig", "verdict")
+    posts = [p for p in plans if p["elig"] == "历史原帖"]
+    live["archive"] = {"n": len(posts), **_stats(posts, unit, "post_elig", "post_result")}
+    return live
+
+
+def _stats(plans, unit, timing, result):
+    pre = [p for p in plans if p.get(timing) == "赛前"]
+    c = Counter(p[result] for p in pre)
     hits, cover, miss = c["命中"], c["仅防守"], c["未中"]
     decided = hits + cover + miss
     lo, hi = wilson(hits, decided)
-    funded = [p for p in pre if p["verdict"] in ("命中", "未中") and p["odds"]]
+    quoted = [p for p in pre if p["odds"] and
+              (timing == "elig" or p[result] in ("命中", "仅防守", "未中"))]
+    funded = [p for p in quoted if p[result] in ("命中", "未中")]
     stake = unit * len(funded)
-    ret = sum(unit * p["odds"] for p in funded if p["verdict"] == "命中")
-    quotes = [p["odds"] for p in pre if p["odds"]]
+    wins = [p["odds"] for p in funded if p[result] == "命中"]
+    ret = sum(unit * odds for odds in wins)
+    quotes = [p["odds"] for p in quoted]
     days = sorted({p["sale_date"] for p in plans})
     return {
-        "archive": {"n":len(archive), "decided":len(valid), "hits":won,
-                    "cover":sum(p["verdict"]=="仅防守" for p in valid),
-                    "miss":sum(p["verdict"]=="未中" for p in valid),
-                    "hit_rate":won/len(valid) if valid else None},
         "plans": len(plans), "pre": len(pre), "decided": decided,
         "hits": hits, "cover": cover, "miss": miss,
         "pending": c["待开奖"] + c["待核对"], "invalid": c["无效"],
-        "late": sum(p["elig"] == "迟到" for p in plans),
-        "unknown": sum(p["elig"] == "时间待证" for p in plans),
+        "late": sum(p.get(timing) == "迟到" for p in plans),
+        "unknown": sum(p.get(timing) == "时间待证" for p in plans),
         "hit_rate": hits / decided if decided else None, "lo": lo, "hi": hi,
         "funded": len(funded), "stake": stake if funded else None,
         "ret": ret if funded else None, "net": ret - stake if funded else None,
         "avg_odds": sum(quotes) / len(quotes) if quotes else None,
-        "win_odds": (sum(p["odds"] for p in funded if p["verdict"] == "命中") /
-                     sum(p["verdict"] == "命中" for p in funded))
-                    if any(p["verdict"] == "命中" for p in funded) else None,
+        "win_odds": sum(wins) / len(wins) if wins else None,
         "ret_per_unit": ret / stake if funded else None,
         "days": len(days), "first": days[0] if days else None, "last": days[-1] if days else None,
     }
@@ -310,7 +326,8 @@ def coverage(con, plans=None):
             elif not g["赛前"] and not g["迟到"] and g["时间待证"]:
                 st,v,note="时间待证",None,"有原图，收图或开球时间待确认"
             o["series"].setdefault(se, {})[d]={"status":st,"self":v,"note":note,
-                                               "verdicts":[p["verdict"] for p in g["赛前"]]}
+                                               "verdicts":[p["verdict"] for p in g["赛前"]],
+                                               "post_results":[p["post_result"] for p in g["历史原帖"]]}
     last = days[-1] if days else None
     for o in out.values():
         cells = {}
@@ -462,7 +479,10 @@ def calendar(con):
     """收单日历：每家每天收到几单、赛前还是迟到、结果如何。"""
     days = sorted(day_list(con))
     cells = defaultdict(dict)
+    posts = defaultdict(Counter)
     for p in live_plans(con):
+        if p["elig"] == "历史原帖":
+            posts[p["source"], p["sale_date"]][p["post_result"]] += 1
         c = cells[p["source"]].setdefault(p["sale_date"], Counter())
         c["n"] += 1
         c[p["elig"]] += 1
@@ -473,7 +493,8 @@ def calendar(con):
     for name in sources(con):
         c = cov.get(name, {})
         out.append({"source": name,
-                    "cells": {d: {**dict(cells[name].get(d, {})), **(c.get("days", {}).get(d) or {"status": "未跟踪"})}
+                    "cells": {d: {**dict(cells[name].get(d, {})), "posts": posts.get((name, d), {}),
+                                  **(c.get("days", {}).get(d) or {"status": "未跟踪"})}
                               for d in days}})
     return {"days": days, "rows": out}
 

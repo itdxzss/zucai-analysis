@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280134672_04",
+    "group": "小姐姐",
+    "series": "最稳进球数分享",
+    "path": "原图/2026-11-15/280134672_04.jpg",
+    "title": "小姐姐",
+    "post_id": "280134672",
+    "received": null,
+    "published": "2026-11-15 16:26",
+    "sha256": "0aa84a764b66c130d714675ad51dd75df7ccf36c4160bf3a4efb435dab810a46",
+    "duplicate_of": null,
+    "header": "最稳迸球数分享",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小姐姐",
+      "series": "最稳进球数分享",
+      "sport": "足球",
+      "raw": "011 3、4球",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": null,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "shown_amount_text": "1625-2275",
+      "printed": null,
+      "unclear": [],
+      "id": "280134672_04",
+      "images": [
+        "280134672_04"
+      ],
+      "received": null,
+      "published": "2026-11-15 16:26",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "最稳迸球数分享",
+    "today": [
+      "11月15日 | 011进球三四球 | 1000 | 1625-2275"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0aa84a764b66c130d714675ad51dd75df7ccf36c4160bf3a4efb435dab810a46",
+    "plans": [
+      {
+        "group": "小姐姐",
+        "series": "最稳进球数分享",
+        "sport": "足球",
+        "raw": "011 3、4球",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": null,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "shown_amount_text": "1625-2275",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ]
+}

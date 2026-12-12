@@ -1,0 +1,125 @@
+{
+  "image": {
+    "id": "279979035_01",
+    "group": "MVP竞技",
+    "series": "足球单关",
+    "path": "原图/2026-11-15/279979035_01.jpg",
+    "title": "MVP竞技",
+    "post_id": "279979035",
+    "received": null,
+    "published": "2026-11-15 12:02",
+    "sha256": "4415fd434d1412de46b35a6c16d8754177b317a0573924d89f30fe984842271e",
+    "duplicate_of": null,
+    "header": "Most Valuable Player",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "MVP竞技",
+      "series": "足球单关",
+      "sport": "足球",
+      "raw": "002 平平/平负/负负/负平",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "平平/平负/负负/负平",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ],
+            [
+              "HAFU",
+              "负负"
+            ],
+            [
+              "HAFU",
+              "负平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 2.22,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279979035_01",
+      "images": [
+        "279979035_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 12:02",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "Most Valuable Player",
+    "today": [
+      "11月15日 | 7002鹿岛平平/平负/负负/负平 | 2.22"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4415fd434d1412de46b35a6c16d8754177b317a0573924d89f30fe984842271e",
+    "plans": [
+      {
+        "group": "MVP竞技",
+        "series": "足球单关",
+        "sport": "足球",
+        "raw": "002 平平/平负/负负/负平",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平平/平负/负负/负平",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ],
+              [
+                "HAFU",
+                "负负"
+              ],
+              [
+                "HAFU",
+                "负平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 2.22,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

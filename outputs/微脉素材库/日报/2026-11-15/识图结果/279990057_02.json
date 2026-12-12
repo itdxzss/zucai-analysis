@@ -1,0 +1,109 @@
+{
+  "image": {
+    "id": "279990057_02",
+    "group": "巴萨俱乐部团队",
+    "series": "进球2.0",
+    "path": "原图/2026-11-15/279990057_02.jpg",
+    "title": "巴萨",
+    "post_id": "279990057",
+    "received": null,
+    "published": "2026-11-15 22:05",
+    "sha256": "cad52093d5f49117e90f2f9e15f58b21797d17bc103d4c2160dd5cb3aaa42842",
+    "duplicate_of": null,
+    "header": "巴萨具乐部团队 | 进球2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "巴萨俱乐部团队",
+      "series": "进球2.0",
+      "sport": "足球",
+      "raw": "009 3、4球",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 2250,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279990057_02",
+      "images": [
+        "279990057_02"
+      ],
+      "received": null,
+      "published": "2026-11-15 22:05",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "巴萨具乐部团队 | 进球2.0",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "cad52093d5f49117e90f2f9e15f58b21797d17bc103d4c2160dd5cb3aaa42842",
+    "plans": [
+      {
+        "group": "巴萨俱乐部团队",
+        "series": "进球2.0",
+        "sport": "足球",
+        "raw": "009 3、4球",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 2250,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

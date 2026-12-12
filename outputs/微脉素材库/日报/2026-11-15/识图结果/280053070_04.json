@@ -1,0 +1,59 @@
+{
+  "image": {
+    "id": "280053070_04",
+    "group": "小五",
+    "series": "篮球",
+    "path": "原图/2026-11-15/280053070_04.jpg",
+    "title": "小五足球篮球",
+    "post_id": "280053070",
+    "received": null,
+    "published": "2026-11-15 16:04",
+    "sha256": "a062e5bad053c55928bfb5abec078b3406ea54704969237ec318667b3668fe24",
+    "duplicate_of": null,
+    "header": "1.五篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "小五312让胜、316让胜未标让分。两场各有多个盘口，使用不同让分值会改变判定。"
+  ],
+  "status": "待人工",
+  "vision": {
+    "header": "1.五篮球",
+    "today": [
+      "11月15日 | 312让胜316让胜 | 1000 | 2985 | 小 | 五"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a062e5bad053c55928bfb5abec078b3406ea54704969237ec318667b3668fe24",
+    "plans": [],
+    "uncertain_choices": {
+      "group": "小五",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "312 让胜 + 316 让胜",
+      "legs": [
+        {
+          "number": "312",
+          "selection": "让胜"
+        },
+        {
+          "number": "316",
+          "selection": "让胜"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2985,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "3.0"
+    },
+    "pending": "小五312让胜、316让胜未标让分。两场各有多个盘口，使用不同让分值会改变判定。",
+    "reviewed_group": "小五",
+    "reviewed_series": "篮球",
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280136849_06",
+    "group": "大白鲨",
+    "series": "半全场",
+    "path": "原图/2026-11-15/280136849_06.jpg",
+    "title": "大白鲨，蓝天",
+    "post_id": "280136849",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "fc5d72e1dba96834c07e2c22f1952c165b89b091a94bed1818938cee533f3cc2",
+    "duplicate_of": null,
+    "header": "大白鲨 | 半全",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大白鲨",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "006 平平/平负/负平",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "平平/平负/负平",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ],
+            [
+              "HAFU",
+              "负平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1972,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280136849_06",
+      "images": [
+        "280136849_06"
+      ],
+      "received": null,
+      "published": "2026-11-15 17:29",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大白鲨 | 半全",
+    "today": [
+      "11.15 | 006平平/平负/负平 | 1972 | 1000 | 1000 | 冲達红 | 平均优化"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "fc5d72e1dba96834c07e2c22f1952c165b89b091a94bed1818938cee533f3cc2",
+    "plans": [
+      {
+        "group": "大白鲨",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "006 平平/平负/负平",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平平/平负/负平",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ],
+              [
+                "HAFU",
+                "负平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1972,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

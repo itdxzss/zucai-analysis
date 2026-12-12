@@ -1,0 +1,184 @@
+{
+  "image": {
+    "id": "279979250_03",
+    "group": "特殊指数",
+    "series": "足球",
+    "path": "原图/2026-11-15/279979250_03.jpg",
+    "title": "龙吟，特殊指数，高速公路",
+    "post_id": "279979250",
+    "received": null,
+    "published": "2026-11-15 12:17",
+    "sha256": "eaebfd654f98bcd7339f590c9e15ef5f3e7def7009ce907a62bf977f793c908e",
+    "duplicate_of": null,
+    "header": "®",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "特殊指数",
+      "series": "足球",
+      "sport": "足球",
+      "raw": "002 胜 + 004 3、4球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2888,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279979250_03",
+      "images": [
+        "279979250_03",
+        "280056593_03"
+      ],
+      "received": null,
+      "published": "2026-11-15 12:17",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "279979250_03",
+          "published": "2026-11-15 12:17",
+          "shown_stake": 1000,
+          "shown_amount": 2888,
+          "odds": null
+        },
+        {
+          "id": "280056593_03-1",
+          "published": "2026-11-15 18:50",
+          "shown_stake": 1000,
+          "shown_amount": 2888,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "®",
+    "today": [
+      "11月15日 | 002胜+004进3.4球 | 1000 | 2888 | 指数"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002胜+004进3.4球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "进3.4球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2888.0,
+      "odds": null,
+      "printed": "指数",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "eaebfd654f98bcd7339f590c9e15ef5f3e7def7009ce907a62bf977f793c908e",
+    "plans": [
+      {
+        "group": "特殊指数",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "002 胜 + 004 3、4球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2888,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280050624_02",
+    "group": "热浪",
+    "series": "篮球",
+    "path": "原图/2026-11-15/280050624_02.jpg",
+    "title": "热浪篮球",
+    "post_id": "280050624",
+    "received": null,
+    "published": "2026-11-15 13:12",
+    "sha256": "e7d5f8cdc06b814ff8b65622d68b77004d48febc5bc95a5d1744f5aadf759480",
+    "duplicate_of": null,
+    "header": "热浪篮球 | 让分胜负",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "热浪篮球 | 让分胜负",
+    "today": [
+      "11月15日 | 301让胜（+1.5） 302让负（-17.5） | 4 | 1000 | 2890 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e7d5f8cdc06b814ff8b65622d68b77004d48febc5bc95a5d1744f5aadf759480",
+    "plans": [],
+    "basketball": {
+      "group": "热浪",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "301 让胜+1.5 + 302 让负-17.5",
+      "legs": [
+        {
+          "number": "301",
+          "selection": "让胜+1.5"
+        },
+        {
+          "number": "302",
+          "selection": "让负-17.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2890,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "让分胜负"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "热浪",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "301 让胜+1.5 + 302 让负-17.5",
+    "legs": [
+      {
+        "number": "301",
+        "selection": "让胜+1.5",
+        "mid": 2042800,
+        "score": "104:92",
+        "checked_lines": [
+          1.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "302",
+        "selection": "让负-17.5",
+        "mid": 2042801,
+        "score": "97:111",
+        "checked_lines": [
+          -17.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2890,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "让分胜负",
+    "id": "basket-280050624_02",
+    "image_id": "280050624_02",
+    "images": [
+      "280050624_02"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-15",
+    "published": "2026-11-15 13:12",
+    "first_kickoff": "2026-11-15 14:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "image": {
+    "id": "280056587_01",
+    "group": "首发十四场",
+    "series": "二串一",
+    "path": "原图/2026-11-15/280056587_01.jpg",
+    "title": "首发十四场",
+    "post_id": "280056587",
+    "received": null,
+    "published": "2026-11-15 18:50",
+    "sha256": "ad65276d1731d01da13a1e17357e684af705e133e62e1526eddacc18d572a79a",
+    "duplicate_of": null,
+    "header": "首发十四场二串",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "首发十四场",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "009 胜 + 008 让平/让负",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让平/让负",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1825,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280056587_01-2",
+      "images": [
+        "280056587_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 18:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "首发十四场二串",
+    "today": [
+      "11月15日 | 01胜+平02胜 | 1000 | 2093 | 中",
+      "11月15日 | 09胜08让平让负 | 1000 | 1825"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ad65276d1731d01da13a1e17357e684af705e133e62e1526eddacc18d572a79a",
+    "plans": [
+      {
+        "group": "首发十四场",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "001 胜/平 + 002 胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "胜/平",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ],
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2093,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "首发十四场",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "009 胜 + 008 让平/让负",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让平/让负",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1825,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "279979995_01"
+}

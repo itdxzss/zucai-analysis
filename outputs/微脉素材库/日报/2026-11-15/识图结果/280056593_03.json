@@ -1,0 +1,164 @@
+{
+  "image": {
+    "id": "280056593_03",
+    "group": "特殊指数",
+    "series": "足球",
+    "path": "原图/2026-11-15/280056593_03.jpg",
+    "title": "龙吟，特殊指数，高速",
+    "post_id": "280056593",
+    "received": null,
+    "published": "2026-11-15 18:50",
+    "sha256": "6e9e6ddbf3dd76995e5f4ee34101b4d7d13e3814574919d3bf79388b40a68d8d",
+    "duplicate_of": null,
+    "header": "一 | IFA®",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "特殊指数",
+      "series": "足球",
+      "sport": "足球",
+      "raw": "005 让胜 + 010 胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2965,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280056593_03-2",
+      "images": [
+        "280056593_03"
+      ],
+      "received": null,
+      "published": "2026-11-15 18:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "一 | IFA®",
+    "today": [
+      "11月15日 | 002胜+004进3.4球 | 1000 | 2888 | 1",
+      "11月15日 | 005让胜+010胜 | 1000 | 2965 | 指数"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "6e9e6ddbf3dd76995e5f4ee34101b4d7d13e3814574919d3bf79388b40a68d8d",
+    "plans": [
+      {
+        "group": "特殊指数",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "002 胜 + 004 3、4球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2888,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "特殊指数",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "005 让胜 + 010 胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2965,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "279979250_03"
+}

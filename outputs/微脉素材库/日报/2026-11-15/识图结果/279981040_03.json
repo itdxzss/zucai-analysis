@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "279981040_03",
+    "group": "胡子哥",
+    "series": "单场",
+    "path": "原图/2026-11-15/279981040_03.jpg",
+    "title": "胡子哥",
+    "post_id": "279981040",
+    "received": null,
+    "published": "2026-11-15 13:42",
+    "sha256": "344062e6a4db3e463ac21e073d534130eb9f6f66718fc1366c27f4e9abd5b8da",
+    "duplicate_of": null,
+    "header": "2020-09-06 | /015吳小 王胜 | 胡于苛扫盘",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "胡子哥",
+      "series": "单场",
+      "sport": "足球",
+      "raw": "009 胜",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279981040_03",
+      "images": [
+        "279981040_03"
+      ],
+      "received": null,
+      "published": "2026-11-15 13:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "2020-09-06 | /015吳小 王胜 | 胡于苛扫盘",
+    "today": [
+      "2026-11-15 | 7009克罗地亚主胜"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "344062e6a4db3e463ac21e073d534130eb9f6f66718fc1366c27f4e9abd5b8da",
+    "plans": [
+      {
+        "group": "胡子哥",
+        "series": "单场",
+        "sport": "足球",
+        "raw": "009 胜",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

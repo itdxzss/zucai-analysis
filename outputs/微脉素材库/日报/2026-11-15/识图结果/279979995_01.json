@@ -1,0 +1,144 @@
+{
+  "image": {
+    "id": "279979995_01",
+    "group": "首发十四场",
+    "series": "二串一",
+    "path": "原图/2026-11-15/279979995_01.jpg",
+    "title": "首发十四场",
+    "post_id": "279979995",
+    "received": null,
+    "published": "2026-11-15 12:48",
+    "sha256": "8f3439ad2c083ae6ff035cf1685013fd3e9bc8b71d23bf9c56edf19782fa7848",
+    "duplicate_of": null,
+    "header": "首发十四场二串",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "首发十四场",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "001 胜/平 + 002 胜",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "胜/平",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ],
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2093,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279979995_01",
+      "images": [
+        "279979995_01",
+        "280056587_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 12:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "279979995_01",
+          "published": "2026-11-15 12:48",
+          "shown_stake": 1000,
+          "shown_amount": 2093,
+          "odds": null
+        },
+        {
+          "id": "280056587_01-1",
+          "published": "2026-11-15 18:50",
+          "shown_stake": 1000,
+          "shown_amount": 2093,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "首发十四场二串",
+    "today": [
+      "11月15日 | 01胜+平02胜 | 1000 | 2093"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "8f3439ad2c083ae6ff035cf1685013fd3e9bc8b71d23bf9c56edf19782fa7848",
+    "plans": [
+      {
+        "group": "首发十四场",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "001 胜/平 + 002 胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "胜/平",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ],
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2093,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

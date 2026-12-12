@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280054423_05",
+    "group": "Miss张",
+    "series": "中档",
+    "path": "原图/2026-11-15/280054423_05.jpg",
+    "title": "Miss张",
+    "post_id": "280054423",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "03bb248131c0c63bb13c7b5662fad4b5540803a1b5286ababa1dde6fb434adef",
+    "duplicate_of": null,
+    "header": "MISS张 中档",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "Miss张",
+      "series": "中档",
+      "sport": "足球",
+      "raw": "006 负 + 011 胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4120,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280054423_05",
+      "images": [
+        "280054423_05"
+      ],
+      "received": null,
+      "published": "2026-11-15 17:29",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "MISS张 中档",
+    "today": [
+      "11月15日 | 006负十011胜 | 1000 | 4120 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "03bb248131c0c63bb13c7b5662fad4b5540803a1b5286ababa1dde6fb434adef",
+    "plans": [
+      {
+        "group": "Miss张",
+        "series": "中档",
+        "sport": "足球",
+        "raw": "006 负 + 011 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4120,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

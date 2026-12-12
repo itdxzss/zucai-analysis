@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280059490_03",
+    "group": "福建大风车",
+    "series": "3.0",
+    "path": "原图/2026-11-15/280059490_03.jpg",
+    "title": "大风车",
+    "post_id": "280059490",
+    "received": null,
+    "published": "2026-11-15 20:07",
+    "sha256": "e27b135847f1d8813f202fc90b69fb032d22118d9e25da0785ac2f8d1d205da6",
+    "duplicate_of": null,
+    "header": "7月19日 | 日 | 204负 | 104平平/平胜 | 1000 | 3415 | 大风车",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "福建大风车",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "010 让负 + 011 3、4球",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3220,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280059490_03",
+      "images": [
+        "280059490_03"
+      ],
+      "received": null,
+      "published": "2026-11-15 20:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "7月19日 | 日 | 204负 | 104平平/平胜 | 1000 | 3415 | 大风车",
+    "today": [
+      "11月15日 | 010让負 | 011（3.4球） | 1000 | 3220 | 祝红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e27b135847f1d8813f202fc90b69fb032d22118d9e25da0785ac2f8d1d205da6",
+    "plans": [
+      {
+        "group": "福建大风车",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "010 让负 + 011 3、4球",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3220,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280056595_05",
+    "group": "任姓小姐姐",
+    "series": "10.0抄底",
+    "path": "原图/2026-11-15/280056595_05.jpg",
+    "title": "任姓小姐姐",
+    "post_id": "280056595",
+    "received": null,
+    "published": "2026-11-15 18:50",
+    "sha256": "3dd6f304c14d1fb5f5794602330a429d3ed18ba9e5ac822ac794b21e99c2b81a",
+    "duplicate_of": null,
+    "header": "任姓小姐姐10.0抄底",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "任姓小姐姐",
+      "series": "10.0抄底",
+      "sport": "足球",
+      "raw": "010 平 + 011 负",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 9490,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280056595_05",
+      "images": [
+        "280056595_05"
+      ],
+      "received": null,
+      "published": "2026-11-15 18:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "任姓小姐姐10.0抄底",
+    "today": [
+      "11月15日 | 010平011负 | 9490 | 原单间隔23期"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3dd6f304c14d1fb5f5794602330a429d3ed18ba9e5ac822ac794b21e99c2b81a",
+    "plans": [
+      {
+        "group": "任姓小姐姐",
+        "series": "10.0抄底",
+        "sport": "足球",
+        "raw": "010 平 + 011 负",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 9490,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280136860_01",
+    "group": "聚焦.足球",
+    "series": "10倍",
+    "path": "原图/2026-11-15/280136860_01.jpg",
+    "title": "聚焦",
+    "post_id": "280136860",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "dcad653124526eaf609cae67862bdd322e71877c174245f862cad4adb634bbd8",
+    "duplicate_of": null,
+    "header": "顺濕无感",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "聚焦.足球",
+      "series": "10倍",
+      "sport": "足球",
+      "raw": "005 平 + 006 2球",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 10230,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280136860_01",
+      "images": [
+        "280136860_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 17:29",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "顺濕无感",
+    "today": [
+      "11月15日 | 7005平7006进2球 | 1000 | 10230 | 聚焦.足球"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "7005平7006进2球",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "006",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "selection": "进2球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 10230.0,
+      "odds": null,
+      "printed": "聚焦.足球",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "dcad653124526eaf609cae67862bdd322e71877c174245f862cad4adb634bbd8",
+    "plans": [
+      {
+        "group": "聚焦.足球",
+        "series": "10倍",
+        "sport": "足球",
+        "raw": "005 平 + 006 2球",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 10230,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

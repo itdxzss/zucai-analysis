@@ -212,6 +212,9 @@ def project(day,files,prior):
                 if choices:raise ValueError('混合项目需逐项登记')
                 im.update(group=decision['basketball']['group'],series='篮球')
                 continue
+            # 当期有疑点不入单，图上能辨认的前日回报仍按原家名核对。
+            if decision.get('pending') and not choices and decision.get('reviewed_group'):
+                im.update(group=decision['reviewed_group'],series=decision.get('reviewed_series'))
             if not choices and decision.get('no_plan_reason'):
                 record.update(status='无当日方案')
                 continue

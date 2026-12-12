@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280049972_03",
+    "group": "彤宝",
+    "series": "足球半全场",
+    "path": "原图/2026-11-15/280049972_03.jpg",
+    "title": "彤宝，星巴克",
+    "post_id": "280049972",
+    "received": null,
+    "published": "2026-11-15 12:48",
+    "sha256": "7482c2d4d0e7544a0fd39f282c27cce3bdbac01deacc78c093b4ccb37279e3bb",
+    "duplicate_of": null,
+    "header": "彤宝又求丰全场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "彤宝",
+      "series": "足球半全场",
+      "sport": "足球",
+      "raw": "011 平胜/平负",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "平胜/平负",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3130,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280049972_03",
+      "images": [
+        "280049972_03"
+      ],
+      "received": null,
+      "published": "2026-11-15 12:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "彤宝又求丰全场",
+    "today": [
+      "11月15日 | 011比利时vs意大利 | 平胜/平负 | 3130 | 彤宝"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7482c2d4d0e7544a0fd39f282c27cce3bdbac01deacc78c093b4ccb37279e3bb",
+    "plans": [
+      {
+        "group": "彤宝",
+        "series": "足球半全场",
+        "sport": "足球",
+        "raw": "011 平胜/平负",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3130,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

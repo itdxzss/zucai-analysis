@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "279987844_03",
+    "group": "老凤祥",
+    "series": "老凤祥",
+    "path": "原图/2026-11-15/279987844_03.jpg",
+    "title": "女主角，老凤祥",
+    "post_id": "279987844",
+    "received": null,
+    "published": "2026-11-15 19:34",
+    "sha256": "77b3992ea9446b3d040ef652712a3d25859e727488941536bf633a60ad234e19",
+    "duplicate_of": null,
+    "header": "0.40 | 00肚肚 肚庄 | LUUU | ⑦LUU",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "老凤祥",
+      "series": "老凤祥",
+      "sport": "足球",
+      "raw": "010 让负 + 011 胜",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3620,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279987844_03",
+      "images": [
+        "279987844_03"
+      ],
+      "received": null,
+      "published": "2026-11-15 19:34",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "0.40 | 00肚肚 肚庄 | LUUU | ⑦LUU",
+    "today": [
+      "11.15 | 010让负011胜 | 1000 | 3620 | ［老凤祥｝"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "010让负011胜",
+      "legs": [
+        {
+          "number": "010",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "011",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3620.0,
+      "odds": null,
+      "printed": "[老凤祥}",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "77b3992ea9446b3d040ef652712a3d25859e727488941536bf633a60ad234e19",
+    "plans": [
+      {
+        "group": "老凤祥",
+        "series": "老凤祥",
+        "sport": "足球",
+        "raw": "010 让负 + 011 胜",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3620,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

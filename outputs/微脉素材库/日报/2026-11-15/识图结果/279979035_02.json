@@ -1,0 +1,59 @@
+{
+  "image": {
+    "id": "279979035_02",
+    "group": "MVP竞技",
+    "series": "篮球",
+    "path": "原图/2026-11-15/279979035_02.jpg",
+    "title": "MVP竞技",
+    "post_id": "279979035",
+    "received": null,
+    "published": "2026-11-15 12:02",
+    "sha256": "786529b0e863396986a035ac0ae85abce4bf5ce70d39bc6927ecbaca79d87770",
+    "duplicate_of": null,
+    "header": "MVP竞技篮彩二串",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "MVP竞技写7319国王+11.5，体彩319是雄鹿，国王是320。场号和队名冲突，不能自动换场。"
+  ],
+  "status": "待人工",
+  "vision": {
+    "header": "MVP竞技篮彩二串",
+    "today": [
+      "11月15日 | 7312 76人胜 | 7319国王+11.5胜 | 2.07"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "786529b0e863396986a035ac0ae85abce4bf5ce70d39bc6927ecbaca79d87770",
+    "plans": [],
+    "uncertain_choices": {
+      "group": "MVP竞技",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "7312 76人胜 + 7319 国王+11.5胜",
+      "legs": [
+        {
+          "number": "312",
+          "selection": "主胜"
+        },
+        {
+          "number": "319",
+          "selection": "让胜+11.5"
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 2.07,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "二串一"
+    },
+    "pending": "MVP竞技写7319国王+11.5，体彩319是雄鹿，国王是320。场号和队名冲突，不能自动换场。",
+    "reviewed_group": "MVP竞技",
+    "reviewed_series": "篮球",
+    "prior_reason": "逐图核对"
+  }
+}

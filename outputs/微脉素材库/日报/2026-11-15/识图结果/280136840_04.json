@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280136840_04",
+    "group": "王老五",
+    "series": "4.0",
+    "path": "原图/2026-11-15/280136840_04.jpg",
+    "title": "上岸，王老五，白茶彩吧，颖宝半全场",
+    "post_id": "280136840",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "395ef54175b0f1d9b0cc88ca6d2aca268bcbcc8734c1091e8106fbdd1273581f",
+    "duplicate_of": null,
+    "header": "最僨得您信赖的",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "王老五",
+      "series": "4.0",
+      "sport": "足球",
+      "raw": "011 平胜",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "平胜",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4800,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280136840_04",
+      "images": [
+        "280136840_04"
+      ],
+      "received": null,
+      "published": "2026-11-15 17:29",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "最僨得您信赖的",
+    "today": [
+      "11.15 | 011平胜 | 1000 | 4800 | 要中奖"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "011平胜",
+      "legs": [
+        {
+          "number": "011",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4800.0,
+      "odds": null,
+      "printed": "要中奖",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "395ef54175b0f1d9b0cc88ca6d2aca268bcbcc8734c1091e8106fbdd1273581f",
+    "plans": [
+      {
+        "group": "王老五",
+        "series": "4.0",
+        "sport": "足球",
+        "raw": "011 平胜",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4800,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

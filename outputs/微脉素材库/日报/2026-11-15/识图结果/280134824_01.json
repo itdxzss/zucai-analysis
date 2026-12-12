@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280134824_01",
+    "group": "雨花石",
+    "series": "进球2.0",
+    "path": "原图/2026-11-15/280134824_01.jpg",
+    "title": "雨花石",
+    "post_id": "280134824",
+    "received": null,
+    "published": "2026-11-15 16:31",
+    "sha256": "313e0ec13b994e3448628c08d4356fb589f8f18888220c62424d816559227b27",
+    "duplicate_of": null,
+    "header": "日期 | 球队赛事 | 金额 | 回报 | 结果",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "雨花石",
+      "series": "进球2.0",
+      "sport": "足球",
+      "raw": "011 3、4球",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1898,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280134824_01",
+      "images": [
+        "280134824_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 16:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "日期 | 球队赛事 | 金额 | 回报 | 结果",
+    "today": [
+      "11月15号 | 011（3/4球）平均优化 | 1000 | 1898 | 要收"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "313e0ec13b994e3448628c08d4356fb589f8f18888220c62424d816559227b27",
+    "plans": [
+      {
+        "group": "雨花石",
+        "series": "进球2.0",
+        "sport": "足球",
+        "raw": "011 3、4球",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1898,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

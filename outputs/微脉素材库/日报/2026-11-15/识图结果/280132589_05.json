@@ -1,0 +1,57 @@
+{
+  "image": {
+    "id": "280132589_05",
+    "group": "水花儿",
+    "series": "篮球",
+    "path": "原图/2026-11-15/280132589_05.jpg",
+    "title": "水花",
+    "post_id": "280132589",
+    "received": null,
+    "published": "2026-11-15 14:38",
+    "sha256": "83b222522a0325ce0a9adf697c0bbdc76aff549d7be86d6b0d739cf52b033b30",
+    "duplicate_of": null,
+    "header": "水花儿篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "水花儿表中本期实际写1月15号。两条分值与11月15日相容，但日期不符，不改日期入单。"
+  ],
+  "status": "待人工",
+  "vision": {
+    "header": "水花儿篮球",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "83b222522a0325ce0a9adf697c0bbdc76aff549d7be86d6b0d739cf52b033b30",
+    "plans": [],
+    "pending": "水花儿表中本期实际写1月15号。两条分值与11月15日相容，但日期不符，不改日期入单。",
+    "uncertain_choices": {
+      "group": "水花儿",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "316 小218.5 + 319 大232.5",
+      "legs": [
+        {
+          "number": "316",
+          "selection": "小218.5"
+        },
+        {
+          "number": "319",
+          "selection": "大232.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2890,
+      "odds": null,
+      "note": "原图写1月15号，紧接11月14号。316和319及两条大小分均与本期对照，日期有疑，另核。",
+      "subseries": "大小分"
+    },
+    "reviewed_group": "水花儿",
+    "reviewed_series": "篮球",
+    "prior_reason": "逐图核对"
+  }
+}

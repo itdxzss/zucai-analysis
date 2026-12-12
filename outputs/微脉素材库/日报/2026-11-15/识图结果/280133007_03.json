@@ -1,0 +1,125 @@
+{
+  "image": {
+    "id": "280133007_03",
+    "group": "十三朝",
+    "series": "中赔稳健版3.0",
+    "path": "原图/2026-11-15/280133007_03.jpg",
+    "title": "十三朝，大四喜",
+    "post_id": "280133007",
+    "received": null,
+    "published": "2026-11-15 15:06",
+    "sha256": "cfa7ca2268269b5a5a60e227196da4c14c59583e7e8ff539ee2d5ade90abf698",
+    "duplicate_of": null,
+    "header": "十三朝 | 中赔稳健版 3.D",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "十三朝",
+      "series": "中赔稳健版3.0",
+      "sport": "足球",
+      "raw": "006 负 + 009 胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 2.85,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280133007_03",
+      "images": [
+        "280133007_03"
+      ],
+      "received": null,
+      "published": "2026-11-15 15:06",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "十三朝 | 中赔稳健版 3.D",
+    "today": [
+      "11月15日 | 006拉脱维亚负 | 009克罗地亚胜 | 2.85 | 加油"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "cfa7ca2268269b5a5a60e227196da4c14c59583e7e8ff539ee2d5ade90abf698",
+    "plans": [
+      {
+        "group": "十三朝",
+        "series": "中赔稳健版3.0",
+        "sport": "足球",
+        "raw": "006 负 + 009 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 2.85,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

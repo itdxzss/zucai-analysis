@@ -1,0 +1,175 @@
+{
+  "image": {
+    "id": "280056601_01",
+    "group": "毒液",
+    "series": "二串一",
+    "path": "原图/2026-11-15/280056601_01.jpg",
+    "title": "毒液",
+    "post_id": "280056601",
+    "received": null,
+    "published": "2026-11-15 18:50",
+    "sha256": "10b9b4e3cd5956ac69ac82e587d8035db7f2e7c0f935108729d644a309de9cf8",
+    "duplicate_of": null,
+    "header": "毒液论球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "毒液",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "009 让平 + 010 胜/让负",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "胜/让负",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ],
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3017,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280056601_01-2",
+      "images": [
+        "280056601_01"
+      ],
+      "received": null,
+      "published": "2026-11-15 18:50",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "毒液论球",
+    "today": [
+      "11月15日 | 002胜+让负004让平 | 1000 | 3013 | 毒液",
+      "11月15日 | 009让平010胜＋让负 | 1000 | 3017 | 毒液"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "10b9b4e3cd5956ac69ac82e587d8035db7f2e7c0f935108729d644a309de9cf8",
+    "plans": [
+      {
+        "group": "毒液",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "002 胜/让负 + 004 让平",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜/让负",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ],
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3013,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "毒液",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "009 让平 + 010 胜/让负",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "胜/让负",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ],
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3017,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "reference": "280131374_01",
+  "check_against": [
+    "280049971_01"
+  ]
+}

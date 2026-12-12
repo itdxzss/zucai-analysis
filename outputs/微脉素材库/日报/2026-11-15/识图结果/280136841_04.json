@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280136841_04",
+    "group": "任性小小余",
+    "series": "百万工程总进球",
+    "path": "原图/2026-11-15/280136841_04.jpg",
+    "title": "任性小小余",
+    "post_id": "280136841",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "4c72f4a46013318b6465f6e295052223edcc47459b29ab96d52d25b566d18ff7",
+    "duplicate_of": null,
+    "header": "任性小小余 | 百万工程",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "任性小小余",
+      "series": "百万工程总进球",
+      "sport": "足球",
+      "raw": "006 2、3球",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1655,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280136841_04",
+      "images": [
+        "280136841_04"
+      ],
+      "received": null,
+      "published": "2026-11-15 17:29",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "任性小小余 | 百万工程",
+    "today": [
+      "11月15日 | 006拉脱维亚YS亚美尼亚 | 2球3球 | 1000 | 1655 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4c72f4a46013318b6465f6e295052223edcc47459b29ab96d52d25b566d18ff7",
+    "plans": [
+      {
+        "group": "任性小小余",
+        "series": "百万工程总进球",
+        "sport": "足球",
+        "raw": "006 2、3球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1655,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

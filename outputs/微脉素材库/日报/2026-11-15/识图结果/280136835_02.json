@@ -1,0 +1,55 @@
+{
+  "image": {
+    "id": "280136835_02",
+    "group": "传奇",
+    "series": "篮球",
+    "path": "原图/2026-11-15/280136835_02.jpg",
+    "title": "传奇篮球",
+    "post_id": "280136835",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "fe88f01546c2fb7f5082eb2d511ad589e7a886a3943da6ae860080bdeccf2a53",
+    "duplicate_of": null,
+    "header": "第26 | 传奇篮球3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球重复",
+  "vision": {
+    "header": "第26 | 传奇篮球3.0",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "fe88f01546c2fb7f5082eb2d511ad589e7a886a3943da6ae860080bdeccf2a53",
+    "plans": [],
+    "ticket_of": "280136835_01",
+    "basketball": {
+      "group": "传奇",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "304 大180.5 + 307 小168.5",
+      "legs": [
+        {
+          "number": "304",
+          "selection": "大180.5"
+        },
+        {
+          "number": "307",
+          "selection": "小168.5"
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 295.5,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "ticket_of": "280136835_01",
+      "subseries": "3.0"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "reference": "280136835_01"
+}

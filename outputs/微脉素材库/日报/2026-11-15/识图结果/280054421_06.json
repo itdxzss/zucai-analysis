@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280054421_06",
+    "group": "传奇",
+    "series": "半全场",
+    "path": "原图/2026-11-15/280054421_06.jpg",
+    "title": "传奇，京诚",
+    "post_id": "280054421",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "e77a6d87a57ebbe6ebf6c7fde6570d32f4d1247f95b223c098b3c788d5ad7870",
+    "duplicate_of": null,
+    "header": "傳奇.",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "传奇",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "006 平平/平负",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "平平/平负",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2400,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280054421_06",
+      "images": [
+        "280054421_06"
+      ],
+      "received": null,
+      "published": "2026-11-15 17:29",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "傳奇.",
+    "today": [
+      "11/15 | 006平平/平负 | 1000 | 2400 | 传奇"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006平平/平负",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平平/平负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2400.0,
+      "odds": null,
+      "printed": "传奇",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "e77a6d87a57ebbe6ebf6c7fde6570d32f4d1247f95b223c098b3c788d5ad7870",
+    "plans": [
+      {
+        "group": "传奇",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "006 平平/平负",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平平/平负",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2400,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

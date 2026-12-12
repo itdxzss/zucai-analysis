@@ -1,0 +1,98 @@
+{
+  "image": {
+    "id": "280131373_02",
+    "group": "启航",
+    "series": "篮球",
+    "path": "原图/2026-11-15/280131373_02.jpg",
+    "title": "启航",
+    "post_id": "280131373",
+    "received": null,
+    "published": "2026-11-15 12:27",
+    "sha256": "e260299a56f9f6f7b285c7cd3e0bfeb62593cba9ed533d211c7334c3b5b78075",
+    "duplicate_of": null,
+    "header": "忘航篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "忘航篮球",
+    "today": [
+      "11.15 | 301 （+1.5）让胜 | 312胜 | 1000 | 2013 | 启航"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e260299a56f9f6f7b285c7cd3e0bfeb62593cba9ed533d211c7334c3b5b78075",
+    "plans": [],
+    "basketball": {
+      "group": "启航",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "301 让胜+1.5 + 312 主胜",
+      "legs": [
+        {
+          "number": "301",
+          "selection": "让胜+1.5"
+        },
+        {
+          "number": "312",
+          "selection": "主胜"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2013,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "启航",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "301 让胜+1.5 + 312 主胜",
+    "legs": [
+      {
+        "number": "301",
+        "selection": "让胜+1.5",
+        "mid": 2042800,
+        "score": "104:92",
+        "checked_lines": [
+          1.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "312",
+        "selection": "主胜",
+        "mid": 2042811,
+        "score": "124:131",
+        "checked_lines": [],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2013,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "二串一",
+    "id": "basket-280131373_02",
+    "image_id": "280131373_02",
+    "images": [
+      "280131373_02"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-15",
+    "published": "2026-11-15 12:27",
+    "first_kickoff": "2026-11-15 14:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

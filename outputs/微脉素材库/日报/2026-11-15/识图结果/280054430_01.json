@@ -1,0 +1,169 @@
+{
+  "image": {
+    "id": "280054430_01",
+    "group": "竞胜",
+    "series": "总进球",
+    "path": "原图/2026-11-15/280054430_01.jpg",
+    "title": "竞胜",
+    "post_id": "280054430",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "5dd506d419b8a90a407b165074a171a5eaaee6be828f44f89b0445cc66c7f83e",
+    "duplicate_of": null,
+    "header": "低你",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "竞胜",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "009 3、4球",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 192,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280054430_01-2",
+      "images": [
+        "280054430_01",
+        "280054430_02"
+      ],
+      "received": null,
+      "published": "2026-11-15 17:29",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "quotes": [
+        {
+          "id": "280054430_01-2",
+          "published": "2026-11-15 17:29",
+          "shown_stake": null,
+          "shown_amount": 192,
+          "odds": null
+        },
+        {
+          "id": "280054430_02",
+          "published": "2026-11-15 17:29",
+          "shown_stake": 200,
+          "shown_amount": 450,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "低你",
+    "today": [
+      "11月15日 | 周日002鹿岛鹿角 4.5.6.7球 | 185 | 竞胜体育",
+      "11月15日 | 周日009克罗地亚3.4球 | 192 | 23:00截止"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "5dd506d419b8a90a407b165074a171a5eaaee6be828f44f89b0445cc66c7f83e",
+    "plans": [
+      {
+        "group": "竞胜",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "002 4、5、6、7球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "4、5、6、7球",
+            "main": [
+              [
+                "TTG",
+                "4"
+              ],
+              [
+                "TTG",
+                "5"
+              ],
+              [
+                "TTG",
+                "6"
+              ],
+              [
+                "TTG",
+                "7+"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 185,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "竞胜",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "009 3、4球",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 192,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ],
+  "reference": "280050623_01"
+}

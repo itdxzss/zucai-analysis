@@ -1,0 +1,117 @@
+{
+  "image": {
+    "id": "280054421_04",
+    "group": "传奇",
+    "series": "足球推荐3.0",
+    "path": "原图/2026-11-15/280054421_04.jpg",
+    "title": "传奇，京诚",
+    "post_id": "280054421",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "51122dbd3e4a6e213c2b046481faae2850cc2c7d33246f14b3108e16c45d5f31",
+    "duplicate_of": null,
+    "header": "传奇足球推荐3.0 | 视频号：传奇单关篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "传奇",
+      "series": "足球推荐3.0",
+      "sport": "足球",
+      "raw": "005 负 + 009 胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2700,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280054421_04",
+      "images": [
+        "280054421_04"
+      ],
+      "received": null,
+      "published": "2026-11-15 17:29",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "传奇足球推荐3.0 | 视频号：传奇单关篮球",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "51122dbd3e4a6e213c2b046481faae2850cc2c7d33246f14b3108e16c45d5f31",
+    "plans": [
+      {
+        "group": "传奇",
+        "series": "足球推荐3.0",
+        "sport": "足球",
+        "raw": "005 负 + 009 胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2700,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

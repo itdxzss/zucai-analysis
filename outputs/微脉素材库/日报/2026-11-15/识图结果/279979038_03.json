@@ -1,0 +1,184 @@
+{
+  "image": {
+    "id": "279979038_03",
+    "group": "喜盈盈",
+    "series": "加倍",
+    "path": "原图/2026-11-15/279979038_03.jpg",
+    "title": "桂花酿，喜盈盈",
+    "post_id": "279979038",
+    "received": null,
+    "published": "2026-11-15 12:02",
+    "sha256": "18c9f50944ad0e283c233ac731dae25e9b29ef8b965700060dc1a268736d5f18",
+    "duplicate_of": null,
+    "header": "喜盈盈（加倍）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "喜盈盈",
+      "series": "加倍",
+      "sport": "足球",
+      "raw": "001 双平 + 003 让胜",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2460,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279979038_03",
+      "images": [
+        "279979038_03",
+        "280056609_03"
+      ],
+      "received": null,
+      "published": "2026-11-15 12:02",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "279979038_03",
+          "published": "2026-11-15 12:02",
+          "shown_stake": 1000,
+          "shown_amount": 2460,
+          "odds": null
+        },
+        {
+          "id": "280056609_03-1",
+          "published": "2026-11-15 18:50",
+          "shown_stake": 1000,
+          "shown_amount": 2460,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "喜盈盈（加倍）",
+    "today": [
+      "11月15日 | 001双平 | 003让胜 | 1000 | 2460 | 中奖 | 喜盈盈"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001双平 | 003让胜",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2460.0,
+      "odds": null,
+      "printed": "中奖喜盈盈",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "18c9f50944ad0e283c233ac731dae25e9b29ef8b965700060dc1a268736d5f18",
+    "plans": [
+      {
+        "group": "喜盈盈",
+        "series": "加倍",
+        "sport": "足球",
+        "raw": "001 双平 + 003 让胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2460,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

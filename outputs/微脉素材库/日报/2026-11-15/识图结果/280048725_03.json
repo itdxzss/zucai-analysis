@@ -1,0 +1,136 @@
+{
+  "image": {
+    "id": "280048725_03",
+    "group": "红前串",
+    "series": "2.0",
+    "path": "原图/2026-11-15/280048725_03.jpg",
+    "title": "红豆，红前串",
+    "post_id": "280048725",
+    "received": null,
+    "published": "2026-11-15 12:02",
+    "sha256": "2cfe57f75982f9f7f1cb53b0182bd62ac9f49f1af9281a413d42e400fcec0d96",
+    "duplicate_of": null,
+    "header": "红前串 | 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红前串",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "003 让胜 + 002 胜",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2260,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280048725_03",
+      "images": [
+        "280048725_03",
+        "280138533_04"
+      ],
+      "received": null,
+      "published": "2026-11-15 12:02",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280048725_03",
+          "published": "2026-11-15 12:02",
+          "shown_stake": 1000,
+          "shown_amount": 2260,
+          "odds": null
+        },
+        {
+          "id": "280138533_04-1",
+          "published": "2026-11-15 18:50",
+          "shown_stake": 1000,
+          "shown_amount": 2260,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红前串 | 2.0",
+    "today": [
+      "11.15. | 003让胜 002胜 | 1000 | 2260"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2cfe57f75982f9f7f1cb53b0182bd62ac9f49f1af9281a413d42e400fcec0d96",
+    "plans": [
+      {
+        "group": "红前串",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "003 让胜 + 002 胜",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2260,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

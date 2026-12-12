@@ -1,0 +1,136 @@
+{
+  "image": {
+    "id": "280136841_08",
+    "group": "任性小小余",
+    "series": "低赔",
+    "path": "原图/2026-11-15/280136841_08.jpg",
+    "title": "任性小小余",
+    "post_id": "280136841",
+    "received": null,
+    "published": "2026-11-15 17:29",
+    "sha256": "6f8c56a7ecaf1aa17a2e19c2ea51e182525f467a5b0e0704cf5a7c8a2f8d9831",
+    "duplicate_of": null,
+    "header": "任性小小余 | 低赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "任性小小余",
+      "series": "低赔",
+      "sport": "足球",
+      "raw": "009 胜 + 011 让负",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2290,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280136841_08",
+      "images": [
+        "280136841_08",
+        "280136841_03"
+      ],
+      "received": null,
+      "published": "2026-11-15 17:29",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280136841_08",
+          "published": "2026-11-15 17:29",
+          "shown_stake": 1000,
+          "shown_amount": 2290,
+          "odds": null
+        },
+        {
+          "id": "280136841_03",
+          "published": "2026-11-15 17:29",
+          "shown_stake": 100,
+          "shown_amount": 229,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "任性小小余 | 低赔",
+    "today": [
+      "11月15日 | 009王胜，011让负 | 1000 | 2290 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "6f8c56a7ecaf1aa17a2e19c2ea51e182525f467a5b0e0704cf5a7c8a2f8d9831",
+    "plans": [
+      {
+        "group": "任性小小余",
+        "series": "低赔",
+        "sport": "足球",
+        "raw": "009 胜 + 011 让负",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2290,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}
