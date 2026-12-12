@@ -1,7 +1,7 @@
 {
   "image": {
     "id": "279950148_01",
-    "group": null,
+    "group": "指路明灯",
     "series": null,
     "path": "原图/2026-11-13/279950148_01.jpg",
     "title": "明灯",
@@ -15,11 +15,481 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "金额或多行需核"
+  "accepted": [
+    {
+      "group": "指路明灯",
+      "series": "独胆",
+      "raw": "01 独胆 002 让负",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 1.47,
+      "note": "下方01号独胆，扫盘同场仅作对照。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "279950148_01-1",
+      "images": [
+        "279950148_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    },
+    {
+      "group": "指路明灯",
+      "series": "低配",
+      "raw": "02 低配 002 让负 + 006 让负",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 217,
+      "odds": null,
+      "note": "按表头与13日当行登记。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "279950148_01-2",
+      "images": [
+        "279950148_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    },
+    {
+      "group": "指路明灯",
+      "series": "中配",
+      "raw": "03 中配 007 胜胜 + 011 胜胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 306,
+      "odds": null,
+      "note": "按表头与13日当行登记。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "279950148_01-3",
+      "images": [
+        "279950148_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    },
+    {
+      "group": "指路明灯",
+      "series": "中配",
+      "raw": "04 中配 007 胜胜 + 002 双平",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 300,
+      "odds": null,
+      "note": "按表头与13日当行登记。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "279950148_01-4",
+      "images": [
+        "279950148_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    },
+    {
+      "group": "指路明灯",
+      "series": "双平",
+      "raw": "05 双平 002 双平 + 006 双平",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 104,
+      "shown_amount": 335,
+      "odds": null,
+      "note": "按表头与13日当行登记。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "279950148_01-5",
+      "images": [
+        "279950148_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    },
+    {
+      "group": "指路明灯",
+      "series": "进球",
+      "raw": "06 进球 003 2、3球 + 008 2、3球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 104,
+      "shown_amount": 375,
+      "odds": null,
+      "note": "按表头与13日当行登记。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "279950148_01-6",
+      "images": [
+        "279950148_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    },
+    {
+      "group": "指路明灯",
+      "series": "半场",
+      "raw": "07 半场 002 平平/平胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "平平/平胜",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 251,
+      "odds": null,
+      "note": "按表头与13日当行登记。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "279950148_01-7",
+      "images": [
+        "279950148_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    },
+    {
+      "group": "指路明灯",
+      "series": "半场",
+      "raw": "08 半场 006 平平/平胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "平平/平胜",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 225,
+      "odds": null,
+      "note": "按表头与13日当行登记。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "279950148_01-8",
+      "images": [
+        "279950148_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    },
+    {
+      "group": "指路明灯",
+      "series": "博单",
+      "raw": "09 博单 003 1:2/1:1 + 008 1:2/1:1",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "1:2/1:1",
+          "main": [
+            [
+              "CRS",
+              "1:2"
+            ],
+            [
+              "CRS",
+              "1:1"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "1:2/1:1",
+          "main": [
+            [
+              "CRS",
+              "1:2"
+            ],
+            [
+              "CRS",
+              "1:1"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 104,
+      "shown_amount": 1185,
+      "odds": null,
+      "note": "按表头与13日当行登记。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "279950148_01-9",
+      "images": [
+        "279950148_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    },
+    {
+      "group": "指路明灯",
+      "series": "梦想",
+      "raw": "10 梦想 002 1:1/0:0 + 006 1:1/0:0",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "1:1/0:0",
+          "main": [
+            [
+              "CRS",
+              "1:1"
+            ],
+            [
+              "CRS",
+              "0:0"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "1:1/0:0",
+          "main": [
+            [
+              "CRS",
+              "1:1"
+            ],
+            [
+              "CRS",
+              "0:0"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 104,
+      "shown_amount": 1560,
+      "odds": null,
+      "note": "按表头与13日当行登记。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "279950148_01-10",
+      "images": [
+        "279950148_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "11月13日 鸿运当头-指路明灯",
     "today": [
@@ -30,7 +500,417 @@
   },
   "review": {
     "sha256": "1632126facf504d952a4adb7cfd8523d20b5cc0eb893bd557aa16ba20e191481",
-    "plans": [],
-    "pending": "金额或多行需核"
-  }
+    "plans": [
+      {
+        "group": "指路明灯",
+        "series": "独胆",
+        "raw": "01 独胆 002 让负",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 1.47,
+        "note": "下方01号独胆，扫盘同场仅作对照。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "指路明灯",
+        "series": "低配",
+        "raw": "02 低配 002 让负 + 006 让负",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 217,
+        "odds": null,
+        "note": "按表头与13日当行登记。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "指路明灯",
+        "series": "中配",
+        "raw": "03 中配 007 胜胜 + 011 胜胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 306,
+        "odds": null,
+        "note": "按表头与13日当行登记。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "指路明灯",
+        "series": "中配",
+        "raw": "04 中配 007 胜胜 + 002 双平",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 300,
+        "odds": null,
+        "note": "按表头与13日当行登记。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "指路明灯",
+        "series": "双平",
+        "raw": "05 双平 002 双平 + 006 双平",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 104,
+        "shown_amount": 335,
+        "odds": null,
+        "note": "按表头与13日当行登记。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "指路明灯",
+        "series": "进球",
+        "raw": "06 进球 003 2、3球 + 008 2、3球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 104,
+        "shown_amount": 375,
+        "odds": null,
+        "note": "按表头与13日当行登记。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "指路明灯",
+        "series": "半场",
+        "raw": "07 半场 002 平平/平胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 251,
+        "odds": null,
+        "note": "按表头与13日当行登记。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "指路明灯",
+        "series": "半场",
+        "raw": "08 半场 006 平平/平胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 225,
+        "odds": null,
+        "note": "按表头与13日当行登记。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "指路明灯",
+        "series": "博单",
+        "raw": "09 博单 003 1:2/1:1 + 008 1:2/1:1",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "1:2/1:1",
+            "main": [
+              [
+                "CRS",
+                "1:2"
+              ],
+              [
+                "CRS",
+                "1:1"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "1:2/1:1",
+            "main": [
+              [
+                "CRS",
+                "1:2"
+              ],
+              [
+                "CRS",
+                "1:1"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 104,
+        "shown_amount": 1185,
+        "odds": null,
+        "note": "按表头与13日当行登记。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "指路明灯",
+        "series": "梦想",
+        "raw": "10 梦想 002 1:1/0:0 + 006 1:1/0:0",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "1:1/0:0",
+            "main": [
+              [
+                "CRS",
+                "1:1"
+              ],
+              [
+                "CRS",
+                "0:0"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "1:1/0:0",
+            "main": [
+              [
+                "CRS",
+                "1:1"
+              ],
+              [
+                "CRS",
+                "0:0"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 104,
+        "shown_amount": 1560,
+        "odds": null,
+        "note": "按表头与13日当行登记。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "金额或多行需核",
+    "sweep": {
+      "group": "指路明灯",
+      "sport": "足球",
+      "items": {
+        "001": "负负/12,13",
+        "002": "让负/11,00",
+        "003": "负平/12,11",
+        "004": "胜/20,30",
+        "005": "负/13,02",
+        "006": "让负/11,00",
+        "007": "胜/20,30",
+        "008": "负平/12,11",
+        "009": "胜/21,20",
+        "010": "平胜/11,21",
+        "011": "胜/31,20"
+      },
+      "note": "上方11场为方向，下方10个编号单独录入，未重复累计上表。"
+    }
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
 }

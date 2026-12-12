@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280105911_01",
-    "group": null,
-    "series": null,
+    "group": "海尔兄弟",
+    "series": "半全场",
     "path": "原图/2026-11-13/280105911_01.jpg",
     "title": "海尔",
     "post_id": "280105911",
@@ -15,11 +15,48 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "下注金额或图上场号需核"
+  "accepted": [
+    {
+      "group": "海尔兄弟",
+      "series": "半全场",
+      "raw": "002 平平/平胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "平平/平胜",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 400,
+      "shown_amount": 880,
+      "odds": null,
+      "note": "千元可中2200是折算口径，付款400、收款880为另一组图示金额，选项相同只记一次。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280105911_01",
+      "images": [
+        "280105911_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "海尔兄弟半全场 | 龙瓶",
     "today": [
@@ -29,7 +66,38 @@
   },
   "review": {
     "sha256": "1d50275ce6f3478c1d6dcdae02579e1a04e103924f834a2b1168eb672a6f8907",
-    "plans": [],
-    "pending": "下注金额或图上场号需核"
+    "plans": [
+      {
+        "group": "海尔兄弟",
+        "series": "半全场",
+        "raw": "002 平平/平胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 400,
+        "shown_amount": 880,
+        "odds": null,
+        "note": "千元可中2200是折算口径，付款400、收款880为另一组图示金额，选项相同只记一次。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "下注金额或图上场号需核"
   }
 }

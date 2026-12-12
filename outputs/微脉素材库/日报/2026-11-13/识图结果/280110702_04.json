@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280110702_04",
-    "group": null,
-    "series": null,
+    "group": "狂人",
+    "series": "3串4",
     "path": "原图/2026-11-13/280110702_04.jpg",
     "title": "狂人",
     "post_id": "280110702",
@@ -15,11 +15,69 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "玩法、过关拆分或金额待查"
+  "accepted": [
+    {
+      "group": "狂人",
+      "series": "3串4",
+      "raw": "003 平 + 006 让平 + 011 让平",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "011",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 2000,
+      "shown_amount": 40400,
+      "odds": null,
+      "note": "图明示2、3关，3串4，三场至少两中算过关。整组只记一期。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "minimum_hits": 2,
+      "id": "280110702_04",
+      "images": [
+        "280110702_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 21:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "狂人",
     "today": [
@@ -77,7 +135,59 @@
   },
   "review": {
     "sha256": "981090652e38767c88202e1f6096019695425e95939fa0a0ef88af04e0cc204a",
-    "plans": [],
-    "pending": "玩法、过关拆分或金额待查"
+    "plans": [
+      {
+        "group": "狂人",
+        "series": "3串4",
+        "raw": "003 平 + 006 让平 + 011 让平",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "011",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 2000,
+        "shown_amount": 40400,
+        "odds": null,
+        "note": "图明示2、3关，3串4，三场至少两中算过关。整组只记一期。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": [],
+        "minimum_hits": 2
+      }
+    ],
+    "prior_reason": "玩法、过关拆分或金额待查"
   }
 }

@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280102040_02",
-    "group": null,
-    "series": null,
+    "group": "毒液",
+    "series": "二串一",
     "path": "原图/2026-11-13/280102040_02.jpg",
     "title": "毒液",
     "post_id": "280102040",
@@ -15,11 +15,56 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "遮挡或金额结构待核"
+  "accepted": [
+    {
+      "group": "毒液",
+      "series": "二串一",
+      "raw": "006 让负 + 010 胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": 1.44
+        },
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": 1.37
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1970,
+      "odds": null,
+      "note": "006卢森堡让负、010阿根廷胜。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280102040_02",
+      "images": [
+        "280102040_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "< | 奖金优化",
     "today": [],
@@ -27,7 +72,46 @@
   },
   "review": {
     "sha256": "7ad4a57ec4b7a0d242e68424f6db64e739253677758d5602e80aeac31df8f024",
-    "plans": [],
-    "pending": "遮挡或金额结构待核"
+    "plans": [
+      {
+        "group": "毒液",
+        "series": "二串一",
+        "raw": "006 让负 + 010 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": 1.44
+          },
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": 1.37
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1970,
+        "odds": null,
+        "note": "006卢森堡让负、010阿根廷胜。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "遮挡或金额结构待核"
   }
 }

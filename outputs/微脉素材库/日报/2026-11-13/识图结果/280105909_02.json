@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280105909_02",
-    "group": null,
-    "series": null,
+    "group": "公牛竞彩",
+    "series": "让平二串",
     "path": "原图/2026-11-13/280105909_02.jpg",
     "title": "公牛",
     "post_id": "280105909",
@@ -15,11 +15,56 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "同表头系列需核"
+  "accepted": [
+    {
+      "group": "公牛竞彩",
+      "series": "让平二串",
+      "raw": "004 让平 + 009 让平",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 10690,
+      "odds": null,
+      "note": "按表头与13日当行登记。图中没有单独的系列名，用玩法区分。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280105909_02",
+      "images": [
+        "280105909_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "公牛竞彩",
     "today": [
@@ -65,7 +110,46 @@
   },
   "review": {
     "sha256": "f9b4396ce9be27fdabd0cc8722becdc14011e6eb1f2601da59dd26766ef27401",
-    "plans": [],
-    "pending": "同表头系列需核"
+    "plans": [
+      {
+        "group": "公牛竞彩",
+        "series": "让平二串",
+        "raw": "004 让平 + 009 让平",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 10690,
+        "odds": null,
+        "note": "按表头与13日当行登记。图中没有单独的系列名，用玩法区分。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "同表头系列需核"
   }
 }

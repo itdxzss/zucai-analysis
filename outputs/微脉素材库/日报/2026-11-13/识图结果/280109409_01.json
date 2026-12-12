@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280109409_01",
-    "group": null,
-    "series": null,
+    "group": "牛总2",
+    "series": "二串一",
     "path": "原图/2026-11-13/280109409_01.jpg",
     "title": "牛总2，金迪，衡樾，世家",
     "post_id": "280109409",
@@ -15,11 +15,56 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "来源系列需核实"
+  "accepted": [
+    {
+      "group": "牛总2",
+      "series": "二串一",
+      "raw": "005 让胜 + 008 负",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3050,
+      "odds": null,
+      "note": "图头牛总，原帖标题明确写牛总2，暂按原帖独立归档，未和牛总系列合并。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280109409_01",
+      "images": [
+        "280109409_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 20:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "不总",
     "today": [
@@ -65,7 +110,46 @@
   },
   "review": {
     "sha256": "656e6db6eefbc9cfb969221d38c6c314d37257a641b329d7e7d583d0e6ceb91a",
-    "plans": [],
-    "pending": "来源系列需核实"
+    "plans": [
+      {
+        "group": "牛总2",
+        "series": "二串一",
+        "raw": "005 让胜 + 008 负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3050,
+        "odds": null,
+        "note": "图头牛总，原帖标题明确写牛总2，暂按原帖独立归档，未和牛总系列合并。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "来源系列需核实"
   }
 }

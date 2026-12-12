@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "遮挡或金额结构待核"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "无当日方案",
   "vision": {
     "header": "重炮 7.0",
     "today": [],
@@ -28,6 +26,7 @@
   "review": {
     "sha256": "90ab6c87a2150c6cd7ae6f418aea18c7620218c27fab7233fe8ee9127d241bbc",
     "plans": [],
-    "pending": "遮挡或金额结构待核"
+    "prior_reason": "遮挡或金额结构待核",
+    "no_plan_reason": "重炮7.0末行11月11日。13日有另图重炮3.0，不能把旧单补到13日。"
   }
 }

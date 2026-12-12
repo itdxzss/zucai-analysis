@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280105903_02",
-    "group": null,
-    "series": null,
+    "group": "传奇",
+    "series": "篮球",
     "path": "原图/2026-11-13/280105903_02.jpg",
     "title": "传奇篮球",
     "post_id": "280105903",
@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "篮球另核"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "篮球重复",
   "vision": {
     "header": "安行",
     "today": [],
@@ -28,6 +26,25 @@
   "review": {
     "sha256": "d2ecf37de894b3de53edbc81823543e2c383fd1a90d5da6bb9d36e5a57311c79",
     "plans": [],
-    "pending": "篮球另核"
-  }
+    "prior_reason": "篮球另核",
+    "basketball": {
+      "group": "传奇",
+      "series": "篮球",
+      "raw": "312 小221.5",
+      "legs": [
+        {
+          "number": "312",
+          "selection": "小221.5"
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 170,
+      "odds": null,
+      "note": "实票与280105903_01的场次、选择和分值相同，仅留一次。",
+      "subseries": "单关",
+      "sport": "篮球"
+    },
+    "ticket_of": "280105903_01"
+  },
+  "reference": "280105903_01"
 }

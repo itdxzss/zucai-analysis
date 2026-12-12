@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "279895481_08",
-    "group": null,
-    "series": null,
+    "group": "雷神",
+    "series": "篮球",
     "path": "原图/2026-11-13/279895481_08.jpg",
     "title": "雷神，小目标",
     "post_id": "279895481",
@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "篮球另核"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "篮球已录",
   "vision": {
     "header": "雷神篮球3.0",
     "today": [
@@ -30,6 +28,73 @@
   "review": {
     "sha256": "91c3160420f4dab0336da98073a9281b14be9577c432d8aa7f2d231f2b718f4b",
     "plans": [],
-    "pending": "篮球另核"
+    "prior_reason": "篮球另核",
+    "basketball": {
+      "group": "雷神",
+      "series": "篮球",
+      "raw": "304 让胜-9.5 + 305 让胜-2.5",
+      "legs": [
+        {
+          "number": "304",
+          "selection": "让胜-9.5"
+        },
+        {
+          "number": "305",
+          "selection": "让胜-2.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2720,
+      "odds": null,
+      "note": "按表头与13日当行登记。",
+      "subseries": "3.0",
+      "sport": "篮球"
+    }
+  },
+  "basketball": {
+    "group": "雷神",
+    "series": "篮球",
+    "raw": "304 让胜-9.5 + 305 让胜-2.5",
+    "legs": [
+      {
+        "number": "304",
+        "selection": "让胜-9.5",
+        "mid": 2042740,
+        "score": "76:74",
+        "checked_lines": [
+          -9.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "305",
+        "selection": "让胜-2.5",
+        "mid": 2042741,
+        "score": "95:91",
+        "checked_lines": [
+          -2.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2720,
+    "odds": null,
+    "note": "按表头与13日当行登记。",
+    "subseries": "3.0",
+    "sport": "篮球",
+    "id": "basket-279895481_08",
+    "image_id": "279895481_08",
+    "images": [
+      "279895481_08"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-13",
+    "published": "2026-11-13 14:33",
+    "first_kickoff": "2026-11-14 03:15",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
   }
 }

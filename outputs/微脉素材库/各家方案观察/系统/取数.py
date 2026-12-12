@@ -104,7 +104,7 @@ def hist_metrics(rows, unit, r):
 
 def live_plans(con, source=None, date=None):
     sql = """SELECT p.id, p.sale_date, p.raw, p.shown_stake, p.shown_amount, p.received, p.published,
-                    p.evidence, p.note, p.image_ids, s.name AS series, src.name AS source,
+                    p.evidence, p.note, p.image_ids, p.shown_amount_text, p.shown_odds, s.name AS series, src.name AS source,
                     pr.verdict, pr.leg_verdicts, pr.basis, pr.elig, pr.post_elig, pr.first_kickoff
                FROM plans p
                JOIN series s ON s.id=p.series_id
@@ -440,9 +440,16 @@ def day_view(con, sale_date):
             absent.append({"source": name, "streak": k, "status": cell["status"], "self": cell["self"],
                            "last_came": max((d for d in c["days"] if d < sale_date and c["days"][d]["came"]), default=None)})
     absent.sort(key=lambda a: (-a["streak"], a["source"]))
-    basketball_count = con.execute("SELECT COUNT(*) FROM basketball_records WHERE kind='当日收单' AND play_date=?",
+    basketball_count = con.execute("SELECT COUNT(*) FROM basketball_records WHERE kind IN ('当日收单','历史原帖') AND play_date=? AND json_extract(record,'$.verdict') IS NOT '待核对'",
                                    (sale_date,)).fetchone()[0]
-    return {"sale_date": sale_date, "matches": matches, "plans": plans, "sources": rows,
+    pending=[]
+    if re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}",sale_date or ""):
+        csvfile=ROOT.parent/"日报"/sale_date/"待人工.csv"
+        if csvfile.is_file():
+            import csv
+            with csvfile.open(encoding="utf-8-sig") as stream:
+                pending=[{"id":row["原图编号"],"time":row["原帖时间"],"why":row["原因"]} for row in csv.DictReader(stream)]
+    return {"sale_date": sale_date, "matches": matches, "review_pending":pending, "plans": plans, "sources": rows,
             "basketball_count": basketball_count,
             "missing": [n for n in sources(con) if n not in got],
             "absent": absent, "new": sorted(new),

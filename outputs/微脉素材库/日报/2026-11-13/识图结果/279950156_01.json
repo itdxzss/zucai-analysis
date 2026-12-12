@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "279950156_01",
-    "group": null,
-    "series": null,
+    "group": "米兰",
+    "series": "专业抄底3.0（1）",
     "path": "原图/2026-11-13/279950156_01.jpg",
     "title": "米兰系列及部分实弹今日全部更新",
     "post_id": "279950156",
@@ -15,11 +15,60 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "金额或多行需核"
+  "accepted": [
+    {
+      "group": "米兰",
+      "series": "专业抄底3.0（1）",
+      "raw": "003 负 + 006 胜",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 3490,
+      "odds": null,
+      "note": "两张表编号（1）（2）不同，图上仅有中奖金额。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "279950156_01",
+      "images": [
+        "279950156_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "米兰专业抄底3.0（1）",
     "today": [
@@ -29,7 +78,50 @@
   },
   "review": {
     "sha256": "435da5379c71aa443fbfb48bb9fb26240cc2d8b7d3d0b1eaafb8078ae8835963",
-    "plans": [],
-    "pending": "金额或多行需核"
-  }
+    "plans": [
+      {
+        "group": "米兰",
+        "series": "专业抄底3.0（1）",
+        "raw": "003 负 + 006 胜",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 3490,
+        "odds": null,
+        "note": "两张表编号（1）（2）不同，图上仅有中奖金额。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "金额或多行需核"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
 }

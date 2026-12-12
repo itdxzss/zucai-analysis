@@ -37,6 +37,10 @@ def verify(day):
         raise SystemExit("该日尚未完成识图和对账，保留进度")
     files = [folder / n for n in ("清单.csv", "识图复核.csv", "逐单核对.csv", "重发核对.csv", "待人工.csv", "每日小结.md")]
     files.append(receipt)
+    extra=("汇总逐项查重.csv","扫盘分场.csv","实票查重.csv","原待核逐图处理.csv","篮球核对.csv")
+    files.extend(folder/n for n in extra)
+    ball=OBS/"篮球记录"/(day+".json")
+    if ball.exists():files.append(ball)
     for path in (REVIEW/(day+'.json'),REVIEW/(day+'.回报.json')):
         if path.exists():files.append(path)
     pending=set()
@@ -46,6 +50,7 @@ def verify(day):
 
     samples = sorted(images,key=lambda r:(r["SHA-256"],r["图片文件名"]))[:10]
     accepted = []
+    basketball = []
     for row in samples:
         sample = folder / "抽查图" / row["图片文件名"]
         if checksum(sample) != row["SHA-256"]:
@@ -65,7 +70,11 @@ def verify(day):
         if isinstance(record.get('reference'),str) and record['reference'] not in source_ids:
             raise ValueError('重复图未找到原件')
         accepted.extend(record["accepted"])
+        if record.get("basketball"):basketball.append(record["basketball"])
         files.append(path)
+    if basketball or ball.exists():
+        if not ball.exists() or sorted(read(ball)["rows"],key=lambda p:p["id"])!=sorted(basketball,key=lambda p:p["id"]):
+            raise ValueError("篮球记录与逐图核对不符")
     doc = read(receipt)
     with (folder/'待人工.csv').open(encoding='utf-8-sig') as f:
         if pending!={r['原图编号'] for r in csv.DictReader(f)}:raise ValueError('待人工清单不完整')
@@ -89,7 +98,7 @@ def program_files():
     return paths
 
 
-def publish(day, files, head):
+def publish(day, files, head, reviewed_head=None):
     check_review()
     with tempfile.TemporaryDirectory() as work:
         env = dict(os.environ, GIT_INDEX_FILE=str(Path(work)/"index"))
@@ -108,8 +117,9 @@ def publish(day, files, head):
             rel = str(path.relative_to(REPO))
             if path.is_symlink() or path.suffix==".har" or not path.resolve().is_relative_to(ROOT):
                 raise ValueError("禁止发布外部文件或 HAR")
-            if rel in changes and rel in previous and ("/日报/" in rel or "/收单记录/" in rel):
-                raise RuntimeError("同日已存在不同版本，需要核对后再更新")
+            if rel in changes and rel in previous and any(x in rel for x in ("/日报/","/收单记录/","/篮球记录/")):
+                if reviewed_head!=head or day not in rel or "/抽查图/" in rel or rel.endswith("/清单.csv"):
+                    raise RuntimeError("同日已有其他版本，需核对后指定复核基线。清单和抽查图固定。")
         commit = git("commit-tree",tree,"-p",head,"-m",f"佳佳微脉 {day} 收单、复核和抽查图",env=env)
         git("push","origin",commit+":refs/heads/main",env=env)
         if git("ls-remote","origin","refs/heads/main").split()[0] != commit:
@@ -121,6 +131,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--date",type=lambda s:date.fromisoformat(s).isoformat(),default=DAY)
     parser.add_argument("--执行",action="store_true",help="按指定日期断点识图并在对账后推送")
+    parser.add_argument("--复核基线",help="仅对已核过的远端提交修订同一天，使用完整提交号")
     args = parser.parse_args()
     check_review()
     if args.执行:
@@ -134,6 +145,6 @@ if __name__ == "__main__":
             head = sync_review()
             files = verify(args.date)
             files.extend(program_files())
-            publish(args.date,files,head)
+            publish(args.date,files,head,args.复核基线)
     else:
         print("通过核对的日结文件数",len(verify(args.date)))

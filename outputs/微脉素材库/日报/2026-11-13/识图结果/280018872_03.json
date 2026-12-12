@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280018872_03",
-    "group": null,
-    "series": null,
+    "group": "竞胜",
+    "series": "总进球",
     "path": "原图/2026-11-13/280018872_03.jpg",
     "title": "竞胜",
     "post_id": "280018872",
@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "须核整页"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "方案重复",
   "vision": {
     "header": "二连红 | 休彩 北城",
     "today": [],
@@ -27,7 +25,41 @@
   },
   "review": {
     "sha256": "0f8527072f6275e064e1c92d9d12f4c749f07864f1cb2331d66b139a2c55fd36",
-    "plans": [],
-    "pending": "须核整页"
-  }
+    "plans": [
+      {
+        "group": "竞胜",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "004 2、3球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 200,
+        "shown_amount": 360,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "已对照表格280018872_02，全部场次、玩法和选项相同。票面200元，图示360元。",
+        "ticket_of": "280018872_02"
+      }
+    ],
+    "prior_reason": "须核整页",
+    "ticket_of": "280018872_02"
+  },
+  "reference": "280018872_02"
 }

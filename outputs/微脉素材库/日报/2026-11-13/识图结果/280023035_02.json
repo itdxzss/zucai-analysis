@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280023035_02",
-    "group": null,
-    "series": null,
+    "group": "任性小小余",
+    "series": "低赔",
     "path": "原图/2026-11-13/280023035_02.jpg",
     "title": "任性小小余",
     "post_id": "280023035",
@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "核票与方案的对应关系"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "方案重复",
   "vision": {
     "header": "体彩",
     "today": [],
@@ -27,7 +25,49 @@
   },
   "review": {
     "sha256": "704295d4f5bc430c3ebad4c0fdab4a01de31f5fc40059e670547e72ac9ae4eaf",
-    "plans": [],
-    "pending": "核票与方案的对应关系"
-  }
+    "plans": [
+      {
+        "group": "任性小小余",
+        "series": "低赔",
+        "sport": "足球",
+        "raw": "006 让负 009 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 205,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "已对照表格280023035_06，全部场次、玩法和选项相同。票面100元，图示205元。",
+        "ticket_of": "280023035_06"
+      }
+    ],
+    "prior_reason": "核票与方案的对应关系",
+    "ticket_of": "280023035_06"
+  },
+  "reference": "280023035_06"
 }

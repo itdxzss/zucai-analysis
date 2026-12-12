@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280109409_07",
-    "group": null,
-    "series": null,
+    "group": "世家",
+    "series": "二串一",
     "path": "原图/2026-11-13/280109409_07.jpg",
     "title": "牛总2，金迪，衡樾，世家",
     "post_id": "280109409",
@@ -15,11 +15,63 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "需核全图多单或与前帖比对"
+  "accepted": [
+    {
+      "group": "世家",
+      "series": "二串一",
+      "raw": "003 双平 + 008 让胜",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": null,
+      "odds": null,
+      "note": "末栏反复标注世家，003双平搭008让胜，13日奖金栏空白。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280109409_07",
+      "images": [
+        "280109409_07"
+      ],
+      "received": null,
+      "published": "2026-11-13 20:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "缺少有效赔率或返还金额"
+      ]
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "EVL",
     "today": [
@@ -29,7 +81,53 @@
   },
   "review": {
     "sha256": "1ecc6b134c6ee6308fb65e7016d8daf8ee5334ab0012dd7f420f1587ef97d046",
-    "plans": [],
-    "pending": "需核全图多单或与前帖比对"
-  }
+    "plans": [
+      {
+        "group": "世家",
+        "series": "二串一",
+        "raw": "003 双平 + 008 让胜",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": null,
+        "odds": null,
+        "note": "末栏反复标注世家，003双平搭008让胜，13日奖金栏空白。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "需核全图多单或与前帖比对"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ]
 }

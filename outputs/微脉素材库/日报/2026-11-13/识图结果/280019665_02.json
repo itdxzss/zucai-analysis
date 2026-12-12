@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280019665_02",
-    "group": null,
-    "series": null,
+    "group": "鸿运当头",
+    "series": "总进球",
     "path": "原图/2026-11-13/280019665_02.jpg",
     "title": "鸿运当头，北哥",
     "post_id": "280019665",
@@ -15,11 +15,52 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "系列未标明或返还区间"
+  "accepted": [
+    {
+      "group": "鸿运当头",
+      "series": "总进球",
+      "raw": "009 3、4球",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": null,
+      "odds": null,
+      "note": "百元对应172至220，保留区间。",
+      "shown_amount_text": "172-220",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280019665_02",
+      "images": [
+        "280019665_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 14:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "缺少有效赔率或返还金额"
+      ]
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "頭當運湯",
     "today": [
@@ -29,7 +70,42 @@
   },
   "review": {
     "sha256": "873e062fc402a82a2829dc7021b1985d69b9c04a8f25266f1091299be7f9f367",
-    "plans": [],
-    "pending": "系列未标明或返还区间"
-  }
+    "plans": [
+      {
+        "group": "鸿运当头",
+        "series": "总进球",
+        "raw": "009 3、4球",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": null,
+        "odds": null,
+        "note": "百元对应172至220，保留区间。",
+        "shown_amount_text": "172-220",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "系列未标明或返还区间"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ]
 }

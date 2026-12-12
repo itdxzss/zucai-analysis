@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280104956_02",
-    "group": null,
-    "series": null,
+    "group": "亮剑",
+    "series": "二串一",
     "path": "原图/2026-11-13/280104956_02.jpg",
     "title": "亮剑",
     "post_id": "280104956",
@@ -15,11 +15,56 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "来源系列需核实"
+  "accepted": [
+    {
+      "group": "亮剑",
+      "series": "二串一",
+      "raw": "003 负 + 006 让负",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2160,
+      "odds": null,
+      "note": "图标压住历史行，11月13日一行完整。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280104956_02",
+      "images": [
+        "280104956_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "8月23日 | 021计份 | 1000 | 2285",
     "today": [
@@ -65,7 +110,46 @@
   },
   "review": {
     "sha256": "300f0d5ce93c0ec9339e978d56aba81f52700ae51df278faf21ae6f29babbf21",
-    "plans": [],
-    "pending": "来源系列需核实"
+    "plans": [
+      {
+        "group": "亮剑",
+        "series": "二串一",
+        "raw": "003 负 + 006 让负",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2160,
+        "odds": null,
+        "note": "图标压住历史行，11月13日一行完整。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "来源系列需核实"
   }
 }

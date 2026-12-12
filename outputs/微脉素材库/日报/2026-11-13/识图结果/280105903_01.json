@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280105903_01",
-    "group": null,
-    "series": null,
+    "group": "传奇",
+    "series": "篮球",
     "path": "原图/2026-11-13/280105903_01.jpg",
     "title": "传奇篮球",
     "post_id": "280105903",
@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "篮球另核"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "篮球已录",
   "vision": {
     "header": "欢迎关注与咨询",
     "today": [
@@ -30,6 +28,60 @@
   "review": {
     "sha256": "858cbd2cd1664939b2a2ed8742f91017739bbdf2412b66c4261490f3bea0ad99",
     "plans": [],
-    "pending": "篮球另核"
+    "prior_reason": "篮球另核",
+    "basketball": {
+      "group": "传奇",
+      "series": "篮球",
+      "raw": "312 小221.5",
+      "legs": [
+        {
+          "number": "312",
+          "selection": "小221.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1700,
+      "odds": null,
+      "note": "按表头与13日当行登记。",
+      "subseries": "单关",
+      "sport": "篮球"
+    }
+  },
+  "basketball": {
+    "group": "传奇",
+    "series": "篮球",
+    "raw": "312 小221.5",
+    "legs": [
+      {
+        "number": "312",
+        "selection": "小221.5",
+        "mid": 2042748,
+        "score": "85:123",
+        "checked_lines": [
+          221.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 1700,
+    "odds": null,
+    "note": "按表头与13日当行登记。",
+    "subseries": "单关",
+    "sport": "篮球",
+    "id": "basket-280105903_01",
+    "image_id": "280105903_01",
+    "images": [
+      "280105903_01",
+      "280105903_02"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-13",
+    "published": "2026-11-13 18:59",
+    "first_kickoff": "2026-11-14 10:30",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "命中"
   }
 }

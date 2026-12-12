@@ -139,7 +139,10 @@ CREATE TABLE IF NOT EXISTS plans (
   shown_amount REAL,
   printed      TEXT,
   note         TEXT,
-  image_ids    TEXT
+  image_ids    TEXT,
+  shown_amount_text TEXT,
+  shown_odds REAL,
+  minimum_hits INTEGER CHECK(minimum_hits>0)
 );
 
 CREATE TABLE IF NOT EXISTS legs (
@@ -170,7 +173,7 @@ CREATE TABLE IF NOT EXISTS comparison_reports (
 -- 篮球独立统计，引用同一份收到时间和原图索引。
 CREATE TABLE IF NOT EXISTS basketball_records (
   id TEXT PRIMARY KEY,
-  kind TEXT NOT NULL CHECK(kind IN ('历史自报','当日收单')),
+  kind TEXT NOT NULL CHECK(kind IN ('历史自报','当日收单','历史原帖')),
   play_date TEXT NOT NULL,
   series TEXT NOT NULL,
   report_date TEXT NOT NULL,

@@ -1,7 +1,7 @@
 {
   "image": {
     "id": "280108878_08",
-    "group": null,
+    "group": "解语花",
     "series": null,
     "path": "原图/2026-11-13/280108878_08.jpg",
     "title": "非你莫属，和信，解语花",
@@ -15,11 +15,114 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "需核全图多单或与前帖比对"
+  "accepted": [
+    {
+      "group": "解语花",
+      "series": "足球3.0",
+      "raw": "005 负负 + 009 双平",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "负负",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 2831,
+      "odds": null,
+      "note": "左栏3.0，选项与右栏不同。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280108878_08-1",
+      "images": [
+        "280108878_08"
+      ],
+      "received": null,
+      "published": "2026-11-13 19:51",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    },
+    {
+      "group": "解语花",
+      "series": "足球10.0",
+      "raw": "005 让负 + 009 平",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 10875,
+      "odds": null,
+      "note": "右栏10.0，选项与左栏不同。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280108878_08-2",
+      "images": [
+        "280108878_08"
+      ],
+      "received": null,
+      "published": "2026-11-13 19:51",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "解语花足球吧",
     "today": [
@@ -29,7 +132,92 @@
   },
   "review": {
     "sha256": "2f77213bcf19bdf4a06ddfcc70901fb9fcee65ca2c43868b85e055d3e2659c12",
-    "plans": [],
-    "pending": "需核全图多单或与前帖比对"
-  }
+    "plans": [
+      {
+        "group": "解语花",
+        "series": "足球3.0",
+        "raw": "005 负负 + 009 双平",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "负负",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 2831,
+        "odds": null,
+        "note": "左栏3.0，选项与右栏不同。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "解语花",
+        "series": "足球10.0",
+        "raw": "005 让负 + 009 平",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 10875,
+        "odds": null,
+        "note": "右栏10.0，选项与左栏不同。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "需核全图多单或与前帖比对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
 }

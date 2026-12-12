@@ -43,12 +43,29 @@
       "note": "按图片表头标示的报价基数记录，非实际投入。",
       "id": "280105907_05",
       "images": [
-        "280105907_05"
+        "280105907_05",
+        "280105907_06"
       ],
       "received": null,
       "published": "2026-11-13 18:59",
       "received_evidence": "微脉原帖时间，历史补采",
-      "collection": "历史原帖"
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280105907_05",
+          "published": "2026-11-13 18:59",
+          "shown_stake": 1000,
+          "shown_amount": 3600,
+          "odds": null
+        },
+        {
+          "id": "280105907_06",
+          "published": "2026-11-13 18:59",
+          "shown_stake": 1000,
+          "shown_amount": 3600,
+          "odds": null
+        }
+      ]
     }
   ],
   "issues": [],

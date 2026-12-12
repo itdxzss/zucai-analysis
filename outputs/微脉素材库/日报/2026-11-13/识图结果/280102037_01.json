@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280102037_01",
-    "group": null,
-    "series": null,
+    "group": "星光足球",
+    "series": "3.0",
     "path": "原图/2026-11-13/280102037_01.jpg",
     "title": "星光系列",
     "post_id": "280102037",
@@ -15,11 +15,59 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "遮挡或金额结构待核"
+  "accepted": [
+    {
+      "group": "星光足球",
+      "series": "3.0",
+      "raw": "002 胜 + 006 让负",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": null,
+      "odds": null,
+      "note": "13日红条遮住右侧赛果和可得金额，002胜、006让负清楚，返还留空。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280102037_01",
+      "images": [
+        "280102037_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "缺少有效赔率或返还金额"
+      ]
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "黛光及琳 | 3.0",
     "today": [
@@ -29,7 +77,49 @@
   },
   "review": {
     "sha256": "d56556a7a0d1aeb7545c10833b4169e2024fca073ae4c345fd70f6198cebbb6a",
-    "plans": [],
-    "pending": "遮挡或金额结构待核"
-  }
+    "plans": [
+      {
+        "group": "星光足球",
+        "series": "3.0",
+        "raw": "002 胜 + 006 让负",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": null,
+        "odds": null,
+        "note": "13日红条遮住右侧赛果和可得金额，002胜、006让负清楚，返还留空。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "遮挡或金额结构待核"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ]
 }

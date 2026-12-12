@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "279948823_06",
-    "group": null,
-    "series": null,
+    "group": "人工智能",
+    "series": "中赔",
     "path": "原图/2026-11-13/279948823_06.jpg",
     "title": "皇冠，人工智能",
     "post_id": "279948823",
@@ -15,11 +15,60 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "组合投注或金额需复核"
+  "accepted": [
+    {
+      "group": "人工智能",
+      "series": "中赔",
+      "raw": "002 让负 + 004 让平/3球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "让平/3球",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2500,
+      "odds": null,
+      "note": "004同时列让平和总进球3球，按同一场的两个选择。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "279948823_06",
+      "images": [
+        "279948823_06"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "人工智能",
     "today": [
@@ -29,7 +78,50 @@
   },
   "review": {
     "sha256": "6c3bba3d86c57fda558338b05e872b3ed0067084811d44be3b0855b66342b8ef",
-    "plans": [],
-    "pending": "组合投注或金额需复核"
+    "plans": [
+      {
+        "group": "人工智能",
+        "series": "中赔",
+        "raw": "002 让负 + 004 让平/3球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "让平/3球",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2500,
+        "odds": null,
+        "note": "004同时列让平和总进球3球，按同一场的两个选择。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "组合投注或金额需复核"
   }
 }

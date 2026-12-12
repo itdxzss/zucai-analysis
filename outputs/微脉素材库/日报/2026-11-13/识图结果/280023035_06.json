@@ -55,12 +55,29 @@
       "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
       "id": "280023035_06",
       "images": [
-        "280023035_06"
+        "280023035_06",
+        "280023035_02"
       ],
       "received": null,
       "published": "2026-11-13 16:42",
       "received_evidence": "微脉原帖时间，历史补采",
-      "collection": "历史原帖"
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280023035_06",
+          "published": "2026-11-13 16:42",
+          "shown_stake": 1000,
+          "shown_amount": 2050,
+          "odds": null
+        },
+        {
+          "id": "280023035_02",
+          "published": "2026-11-13 16:42",
+          "shown_stake": 100,
+          "shown_amount": 205,
+          "odds": null
+        }
+      ]
     }
   ],
   "issues": [],

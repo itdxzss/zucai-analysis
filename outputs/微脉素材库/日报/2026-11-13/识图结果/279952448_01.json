@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "279952448_01",
-    "group": null,
-    "series": null,
+    "group": "杰哥球探",
+    "series": "内部半全场",
     "path": "原图/2026-11-13/279952448_01.jpg",
     "title": "武杰",
     "post_id": "279952448",
@@ -15,11 +15,52 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "发帖为武杰但图片品牌不同需核主防和归属"
+  "accepted": [
+    {
+      "group": "杰哥球探",
+      "series": "内部半全场",
+      "raw": "006 平胜/平平/平负",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "平胜/平平/平负",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1972,
+      "odds": null,
+      "note": "原帖标题武杰，图上署名杰哥球探。13日三项都在主行，无防字。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "279952448_01",
+      "images": [
+        "279952448_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:14",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "然豆",
     "today": [
@@ -29,7 +70,42 @@
   },
   "review": {
     "sha256": "6f8612cff8ef381e0d5d2fbe91302ff0acb854d349b49b3b053d6720644bf6f9",
-    "plans": [],
-    "pending": "发帖为武杰但图片品牌不同需核主防和归属"
+    "plans": [
+      {
+        "group": "杰哥球探",
+        "series": "内部半全场",
+        "raw": "006 平胜/平平/平负",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平胜/平平/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1972,
+        "odds": null,
+        "note": "原帖标题武杰，图上署名杰哥球探。13日三项都在主行，无防字。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "发帖为武杰但图片品牌不同需核主防和归属"
   }
 }

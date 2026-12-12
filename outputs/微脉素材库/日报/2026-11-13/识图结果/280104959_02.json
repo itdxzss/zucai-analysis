@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280104959_02",
-    "group": null,
-    "series": null,
+    "group": "多宝",
+    "series": "高赔二串",
     "path": "原图/2026-11-13/280104959_02.jpg",
     "title": "多宝",
     "post_id": "280104959",
@@ -15,11 +15,56 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "同表头系列需核"
+  "accepted": [
+    {
+      "group": "多宝",
+      "series": "高赔二串",
+      "raw": "001 让负 + 002 平",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 9560,
+      "odds": null,
+      "note": "同帖两张表各有独立往期。002平和002让负的选择不同。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280104959_02",
+      "images": [
+        "280104959_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "日期 | 场次 | 投入 | 收益 | 结果",
     "today": [
@@ -65,7 +110,46 @@
   },
   "review": {
     "sha256": "1d947f804cfd48501e9263bc197fd5ae9bd73bdd7cde1fb1072224a371f50001",
-    "plans": [],
-    "pending": "同表头系列需核"
+    "plans": [
+      {
+        "group": "多宝",
+        "series": "高赔二串",
+        "raw": "001 让负 + 002 平",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 9560,
+        "odds": null,
+        "note": "同帖两张表各有独立往期。002平和002让负的选择不同。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "同表头系列需核"
   }
 }

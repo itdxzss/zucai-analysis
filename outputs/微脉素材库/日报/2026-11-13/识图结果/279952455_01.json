@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "279952455_01",
-    "group": null,
-    "series": null,
+    "group": "重炮",
+    "series": "3.0",
     "path": "原图/2026-11-13/279952455_01.jpg",
     "title": "重炮",
     "post_id": "279952455",
@@ -15,11 +15,60 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "遮挡或金额结构待核"
+  "accepted": [
+    {
+      "group": "重炮",
+      "series": "3.0",
+      "raw": "009 让胜 + 010 胜",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 3040,
+      "odds": null,
+      "note": "奖金3040可读，无投入栏。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "279952455_01",
+      "images": [
+        "279952455_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:14",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "重炮 3.0",
     "today": [
@@ -29,7 +78,50 @@
   },
   "review": {
     "sha256": "ad7b5dbf07a071c1ff496fbcf1443be7eec86574116907c60f94ae0f69f79ecd",
-    "plans": [],
-    "pending": "遮挡或金额结构待核"
-  }
+    "plans": [
+      {
+        "group": "重炮",
+        "series": "3.0",
+        "raw": "009 让胜 + 010 胜",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 3040,
+        "odds": null,
+        "note": "奖金3040可读，无投入栏。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "遮挡或金额结构待核"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
 }

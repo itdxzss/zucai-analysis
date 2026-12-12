@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "279953146_01",
-    "group": null,
-    "series": null,
+    "group": "金蟾献宝",
+    "series": "混合二串",
     "path": "原图/2026-11-13/279953146_01.jpg",
     "title": "金蟾，有才哥",
     "post_id": "279953146",
@@ -15,11 +15,56 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "同名多图需核系列"
+  "accepted": [
+    {
+      "group": "金蟾献宝",
+      "series": "混合二串",
+      "raw": "004 让负 + 007 胜胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4000,
+      "odds": null,
+      "note": "按表头与13日当行登记。图中没有单独的系列名，用玩法区分。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "279953146_01",
+      "images": [
+        "279953146_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "金蟾献宝",
     "today": [
@@ -65,7 +110,46 @@
   },
   "review": {
     "sha256": "147cef579fd6574c2e6ba1f15c39f97639f5c2b840b331613b728bc2aca15d97",
-    "plans": [],
-    "pending": "同名多图需核系列"
+    "plans": [
+      {
+        "group": "金蟾献宝",
+        "series": "混合二串",
+        "raw": "004 让负 + 007 胜胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4000,
+        "odds": null,
+        "note": "按表头与13日当行登记。图中没有单独的系列名，用玩法区分。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "同名多图需核系列"
   }
 }

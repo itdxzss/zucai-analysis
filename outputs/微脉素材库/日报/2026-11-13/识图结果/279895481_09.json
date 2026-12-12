@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "279895481_09",
-    "group": null,
-    "series": null,
+    "group": "雷神",
+    "series": "篮球",
     "path": "原图/2026-11-13/279895481_09.jpg",
     "title": "雷神，小目标",
     "post_id": "279895481",
@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "篮球另核"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "篮球已录",
   "vision": {
     "header": "雷神篮球单关",
     "today": [
@@ -30,6 +28,57 @@
   "review": {
     "sha256": "91051e176855ae2782ec0884a2adca0d43ceeaf66246729a3d22f20831e851a1",
     "plans": [],
-    "pending": "篮球另核"
+    "prior_reason": "篮球另核",
+    "basketball": {
+      "group": "雷神",
+      "series": "篮球",
+      "raw": "305 主胜1-5或6-10",
+      "legs": [
+        {
+          "number": "305",
+          "selection": "主胜1-5或6-10"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000,
+      "odds": null,
+      "note": "按表头与13日当行登记。",
+      "subseries": "单关胜分差",
+      "sport": "篮球"
+    }
+  },
+  "basketball": {
+    "group": "雷神",
+    "series": "篮球",
+    "raw": "305 主胜1-5或6-10",
+    "legs": [
+      {
+        "number": "305",
+        "selection": "主胜1-5或6-10",
+        "mid": 2042741,
+        "score": "95:91",
+        "checked_lines": [],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2000,
+    "odds": null,
+    "note": "按表头与13日当行登记。",
+    "subseries": "单关胜分差",
+    "sport": "篮球",
+    "id": "basket-279895481_09",
+    "image_id": "279895481_09",
+    "images": [
+      "279895481_09"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-13",
+    "published": "2026-11-13 14:33",
+    "first_kickoff": "2026-11-14 03:30",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
   }
 }

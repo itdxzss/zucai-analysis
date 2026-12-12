@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280024067_04",
-    "group": null,
-    "series": null,
+    "group": "小姐姐",
+    "series": "最稳进球数分享",
     "path": "原图/2026-11-13/280024067_04.jpg",
     "title": "小姐姐",
     "post_id": "280024067",
@@ -15,11 +15,52 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "金额区间或系列和日期需核"
+  "accepted": [
+    {
+      "group": "小姐姐",
+      "series": "最稳进球数分享",
+      "raw": "004 3、4球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": null,
+      "odds": null,
+      "note": "标题最稳进球数分享，结合小姐姐单家原帖登记，奖金保留区间。",
+      "shown_amount_text": "1700-2400",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280024067_04",
+      "images": [
+        "280024067_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:23",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "缺少有效赔率或返还金额"
+      ]
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "最稳进球数分享",
     "today": [
@@ -29,7 +70,42 @@
   },
   "review": {
     "sha256": "afb86019f413ff6397db58a6230ff67c4d9d56bfc18a90c1d3b006c7b35bc688",
-    "plans": [],
-    "pending": "金额区间或系列和日期需核"
-  }
+    "plans": [
+      {
+        "group": "小姐姐",
+        "series": "最稳进球数分享",
+        "raw": "004 3、4球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": null,
+        "odds": null,
+        "note": "标题最稳进球数分享，结合小姐姐单家原帖登记，奖金保留区间。",
+        "shown_amount_text": "1700-2400",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "金额区间或系列和日期需核"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ]
 }

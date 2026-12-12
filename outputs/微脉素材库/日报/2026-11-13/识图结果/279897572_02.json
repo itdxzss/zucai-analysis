@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "279897572_02",
-    "group": null,
-    "series": null,
+    "group": "天赋吉运",
+    "series": "2.0",
     "path": "原图/2026-11-13/279897572_02.jpg",
     "title": "老湾吉运",
     "post_id": "279897572",
@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "查票面与公开方案是否重复"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "方案重复",
   "vision": {
     "header": "這飛",
     "today": [],
@@ -27,7 +25,53 @@
   },
   "review": {
     "sha256": "9e2861c3b639fbd3bf4e3c41270cfed80cb3cdc7ebdba34f8918c28f2b0e2601",
-    "plans": [],
-    "pending": "查票面与公开方案是否重复"
-  }
+    "plans": [
+      {
+        "group": "天赋吉运",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "002 2、3球 007 胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 200,
+        "shown_amount": 450,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "已对照表格279897572_06，全部场次、玩法和选项相同。票面200元，图示450元。",
+        "ticket_of": "279897572_06"
+      }
+    ],
+    "prior_reason": "查票面与公开方案是否重复",
+    "ticket_of": "279897572_06"
+  },
+  "reference": "279897572_06"
 }

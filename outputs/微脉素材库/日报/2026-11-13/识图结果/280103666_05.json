@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280103666_05",
-    "group": null,
-    "series": null,
+    "group": "大柒",
+    "series": "三场",
     "path": "原图/2026-11-13/280103666_05.jpg",
     "title": "大柒",
     "post_id": "280103666",
@@ -15,11 +15,68 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "同名多图需核系列"
+  "accepted": [
+    {
+      "group": "大柒",
+      "series": "三场",
+      "raw": "003 让平 + 004 让平 + 006 负",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 400,
+      "shown_amount": 5728,
+      "odds": null,
+      "note": "三场选号分别为003让平、004让平、006负，未把右侧数字当作第四场。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280103666_05",
+      "images": [
+        "280103666_05"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:14",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "大森足球",
     "today": [
@@ -77,7 +134,58 @@
   },
   "review": {
     "sha256": "2377685b4149a63e200955c5fcca74c25485383903e129ad1b771dece731dfa8",
-    "plans": [],
-    "pending": "同名多图需核系列"
+    "plans": [
+      {
+        "group": "大柒",
+        "series": "三场",
+        "raw": "003 让平 + 004 让平 + 006 负",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 400,
+        "shown_amount": 5728,
+        "odds": null,
+        "note": "三场选号分别为003让平、004让平、006负，未把右侧数字当作第四场。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "同名多图需核系列"
   }
 }

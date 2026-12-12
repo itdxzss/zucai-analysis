@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280104937_01",
-    "group": null,
-    "series": null,
+    "group": "队长",
+    "series": "半全场",
     "path": "原图/2026-11-13/280104937_01.jpg",
     "title": "队长",
     "post_id": "280104937",
@@ -15,11 +15,44 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "来源系列需核实"
+  "accepted": [
+    {
+      "group": "队长",
+      "series": "半全场",
+      "raw": "007 胜胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1700,
+      "odds": null,
+      "note": "按表头与13日当行登记。图中没有单独的系列名，用玩法区分。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280104937_01",
+      "images": [
+        "280104937_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "队长足球方案",
     "today": [
@@ -53,7 +86,34 @@
   },
   "review": {
     "sha256": "c8717109e3ce19429bc3d3637abd1222046d08c3ef1bb1603161a0e3af3ef261",
-    "plans": [],
-    "pending": "来源系列需核实"
+    "plans": [
+      {
+        "group": "队长",
+        "series": "半全场",
+        "raw": "007 胜胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1700,
+        "odds": null,
+        "note": "按表头与13日当行登记。图中没有单独的系列名，用玩法区分。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "来源系列需核实"
   }
 }

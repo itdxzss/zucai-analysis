@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280110698_01",
-    "group": null,
-    "series": null,
+    "group": "雷雷",
+    "series": "总进球",
     "path": "原图/2026-11-13/280110698_01.jpg",
     "title": "雷雷",
     "post_id": "280110698",
@@ -15,11 +15,48 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "玩法、过关拆分或金额待查"
+  "accepted": [
+    {
+      "group": "雷雷",
+      "series": "总进球",
+      "raw": "002 1、3球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "1、3球",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1890,
+      "odds": null,
+      "note": "002原写1、3球，未把2球补进来。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280110698_01",
+      "images": [
+        "280110698_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 21:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "雷雷",
     "today": [],
@@ -27,7 +64,38 @@
   },
   "review": {
     "sha256": "a3bce3d42f75db8278073d6c98191b8d5b632a3258f0a5294a44fd6de48aac5f",
-    "plans": [],
-    "pending": "玩法、过关拆分或金额待查"
+    "plans": [
+      {
+        "group": "雷雷",
+        "series": "总进球",
+        "raw": "002 1、3球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "1、3球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1890,
+        "odds": null,
+        "note": "002原写1、3球，未把2球补进来。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "玩法、过关拆分或金额待查"
   }
 }

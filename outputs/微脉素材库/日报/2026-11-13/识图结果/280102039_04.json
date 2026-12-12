@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280102039_04",
-    "group": null,
-    "series": null,
+    "group": "胖哥竞彩",
+    "series": "5.0中赔",
     "path": "原图/2026-11-13/280102039_04.jpg",
     "title": "胖哥，禧悦",
     "post_id": "280102039",
@@ -15,11 +15,59 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "遮挡或金额结构待核"
+  "accepted": [
+    {
+      "group": "胖哥竞彩",
+      "series": "5.0中赔",
+      "raw": "004 让平 + 010 胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4590,
+      "odds": 9.18,
+      "note": "11月13日行有004让平、010胜。图示倍率9.18与奖金4590分别存，未据此推算投入。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280102039_04",
+      "images": [
+        "280102039_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "赔率和投入返还比不符"
+      ]
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "胖哥竞彩5.0中赔",
     "today": [
@@ -29,7 +77,49 @@
   },
   "review": {
     "sha256": "69ea36231acd7c4076e70fc43c8fd4136a8d2de34b02465fedb5547779ca4287",
-    "plans": [],
-    "pending": "遮挡或金额结构待核"
-  }
+    "plans": [
+      {
+        "group": "胖哥竞彩",
+        "series": "5.0中赔",
+        "raw": "004 让平 + 010 胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4590,
+        "odds": 9.18,
+        "note": "11月13日行有004让平、010胜。图示倍率9.18与奖金4590分别存，未据此推算投入。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "遮挡或金额结构待核"
+  },
+  "amount_notes": [
+    "赔率和投入返还比不符"
+  ]
 }

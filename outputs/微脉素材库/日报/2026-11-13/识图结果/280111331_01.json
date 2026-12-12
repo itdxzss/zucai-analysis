@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "多家汇总需与原始发图逐单比对"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "汇总对照",
   "vision": {
     "header": "每日炒底汇总",
     "today": [],
@@ -28,6 +26,882 @@
   "review": {
     "sha256": "3ef9daf2b201a87b100ef9a031290371e5697ee9550843df77189c8e0245c58b",
     "plans": [],
-    "pending": "多家汇总需与原始发图逐单比对"
+    "prior_reason": "多家汇总需与原始发图逐单比对",
+    "summary": [
+      {
+        "name": "红锦鲤",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "包平",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "002 包平"
+      },
+      {
+        "name": "左岸",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "包平",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "008 包平"
+      },
+      {
+        "name": "雷速",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "007 平平/平胜"
+      },
+      {
+        "name": "真爷们",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "负负",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "005 负负"
+      },
+      {
+        "name": "巧媳妇",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "包平",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "003 包平"
+      },
+      {
+        "name": "水花",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "平平/平负",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "008 平平/平负"
+      },
+      {
+        "name": "三冠王",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "包平",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "007 包平"
+      },
+      {
+        "name": "智慧",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "010 胜胜"
+      },
+      {
+        "name": "黑马金融",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "007 平胜/平负"
+      },
+      {
+        "name": "钱隆爷",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "包平",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "006 包平"
+      },
+      {
+        "name": "金麦",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "009 平胜/平负"
+      },
+      {
+        "name": "寒梅",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "006 平胜/平负"
+      },
+      {
+        "name": "如意",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "008 平胜/平负"
+      },
+      {
+        "name": "玩家国度",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "包平",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "003 包平"
+      },
+      {
+        "name": "辉煌",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "包平",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "002 包平"
+      },
+      {
+        "name": "捡漏",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "009 胜胜"
+      },
+      {
+        "name": "天降横财",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "003 平胜/平负"
+      },
+      {
+        "name": "山河",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "010 平胜/平负"
+      },
+      {
+        "name": "布谷鸟",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "002 平胜/平负"
+      },
+      {
+        "name": "财鑫",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "包平",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "003 包平"
+      },
+      {
+        "name": "玉叶",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "010 胜胜"
+      },
+      {
+        "name": "山海画卷",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "包平",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "009 包平"
+      },
+      {
+        "name": "海尔",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "002 平平/平胜"
+      },
+      {
+        "name": "五彩石",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "006 平平/平胜"
+      },
+      {
+        "name": "齐鲁半场王",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "包平",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "008 包平"
+      },
+      {
+        "name": "先知",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "009 胜胜"
+      },
+      {
+        "name": "亮剑",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "平平/平负",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "008 平平/平负"
+      },
+      {
+        "name": "大好山水",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "007 胜胜"
+      },
+      {
+        "name": "任性小小余",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "008 平胜/平负"
+      },
+      {
+        "name": "牛总",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "平平/平负",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "003 平平/平负"
+      },
+      {
+        "name": "京城",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "002 平胜/平负"
+      },
+      {
+        "name": "传奇",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "002 平平/平胜"
+      },
+      {
+        "name": "秦总",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "平平/平负",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "003 平平/平负"
+      },
+      {
+        "name": "红冠",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "010 胜胜"
+      },
+      {
+        "name": "玉指环",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "包平",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "003 包平"
+      },
+      {
+        "name": "金前九",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "009 胜胜"
+      },
+      {
+        "name": "星光",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "003 平胜/平负"
+      },
+      {
+        "name": "盛世",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "010 平胜/平负"
+      },
+      {
+        "name": "本心",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "006 平胜/平负"
+      }
+    ]
+  },
+  "summary_check": {
+    "无同名原单佐证": 26,
+    "同家选号相同": 13
   }
 }

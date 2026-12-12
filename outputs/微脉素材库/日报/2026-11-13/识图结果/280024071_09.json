@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280024071_09",
-    "group": null,
-    "series": null,
+    "group": "大白鲨",
+    "series": "金龙鱼",
     "path": "原图/2026-11-13/280024071_09.jpg",
     "title": "大白鲨，蓝天",
     "post_id": "280024071",
@@ -15,11 +15,60 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "金额区间或系列和日期需核"
+  "accepted": [
+    {
+      "group": "大白鲨",
+      "series": "金龙鱼",
+      "raw": "003 让平 + 010 胜",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 4110,
+      "odds": null,
+      "note": "表头系列金龙鱼可见，挡住尾部数字，保留4110。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280024071_09",
+      "images": [
+        "280024071_09"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:23",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "大白鲨",
     "today": [
@@ -29,7 +78,50 @@
   },
   "review": {
     "sha256": "158e2d8ff596bd6aaf0b2898ade07edd186029b89f896628a359c29d27f30349",
-    "plans": [],
-    "pending": "金额区间或系列和日期需核"
-  }
+    "plans": [
+      {
+        "group": "大白鲨",
+        "series": "金龙鱼",
+        "raw": "003 让平 + 010 胜",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 4110,
+        "odds": null,
+        "note": "表头系列金龙鱼可见，挡住尾部数字，保留4110。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "金额区间或系列和日期需核"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
 }

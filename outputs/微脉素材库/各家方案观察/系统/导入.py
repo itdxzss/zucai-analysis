@@ -168,12 +168,13 @@ def load_current(con):
             con.execute(
                 "INSERT INTO plans"
                 "(id,sale_date,series_id,received,published,evidence,raw,shown_stake,"
-                " shown_amount,printed,note,image_ids)"
-                " VALUES(?,?,?,?,?,?,?,?,?,?,?,?)",
+                " shown_amount,printed,note,image_ids,minimum_hits,shown_amount_text,shown_odds)"
+                " VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                 (p["id"], day, sid, p.get("received"), p.get("published"), p.get("received_evidence"),
                  p.get("raw"), p.get("shown_stake"), p.get("shown_amount"),
                  p.get("printed"), p.get("note"),
-                 ",".join(p.get("images") or [])),
+                 ",".join(p.get("images") or []),p.get("minimum_hits"),
+                 p.get("shown_amount_text"),p.get("odds")),
             )
             con.execute("DELETE FROM legs WHERE plan_id=?", (p["id"],))
             for i, leg in enumerate(p["legs"], 1):
@@ -217,12 +218,33 @@ def load_current(con):
 
 def load_basketball(con):
     import hashlib
-    counts = {"当日收单": 0, "历史自报": 0}
+    counts = {"当日收单": 0, "历史自报": 0, "历史原帖":0}
     for f in sorted((ROOT / "篮球记录").glob("????-??-??.json")):
         d = json.loads(f.read_text())
         batch = d["batch"]
         if batch != f.stem or d["sport"] != "篮球":
             raise ValueError(f"篮球批次日期不符 {f.name}")
+        if d.get("origin")=="历史原帖":
+            matches={m["number"]:m for m in d["matches"]}
+            for r in d["rows"]:
+                im=r["image_id"]
+                team=[matches[l["number"]] for l in r["legs"]]
+                ko=min(m["kickoff"] for m in team)
+                if (r["kind"]!="历史原帖" or r["date"]!=batch or r["series"]!="篮球"
+                    or r["first_kickoff"]!=ko or r["post_elig"]!=("赛前" if r["published"]<ko else "迟到")
+                    or r["images"][0]!=im or any(l["mid"]!=m["mid"] for l,m in zip(r["legs"],team))):
+                    raise ValueError("篮球日期或场次不符 "+r["id"])
+                for seq in r["images"]:
+                    image=d["images"][seq]
+                    arc=con.execute("SELECT source_name,series_name,path,sha256,published FROM images WHERE sale_date=? AND seq=?",(batch,seq)).fetchone()
+                    if (not arc or tuple(arc)[:4]!=(r["group"],r["series"],image["path"],image["sha256"])
+                        or (seq==im and arc[4]!=r["published"])):
+                        raise ValueError("篮球原图不符 "+seq)
+                view=dict(r,matches=team,image_path=d["images"][im]["path"])
+                con.execute("INSERT INTO basketball_records VALUES(?,?,?,?,?,?,?)",
+                     (r["id"],r["kind"],batch,r["series"],batch,im,json.dumps(view,ensure_ascii=False)))
+                counts[r["kind"]]+=1
+            continue
         schedule = d["schedule"]
         raw = (ROOT / schedule["path"]).read_bytes()
         if hashlib.sha256(raw).hexdigest() != schedule["sha256"]:
@@ -329,7 +351,7 @@ def settle_current(con):
 
     n = 0
     rows = con.execute("""
-        SELECT p.id, p.received, p.published, l.seq, l.main_json, l.cover_json, l.match_number,
+        SELECT p.id, p.received, p.published, p.minimum_hits, l.seq, l.main_json, l.cover_json, l.match_number,
                m.mid, m.kickoff, r.state, r.had, r.hhad, r.ttg, r.hafu, r.crs
           FROM plans p
           JOIN legs l ON l.plan_id = p.id
@@ -349,7 +371,7 @@ def settle_current(con):
         markets, basis = dict(official), "官方开奖" if official else ""
         if state == "已开奖" and (not used or not used.issubset(official)):
             state, basis = "缺少玩法", ""
-        d = by_plan.setdefault(row["id"], {"vs": [], "basis": set(), "ko": [],
+        d = by_plan.setdefault(row["id"], {"vs": [], "basis": set(), "ko": [], "minimum":row["minimum_hits"],
                                            "published": row["published"], "received": row["received"]})
         d["vs"].append("待核对" if state == "缺少玩法" else judge_leg(leg, markets, state))
         if basis and state == "已开奖":
@@ -362,7 +384,7 @@ def settle_current(con):
             "INSERT OR REPLACE INTO plan_results"
             "(plan_id,verdict,leg_verdicts,basis,elig,post_elig,first_kickoff,computed_at)"
             " VALUES(?,?,?,?,?,?,?,?)",
-            (pid, judge_plan(d["vs"]), ",".join(d["vs"]), "+".join(sorted(d["basis"])) or None,
+            (pid, judge_plan(d["vs"],d["minimum"]), ",".join(d["vs"]), "+".join(sorted(d["basis"])) or None,
              "历史原帖" if d["published"] else elig_of(d["received"], d["ko"]),
              elig_of(d["published"], d["ko"]) if d["published"] else None,
              min(kos) if kos and len(kos)==len(d["ko"]) else None, stamp))
@@ -388,7 +410,7 @@ def main():
           f"系列 {con.execute('SELECT COUNT(*) FROM series').fetchone()[0]} 个")
     print(f"库文件 {DB}")
     if any(b.values()):
-        print(f"篮球分表：当日收单 {b['当日收单']} 单，历史自报 {b['历史自报']} 行。")
+        print(f"篮球分表：当日收单 {b['当日收单']} 单，历史自报 {b['历史自报']} 行，历史原帖 {b['历史原帖']} 条。")
 
 
 if __name__ == "__main__":

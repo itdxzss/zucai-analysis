@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280018872_06",
-    "group": null,
-    "series": null,
+    "group": "竞胜",
+    "series": "篮球",
     "path": "原图/2026-11-13/280018872_06.jpg",
     "title": "竞胜",
     "post_id": "280018872",
@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "篮球另核"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "篮球已录",
   "vision": {
     "header": "竟胜篮球 | 3.0 | 体茄 北琳",
     "today": [
@@ -30,6 +28,74 @@
   "review": {
     "sha256": "c6a2b750365e33eac281bd44cd6d0a35d523b1efe2eac301d870a13b498b671e",
     "plans": [],
-    "pending": "篮球另核"
+    "prior_reason": "篮球另核",
+    "basketball": {
+      "group": "竞胜",
+      "series": "篮球",
+      "raw": "310 让负+7.5 + 313 大230.5",
+      "legs": [
+        {
+          "number": "310",
+          "selection": "让负+7.5"
+        },
+        {
+          "number": "313",
+          "selection": "大230.5"
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 274,
+      "odds": null,
+      "note": "实票显示310让负主队受让7.5分、313大230.5，金额100，奖金274。",
+      "subseries": "3.0",
+      "sport": "篮球"
+    }
+  },
+  "basketball": {
+    "group": "竞胜",
+    "series": "篮球",
+    "raw": "310 让负+7.5 + 313 大230.5",
+    "legs": [
+      {
+        "number": "310",
+        "selection": "让负+7.5",
+        "mid": 2042746,
+        "score": "117:125",
+        "checked_lines": [
+          7.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "313",
+        "selection": "大230.5",
+        "mid": 2042749,
+        "score": "120:107",
+        "checked_lines": [
+          230.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 100,
+    "shown_amount": 274,
+    "odds": null,
+    "note": "实票显示310让负主队受让7.5分、313大230.5，金额100，奖金274。",
+    "subseries": "3.0",
+    "sport": "篮球",
+    "id": "basket-280018872_06",
+    "image_id": "280018872_06",
+    "images": [
+      "280018872_06",
+      "280018872_07"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-13",
+    "published": "2026-11-13 13:57",
+    "first_kickoff": "2026-11-14 09:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
   }
 }

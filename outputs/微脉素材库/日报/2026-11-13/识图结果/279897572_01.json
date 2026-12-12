@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "279897572_01",
-    "group": null,
-    "series": null,
+    "group": "天赋吉运",
+    "series": "3.0",
     "path": "原图/2026-11-13/279897572_01.jpg",
     "title": "老湾吉运",
     "post_id": "279897572",
@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "查票面与公开方案是否重复"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "方案重复",
   "vision": {
     "header": "小：2注50倍200元",
     "today": [],
@@ -27,7 +25,53 @@
   },
   "review": {
     "sha256": "fdc00f9df19252c2af70fe9b66280ee10f8d6fac2f32a47469bde264d262d008",
-    "plans": [],
-    "pending": "查票面与公开方案是否重复"
-  }
+    "plans": [
+      {
+        "group": "天赋吉运",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "004 3、4球 008 负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 200,
+        "shown_amount": 705.5,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "已对照表格279897572_05，全部场次、玩法和选项相同。票面200元，图示705.5元。",
+        "ticket_of": "279897572_05"
+      }
+    ],
+    "prior_reason": "查票面与公开方案是否重复",
+    "ticket_of": "279897572_05"
+  },
+  "reference": "279897572_05"
 }

@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "279950154_04",
-    "group": null,
-    "series": null,
+    "group": "豫北老弟",
+    "series": "20.0赔率",
     "path": "原图/2026-11-13/279950154_04.jpg",
     "title": "豫北老弟",
     "post_id": "279950154",
@@ -15,11 +15,56 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "多张同表头需核系列"
+  "accepted": [
+    {
+      "group": "豫北老弟",
+      "series": "20.0赔率",
+      "raw": "007 2:1 + 010 让平",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "2:1",
+          "main": [
+            [
+              "CRS",
+              "2:1"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 22000,
+      "odds": null,
+      "note": "日期在下方黄色行，007比分2比1，010让平。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "279950154_04",
+      "images": [
+        "279950154_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 15:48",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "豫北小老弟聊球",
     "today": [],
@@ -27,7 +72,46 @@
   },
   "review": {
     "sha256": "800966ac5798079a7caa8d5329eca592e499ec9dbc0832743b067a7c63bb6626",
-    "plans": [],
-    "pending": "多张同表头需核系列"
+    "plans": [
+      {
+        "group": "豫北老弟",
+        "series": "20.0赔率",
+        "raw": "007 2:1 + 010 让平",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "2:1",
+            "main": [
+              [
+                "CRS",
+                "2:1"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 22000,
+        "odds": null,
+        "note": "日期在下方黄色行，007比分2比1，010让平。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "多张同表头需核系列"
   }
 }

@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280100667_01",
-    "group": null,
-    "series": null,
+    "group": "吉利足球",
+    "series": "3.0",
     "path": "原图/2026-11-13/280100667_01.jpg",
     "title": "吉利，红中联盟",
     "post_id": "280100667",
@@ -15,11 +15,60 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "投入返还不完整或多档奖金"
+  "accepted": [
+    {
+      "group": "吉利足球",
+      "series": "3.0",
+      "raw": "003 负 + 004 3、4球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2990,
+      "odds": null,
+      "note": "放大表头写的是千，按每千元对应2990记录，非实际投入。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280100667_01",
+      "images": [
+        "280100667_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:23",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "吉利足球3.0",
     "today": [
@@ -29,7 +78,50 @@
   },
   "review": {
     "sha256": "8b34bd0b330c222c76a14943fa0aa108e770dfdaee4db579fe5e0b8ab6cf0198",
-    "plans": [],
-    "pending": "投入返还不完整或多档奖金"
+    "plans": [
+      {
+        "group": "吉利足球",
+        "series": "3.0",
+        "raw": "003 负 + 004 3、4球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2990,
+        "odds": null,
+        "note": "放大表头写的是千，按每千元对应2990记录，非实际投入。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "投入返还不完整或多档奖金"
   }
 }

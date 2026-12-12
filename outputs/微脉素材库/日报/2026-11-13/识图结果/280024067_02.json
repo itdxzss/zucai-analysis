@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280024067_02",
-    "group": null,
-    "series": null,
+    "group": "小姐姐",
+    "series": "自购",
     "path": "原图/2026-11-13/280024067_02.jpg",
     "title": "小姐姐",
     "post_id": "280024067",
@@ -15,11 +15,64 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "金额区间或系列和日期需核"
+  "accepted": [
+    {
+      "group": "小姐姐",
+      "series": "自购",
+      "raw": "001 让胜/让平 + 005 让胜",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "让胜/让平",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": null,
+      "odds": null,
+      "note": "001让胜平，即让胜或让平。奖金保留2130至4400。",
+      "shown_amount_text": "2130-4400",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280024067_02",
+      "images": [
+        "280024067_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:23",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "缺少有效赔率或返还金额"
+      ]
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "小姐姐目购",
     "today": [
@@ -29,7 +82,54 @@
   },
   "review": {
     "sha256": "94e86699d58f8e59f1c5cd6aa93cd26992ff1a0483ffd03632ae85d6783d8c5e",
-    "plans": [],
-    "pending": "金额区间或系列和日期需核"
-  }
+    "plans": [
+      {
+        "group": "小姐姐",
+        "series": "自购",
+        "raw": "001 让胜/让平 + 005 让胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "让胜/让平",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": null,
+        "odds": null,
+        "note": "001让胜平，即让胜或让平。奖金保留2130至4400。",
+        "shown_amount_text": "2130-4400",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "金额区间或系列和日期需核"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ]
 }

@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280019668_03",
-    "group": null,
-    "series": null,
+    "group": "热浪",
+    "series": "篮球",
     "path": "原图/2026-11-13/280019668_03.jpg",
     "title": "惊鸿，热浪篮球",
     "post_id": "280019668",
@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "篮球另核"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "篮球已录",
   "vision": {
     "header": "热浪 篮球 | 大小分",
     "today": [
@@ -30,6 +28,73 @@
   "review": {
     "sha256": "e2732b093d7f2ffd4864a31e4b9dabc84ea82351a0d60e1716a847383f995928",
     "plans": [],
-    "pending": "篮球另核"
+    "prior_reason": "篮球另核",
+    "basketball": {
+      "group": "热浪",
+      "series": "篮球",
+      "raw": "301 大189.5 + 302 小172.5",
+      "legs": [
+        {
+          "number": "301",
+          "selection": "大189.5"
+        },
+        {
+          "number": "302",
+          "selection": "小172.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2890,
+      "odds": null,
+      "note": "按表头与13日当行登记。",
+      "subseries": "大小分",
+      "sport": "篮球"
+    }
+  },
+  "basketball": {
+    "group": "热浪",
+    "series": "篮球",
+    "raw": "301 大189.5 + 302 小172.5",
+    "legs": [
+      {
+        "number": "301",
+        "selection": "大189.5",
+        "mid": 2042737,
+        "score": "90:94",
+        "checked_lines": [
+          189.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "302",
+        "selection": "小172.5",
+        "mid": 2042738,
+        "score": "91:103",
+        "checked_lines": [
+          172.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2890,
+    "odds": null,
+    "note": "按表头与13日当行登记。",
+    "subseries": "大小分",
+    "sport": "篮球",
+    "id": "basket-280019668_03",
+    "image_id": "280019668_03",
+    "images": [
+      "280019668_03"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-13",
+    "published": "2026-11-13 14:33",
+    "first_kickoff": "2026-11-13 14:30",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "迟到",
+    "verdict": "未中"
   }
 }

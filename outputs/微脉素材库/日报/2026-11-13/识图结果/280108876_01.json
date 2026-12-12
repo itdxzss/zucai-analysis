@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280108876_01",
-    "group": null,
-    "series": null,
+    "group": "朵朵体育",
+    "series": "半全场",
     "path": "原图/2026-11-13/280108876_01.jpg",
     "title": "朵朵体育，辉哥",
     "post_id": "280108876",
@@ -15,11 +15,48 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "来源系列需核实"
+  "accepted": [
+    {
+      "group": "朵朵体育",
+      "series": "半全场",
+      "raw": "011 平胜/平负",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "平胜/平负",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3000,
+      "odds": null,
+      "note": "按表头与13日当行登记。图中没有单独的系列名，用玩法区分。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280108876_01",
+      "images": [
+        "280108876_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 19:51",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "乐乐飲会",
     "today": [
@@ -29,7 +66,38 @@
   },
   "review": {
     "sha256": "362ddfb458a7e0a5604ccabaa464e8b22ca29bcdfe38cdf4db6fe4d46c950798",
-    "plans": [],
-    "pending": "来源系列需核实"
+    "plans": [
+      {
+        "group": "朵朵体育",
+        "series": "半全场",
+        "raw": "011 平胜/平负",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3000,
+        "odds": null,
+        "note": "按表头与13日当行登记。图中没有单独的系列名，用玩法区分。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "来源系列需核实"
   }
 }

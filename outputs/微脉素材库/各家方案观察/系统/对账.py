@@ -156,7 +156,7 @@ def main():
         db_ids = {p["id"] for p in db_b}
         cmp("篮球", "编号差异", len(db_ids ^ {p["id"] for p in raw_b}), 0)
         cmp("篮球", "误入足球", con.execute("SELECT COUNT(*) FROM basketball_records b INNER JOIN plans p ON b.id=p.id").fetchone()[0], 0)
-        for k in ("历史自报","当日收单"):
+        for k in ("历史自报","当日收单","历史原帖"):
             src = [p for p in raw_b if p["kind"] == k]
             stored = [p for p in db_b if p["kind"] == k]
             cmp("篮球", k, len(stored), len(src))
@@ -166,6 +166,9 @@ def main():
                         for p in doc["rows"] if p["kind"]==k))
                 cmp("篮球", "图报连挂期", sum(p["periods"] for p in stored if p["self_reported"]=="未中"),
                     sum(int(p["result_printed"]) for p in src if str(p["result_printed"]).isdigit()))
+            elif k=="历史原帖":
+                cmp("篮球","图号与赛果",len({(p["id"],p["image_id"],p["raw"],p["verdict"]) for p in stored}
+                    ^ {(p["id"],p["image_id"],p["raw"],p["verdict"]) for p in src}),0)
             else:
                 cmp("篮球", "赛前收单", sum(p["elig"]=="赛前" for p in stored),
                     sum(p["received"]<p["first_kickoff"] for p in src))

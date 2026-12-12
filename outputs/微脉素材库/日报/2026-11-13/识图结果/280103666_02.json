@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280103666_02",
-    "group": null,
-    "series": null,
+    "group": "大柒",
+    "series": "半全场",
     "path": "原图/2026-11-13/280103666_02.jpg",
     "title": "大柒",
     "post_id": "280103666",
@@ -15,11 +15,44 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "同名多图需核系列"
+  "accepted": [
+    {
+      "group": "大柒",
+      "series": "半全场",
+      "raw": "008 负负",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "负负",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2250,
+      "odds": null,
+      "note": "按表头与13日当行登记。图中没有单独的系列名，用玩法区分。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280103666_02",
+      "images": [
+        "280103666_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:14",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "大森足球",
     "today": [
@@ -53,7 +86,34 @@
   },
   "review": {
     "sha256": "d9ce7f72879c213bd8471b24a33a7ab2d37b7b0f1122c97f5aae4a8d69fc2aff",
-    "plans": [],
-    "pending": "同名多图需核系列"
+    "plans": [
+      {
+        "group": "大柒",
+        "series": "半全场",
+        "raw": "008 负负",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "负负",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2250,
+        "odds": null,
+        "note": "按表头与13日当行登记。图中没有单独的系列名，用玩法区分。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "同名多图需核系列"
   }
 }

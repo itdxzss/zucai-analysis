@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "279951399_07",
-    "group": null,
-    "series": null,
+    "group": "星巴克",
+    "series": "篮球",
     "path": "原图/2026-11-13/279951399_07.jpg",
     "title": "彤宝，星巴克",
     "post_id": "279951399",
@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "篮球另核"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "篮球已录",
   "vision": {
     "header": "星巴克篮球（3.0）总金國队",
     "today": [
@@ -30,6 +28,73 @@
   "review": {
     "sha256": "6a4b176921467396a14b57b0e728cfa13ac712c3b8c5ffaa36db0a31052d710e",
     "plans": [],
-    "pending": "篮球另核"
+    "prior_reason": "篮球另核",
+    "basketball": {
+      "group": "星巴克",
+      "series": "篮球",
+      "raw": "308 小235.5 + 309 让胜-1.5",
+      "legs": [
+        {
+          "number": "308",
+          "selection": "小235.5"
+        },
+        {
+          "number": "309",
+          "selection": "让胜-1.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2870,
+      "odds": null,
+      "note": "按表头与13日当行登记。",
+      "subseries": "3.0",
+      "sport": "篮球"
+    }
+  },
+  "basketball": {
+    "group": "星巴克",
+    "series": "篮球",
+    "raw": "308 小235.5 + 309 让胜-1.5",
+    "legs": [
+      {
+        "number": "308",
+        "selection": "小235.5",
+        "mid": 2042744,
+        "score": "142:111",
+        "checked_lines": [
+          235.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "309",
+        "selection": "让胜-1.5",
+        "mid": 2042745,
+        "score": "121:133",
+        "checked_lines": [
+          -1.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2870,
+    "odds": null,
+    "note": "按表头与13日当行登记。",
+    "subseries": "3.0",
+    "sport": "篮球",
+    "id": "basket-279951399_07",
+    "image_id": "279951399_07",
+    "images": [
+      "279951399_07"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-13",
+    "published": "2026-11-13 17:23",
+    "first_kickoff": "2026-11-14 09:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
   }
 }

@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "279948816_02",
-    "group": null,
-    "series": null,
+    "group": "大象",
+    "series": "2.0",
     "path": "原图/2026-11-13/279948816_02.jpg",
     "title": "大象",
     "post_id": "279948816",
@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "须核整页"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "方案重复",
   "vision": {
     "header": "第2611131世 | 兄杉龰刈",
     "today": [],
@@ -27,7 +25,49 @@
   },
   "review": {
     "sha256": "603a03fcb76bc98bf53ce649384c00163f95f8d5428b82743316cfbe23ed6f7c",
-    "plans": [],
-    "pending": "须核整页"
-  }
+    "plans": [
+      {
+        "group": "大象",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "008场负 009场胜",
+        "legs": [
+          {
+            "number": "008",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          },
+          {
+            "number": "009",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 205.5,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "已对照表格279948816_01，全部场次、玩法和选项相同。票面100元，图示205.5元。",
+        "ticket_of": "279948816_01"
+      }
+    ],
+    "prior_reason": "须核整页",
+    "ticket_of": "279948816_01"
+  },
+  "reference": "279948816_01"
 }

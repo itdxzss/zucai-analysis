@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "279948818_03",
-    "group": null,
-    "series": null,
+    "group": "胡子哥",
+    "series": "二串一",
     "path": "原图/2026-11-13/279948818_03.jpg",
     "title": "胡子哥",
     "post_id": "279948818",
@@ -15,11 +15,59 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "缺少明确投入或返还"
+  "accepted": [
+    {
+      "group": "胡子哥",
+      "series": "二串一",
+      "raw": "006 让负 + 009 胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 2.19,
+      "note": "图上2.19是组合赔率，投入和奖金都未写。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "279948818_03",
+      "images": [
+        "279948818_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "2026-08-18 | 003让平让负 004双平 | 2.30 | 胡子哥扫盘",
     "today": [
@@ -29,7 +77,49 @@
   },
   "review": {
     "sha256": "9ea9001791abc503cbe41a85e56f1d3e03ca405d5e5afa6ea28352cdb39c3e90",
-    "plans": [],
-    "pending": "缺少明确投入或返还"
-  }
+    "plans": [
+      {
+        "group": "胡子哥",
+        "series": "二串一",
+        "raw": "006 让负 + 009 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 2.19,
+        "note": "图上2.19是组合赔率，投入和奖金都未写。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "缺少明确投入或返还"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
 }

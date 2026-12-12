@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280100671_04",
-    "group": null,
-    "series": null,
+    "group": "财鑫",
+    "series": "半场",
     "path": "原图/2026-11-13/280100671_04.jpg",
     "title": "阿里山，财鑫，豫西北",
     "post_id": "280100671",
@@ -15,11 +15,53 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "投入返还不完整或多档奖金"
+  "accepted": [
+    {
+      "group": "财鑫",
+      "series": "半场",
+      "raw": "003 平平、平胜、平负，另列平负4000",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "平平/平胜/平负",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1920,
+      "odds": null,
+      "note": "003主栏平平、平胜、平负，投入1000，奖金1920。右侧另列平负4000，属于主栏内的单选提示，未叠加奖金或多记一期。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "alternate_quote": "003 平负 4000",
+      "id": "280100671_04",
+      "images": [
+        "280100671_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:23",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "V伟哥体彩 | 财鑫半场致月",
     "today": [
@@ -29,7 +71,43 @@
   },
   "review": {
     "sha256": "510585de3f90e520bd8213f30c288f53f1361263501ff79ae52055289a635cc0",
-    "plans": [],
-    "pending": "投入返还不完整或多档奖金"
+    "plans": [
+      {
+        "group": "财鑫",
+        "series": "半场",
+        "raw": "003 平平、平胜、平负，另列平负4000",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "平平/平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1920,
+        "odds": null,
+        "note": "003主栏平平、平胜、平负，投入1000，奖金1920。右侧另列平负4000，属于主栏内的单选提示，未叠加奖金或多记一期。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": [],
+        "alternate_quote": "003 平负 4000"
+      }
+    ],
+    "prior_reason": "投入返还不完整或多档奖金"
   }
 }

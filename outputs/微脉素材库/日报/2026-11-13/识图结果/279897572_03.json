@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "279897572_03",
-    "group": null,
-    "series": null,
+    "group": "天赋吉运",
+    "series": "10.0",
     "path": "原图/2026-11-13/279897572_03.jpg",
     "title": "老湾吉运",
     "post_id": "279897572",
@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "查票面与公开方案是否重复"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "方案重复",
   "vision": {
     "header": "体彩",
     "today": [],
@@ -27,7 +25,49 @@
   },
   "review": {
     "sha256": "37001767dd3b512e556a0ab3707cc8802fdbe226cdd252ddded40fa6ec95bbd2",
-    "plans": [],
-    "pending": "查票面与公开方案是否重复"
-  }
+    "plans": [
+      {
+        "group": "天赋吉运",
+        "series": "10.0",
+        "sport": "足球",
+        "raw": "003 让平 009 让平",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 1037.5,
+        "odds": null,
+        "printed": null,
+        "unclear": [],
+        "note": "已对照表格279897572_04，全部场次、玩法和选项相同。票面100元，图示1037.5元。",
+        "ticket_of": "279897572_04"
+      }
+    ],
+    "prior_reason": "查票面与公开方案是否重复",
+    "ticket_of": "279897572_04"
+  },
+  "reference": "279897572_04"
 }

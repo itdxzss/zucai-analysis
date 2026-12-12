@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280108876_02",
-    "group": null,
-    "series": null,
+    "group": "朵朵体育",
+    "series": "足球合单",
     "path": "原图/2026-11-13/280108876_02.jpg",
     "title": "朵朵体育，辉哥",
     "post_id": "280108876",
@@ -15,11 +15,60 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "来源系列需核实"
+  "accepted": [
+    {
+      "group": "朵朵体育",
+      "series": "足球合单",
+      "raw": "002 平 + 009 让平/让负",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "让平/让负",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 45200,
+      "odds": null,
+      "note": "按表头与13日当行登记。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280108876_02",
+      "images": [
+        "280108876_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 19:51",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "余乐你管",
     "today": [
@@ -29,7 +78,50 @@
   },
   "review": {
     "sha256": "4c899b0122a4c8f32e92f38a420bfd52dfca7666fb8a42aee34df7fe0cf27de8",
-    "plans": [],
-    "pending": "来源系列需核实"
+    "plans": [
+      {
+        "group": "朵朵体育",
+        "series": "足球合单",
+        "raw": "002 平 + 009 让平/让负",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "让平/让负",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 45200,
+        "odds": null,
+        "note": "按表头与13日当行登记。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "来源系列需核实"
   }
 }

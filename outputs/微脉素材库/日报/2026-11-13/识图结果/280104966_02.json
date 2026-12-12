@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280104966_02",
-    "group": null,
-    "series": null,
+    "group": "江湖",
+    "series": "足球",
     "path": "原图/2026-11-13/280104966_02.jpg",
     "title": "江湖",
     "post_id": "280104966",
@@ -15,11 +15,60 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "下注金额或图上场号需核"
+  "accepted": [
+    {
+      "group": "江湖",
+      "series": "足球",
+      "raw": "004 2-4球 + 002 让负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "2、4球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3020,
+      "odds": null,
+      "note": "004的2-4球搭002让负，按图内枚举方式登记。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280104966_02",
+      "images": [
+        "280104966_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "日期 | 方案 | 找入 | 收入 | 结果",
     "today": [
@@ -29,7 +78,50 @@
   },
   "review": {
     "sha256": "d36e5ffe4796c57cf777a023eec5deb7092d54da6ef8a2ed7adac49ca2dd50dd",
-    "plans": [],
-    "pending": "下注金额或图上场号需核"
+    "plans": [
+      {
+        "group": "江湖",
+        "series": "足球",
+        "raw": "004 2-4球 + 002 让负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "2、4球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3020,
+        "odds": null,
+        "note": "004的2-4球搭002让负，按图内枚举方式登记。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "下注金额或图上场号需核"
   }
 }

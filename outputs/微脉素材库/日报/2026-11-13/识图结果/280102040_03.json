@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280102040_03",
-    "group": null,
-    "series": null,
+    "group": "毒液",
+    "series": "总进球",
     "path": "原图/2026-11-13/280102040_03.jpg",
     "title": "毒液",
     "post_id": "280102040",
@@ -15,11 +15,56 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "遮挡或金额结构待核"
+  "accepted": [
+    {
+      "group": "毒液",
+      "series": "总进球",
+      "raw": "003 1、2球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "1、2球",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null,
+          "option_odds": {
+            "1球": 4.3,
+            "2球": 3.2
+          }
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": null,
+      "note": "003只列1球4.30、2球3.20，未写投入和总奖金。标记在说明处。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280102040_03",
+      "images": [
+        "280102040_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "< | 方案确认",
     "today": [],
@@ -27,7 +72,46 @@
   },
   "review": {
     "sha256": "e35ef7748869066ab4bdf10c7be74fb4f91fd94601c22b688f039df186297b5b",
-    "plans": [],
-    "pending": "遮挡或金额结构待核"
-  }
+    "plans": [
+      {
+        "group": "毒液",
+        "series": "总进球",
+        "raw": "003 1、2球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "1、2球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null,
+            "option_odds": {
+              "1球": 4.3,
+              "2球": 3.2
+            }
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": null,
+        "note": "003只列1球4.30、2球3.20，未写投入和总奖金。标记在说明处。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "遮挡或金额结构待核"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
 }

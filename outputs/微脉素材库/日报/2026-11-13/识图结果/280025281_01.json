@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280025281_01",
-    "group": null,
-    "series": null,
+    "group": "浩哥",
+    "series": "自购",
     "path": "原图/2026-11-13/280025281_01.jpg",
     "title": "浩哥",
     "post_id": "280025281",
@@ -15,11 +15,60 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "下注金额或图上场号需核"
+  "accepted": [
+    {
+      "group": "浩哥",
+      "series": "自购",
+      "raw": "005 负 + 002 1、2球",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "1、2球",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 20000,
+      "odds": null,
+      "note": "长图末端11月13日为005负加002的1、2球。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280025281_01",
+      "images": [
+        "280025281_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "浩哥自购",
     "today": [],
@@ -27,7 +76,50 @@
   },
   "review": {
     "sha256": "a66eaac5e1a3c90fefca4e596f403d5555121003f8e52188bae96c2ae56064cb",
-    "plans": [],
-    "pending": "下注金额或图上场号需核"
+    "plans": [
+      {
+        "group": "浩哥",
+        "series": "自购",
+        "raw": "005 负 + 002 1、2球",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "1、2球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 20000,
+        "odds": null,
+        "note": "长图末端11月13日为005负加002的1、2球。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "下注金额或图上场号需核"
   }
 }

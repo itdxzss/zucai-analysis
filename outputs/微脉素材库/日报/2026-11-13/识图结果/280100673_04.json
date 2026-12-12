@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280100673_04",
-    "group": null,
-    "series": null,
+    "group": "定海神针",
+    "series": "半全场",
     "path": "原图/2026-11-13/280100673_04.jpg",
     "title": "定海神针",
     "post_id": "280100673",
@@ -15,11 +15,64 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "双平或单半场玩法需核"
+  "accepted": [
+    {
+      "group": "定海神针",
+      "series": "半全场",
+      "raw": "006 上半场平 + 004 胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "平平/平胜/平负",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1900,
+      "odds": null,
+      "note": "006上半场平，等同半全场平平、平胜、平负，另搭004胜。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280100673_04",
+      "images": [
+        "280100673_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:23",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "定嗨神钰 半金场",
     "today": [
@@ -29,7 +82,54 @@
   },
   "review": {
     "sha256": "0c24442de8a0ca81f2a1a23a35d3ad1db6a1eac1a913d989af38d3590bb15743",
-    "plans": [],
-    "pending": "双平或单半场玩法需核"
+    "plans": [
+      {
+        "group": "定海神针",
+        "series": "半全场",
+        "raw": "006 上半场平 + 004 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平平/平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1900,
+        "odds": null,
+        "note": "006上半场平，等同半全场平平、平胜、平负，另搭004胜。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "双平或单半场玩法需核"
   }
 }

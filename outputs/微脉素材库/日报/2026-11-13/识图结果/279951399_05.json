@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "279951399_05",
-    "group": null,
-    "series": null,
+    "group": "彤宝",
+    "series": "篮球",
     "path": "原图/2026-11-13/279951399_05.jpg",
     "title": "彤宝，星巴克",
     "post_id": "279951399",
@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "篮球另核"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "篮球已录",
   "vision": {
     "header": "彤宝",
     "today": [
@@ -30,6 +28,59 @@
   "review": {
     "sha256": "2583c4b3fad5e821ca275d1850920aebc02c182ac04ae5b513e175fb417076fb",
     "plans": [],
-    "pending": "篮球另核"
+    "prior_reason": "篮球另核",
+    "basketball": {
+      "group": "彤宝",
+      "series": "篮球",
+      "raw": "312 大220.5",
+      "legs": [
+        {
+          "number": "312",
+          "selection": "大220.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1660,
+      "odds": null,
+      "note": "按表头与13日当行登记。",
+      "subseries": "单关",
+      "sport": "篮球"
+    }
+  },
+  "basketball": {
+    "group": "彤宝",
+    "series": "篮球",
+    "raw": "312 大220.5",
+    "legs": [
+      {
+        "number": "312",
+        "selection": "大220.5",
+        "mid": 2042748,
+        "score": "85:123",
+        "checked_lines": [
+          220.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 1660,
+    "odds": null,
+    "note": "按表头与13日当行登记。",
+    "subseries": "单关",
+    "sport": "篮球",
+    "id": "basket-279951399_05",
+    "image_id": "279951399_05",
+    "images": [
+      "279951399_05"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-13",
+    "published": "2026-11-13 17:23",
+    "first_kickoff": "2026-11-14 10:30",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
   }
 }

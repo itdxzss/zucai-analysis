@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "双平或金额和遮挡需核"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "扫盘留档",
   "vision": {
     "header": "课代表11.12赛事分析",
     "today": [],
@@ -28,6 +26,19 @@
   "review": {
     "sha256": "3c471d68ee887bb46756baa0fb0f4459878af7cb9e73e9bcc2e7887fbe5f6520",
     "plans": [],
-    "pending": "双平或金额和遮挡需核"
+    "prior_reason": "双平或金额和遮挡需核",
+    "sweep": {
+      "group": "课代表",
+      "sport": "足球",
+      "items": {
+        "002": "双平博平",
+        "003": "负博让平",
+        "004": "胜胜博让胜",
+        "006": "让负博平",
+        "008": "双平博平",
+        "009": "让平负"
+      },
+      "note": "只取13日分场方向，表中未指定组成一张串关票。"
+    }
   }
 }

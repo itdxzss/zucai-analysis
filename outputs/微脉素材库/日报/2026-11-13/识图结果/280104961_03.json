@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280104961_03",
-    "group": null,
-    "series": null,
+    "group": "阳光里",
+    "series": "让球二串",
     "path": "原图/2026-11-13/280104961_03.jpg",
     "title": "阳光里",
     "post_id": "280104961",
@@ -15,11 +15,56 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "同表头系列需核"
+  "accepted": [
+    {
+      "group": "阳光里",
+      "series": "让球二串",
+      "raw": "005 让胜 + 006 让负",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2940,
+      "odds": null,
+      "note": "按表头与13日当行登记。图中没有单独的系列名，用玩法区分。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280104961_03",
+      "images": [
+        "280104961_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "UUUU",
     "today": [
@@ -65,7 +110,46 @@
   },
   "review": {
     "sha256": "eef431b253eb5cb4ccd1dbea812e0b5cb56f1831d0e49847e2524b6e1e5f57e9",
-    "plans": [],
-    "pending": "同表头系列需核"
+    "plans": [
+      {
+        "group": "阳光里",
+        "series": "让球二串",
+        "raw": "005 让胜 + 006 让负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2940,
+        "odds": null,
+        "note": "按表头与13日当行登记。图中没有单独的系列名，用玩法区分。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "同表头系列需核"
   }
 }

@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "279948818_02",
-    "group": null,
-    "series": null,
+    "group": "胡子哥",
+    "series": "单场",
     "path": "原图/2026-11-13/279948818_02.jpg",
     "title": "胡子哥",
     "post_id": "279948818",
@@ -15,11 +15,48 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "缺少明确投入或返还"
+  "accepted": [
+    {
+      "group": "胡子哥",
+      "series": "单场",
+      "raw": "009 胜",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": null,
+      "note": "5009荷兰主胜，表格没有投入和返还栏。单场另有明示，扫盘中的同场方向不重算。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "279948818_02",
+      "images": [
+        "279948818_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "2026-09-04 | 5004 利雅青年 主负 | 胡子哥扫盘",
     "today": [
@@ -29,7 +66,38 @@
   },
   "review": {
     "sha256": "b5768313886bb416a6387fc2e0d0d70d0b6a4e10beb6d27132d8800ca7287c77",
-    "plans": [],
-    "pending": "缺少明确投入或返还"
-  }
+    "plans": [
+      {
+        "group": "胡子哥",
+        "series": "单场",
+        "raw": "009 胜",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": null,
+        "note": "5009荷兰主胜，表格没有投入和返还栏。单场另有明示，扫盘中的同场方向不重算。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "缺少明确投入或返还"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
 }

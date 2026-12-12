@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "279895481_05",
-    "group": null,
-    "series": null,
+    "group": "雷神",
+    "series": "二串一",
     "path": "原图/2026-11-13/279895481_05.jpg",
     "title": "雷神，小目标",
     "post_id": "279895481",
@@ -15,11 +15,60 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "标题或系列被遮挡"
+  "accepted": [
+    {
+      "group": "雷神",
+      "series": "二串一",
+      "raw": "007 让胜 + 009 2、3球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 200,
+      "shown_amount": 702,
+      "odds": null,
+      "note": "国旗挡住系列数字和旧行，13日让胜、二三球完整，按图示玩法归类。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "279895481_05",
+      "images": [
+        "279895481_05"
+      ],
+      "received": null,
+      "published": "2026-11-13 14:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "雷神",
     "today": [
@@ -29,7 +78,50 @@
   },
   "review": {
     "sha256": "13ae971009b73998df84db44252f65e4b66e64949025d1f198f055131e103692",
-    "plans": [],
-    "pending": "标题或系列被遮挡"
+    "plans": [
+      {
+        "group": "雷神",
+        "series": "二串一",
+        "raw": "007 让胜 + 009 2、3球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 200,
+        "shown_amount": 702,
+        "odds": null,
+        "note": "国旗挡住系列数字和旧行，13日让胜、二三球完整，按图示玩法归类。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "标题或系列被遮挡"
   }
 }

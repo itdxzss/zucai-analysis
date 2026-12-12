@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "279948823_03",
-    "group": null,
-    "series": null,
+    "group": "人工智能",
+    "series": "比分攻防",
     "path": "原图/2026-11-13/279948823_03.jpg",
     "title": "皇冠，人工智能",
     "post_id": "279948823",
@@ -15,11 +15,63 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "组合投注或金额需复核"
+  "accepted": [
+    {
+      "group": "人工智能",
+      "series": "比分攻防",
+      "raw": "008 0:0/0:1/1:1 防0:2",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "0:0/0:1/1:1 防0:2",
+          "main": [
+            [
+              "CRS",
+              "0:0"
+            ],
+            [
+              "CRS",
+              "0:1"
+            ],
+            [
+              "CRS",
+              "1:1"
+            ]
+          ],
+          "cover": [
+            [
+              "CRS",
+              "0:2"
+            ]
+          ],
+          "odds": null,
+          "cover_text": "0:2"
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": null,
+      "note": "008主选0比0、0比1、1比1，防0比2。表头写SP值2000，未写本金。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "shown_amount_text": "SP值栏2000",
+      "id": "279948823_03",
+      "images": [
+        "279948823_03"
+      ],
+      "received": null,
+      "published": "2026-11-13 13:57",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "人工智能",
     "today": [
@@ -29,7 +81,53 @@
   },
   "review": {
     "sha256": "29b3aa53a00fa7199614de751e7d58dbe8c73b524b709e3a9dd863fd291d788c",
-    "plans": [],
-    "pending": "组合投注或金额需复核"
-  }
+    "plans": [
+      {
+        "group": "人工智能",
+        "series": "比分攻防",
+        "raw": "008 0:0/0:1/1:1 防0:2",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "0:0/0:1/1:1 防0:2",
+            "main": [
+              [
+                "CRS",
+                "0:0"
+              ],
+              [
+                "CRS",
+                "0:1"
+              ],
+              [
+                "CRS",
+                "1:1"
+              ]
+            ],
+            "cover": [
+              [
+                "CRS",
+                "0:2"
+              ]
+            ],
+            "odds": null,
+            "cover_text": "0:2"
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": null,
+        "note": "008主选0比0、0比1、1比1，防0比2。表头写SP值2000，未写本金。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": [],
+        "shown_amount_text": "SP值栏2000"
+      }
+    ],
+    "prior_reason": "组合投注或金额需复核"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
 }

@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280022656_07",
-    "group": null,
-    "series": null,
+    "group": "牛总",
+    "series": "二串一",
     "path": "原图/2026-11-13/280022656_07.jpg",
     "title": "牛总系列",
     "post_id": "280022656",
@@ -15,11 +15,56 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "同表头系列待核"
+  "accepted": [
+    {
+      "group": "牛总",
+      "series": "二串一",
+      "raw": "006 胜 + 008 负",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3350,
+      "odds": null,
+      "note": "按表头与13日当行登记。图中没有单独的系列名，用玩法区分。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280022656_07",
+      "images": [
+        "280022656_07"
+      ],
+      "received": null,
+      "published": "2026-11-13 16:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "不总",
     "today": [
@@ -65,7 +110,46 @@
   },
   "review": {
     "sha256": "f747b32ed03b247e94e70c85d4085700c9aa1f81a3c0e428581bf0998d86a0fc",
-    "plans": [],
-    "pending": "同表头系列待核"
+    "plans": [
+      {
+        "group": "牛总",
+        "series": "二串一",
+        "raw": "006 胜 + 008 负",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3350,
+        "odds": null,
+        "note": "按表头与13日当行登记。图中没有单独的系列名，用玩法区分。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "同表头系列待核"
   }
 }

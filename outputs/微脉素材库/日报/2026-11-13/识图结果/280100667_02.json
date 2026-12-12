@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280100667_02",
-    "group": null,
-    "series": null,
+    "group": "红中联盟",
+    "series": "平局搭进球",
     "path": "原图/2026-11-13/280100667_02.jpg",
     "title": "吉利，红中联盟",
     "post_id": "280100667",
@@ -15,11 +15,64 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "投入返还不完整或多档奖金"
+  "accepted": [
+    {
+      "group": "红中联盟",
+      "series": "平局搭进球",
+      "raw": "002 平 + 003 2、3球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": null,
+      "odds": null,
+      "note": "百元对应461至504，003选2球或3球。两档不拆成两单。",
+      "shown_amount_text": "461-504",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280100667_02",
+      "images": [
+        "280100667_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:23",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "缺少有效赔率或返还金额"
+      ]
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "日期 | 分析 | 百 | 结果",
     "today": [
@@ -29,7 +82,54 @@
   },
   "review": {
     "sha256": "69903a01d05ac4d636f5a11cb43f6d5d88cd298e0cb660a934c550ab0e651f1c",
-    "plans": [],
-    "pending": "投入返还不完整或多档奖金"
-  }
+    "plans": [
+      {
+        "group": "红中联盟",
+        "series": "平局搭进球",
+        "raw": "002 平 + 003 2、3球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": null,
+        "odds": null,
+        "note": "百元对应461至504，003选2球或3球。两档不拆成两单。",
+        "shown_amount_text": "461-504",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "投入返还不完整或多档奖金"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ]
 }

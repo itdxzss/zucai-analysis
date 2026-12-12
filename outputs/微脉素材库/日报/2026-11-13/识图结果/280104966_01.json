@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280104966_01",
-    "group": null,
-    "series": null,
+    "group": "江湖",
+    "series": "总球数",
     "path": "原图/2026-11-13/280104966_01.jpg",
     "title": "江湖",
     "post_id": "280104966",
@@ -15,11 +15,48 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "下注金额或图上场号需核"
+  "accepted": [
+    {
+      "group": "江湖",
+      "series": "总球数",
+      "raw": "004 2-4球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "2、4球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2060,
+      "odds": null,
+      "note": "004原写2-4球。原表连续三个选择会写4-5-6，因此按2球或4球记。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280104966_01",
+      "images": [
+        "280104966_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "日期 | 方案 | 投入 | 收入 | 单博 | 结果",
     "today": [
@@ -29,7 +66,38 @@
   },
   "review": {
     "sha256": "afd09251fe91d7afbd2bd6feb38d01220e5beb8d62ce9ec2da23ac83cc91c2ca",
-    "plans": [],
-    "pending": "下注金额或图上场号需核"
+    "plans": [
+      {
+        "group": "江湖",
+        "series": "总球数",
+        "raw": "004 2-4球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "2、4球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2060,
+        "odds": null,
+        "note": "004原写2-4球。原表连续三个选择会写4-5-6，因此按2球或4球记。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "下注金额或图上场号需核"
   }
 }

@@ -59,12 +59,29 @@
       "note": "逐张核对原图，选号统一为三位场号。保留本机识出的当日行供对照。",
       "id": "279897572_06",
       "images": [
-        "279897572_06"
+        "279897572_06",
+        "279897572_02"
       ],
       "received": null,
       "published": "2026-11-13 15:48",
       "received_evidence": "微脉原帖时间，历史补采",
-      "collection": "历史原帖"
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "279897572_06",
+          "published": "2026-11-13 15:48",
+          "shown_stake": 1000,
+          "shown_amount": 2250,
+          "odds": null
+        },
+        {
+          "id": "279897572_02",
+          "published": "2026-11-13 15:48",
+          "shown_stake": 200,
+          "shown_amount": 450,
+          "odds": null
+        }
+      ]
     }
   ],
   "issues": [],

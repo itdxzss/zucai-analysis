@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280100671_01",
-    "group": null,
-    "series": null,
+    "group": "阿里山",
+    "series": "进球数",
     "path": "原图/2026-11-13/280100671_01.jpg",
     "title": "阿里山，财鑫，豫西北",
     "post_id": "280100671",
@@ -15,11 +15,49 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "投入返还不完整或多档奖金"
+  "accepted": [
+    {
+      "group": "阿里山",
+      "series": "进球数",
+      "raw": "003 2、3球，看好2球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 330,
+      "odds": null,
+      "note": "双选2球和3球，偏好2球。330是百元报价，偏好不另算一单。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "preferred": "2球",
+      "id": "280100671_01",
+      "images": [
+        "280100671_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:23",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "阿里山体彩 | 阿里山进球娄",
     "today": [],
@@ -27,7 +65,39 @@
   },
   "review": {
     "sha256": "ba3a48098b55e1129a75b0a6aba4308ac558352295a5ec3ed52f1777875c1a9e",
-    "plans": [],
-    "pending": "投入返还不完整或多档奖金"
+    "plans": [
+      {
+        "group": "阿里山",
+        "series": "进球数",
+        "raw": "003 2、3球，看好2球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 330,
+        "odds": null,
+        "note": "双选2球和3球，偏好2球。330是百元报价，偏好不另算一单。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": [],
+        "preferred": "2球"
+      }
+    ],
+    "prior_reason": "投入返还不完整或多档奖金"
   }
 }

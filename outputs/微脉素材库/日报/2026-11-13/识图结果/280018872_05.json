@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280018872_05",
-    "group": null,
-    "series": null,
+    "group": "竞胜",
+    "series": "篮球",
     "path": "原图/2026-11-13/280018872_05.jpg",
     "title": "竞胜",
     "post_id": "280018872",
@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "篮球另核"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "篮球重复",
   "vision": {
     "header": "体花 北城",
     "today": [],
@@ -28,6 +26,25 @@
   "review": {
     "sha256": "aef66fe1004e598e4d5461fb5bba87abeacef5c9f94c570a29f8dafca830bf0d",
     "plans": [],
-    "pending": "篮球另核"
-  }
+    "prior_reason": "篮球另核",
+    "basketball": {
+      "group": "竞胜",
+      "series": "篮球",
+      "raw": "312 小220.5",
+      "legs": [
+        {
+          "number": "312",
+          "selection": "小220.5"
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 170,
+      "odds": null,
+      "note": "实票与280018872_04的场次、选择和分值相同，仅留一次。",
+      "subseries": "单关",
+      "sport": "篮球"
+    },
+    "ticket_of": "280018872_04"
+  },
+  "reference": "280018872_04"
 }

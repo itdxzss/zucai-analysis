@@ -192,16 +192,27 @@ def project(day,files,prior):
         decision=annotated.get(h)
         if decision and decision.get('same_image_content'):
             first=decision['same_image_content']
-            if first not in records or first==k or decision['plans'] or fixed[first]['plans']:
+            if first not in records or first==k or decision['plans']:
                 raise ValueError('换图回指不符 '+k)
-            record.update(status='待核底图重发',reference=first,review=decision)
+            original=records[first]['image']
+            im.update(group=original['group'],series=original['series'])
+            for p in plans:
+                if first in p['images']:p['images'].append(k)
+            record.update(status='同内容重发',reference=first,review=decision)
             continue
         if decision:
             im['confirmed']=True
             record['review']=decision
             choices=decision['plans']
+            if decision.get('basketball'):
+                if choices:raise ValueError('混合项目需逐项登记')
+                im.update(group=decision['basketball']['group'],series='篮球')
+                continue
             if not choices and decision.get('no_plan_reason'):
-                record.update(status='无当日足球单')
+                record.update(status='无当日方案')
+                continue
+            if not choices and (decision.get('sweep') or decision.get('summary')):
+                record.update(status='扫盘留档' if decision.get('sweep') else '汇总对照')
                 continue
             reasons=[] if choices else [decision.get('pending') or '未给出复核结论']
         else:
@@ -278,6 +289,8 @@ def project(day,files,prior):
                 series=ref['series'],group=ref['group'],plan=v['previous_raw'],amount=v['shown_amount'],
                 result_printed=v['printed'],sweep_grade=v.get('self_grade')))
     check_doc(doc,set())
+    import 篮球
+    篮球.archive(doc,records)
     return doc,records,known,prior_series
 
 def report_results(doc,folder,known,prior_series):
@@ -298,8 +311,8 @@ def report_results(doc,folder,known,prior_series):
                               *(key+'='+str(m[key.lower()] or '待核') for key in opts)]))
         kind='新增家' if p['group'] not in known else ('续记' if (p['group'],p['series']) in prior_series else '新增系列')
         rows.append([p['group'],p['series'],kind,p['published'],x['first_kickoff'],p['raw'],p['shown_stake'],
-            p['shown_amount'],' / '.join(checks),x['verdict'],x['basis'],x['elig'],x['post_elig'],','.join(p['images'])])
-    write_csv(folder/'逐单核对.csv',['家','系列','登记','原帖时间','首场开球','原文','投入','图示金额','体彩逐腿开奖','整单','依据','来源','发布时效','关联图号'],rows)
+            p.get('shown_amount_text') or p['shown_amount'],' / '.join(checks),x['verdict'],x['basis'],x['elig'],x['post_elig'],','.join(p['images']),p.get('odds'),p.get('note')])
+    write_csv(folder/'逐单核对.csv',['家','系列','登记','原帖时间','首场开球','原文','投入','图示金额','体彩逐腿开奖','整单','依据','来源','发布时效','关联图号','图示赔率','核图说明'],rows)
     print('按原帖时间回看',data['total']['archive'],'实测已判',data['total']['decided'],flush=True)
 
 def run(day,prepare=False,online=False):
@@ -321,6 +334,8 @@ def run(day,prepare=False,online=False):
         prev=read(dest)
         if prev.get('origin')!=doc['origin']:raise ValueError('已有独立收单资料，请合并复核')
         if prev!=doc:dump(LOCAL/'收单版本'/day/(checksum(dest)+'.json'),prev)
+    import 逐图复核
+    ball=逐图复核.report(doc,records,folder,write_csv)
     pending=[]; audit=[]
     for k,r in records.items():
         v=r.get('vision',{})
@@ -340,16 +355,18 @@ def run(day,prepare=False,online=False):
         curr=r['image']
         dup.append([orig['id'],orig['published'],orig['title'],k,curr['published'],curr['title'],
                     r['status'],orig.get('group'),orig.get('series'),
-                    ' / '.join(p['raw'] for p in records[orig['id']]['accepted']),
+                    ' / '.join(p['raw'] for p in records[orig['id']]['accepted']) or
+                    records[orig['id']].get('basketball',{}).get('raw') or
+                    records[orig['id']].get('review',{}).get('sweep',{}).get('group',''),
                     '是' if orig['sha256']==curr['sha256'] else '否'])
     write_csv(folder/'重发核对.csv',['首图','首次发帖','首帖标题','重发图','重发时间','重发标题','识别','家','系列','选号','同一文件'],dup)
     dump(dest,doc)
     official([day],online)
     update()
     report_results(doc,folder,known,prior_series)
-    forwarded=sum(r['status'] in ('原图重复','方案重复','待核底图重发','旧图重发') for r in records.values())
-    text=(f"{day}　{len({r['帖子编号'] for r in rows})} 帖，{len(files)} 张图，已核入库 {len(doc['plans'])} 单，"
-          f"重复图 {forwarded} 张，待人工 {len(pending)} 张图（单数待拆），历史补采单列。\n")
+    forwarded=sum(isinstance(r.get('reference'),str) for r in records.values())
+    text=(f"{day}　{len({r['帖子编号'] for r in rows})} 帖，{len(files)} 张图，足球 {len(doc['plans'])} 单，篮球已核 {ball} 单，"
+          f"重复图 {forwarded} 张，待核 {len(pending)} 张（各一单，未计入），历史补采单列。\n")
     save(folder/'每日小结.md',text.encode())
     print(text)
 

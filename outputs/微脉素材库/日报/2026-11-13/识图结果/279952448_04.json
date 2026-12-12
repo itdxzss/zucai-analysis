@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "279952448_04",
-    "group": null,
-    "series": null,
+    "group": "武杰",
+    "series": "十拿九稳",
     "path": "原图/2026-11-13/279952448_04.jpg",
     "title": "武杰",
     "post_id": "279952448",
@@ -15,11 +15,56 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "发帖为武杰但图片品牌不同需核主防和归属"
+  "accepted": [
+    {
+      "group": "武杰",
+      "series": "十拿九稳",
+      "raw": "007 胜 + 010 胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1650,
+      "odds": null,
+      "note": "原帖武杰，图上只写十拿九稳，以原帖归档。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "279952448_04",
+      "images": [
+        "279952448_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:14",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "光拿九煮",
     "today": [
@@ -29,7 +74,46 @@
   },
   "review": {
     "sha256": "994c3343f2ac9588177975c01bf398d02c9b71d4bbd0ad9e10051bf2495f30bb",
-    "plans": [],
-    "pending": "发帖为武杰但图片品牌不同需核主防和归属"
+    "plans": [
+      {
+        "group": "武杰",
+        "series": "十拿九稳",
+        "raw": "007 胜 + 010 胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1650,
+        "odds": null,
+        "note": "原帖武杰，图上只写十拿九稳，以原帖归档。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "发帖为武杰但图片品牌不同需核主防和归属"
   }
 }

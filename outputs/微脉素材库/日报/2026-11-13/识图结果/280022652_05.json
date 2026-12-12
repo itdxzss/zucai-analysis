@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280022652_05",
-    "group": null,
-    "series": null,
+    "group": "木易",
+    "series": "半全场",
     "path": "原图/2026-11-13/280022652_05.jpg",
     "title": "木易",
     "post_id": "280022652",
@@ -15,11 +15,44 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "核实场次轮次和金额"
+  "accepted": [
+    {
+      "group": "木易",
+      "series": "半全场",
+      "raw": "009 胜胜",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2100,
+      "odds": null,
+      "note": "11月13日009荷兰胜胜，第二轮空白，只记第一轮。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280022652_05",
+      "images": [
+        "280022652_05"
+      ],
+      "received": null,
+      "published": "2026-11-13 16:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "木易心水",
     "today": [
@@ -30,7 +63,34 @@
   },
   "review": {
     "sha256": "19e78c1ba42ca84e86b3ea45fa05952558f1f66edee7e8f5e7629fe606309c62",
-    "plans": [],
-    "pending": "核实场次轮次和金额"
+    "plans": [
+      {
+        "group": "木易",
+        "series": "半全场",
+        "raw": "009 胜胜",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2100,
+        "odds": null,
+        "note": "11月13日009荷兰胜胜，第二轮空白，只记第一轮。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "核实场次轮次和金额"
   }
 }

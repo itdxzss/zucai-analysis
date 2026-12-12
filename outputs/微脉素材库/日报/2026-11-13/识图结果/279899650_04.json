@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "279899650_04",
-    "group": null,
-    "series": null,
+    "group": "小牛",
+    "series": "胜平负二串",
     "path": "原图/2026-11-13/279899650_04.jpg",
     "title": "小牛",
     "post_id": "279899650",
@@ -15,11 +15,60 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "同表头系列待核"
+  "accepted": [
+    {
+      "group": "小牛",
+      "series": "胜平负二串",
+      "raw": "002 胜 + 003 负",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 33900,
+      "odds": null,
+      "note": "遗漏14为表上期数，不作投入。与同场的半全场方案玩法不同。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "279899650_04",
+      "images": [
+        "279899650_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 16:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "9月29日 | 010胜 | 015让胜 | 遗漏12 | 30500 | 收米",
     "today": [
@@ -29,7 +78,50 @@
   },
   "review": {
     "sha256": "17f95e910bb820aa4e145f7a01b0f51f9cacc14386ed9b3573112cd044b1ef62",
-    "plans": [],
-    "pending": "同表头系列待核"
-  }
+    "plans": [
+      {
+        "group": "小牛",
+        "series": "胜平负二串",
+        "raw": "002 胜 + 003 负",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 33900,
+        "odds": null,
+        "note": "遗漏14为表上期数，不作投入。与同场的半全场方案玩法不同。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "同表头系列待核"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
 }

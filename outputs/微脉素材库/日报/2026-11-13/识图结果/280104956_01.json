@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280104956_01",
-    "group": null,
-    "series": null,
+    "group": "亮剑",
+    "series": "总进球",
     "path": "原图/2026-11-13/280104956_01.jpg",
     "title": "亮剑",
     "post_id": "280104956",
@@ -15,11 +15,48 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "来源系列需核实"
+  "accepted": [
+    {
+      "group": "亮剑",
+      "series": "总进球",
+      "raw": "011 2、3球",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1700,
+      "odds": null,
+      "note": "图标压住历史行，11月13日一行完整。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280104956_01",
+      "images": [
+        "280104956_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "8月16日 | 剑 | 3球",
     "today": [
@@ -29,7 +66,38 @@
   },
   "review": {
     "sha256": "96d9481f9938f039a7cb926b1d33a30df6dfddb215777af408d0eb6f1ad68104",
-    "plans": [],
-    "pending": "来源系列需核实"
+    "plans": [
+      {
+        "group": "亮剑",
+        "series": "总进球",
+        "raw": "011 2、3球",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1700,
+        "odds": null,
+        "note": "图标压住历史行，11月13日一行完整。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "来源系列需核实"
   }
 }

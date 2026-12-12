@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280019665_01",
-    "group": null,
-    "series": null,
+    "group": "鸿运当头",
+    "series": "让平二串",
     "path": "原图/2026-11-13/280019665_01.jpg",
     "title": "鸿运当头，北哥",
     "post_id": "280019665",
@@ -15,11 +15,56 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "系列未标明或返还区间"
+  "accepted": [
+    {
+      "group": "鸿运当头",
+      "series": "让平二串",
+      "raw": "007 让平 + 010 让平",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 1046,
+      "odds": null,
+      "note": "按表头与13日当行登记。图中没有单独的系列名，用玩法区分。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280019665_01",
+      "images": [
+        "280019665_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 14:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "頭運鴻",
     "today": [
@@ -65,7 +110,46 @@
   },
   "review": {
     "sha256": "5eda4814d98c68bf129d1f1d12ae5effaa7f0270a33e9961a05f6fefd8998632",
-    "plans": [],
-    "pending": "系列未标明或返还区间"
+    "plans": [
+      {
+        "group": "鸿运当头",
+        "series": "让平二串",
+        "raw": "007 让平 + 010 让平",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 1046,
+        "odds": null,
+        "note": "按表头与13日当行登记。图中没有单独的系列名，用玩法区分。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "系列未标明或返还区间"
   }
 }

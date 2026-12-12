@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280105907_07",
-    "group": null,
-    "series": null,
+    "group": "大象",
+    "series": "10.0",
     "path": "原图/2026-11-13/280105907_07.jpg",
     "title": "大象",
     "post_id": "280105907",
@@ -15,11 +15,73 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "票面金额和重复证据待核"
+  "accepted": [
+    {
+      "group": "大象",
+      "series": "10.0",
+      "raw": "002 2球 + 006 2球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 930,
+      "odds": null,
+      "note": "表上百元可中930，配图同为100元、930元。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280105907_07",
+      "images": [
+        "280105907_07",
+        "280105907_08"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:59",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280105907_07",
+          "published": "2026-11-13 18:59",
+          "shown_stake": 100,
+          "shown_amount": 930,
+          "odds": null
+        },
+        {
+          "id": "280105907_08",
+          "published": "2026-11-13 18:59",
+          "shown_stake": 100,
+          "shown_amount": 930,
+          "odds": null
+        }
+      ]
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "大象",
     "today": [
@@ -29,7 +91,46 @@
   },
   "review": {
     "sha256": "13017416a45ea6e63eed662e7dae0f80e3703e456862c0f6d581bdc8b480cd06",
-    "plans": [],
-    "pending": "票面金额和重复证据待核"
+    "plans": [
+      {
+        "group": "大象",
+        "series": "10.0",
+        "raw": "002 2球 + 006 2球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 930,
+        "odds": null,
+        "note": "表上百元可中930，配图同为100元、930元。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "票面金额和重复证据待核"
   }
 }

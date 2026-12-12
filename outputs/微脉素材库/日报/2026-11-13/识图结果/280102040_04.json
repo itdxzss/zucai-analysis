@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280102040_04",
-    "group": null,
-    "series": null,
+    "group": "毒液",
+    "series": "半全场",
     "path": "原图/2026-11-13/280102040_04.jpg",
     "title": "毒液",
     "post_id": "280102040",
@@ -15,11 +15,56 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "遮挡或金额结构待核"
+  "accepted": [
+    {
+      "group": "毒液",
+      "series": "半全场",
+      "raw": "002 平平/平胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "平平/平胜",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null,
+          "option_odds": {
+            "平平": 4.0,
+            "平胜": 5.0
+          }
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": null,
+      "odds": null,
+      "note": "002平平278倍对应2224，平胜222倍对应2220，总投入1000，一张优化单。",
+      "shown_amount_text": "2224/2220",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280102040_04",
+      "images": [
+        "280102040_04"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "缺少有效赔率或返还金额"
+      ]
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "< | 奖金优化",
     "today": [],
@@ -27,7 +72,46 @@
   },
   "review": {
     "sha256": "9a86c0c0a2e35c43c457f3f6d24b7f0ad972389edf197fbfb86ff8658fca595f",
-    "plans": [],
-    "pending": "遮挡或金额结构待核"
-  }
+    "plans": [
+      {
+        "group": "毒液",
+        "series": "半全场",
+        "raw": "002 平平/平胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null,
+            "option_odds": {
+              "平平": 4.0,
+              "平胜": 5.0
+            }
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": null,
+        "odds": null,
+        "note": "002平平278倍对应2224，平胜222倍对应2220，总投入1000，一张优化单。",
+        "shown_amount_text": "2224/2220",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "遮挡或金额结构待核"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ]
 }

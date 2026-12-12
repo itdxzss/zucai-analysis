@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280022646_02",
-    "group": null,
-    "series": null,
+    "group": "连润",
+    "series": "进球数",
     "path": "原图/2026-11-13/280022646_02.jpg",
     "title": "连润",
     "post_id": "280022646",
@@ -15,11 +15,48 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "同表头系列待核"
+  "accepted": [
+    {
+      "group": "连润",
+      "series": "进球数",
+      "raw": "011 2、4球",
+      "legs": [
+        {
+          "number": "011",
+          "selection": "2、4球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2040,
+      "odds": null,
+      "note": "011二四球，和单双球系列的004不同。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280022646_02",
+      "images": [
+        "280022646_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 16:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "日期 | 投注内容 | 当期投入 | 本期奖金 | 中/香",
     "today": [
@@ -29,7 +66,38 @@
   },
   "review": {
     "sha256": "5f57ad9a0e1efa0bdea9be68c35da99798da73248df3e5129878ebb745e4da83",
-    "plans": [],
-    "pending": "同表头系列待核"
+    "plans": [
+      {
+        "group": "连润",
+        "series": "进球数",
+        "raw": "011 2、4球",
+        "legs": [
+          {
+            "number": "011",
+            "selection": "2、4球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2040,
+        "odds": null,
+        "note": "011二四球，和单双球系列的004不同。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "同表头系列待核"
   }
 }

@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280101388_01",
-    "group": null,
-    "series": null,
+    "group": "十三朝",
+    "series": "中赔稳健版3.0",
     "path": "原图/2026-11-13/280101388_01.jpg",
     "title": "十三朝，大四喜",
     "post_id": "280101388",
@@ -15,11 +15,59 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "投入返还不完整或多档奖金"
+  "accepted": [
+    {
+      "group": "十三朝",
+      "series": "中赔稳健版3.0",
+      "raw": "008 让胜 + 010 胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 3.04,
+      "note": "3.04在SP列，只记赔率，未写本金及返还。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280101388_01",
+      "images": [
+        "280101388_01"
+      ],
+      "received": null,
+      "published": "2026-11-13 17:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "十三期 | 中赔稳健版 3.D",
     "today": [
@@ -29,7 +77,49 @@
   },
   "review": {
     "sha256": "373a216cca04f7045fbf501532720cb8d6ef358e8061a8e1e4e8669f5ebe78eb",
-    "plans": [],
-    "pending": "投入返还不完整或多档奖金"
-  }
+    "plans": [
+      {
+        "group": "十三朝",
+        "series": "中赔稳健版3.0",
+        "raw": "008 让胜 + 010 胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 3.04,
+        "note": "3.04在SP列，只记赔率，未写本金及返还。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "投入返还不完整或多档奖金"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
 }

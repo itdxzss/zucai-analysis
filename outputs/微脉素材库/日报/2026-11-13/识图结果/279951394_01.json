@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "279951394_01",
-    "group": null,
-    "series": null,
+    "group": "老张",
+    "series": "篮球",
     "path": "原图/2026-11-13/279951394_01.jpg",
     "title": "老张篮球，拾光",
     "post_id": "279951394",
@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "篮球另核"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "篮球已录",
   "vision": {
     "header": "张篮球3.0",
     "today": [
@@ -30,6 +28,73 @@
   "review": {
     "sha256": "16c929739427c643136d1cc775478a3d170a6b157f70f9785a69e0217690395b",
     "plans": [],
-    "pending": "篮球另核"
+    "prior_reason": "篮球另核",
+    "basketball": {
+      "group": "老张",
+      "series": "篮球",
+      "raw": "306 大222.5 + 312 小220.5",
+      "legs": [
+        {
+          "number": "306",
+          "selection": "大222.5"
+        },
+        {
+          "number": "312",
+          "selection": "小220.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2890,
+      "odds": null,
+      "note": "按表头与13日当行登记。",
+      "subseries": "3.0",
+      "sport": "篮球"
+    }
+  },
+  "basketball": {
+    "group": "老张",
+    "series": "篮球",
+    "raw": "306 大222.5 + 312 小220.5",
+    "legs": [
+      {
+        "number": "306",
+        "selection": "大222.5",
+        "mid": 2042742,
+        "score": "99:107",
+        "checked_lines": [
+          222.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "312",
+        "selection": "小220.5",
+        "mid": 2042748,
+        "score": "85:123",
+        "checked_lines": [
+          220.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2890,
+    "odds": null,
+    "note": "按表头与13日当行登记。",
+    "subseries": "3.0",
+    "sport": "篮球",
+    "id": "basket-279951394_01",
+    "image_id": "279951394_01",
+    "images": [
+      "279951394_01"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-13",
+    "published": "2026-11-13 17:23",
+    "first_kickoff": "2026-11-14 08:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
   }
 }

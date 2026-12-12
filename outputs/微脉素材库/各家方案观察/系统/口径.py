@@ -272,7 +272,11 @@ def judge_leg(leg, markets, state):
 PLAN_PRIORITY = ["无效", "待核对", "待开奖", "未中", "仅防守"]
 
 
-def judge_plan(leg_verdicts):
+def judge_plan(leg_verdicts, minimum_hits=None):
+    if minimum_hits is not None:
+        if not 0<minimum_hits<=len(leg_verdicts):raise ValueError("过关数错误")
+        if all(v in ("命中","未中") for v in leg_verdicts):
+            return "命中" if leg_verdicts.count("命中")>=minimum_hits else "未中"
     for v in PLAN_PRIORITY:
         if v in leg_verdicts:
             return v

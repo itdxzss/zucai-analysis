@@ -24,11 +24,11 @@ def merge(plans, mids):
         by_slot[src,se,tuple(x[0] for x in legs),p.get('independent_id')].append((p,legs))
     accepted,conflicts=[],[]
     for batch in by_slot.values():
-        versions={legs for p,legs in batch}
+        versions={(legs,p.get('minimum_hits',len(legs))) for p,legs in batch}
         if len(versions)!=1:
             conflicts.extend(p for p,_ in batch)
             continue
-        order=sorted((p for p,_ in batch),key=lambda p:(p.get('published') or p.get('received') or '9999',p['id']))
+        order=sorted((p for p,_ in batch),key=lambda p:(p.get('published') or p.get('received') or '9999',bool(p.get('ticket_of')),p['id']))
         first=deepcopy(order[0])
         first['images']=list(dict.fromkeys(im for p in order for im in p['images']))
         if len(order)>1:

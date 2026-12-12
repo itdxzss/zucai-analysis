@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280104944_02",
-    "group": null,
-    "series": null,
+    "group": "南枝",
+    "series": "3.0",
     "path": "原图/2026-11-13/280104944_02.jpg",
     "title": "南枝 青衣",
     "post_id": "280104944",
@@ -15,11 +15,63 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "双平或金额和遮挡需核"
+  "accepted": [
+    {
+      "group": "南枝",
+      "series": "3.0",
+      "raw": "003 3、4球 + 006 让负",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": null,
+      "odds": null,
+      "note": "书法背景穿过报价，003三四球和006让负清楚，未填不确定的返还。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280104944_02",
+      "images": [
+        "280104944_02"
+      ],
+      "received": null,
+      "published": "2026-11-13 18:44",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "缺少有效赔率或返还金额"
+      ]
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "南枝 | _3.0",
     "today": [
@@ -29,7 +81,53 @@
   },
   "review": {
     "sha256": "044f5a4fcbca0d23f536d7aa5843d189089a724b4e198282a3710bd44e13c265",
-    "plans": [],
-    "pending": "双平或金额和遮挡需核"
-  }
+    "plans": [
+      {
+        "group": "南枝",
+        "series": "3.0",
+        "raw": "003 3、4球 + 006 让负",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": null,
+        "odds": null,
+        "note": "书法背景穿过报价，003三四球和006让负清楚，未填不确定的返还。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "双平或金额和遮挡需核"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ]
 }

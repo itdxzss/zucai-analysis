@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280108875_05",
-    "group": null,
-    "series": null,
+    "group": "凌云体育",
+    "series": "混合二串",
     "path": "原图/2026-11-13/280108875_05.jpg",
     "title": "狐狸，凌云",
     "post_id": "280108875",
@@ -15,11 +15,60 @@
   },
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
-  "accepted": [],
-  "issues": [
-    "同表头系列需核"
+  "accepted": [
+    {
+      "group": "凌云体育",
+      "series": "混合二串",
+      "raw": "003 双平 + 005 负负",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "负负",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2600,
+      "odds": null,
+      "note": "按表头与13日当行登记。图中没有单独的系列名，用玩法区分。",
+      "sport": "足球",
+      "printed": null,
+      "unclear": [],
+      "id": "280108875_05",
+      "images": [
+        "280108875_05"
+      ],
+      "received": null,
+      "published": "2026-11-13 19:51",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
   ],
-  "status": "待人工",
+  "issues": [],
+  "status": "已核入库",
   "vision": {
     "header": "Lingyun",
     "today": [
@@ -69,7 +118,50 @@
   },
   "review": {
     "sha256": "3308a0f09bb08acfa3dd90e1e43523e218ffec6a85a3317f11dc5a113eb2f35a",
-    "plans": [],
-    "pending": "同表头系列需核"
+    "plans": [
+      {
+        "group": "凌云体育",
+        "series": "混合二串",
+        "raw": "003 双平 + 005 负负",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "负负",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2600,
+        "odds": null,
+        "note": "按表头与13日当行登记。图中没有单独的系列名，用玩法区分。",
+        "sport": "足球",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "同表头系列需核"
   }
 }

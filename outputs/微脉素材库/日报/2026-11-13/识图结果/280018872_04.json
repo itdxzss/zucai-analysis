@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280018872_04",
-    "group": null,
-    "series": null,
+    "group": "竞胜",
+    "series": "篮球",
     "path": "原图/2026-11-13/280018872_04.jpg",
     "title": "竞胜",
     "post_id": "280018872",
@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "篮球另核"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "篮球已录",
   "vision": {
     "header": "竟胜篮球行单关 | 北琳",
     "today": [
@@ -30,6 +28,60 @@
   "review": {
     "sha256": "588b038b7c17c0b5187c0c32b1893222c0ec439be00f424be5a0734148a9133a",
     "plans": [],
-    "pending": "篮球另核"
+    "prior_reason": "篮球另核",
+    "basketball": {
+      "group": "竞胜",
+      "series": "篮球",
+      "raw": "312 小220.5",
+      "legs": [
+        {
+          "number": "312",
+          "selection": "小220.5"
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 170,
+      "odds": null,
+      "note": "原表注明170，同帖实票为100元，312小220.5。",
+      "subseries": "单关",
+      "sport": "篮球"
+    }
+  },
+  "basketball": {
+    "group": "竞胜",
+    "series": "篮球",
+    "raw": "312 小220.5",
+    "legs": [
+      {
+        "number": "312",
+        "selection": "小220.5",
+        "mid": 2042748,
+        "score": "85:123",
+        "checked_lines": [
+          220.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 100,
+    "shown_amount": 170,
+    "odds": null,
+    "note": "原表注明170，同帖实票为100元，312小220.5。",
+    "subseries": "单关",
+    "sport": "篮球",
+    "id": "basket-280018872_04",
+    "image_id": "280018872_04",
+    "images": [
+      "280018872_04",
+      "280018872_05"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-13",
+    "published": "2026-11-13 13:57",
+    "first_kickoff": "2026-11-14 10:30",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "命中"
   }
 }

@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "遮挡或金额结构待核"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "无当日方案",
   "vision": {
     "header": "胖哥竞彩10.0 | 高赔",
     "today": [
@@ -30,6 +28,7 @@
   "review": {
     "sha256": "04ca9b14f3a650ccead3d8f36cacce9f30439ac1361ad4f66ce2c96adbc02411",
     "plans": [],
-    "pending": "遮挡或金额结构待核"
+    "prior_reason": "遮挡或金额结构待核",
+    "no_plan_reason": "胖哥10.0的13日整行未填场次和选项，0是模板金额，12日的004让平搭010让平不向后沿用。"
   }
 }

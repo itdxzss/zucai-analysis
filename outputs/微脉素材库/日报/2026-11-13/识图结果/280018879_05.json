@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "280018879_05",
-    "group": null,
-    "series": null,
+    "group": "猴子俱乐部",
+    "series": "篮球",
     "path": "原图/2026-11-13/280018879_05.jpg",
     "title": "猴子",
     "post_id": "280018879",
@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "篮球另核"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "篮球已录",
   "vision": {
     "header": "猴子俱乐部 | （篮球单关）",
     "today": [
@@ -30,6 +28,59 @@
   "review": {
     "sha256": "56171ab8baffd1dedd4043ac0b605fc8d17486dab8016988f5a1ead1e729971b",
     "plans": [],
-    "pending": "篮球另核"
+    "prior_reason": "篮球另核",
+    "basketball": {
+      "group": "猴子俱乐部",
+      "series": "篮球",
+      "raw": "312 小220.5",
+      "legs": [
+        {
+          "number": "312",
+          "selection": "小220.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1700,
+      "odds": null,
+      "note": "按表头与13日当行登记。",
+      "subseries": "单关",
+      "sport": "篮球"
+    }
+  },
+  "basketball": {
+    "group": "猴子俱乐部",
+    "series": "篮球",
+    "raw": "312 小220.5",
+    "legs": [
+      {
+        "number": "312",
+        "selection": "小220.5",
+        "mid": 2042748,
+        "score": "85:123",
+        "checked_lines": [
+          220.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 1700,
+    "odds": null,
+    "note": "按表头与13日当行登记。",
+    "subseries": "单关",
+    "sport": "篮球",
+    "id": "basket-280018879_05",
+    "image_id": "280018879_05",
+    "images": [
+      "280018879_05"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-13",
+    "published": "2026-11-13 13:57",
+    "first_kickoff": "2026-11-14 10:30",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "命中"
   }
 }

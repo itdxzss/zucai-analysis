@@ -1,8 +1,8 @@
 {
   "image": {
     "id": "279899649_01",
-    "group": null,
-    "series": null,
+    "group": "金项链",
+    "series": "篮球",
     "path": "原图/2026-11-13/279899649_01.jpg",
     "title": "财道，金项链，帽子戏法，冰糖葫芦",
     "post_id": "279899649",
@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "篮球另核"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "篮球已录",
   "vision": {
     "header": "舍项链",
     "today": [
@@ -30,6 +28,73 @@
   "review": {
     "sha256": "b50f8a4ed8c2c64194ebce6d44cf2797ab6e72eaac27858f305f476f91d713d7",
     "plans": [],
-    "pending": "篮球另核"
+    "prior_reason": "篮球另核",
+    "basketball": {
+      "group": "金项链",
+      "series": "篮球",
+      "raw": "309 让胜-1.5 + 313 让胜+11.5",
+      "legs": [
+        {
+          "number": "309",
+          "selection": "让胜-1.5"
+        },
+        {
+          "number": "313",
+          "selection": "让胜+11.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2888,
+      "odds": null,
+      "note": "按表头与13日当行登记。",
+      "subseries": "让分",
+      "sport": "篮球"
+    }
+  },
+  "basketball": {
+    "group": "金项链",
+    "series": "篮球",
+    "raw": "309 让胜-1.5 + 313 让胜+11.5",
+    "legs": [
+      {
+        "number": "309",
+        "selection": "让胜-1.5",
+        "mid": 2042745,
+        "score": "121:133",
+        "checked_lines": [
+          -1.5
+        ],
+        "verdict": "命中"
+      },
+      {
+        "number": "313",
+        "selection": "让胜+11.5",
+        "mid": 2042749,
+        "score": "120:107",
+        "checked_lines": [
+          11.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2888,
+    "odds": null,
+    "note": "按表头与13日当行登记。",
+    "subseries": "让分",
+    "sport": "篮球",
+    "id": "basket-279899649_01",
+    "image_id": "279899649_01",
+    "images": [
+      "279899649_01"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-13",
+    "published": "2026-11-13 16:42",
+    "first_kickoff": "2026-11-14 09:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
   }
 }

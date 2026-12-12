@@ -16,10 +16,8 @@
   "engine": "macOS Vision",
   "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
   "accepted": [],
-  "issues": [
-    "金额区间或系列和日期需核"
-  ],
-  "status": "待人工",
+  "issues": [],
+  "status": "无当日方案",
   "vision": {
     "header": "大白鲨 | （三文鱼 | 3.0）",
     "today": [],
@@ -28,6 +26,7 @@
   "review": {
     "sha256": "63bcb933f4506ac537f927e4b7cc6b2d448dc8227e844f1c749a8cfd97a831a1",
     "plans": [],
-    "pending": "金额区间或系列和日期需核"
+    "prior_reason": "金额区间或系列和日期需核",
+    "no_plan_reason": "大白鲨三文鱼表最后有内容的是11月12日，下面空白，未找到13日选择。"
   }
 }

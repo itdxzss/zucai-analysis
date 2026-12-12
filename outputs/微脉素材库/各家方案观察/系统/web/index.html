@@ -499,6 +499,7 @@ async function pageDay(date){
   const d = await api('/api/day', 'date', date);
   if (d.error){ $('#view').innerHTML = `<div class="err">${esc(d.error)}</div>`; return; }
   const T = d.total, i = days.indexOf(date);
+  const archived = T.archive.n>0 && T.archive.n===T.plans;
   const nOff = d.matches.filter(m => m.state === '已开奖').length, nFin = d.matches.filter(m => m.ft).length;
   let h = `<h1>每日收单</h1>
   <p class="lead">足球实测只算赛前收到原图且已开奖的方案。补采的历史原图单独统计。${d.basketball_count ? '当天另有 <a href="#basketball">篮球 '+d.basketball_count+' 单</a>，两项合计 '+(T.plans+d.basketball_count)+' 单。' : ''}</p>
@@ -506,31 +507,36 @@ async function pageDay(date){
     <select onchange="go('day',this.value)">${days.map(x => `<option ${x===date?'selected':''}>${x}</option>`).join('')}</select>
     <button ${i <= 0 ? 'disabled' : ''} onclick="go('day','${days[i-1]}')">后一天 →</button></div>
   <div class="cards">
-    <div class="card"><div class="k">收到</div><div class="v">${T.plans} <span class="mut" style="font-size:14px">单</span></div><div class="s">${d.sources.length} 家（新来 ${d.new.length}）· 之前来过这天没来 ${d.absent.length}</div></div>
+    <div class="card"><div class="k">足球方案</div><div class="v">${T.plans} <span class="mut" style="font-size:14px">单</span></div><div class="s">${d.sources.length} 家（新来 ${d.new.length}）· 之前来过这天没来 ${d.absent.length}</div></div>
+    ${archived ? `<div class="card"><div class="k">历史原帖 · 赛前发布并已核</div><div class="v">${T.archive.decided} 单</div><div class="s">按原帖时间回看，和实测分开</div></div>
+    <div class="card"><div class="k">历史回看命中率</div><div class="v">${rate(T.archive.hits,T.archive.decided)}</div><div class="s">仅防守 ${T.archive.cover} · 未中 ${T.archive.miss}</div></div>` : `
     <div class="card"><div class="k">赛前 / 迟到</div><div class="v">${T.pre} <span class="mut" style="font-size:14px">/ ${T.late}</span></div><div class="s">时间待证 ${T.unknown}</div></div>
-    <div class="card"><div class="k">赛前单结果</div><div class="v"><span class="up">${T.hits}</span> <span class="mut" style="font-size:14px">中</span> <span class="down">${T.miss}</span> <span class="mut" style="font-size:14px">挂</span></div><div class="s">仅防守 ${T.cover} · 待开奖 ${T.pending}</div></div>
+    <div class="card"><div class="k">赛前单结果</div><div class="v"><span class="up">${T.hits}</span> <span class="mut" style="font-size:14px">中</span> <span class="down">${T.miss}</span> <span class="mut" style="font-size:14px">挂</span></div><div class="s">仅防守 ${T.cover} · 待开奖 ${T.pending}</div></div>` }
     <div class="card"><div class="k">赛果</div><div class="v">${nFin || nOff}<span class="mut" style="font-size:14px"> / ${d.matches.length} 场</span></div><div class="s">逐玩法正式开奖 ${nOff} 场，其余按完场比分</div></div>
   </div>
+  ${d.review_pending?.length ? `<div class="box"><h2>未计入的原图 · ${d.review_pending.length} 张</h2>${d.review_pending.map(r=>`<p><b>${esc(r.time.slice(-5))}　${esc(r.id)}</b>　${esc(r.why)}</p>`).join('')}</div>` : ''}
   ${(d.new.length || d.absent.length || Object.keys(d.short).length) ? `<div class="box"><h2>谁来了、谁没来</h2>
   ${d.new.length ? `<p style="margin:0 0 6px"><b>第一次来（${d.new.length}）</b>：${d.new.map(esc).join('、')}。从这天起开始跟，它图上这天之前的战绩都是自报。</p>` : ''}
   ${Object.keys(d.short).length ? `<p style="margin:0 0 6px"><b>只来了部分系列</b>：${Object.entries(d.short).map(([k, v]) => `${esc(k)} 缺 ${v.map(esc).join('、')}`).join('；')}</p>` : ''}
   ${d.absent.length ? `<p style="margin:0"><b>之前来过、这天没来（${d.absent.length}）</b>：${d.absent.map(a =>
       `<span data-tip="${esc(`最后一次来：${a.last_came||'—'}\n这天状态：${a.status}${a.self.length?'（它事后说'+a.self.join('/')+'）':''}`)}">${esc(a.source)}${a.streak>1?`<span class="down">（连续 ${a.streak} 天）</span>`:''}${a.status==='漏收'?'<span class="mut">·漏收</span>':a.status==='没出方案'?'<span class="mut">·休</span>':''}</span>`).join('、')}。
     它们的这天会在下一张战绩图来时补上：有方案就记"漏收"，只对比、不进实测；赛后才补发的单按收到时间自动标"赛后"。</p>` : ''}</div>` : ''}
+  ${archived ? `<div class="box"><h2>各家这一天 · 历史原帖</h2><div class="wrap"><table><thead><tr><th>来源</th><th>足球方案</th><th>赛前发布并已核</th><th>命中</th><th>仅防守</th><th>未中</th><th>命中率</th></tr></thead><tbody>
+  ${d.sources.map(s=>`<tr class="click" onclick="go('one','${esc(s.source)}')"><td>${esc(s.source)}</td><td>${s.plans}</td><td>${s.archive.decided}</td><td>${s.archive.hits}</td><td>${s.archive.cover}</td><td>${s.archive.miss}</td><td>${rate(s.archive.hits,s.archive.decided)}</td></tr>`).join('')}</tbody></table></div></div>` : `
   <div class="box"><h2>各家这一天</h2><p class="note">命中率只算赛前单。</p><div class="wrap"><table><thead><tr>
     <th>来源</th><th class="r">单数</th><th class="r">赛前</th><th class="r">迟到</th><th class="r">中</th><th class="r">仅防守</th><th class="r">挂</th><th class="r">待开奖</th><th class="r">命中率</th></tr></thead><tbody>
     ${d.sources.map(s => `<tr class="click" onclick="go('one','${esc(s.source)}')"><td>${esc(s.source)}</td><td class="r">${s.plans}</td><td class="r">${s.pre}</td>
       <td class="r ${s.late?'down':'mut'}">${s.late}</td><td class="r up">${s.hits}</td><td class="r">${s.cover}</td><td class="r down">${s.miss}</td>
       <td class="r mut">${s.pending}</td><td class="r">${s.decided ? rate(s.hits, s.decided) : '—'}</td></tr>`).join('')}
   </tbody></table></div>
-</div>
+</div>` }
   <div class="box"><h2>历史原帖回看</h2><p>已核图 ${T.archive.n} 单，赛前发布且已判 ${T.archive.decided} 单，主选命中 ${T.archive.hits} 单，仅防守 ${T.archive.cover} 单，未中 ${T.archive.miss} 单。只统计已录入的样本，缺图和待核行不计入。</p></div>
-  <div class="box"><h2>逐单明细</h2><p class="note">串关每一腿都中才算中；主选没中、只有"防"的选项中了，单列为"仅防守"。</p><div class="wrap"><table><thead><tr>
+  <div class="box"><h2>逐单明细</h2><p class="note">普通串关要求全中，明示 3 串 4 的按至少中两场判定。只中防选单列。图示金额按原文保存，缺少的金额留空。</p><div class="wrap"><table><thead><tr>
     <th>来源 / 系列</th><th>原帖或收到</th><th>首场开球</th><th>时效</th><th>原文</th><th>各腿</th><th class="r">图示金额</th><th>判定</th><th>依据</th></tr></thead><tbody>
     ${d.plans.map(p => `<tr><td>${esc(p.source)}<div class="mut" style="font-size:11.5px">${esc(p.series)}</div></td>
       <td class="mut">${esc((p.published||p.received||'').slice(5,16))}</td><td class="mut">${esc((p.first_kickoff||'').slice(5,16))}</td>
       <td>${pill(p.elig+(p.post_elig?' · '+p.post_elig:''), ELIG[p.elig])}</td><td class="clip" data-tip="${esc(p.raw)}${p.note?'\n'+esc(p.note):''}">${esc(p.raw)}</td><td>${legsHtml(p)}</td>
-      <td class="r">${p.shown_amount == null ? '—' : esc(p.shown_amount)}</td><td>${pill(p.verdict, VERD[p.verdict])}</td>
+      <td class="r">${esc(p.shown_amount_text ?? p.shown_amount ?? (p.shown_odds ? '赔率 '+p.shown_odds : '—'))}</td><td>${pill(p.verdict, VERD[p.verdict])}</td>
       <td class="mut" style="font-size:11.5px">${esc(p.basis||'')}</td></tr>`).join('')}
   </tbody></table></div></div>
   <div class="box"><h2>赛程赛果</h2><div class="wrap"><table><thead><tr><th>场次</th><th>联赛</th><th>对阵</th><th>开球</th><th class="r">让球</th><th>半场</th><th>全场</th><th>来源</th></tr></thead><tbody>
@@ -678,7 +684,7 @@ async function pageOne(name){
   ${d.plans.length ? `<div class="wrap"><table><thead><tr><th>销售日</th><th>系列</th><th>收到 / 首场</th><th>时效</th><th>原文</th><th>各腿</th><th class="r">图示金额</th><th>判定</th></tr></thead><tbody>
     ${d.plans.map(p => `<tr><td>${md(p.sale_date)}</td><td class="mut">${esc(p.series)}</td><td class="mut">${esc((p.published||p.received||'').slice(5,16))} / ${esc((p.first_kickoff||'').slice(5,16))}</td>
       <td>${pill(p.elig+(p.post_elig?' · '+p.post_elig:''), ELIG[p.elig])}</td><td class="clip" data-tip="${esc(p.raw)}">${esc(p.raw)}</td><td>${legsHtml(p)}</td>
-      <td class="r">${p.shown_amount ?? '—'}</td><td>${pill(p.verdict, VERD[p.verdict])}</td></tr>`).join('')}</tbody></table></div>` : '<p class="note">还没收到过它的单。</p>'}</div>
+      <td class="r">${esc(p.shown_amount_text ?? p.shown_amount ?? (p.shown_odds ? '赔率 '+p.shown_odds : '—'))}</td><td>${pill(p.verdict, VERD[p.verdict])}</td></tr>`).join('')}</tbody></table></div>` : '<p class="note">还没收到过它的单。</p>'}</div>
   <div class="box"><h2>自报对开奖</h2>${d.xc.length ? `<div class="wrap"><table><thead><tr><th>日期</th><th>我们收到的</th><th>官方判</th><th>它战绩上写的</th><th>结论</th></tr></thead><tbody>
     ${d.xc.map(r => `<tr><td>${md(r.date)}</td><td class="clip">${esc(r.raw)}</td><td>${pill(r.ours, VERD[r.ours])}</td>
       <td>${r.their ? `${md(r.their.play_date)} ${esc(r.their.plan||'')} <span class="mut">末栏「${esc(r.their.result_printed??'')}」</span>` : '<span class="mut">—</span>'}</td><td>${pill(r.status, LVL[r.level])}</td></tr>`).join('')}
@@ -764,11 +770,22 @@ async function pageBasketball(){
   const live=records.filter(r=>r.kind==='当日收单'), hist=records.filter(r=>r.kind==='历史自报');
   const field=v=>'<td>'+esc(v)+'</td>';
   const table=(hdr,rows)=>'<div class="wrap"><table><thead><tr>'+hdr.map(x=>'<th>'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(field).join('')+'</tr>').join('')+'</tbody></table></div>';
+  const archive=records.filter(r=>r.kind==='历史原帖').sort((a,b)=>a.published.localeCompare(b.published));
+  const verified=archive.filter(r=>r.verdict!=='待核对');
+  const pending=archive.length-verified.length;
+  const before=verified.filter(r=>r.post_elig==='赛前');
+  const bHits=before.filter(r=>r.verdict==='命中').length;
   const ns=new Set(records.map(r=>r.series)).size;
   const wins=hist.filter(r=>r.self_reported==='命中').length, misses=hist.filter(r=>r.self_reported==='未中').reduce((n,r)=>n+r.periods,0);
   const teams=r=>r.matches.map(m=>m.number+' '+m.away+'（客） / '+m.home+'（主） '+m.kickoff).join('；');
   const lines=r=>r.legs.map((l,i)=>l.number+' '+(l.selection.startsWith('让')?'主队让分 '+r.matches[i].official_spread:'大小分 '+r.matches[i].official_total)).join('，');
-  $('#view').innerHTML='<h1>篮球记录</h1><p class="lead">共 '+ns+' 个篮球系列。篮球两场组合记一单，独立于足球汇总。开赛前保存图上的分值，赛程回执另列。</p>'+
+  if(archive.length){
+    $('#view').innerHTML='<h1>篮球记录</h1><p class="lead">篮球已录 '+verified.length+' 单，另有 '+pending+' 张存疑。赛前发布 '+before.length+' 单，命中 '+bHits+' 单。迟到 '+(verified.length-before.length)+' 单。篮球和足球分开统计。图中分值按体彩当日历史分值和官方比分复核，比赛时间来自当日赛程图。迟到和存疑单不计入赛前回看。</p>'+
+      '<div class="box"><h2>历史原帖 · '+new Set(archive.map(r=>r.group)).size+' 家</h2>'+
+      table(['原帖时间','家','篮球分项','图上选择','比分（客队在前）','图示投入 / 金额','发布时效','核对','原图编号','说明'],archive.map(r=>[r.published,r.group,r.subseries,r.raw,r.verdict==='待核对'?'场号待定':r.matches.map(m=>m.number+' '+m.away+' '+m.score+' '+m.home).join(' / '),(r.shown_stake??'—')+' / '+(r.shown_amount??'—'),r.post_elig,r.verdict,r.images.join(' / '),r.note]))+'</div>';
+    if(!live.length&&!hist.length)return;
+  }else{$('#view').innerHTML=''}
+  $('#view').innerHTML+='<h1>篮球记录</h1><p class="lead">共 '+ns+' 个篮球系列。篮球两场组合记一单，独立于足球汇总。开赛前保存图上的分值，赛程回执另列。</p>'+
    '<div class="box"><h2>当日收单 · '+live.length+' 单</h2>'+table(['日期','系列','图上方案','收图时间','对阵和开赛时间（北京时间）','图示投入 / 金额','图上末栏','时效','独立赛果','查赛程时的分值'],live.map(r=>[r.date,r.series,r.raw,r.received,teams(r),r.stake+' / '+r.amount,r.result_printed,r.elig,r.verdict,lines(r)]))+'</div>'+
    '<div class="box"><h2>往期自报 · '+hist.length+' 条图上记录</h2><p class="note">按末栏数字展开，共 '+wins+' 期自报命中、'+misses+' 期自报未中。无当时收图凭据。</p>'+
    table(['日期','系列','图上方案','图示投入','图示金额','图上末栏','自报判定','代表期数'],hist.map(r=>[r.date,r.series,r.raw,r.stake,r.amount,r.result_printed,r.self_reported,r.periods]))+'</div>';
