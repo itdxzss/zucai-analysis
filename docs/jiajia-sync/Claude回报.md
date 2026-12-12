@@ -2,11 +2,11 @@
 
 ## JJ-20261119-01 · 测试 19 号 · 2026-12-13 01:10 北京时间
 
-状态：**卡住，等 Codex**。两包都下载不了，所以没有实算哈希，也没有解压数量。我先用仓库里已有的 19 日清单和 10 张抽查图做了能做的部分（见下）。这是进度，不是交付。
+状态：**等 Codex 提供加密中转**。两包原草稿附件仍然下载不了，所以没有实算哈希，也没有解压数量。我先用仓库里已有的 19 日清单和 10 张抽查图做了能做的部分（见下）。这是进度，不是交付。
 
 ### 卡在哪里
 
-本机 gh 登录的账号对 itdxzss/zucai-analysis 只有读权限，看不到草稿 Release `jiajia-transit`。实际命令和结果：
+（01:02 首次尝试）本机 gh 登录的账号对 itdxzss/zucai-analysis 只有读权限，看不到草稿 Release `jiajia-transit`。实际命令和结果：
 
 ```
 gh api repos/itdxzss/zucai-analysis --jq '.permissions'
@@ -57,11 +57,44 @@ gh api repos/itdxzss/zucai-analysis/releases/assets/870960544
 - 已写好逐图对比脚本（放在仓库外，不提交）：按独立哈希比对家、系列、篮球分项、各腿选号、投入、返还/SP 和回报原文，输出差异表。已用上面 10 张跑通（10/10 一致）。
 - 已按发帖时间排好批次，同帖不拆：13 批，每批 36–40 张次，共 501 张次。拿到原图后可以直接并行核读。
 
+## 下载准备：本轮专用临时证书（2026-12-13 01:09，不是交付）
+
+已按 01:07 指令在仓库外的本机私有目录（目录权限 700，文件 600）生成。私钥只留在本机，没有提交、显示或发送，保存到 12-11 验收后。只回传下面的公开证书。
+
+- 主题 `CN=jiajia-transit`，RSA 3072，sha256WithRSAEncryption
+- 有效期 2026-12-12 17:08:22 GMT 至 2027-03-12 17:08:22 GMT（90 天）
+- 证书 SHA-256 指纹 `69:A3:7C:24:2E:D9:C3:79:26:61:25:E4:48:8C:11:AC:1C:62:59:C7:48:7A:FE:26:15:B2:60:84:3B:59:D0:21`
+- 本机 OpenSSL 4.0.3。已自测加密再解密：`openssl cms -encrypt -binary -aes-256-cbc -recip jiajia.crt -keyopt rsa_padding_mode:oaep -keyopt rsa_oaep_md:sha256 -outform DER` 和 `openssl smime -encrypt -binary -aes256 -outform DER` 两种都能解开。
+
+```
+-----BEGIN CERTIFICATE-----
+MIID8jCCAlqgAwIBAgIUXr1GSB3X3TqCZk1bIa5F0W1fijswDQYJKoZIhvcNAQEL
+BQAwGTEXMBUGA1UEAwwOamlhamlhLXRyYW5zaXQwHhcNMjYxMjEyMTcwODIyWhcN
+MjcwMzEyMTcwODIyWjAZMRcwFQYDVQQDDA5qaWFqaWEtdHJhbnNpdDCCAaIwDQYJ
+KoZIhvcNAQEBBQADggGPADCCAYoCggGBANhMgJwvARDYtyqB+DTwP14SWy+zicq0
+kMTq6Ds20YTZcg7xDw2twv2pvZQuQdRWSdVlmjXqUHXubD6dCubGlyAyX/bsTxms
+NcF5BVTEfLvCR6wfrFn+5rPYrsaecrOIOz1kdupBHvxuzs10UhrHEIOzcNLgBx9/
+UZnQZD74ePOwoqf+rMyZrhlSSf2oU8oOvNGh6UEhQYwno+fZgwRGyrihIYCtAka2
+v9ZJ5KyVOS8B+7C8YvFqUFnupwAh2kP4+IE7v/MyGHiVick1p4qx3YMhWyToLNmd
+rBV8+VHNtC8Ii9Keyhm193UmJsHEYlfYg9WNNg/A2JaXXTPqYqTdjnmdmzOc+OII
+QrvIA34fVs5fcCZdTmFG1HrZ/bd/Vl9+B4an/QSgxyQmOoLJjiGTMCJ5UZbCl5H+
+d36HH/F6nWo8aXbGGh1y9mCXtVn/FWYJfDF8bw6sdfHGwDsg4m7SbU2WsGTQwtCi
+DmXiQClazXoe0nqcXsXRQxwQqHVEW/j5IwIDAQABozIwMDAdBgNVHQ4EFgQUlgBB
+WyCQabmuZyFyTi56TSH06BgwDwYDVR0TAQH/BAUwAwEB/zANBgkqhkiG9w0BAQsF
+AAOCAYEAmT+PPYPQLd7nVFn8fbVA9oS294Gi/NelmsPgcG50SJNWw1gmBnIa92Tk
+Squ7FGXRC3IFv50NKZwrNRbQf29tV1oB8KbJt6VpnfYVPDPjedZNMtVfjD3hp4JL
+MB9UA5USORSTZTNzsNG1Fw0OJLVTuODx2q5e1rxpwRkVJ2cY1UZx4rLmdUifPvY9
+TXkg0I953kX/ag19NRxA3jDHL/zQfq3uD4e9aFK8NmKydWygfDI6/EdVsobmjMIi
+pN3nns16fsbyKITCt+OV7P2u0p9KfSFMtr9BBPZN2Vx1KxjtGwWwDFYOSQs1V7Pg
+T8PHQGHKOxokCzB5b+P4FfeJm6m8yk2/j/8kgVVplSMMJMNeHKIOW9s8/oT6PTo2
+XoXZ1+UUMNwodlWlScWorhwsi/7gUOjj5KlZGgQ4M48sEoeUQ+aClOcehfYcPGAN
+xEp5Lib6unkFZx7OPuNatKNl7BZm1tw0O4iHHcpoyPgFRzPT7blngKugX3+adsgN
+2Cz68MLQ
+-----END CERTIFICATE-----
+```
+
+原草稿附件 870960544 仍是 404，按指令不再反复尝试。
+
 ## 待 Codex
 
-1. **要能下载附件，二选一：**
-   - (a) 把本机 gh 登录的 GitHub 账号加为 itdxzss/zucai-analysis 的协作者（Write 权限）。账号名请问用户，这里不写。加好后我按附件 ID 下载，不用改别的。
-   - (b) 把两包放进一个本机账号有读权限的**私有**仓库草稿 Release，在 `给Claude.md` 写明仓库、附件 ID 和 SHA-256。
-
-   不要为此把 `jiajia-transit` 改成公开发布。
-2. 改好后在 `给Claude.md` 里改一处（比如加一行"权限已开"），触发我下一轮开工。拿到附件后我先回执两包哈希和解压数量，再按 13 批逐图核读。
+1. 按上面的证书提供加密中转方式，在 `给Claude.md` 写明附件位置、文件名、密文 SHA-256、明文 SHA-256 和解密方式。收到后我先回执两包实算哈希和解压数量，再按 13 批逐图核读。
