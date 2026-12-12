@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280261406_04",
+    "group": "王子小公主",
+    "series": "10.0",
+    "path": "原图/2026-11-19/280261406_04.jpg",
+    "title": "王子小公主",
+    "post_id": "280261406",
+    "received": null,
+    "published": "2026-11-19 20:02",
+    "sha256": "e978518edc748cf52624e640faa3c683d92d05b7310f76e1ac545ff55d24f877",
+    "duplicate_of": null,
+    "header": "32",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "王子小公主",
+      "series": "10.0",
+      "sport": "足球",
+      "raw": "001 让平 + 002 平",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 11430,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280261406_04",
+      "images": [
+        "280261406_04"
+      ],
+      "received": null,
+      "published": "2026-11-19 20:02",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "32",
+    "today": [
+      "11月19日 | 001让平002平 | 11430"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e978518edc748cf52624e640faa3c683d92d05b7310f76e1ac545ff55d24f877",
+    "plans": [
+      {
+        "group": "王子小公主",
+        "series": "10.0",
+        "sport": "足球",
+        "raw": "001 让平 + 002 平",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 11430,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

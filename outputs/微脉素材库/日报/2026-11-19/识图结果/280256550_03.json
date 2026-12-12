@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280256550_03",
+    "group": "策划团队",
+    "series": "10倍王炸",
+    "path": "原图/2026-11-19/280256550_03.jpg",
+    "title": "策划",
+    "post_id": "280256550",
+    "received": null,
+    "published": "2026-11-19 16:07",
+    "sha256": "c45fa33e67fcac304b78f0627c8032f12c9b6a1363b08dfdea71540141b2ddc8",
+    "duplicate_of": null,
+    "header": "策划团队",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "策划团队",
+      "series": "10倍王炸",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "004 平 + 002 2球",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": 1000,
+      "shown_amount": 11100,
+      "odds": null,
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280256550_03",
+      "images": [
+        "280256550_03"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "策划团队",
+    "today": [
+      "11月19日 | 004平 | 002的2球 | 1000 | 11100 | 策划分析师"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c45fa33e67fcac304b78f0627c8032f12c9b6a1363b08dfdea71540141b2ddc8",
+    "plans": [
+      {
+        "group": "策划团队",
+        "series": "10倍王炸",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "004 平 + 002 2球",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": 1000,
+        "shown_amount": 11100,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

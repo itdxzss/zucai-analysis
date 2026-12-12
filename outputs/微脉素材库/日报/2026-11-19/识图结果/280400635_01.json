@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280400635_01",
+    "group": "红橘子",
+    "series": "进球",
+    "path": "原图/2026-11-19/280400635_01.jpg",
+    "title": "红橘子",
+    "post_id": "280400635",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "a7b35a608fc82de6aa5ac2ba34d3ea89d778bbc37abc6db7c78ae1942b61681c",
+    "duplicate_of": null,
+    "header": "红橘子进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红橘子",
+      "series": "进球",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "34球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "004 34球",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": 100,
+      "shown_amount": 210,
+      "odds": null,
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280400635_01",
+      "images": [
+        "280400635_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红橘子进球",
+    "today": [
+      "11月19日 | 004 （34） 球 | 100 | 210 | 红橘子〇"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a7b35a608fc82de6aa5ac2ba34d3ea89d778bbc37abc6db7c78ae1942b61681c",
+    "plans": [
+      {
+        "group": "红橘子",
+        "series": "进球",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "34球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "004 34球",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": 100,
+        "shown_amount": 210,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

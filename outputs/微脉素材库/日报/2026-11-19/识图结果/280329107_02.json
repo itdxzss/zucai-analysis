@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280329107_02",
+    "group": "桂花酿",
+    "series": "稳2倍",
+    "path": "原图/2026-11-19/280329107_02.jpg",
+    "title": "情人，桂花酿",
+    "post_id": "280329107",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "b563746dcc7d4b9abebf10325c07029c6a083767655cc7fa4d589ba936bde40f",
+    "duplicate_of": null,
+    "header": "桂花酿 | 稳2倍",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ],
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜+负",
+          "odds": null
+        }
+      ],
+      "raw": "004 让负 + 003 胜+负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2300.0,
+      "unclear": [],
+      "printed": null,
+      "group": "桂花酿",
+      "series": "稳2倍",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280329107_02",
+      "images": [
+        "280329107_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "桂花酿 | 稳2倍",
+    "today": [
+      "11月19日 | 004让负003胜+负 | 1000 | 2300 | 桂花穗单"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b563746dcc7d4b9abebf10325c07029c6a083767655cc7fa4d589ba936bde40f",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让负",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ],
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜+负",
+            "odds": null
+          }
+        ],
+        "raw": "004 让负 + 003 胜+负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2300.0,
+        "unclear": [],
+        "printed": null,
+        "group": "桂花酿",
+        "series": "稳2倍",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

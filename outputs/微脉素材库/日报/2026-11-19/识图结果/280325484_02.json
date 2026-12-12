@@ -1,0 +1,184 @@
+{
+  "image": {
+    "id": "280325484_02",
+    "group": "阳光里",
+    "series": "让球二串",
+    "path": "原图/2026-11-19/280325484_02.jpg",
+    "title": "阳光里",
+    "post_id": "280325484",
+    "received": null,
+    "published": "2026-11-19 16:22",
+    "sha256": "699637fe9ecd2c56421e28d0a8ac3c2fbc1ddc257bed5a69eb76bd6e38f31329",
+    "duplicate_of": null,
+    "header": "0LUU",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "raw": "004 胜 + 001 双平",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2970.0,
+      "unclear": [],
+      "printed": null,
+      "group": "阳光里",
+      "series": "让球二串",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280325484_02",
+      "images": [
+        "280325484_02",
+        "280326100_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:22",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280325484_02",
+          "published": "2026-11-19 16:22",
+          "shown_stake": 1000,
+          "shown_amount": 2970.0,
+          "odds": null
+        },
+        {
+          "id": "280326100_02",
+          "published": "2026-11-19 16:35",
+          "shown_stake": 1000,
+          "shown_amount": 2970.0,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "0LUU",
+    "today": [
+      "11月19日 | 004胜 | 001双平 | 1000 | 2970"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004胜 | 001双平",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2970.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "699637fe9ecd2c56421e28d0a8ac3c2fbc1ddc257bed5a69eb76bd6e38f31329",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          },
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "双平",
+            "odds": null
+          }
+        ],
+        "raw": "004 胜 + 001 双平",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2970.0,
+        "unclear": [],
+        "printed": null,
+        "group": "阳光里",
+        "series": "让球二串",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280257338_01",
+    "group": "雨花石",
+    "series": "进球2.0",
+    "path": "原图/2026-11-19/280257338_01.jpg",
+    "title": "雨花石",
+    "post_id": "280257338",
+    "received": null,
+    "published": "2026-11-19 17:10",
+    "sha256": "b248a0f61ec6c6def0fd9f1bf1dad8d10acdae2459fbf881917a3422561672c2",
+    "duplicate_of": null,
+    "header": "雨花 | 石进",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "雨花石",
+      "series": "进球2.0",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "3/4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "003 3/4球",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": 1000,
+      "shown_amount": 1848,
+      "odds": null,
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280257338_01",
+      "images": [
+        "280257338_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 17:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "雨花 | 石进",
+    "today": [
+      "11月19号 | 003（3/4球）平均优化 | 1000 | 1848 | 要收"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b248a0f61ec6c6def0fd9f1bf1dad8d10acdae2459fbf881917a3422561672c2",
+    "plans": [
+      {
+        "group": "雨花石",
+        "series": "进球2.0",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "3/4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "003 3/4球",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": 1000,
+        "shown_amount": 1848,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

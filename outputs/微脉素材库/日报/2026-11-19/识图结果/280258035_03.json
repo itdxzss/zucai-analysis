@@ -1,0 +1,144 @@
+{
+  "image": {
+    "id": "280258035_03",
+    "group": "竞胜",
+    "series": "体育3.0分析",
+    "path": "原图/2026-11-19/280258035_03.jpg",
+    "title": "竞胜",
+    "post_id": "280258035",
+    "received": null,
+    "published": "2026-11-19 17:33",
+    "sha256": "f96163db52582b2b99a94164a95fe36d055e9ed47183c19ae71c9c39daa6c2f1",
+    "duplicate_of": null,
+    "header": "竟胜体育3.0分析 | 北城",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "竞胜",
+      "series": "体育3.0分析",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "003 负 + 004 让负",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": null,
+      "shown_amount": 460,
+      "odds": null,
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280258035_03",
+      "images": [
+        "280258035_03",
+        "280258035_04"
+      ],
+      "received": null,
+      "published": "2026-11-19 17:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "quotes": [
+        {
+          "id": "280258035_03",
+          "published": "2026-11-19 17:33",
+          "shown_stake": null,
+          "shown_amount": 460,
+          "odds": null
+        },
+        {
+          "id": "280258035_04",
+          "published": "2026-11-19 17:33",
+          "shown_stake": 100,
+          "shown_amount": 460,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "竟胜体育3.0分析 | 北城",
+    "today": [
+      "11月19日 | 周四003负，004让负 | 460 | 22:00截止"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f96163db52582b2b99a94164a95fe36d055e9ed47183c19ae71c9c39daa6c2f1",
+    "plans": [
+      {
+        "group": "竞胜",
+        "series": "体育3.0分析",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "003 负 + 004 让负",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": null,
+        "shown_amount": 460,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

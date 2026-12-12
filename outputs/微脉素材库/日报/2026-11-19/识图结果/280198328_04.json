@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280198328_04",
+    "group": "福星",
+    "series": "3.0",
+    "path": "原图/2026-11-19/280198328_04.jpg",
+    "title": "首发十四场，福星",
+    "post_id": "280198328",
+    "received": null,
+    "published": "2026-11-19 17:10",
+    "sha256": "60e1dddd326878787a670ef28437b494de53e13e0b0375c58045467260c9be06",
+    "duplicate_of": null,
+    "header": "福星 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "raw": "002 让负 + 003 胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3170.0,
+      "unclear": [],
+      "printed": null,
+      "group": "福星",
+      "series": "3.0",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280198328_04",
+      "images": [
+        "280198328_04"
+      ],
+      "received": null,
+      "published": "2026-11-19 17:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "福星 | 3.0",
+    "today": [
+      "11月19日 | 002让负003胜 | 1000 | 3170 | 更中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002让负003胜",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3170.0,
+      "odds": null,
+      "printed": "更中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "60e1dddd326878787a670ef28437b494de53e13e0b0375c58045467260c9be06",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让负",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "002 让负 + 003 胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3170.0,
+        "unclear": [],
+        "printed": null,
+        "group": "福星",
+        "series": "3.0",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

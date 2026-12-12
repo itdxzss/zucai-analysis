@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "280258038_02",
+    "group": "木易",
+    "series": "单吊比分",
+    "path": "原图/2026-11-19/280258038_02.jpg",
+    "title": "木易",
+    "post_id": "280258038",
+    "received": null,
+    "published": "2026-11-19 17:33",
+    "sha256": "f360a9812b58b21cfb6129331e54bed6eb4a3cb43d1d2353b87d84ed1be28ce3",
+    "duplicate_of": null,
+    "header": "木易单吊",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "木易",
+      "series": "单吊比分",
+      "sport": "足球",
+      "raw": "003 1:1",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "1:1",
+          "main": [
+            [
+              "CRS",
+              "1:1"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 8500,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280258038_02",
+      "images": [
+        "280258038_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 17:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "木易单吊",
+    "today": [
+      "11月19日 | 003奥兰多城 | 1; 1 | 1000 | 8500 | 收米"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f360a9812b58b21cfb6129331e54bed6eb4a3cb43d1d2353b87d84ed1be28ce3",
+    "plans": [
+      {
+        "group": "木易",
+        "series": "单吊比分",
+        "sport": "足球",
+        "raw": "003 1:1",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "1:1",
+            "main": [
+              [
+                "CRS",
+                "1:1"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 8500,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

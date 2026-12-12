@@ -1,0 +1,65 @@
+{
+  "image": {
+    "id": "280326096_02",
+    "group": "米兰",
+    "series": "专业抄底3.0（2）",
+    "path": "原图/2026-11-19/280326096_02.jpg",
+    "title": "米兰",
+    "post_id": "280326096",
+    "received": null,
+    "published": "2026-11-19 16:35",
+    "sha256": "d679df933930827c6d317f8b179be6c3b2c431f91cd469fcbbecf7e8d9c33a59",
+    "duplicate_of": null,
+    "header": "米兰专业抄底3.0（2）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "米兰专业抄底3.0（2）",
+    "today": [
+      "11月19日 | 002进球2球 | 3050 | 原单黑6 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d679df933930827c6d317f8b179be6c3b2c431f91cd469fcbbecf7e8d9c33a59",
+    "plans": [
+      {
+        "group": "米兰",
+        "series": "专业抄底3.0（2）",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "进球2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "002 进球2球",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": null,
+        "shown_amount": 3050,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ],
+  "reference": "280325482_03"
+}

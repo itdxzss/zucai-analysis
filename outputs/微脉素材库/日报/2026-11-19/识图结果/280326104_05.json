@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280326104_05",
+    "group": "财道",
+    "series": "3.0",
+    "path": "原图/2026-11-19/280326104_05.jpg",
+    "title": "名仕，财道，金项链",
+    "post_id": "280326104",
+    "received": null,
+    "published": "2026-11-19 16:35",
+    "sha256": "17eec0f1c43b01551a70989e8354bea6e8b2417028c2df461719508e6210a03a",
+    "duplicate_of": null,
+    "header": "财 | 道",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "raw": "001 让胜 + 002 胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3678.0,
+      "unclear": [],
+      "printed": null,
+      "group": "财道",
+      "series": "3.0",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280326104_05",
+      "images": [
+        "280326104_05"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:35",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "财 | 道",
+    "today": [
+      "11.19 | 001让胜 | 002胜 | 1000 | 3678 | 财道"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001让胜 | 002胜",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3678.0,
+      "odds": null,
+      "printed": "财道",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "17eec0f1c43b01551a70989e8354bea6e8b2417028c2df461719508e6210a03a",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "让胜",
+            "odds": null
+          },
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "001 让胜 + 002 胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3678.0,
+        "unclear": [],
+        "printed": null,
+        "group": "财道",
+        "series": "3.0",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

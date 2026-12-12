@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280261406_02",
+    "group": "王子小公主",
+    "series": "4.0",
+    "path": "原图/2026-11-19/280261406_02.jpg",
+    "title": "王子小公主",
+    "post_id": "280261406",
+    "received": null,
+    "published": "2026-11-19 20:02",
+    "sha256": "72369f6672147a46aa676a2f400e9ffa30b0e13206044c696a646464398593ec",
+    "duplicate_of": null,
+    "header": "王子小公生 | 4.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "王子小公主",
+      "series": "4.0",
+      "sport": "足球",
+      "raw": "002 平平",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "平平",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 4350,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280261406_02",
+      "images": [
+        "280261406_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 20:02",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "王子小公生 | 4.0",
+    "today": [
+      "11月19日 | 002平平 | 4350"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "72369f6672147a46aa676a2f400e9ffa30b0e13206044c696a646464398593ec",
+    "plans": [
+      {
+        "group": "王子小公主",
+        "series": "4.0",
+        "sport": "足球",
+        "raw": "002 平平",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平平",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 4350,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

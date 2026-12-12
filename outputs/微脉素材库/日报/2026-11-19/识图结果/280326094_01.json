@@ -1,0 +1,77 @@
+{
+  "image": {
+    "id": "280326094_01",
+    "group": "大四喜",
+    "series": "赵总足球",
+    "path": "原图/2026-11-19/280326094_01.jpg",
+    "title": "十三朝，大四喜",
+    "post_id": "280326094",
+    "received": null,
+    "published": "2026-11-19 16:35",
+    "sha256": "e394ced6f55f0f7a79f553e28765adefa3a41d89ed56bf249857c06c7a309282",
+    "duplicate_of": null,
+    "header": "COUNTRY",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "COUNTRY",
+    "today": [
+      "11.19 | 02总进球一三04让负 | 10000 | 36000 | 发财"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e394ced6f55f0f7a79f553e28765adefa3a41d89ed56bf249857c06c7a309282",
+    "plans": [
+      {
+        "group": "大四喜",
+        "series": "赵总足球",
+        "sport": "足球",
+        "raw": "002 1、3球 + 004 让负",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "1、3球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 36000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280325480_01"
+}

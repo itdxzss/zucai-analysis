@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280329101_06",
+    "group": "牛总",
+    "series": "混合二串",
+    "path": "原图/2026-11-19/280329101_06.jpg",
+    "title": "牛总",
+    "post_id": "280329101",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "263647a9369dafe0cd65e65d1526e3f2a14bd44436fbfc8c09a5598abd93c26e",
+    "duplicate_of": null,
+    "header": "平总",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "raw": "003 让负 + 002 双平",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2400.0,
+      "unclear": [],
+      "printed": null,
+      "group": "牛总",
+      "series": "混合二串",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280329101_06",
+      "images": [
+        "280329101_06"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "平总",
+    "today": [
+      "11月19日 | 003让负002双平 | 1000 | 2400 | 特开奖"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003让负002双平",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2400.0,
+      "odds": null,
+      "printed": "特开奖",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "263647a9369dafe0cd65e65d1526e3f2a14bd44436fbfc8c09a5598abd93c26e",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让负",
+            "odds": null
+          },
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "双平",
+            "odds": null
+          }
+        ],
+        "raw": "003 让负 + 002 双平",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2400.0,
+        "unclear": [],
+        "printed": null,
+        "group": "牛总",
+        "series": "混合二串",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

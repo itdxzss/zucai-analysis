@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280400638_05",
+    "group": "金蝉",
+    "series": "5.0",
+    "path": "原图/2026-11-19/280400638_05.jpg",
+    "title": "江湖，金蝉",
+    "post_id": "280400638",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "d9f158093c84c84ddb0feaeb947f833d9031067a3857545b5860e4f3b19c5809",
+    "duplicate_of": null,
+    "header": "金蝉",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        }
+      ],
+      "raw": "004 胜 + 003 平",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 5440.0,
+      "unclear": [],
+      "printed": null,
+      "group": "金蝉",
+      "series": "5.0",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280400638_05",
+      "images": [
+        "280400638_05"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "金蝉",
+    "today": [
+      "11月19日 | 004胜 003平 | 1000 | 5440 | 金蝉"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004胜003平",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5440.0,
+      "odds": null,
+      "printed": "金蝉",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "d9f158093c84c84ddb0feaeb947f833d9031067a3857545b5860e4f3b19c5809",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "平",
+            "odds": null
+          }
+        ],
+        "raw": "004 胜 + 003 平",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 5440.0,
+        "unclear": [],
+        "printed": null,
+        "group": "金蝉",
+        "series": "5.0",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

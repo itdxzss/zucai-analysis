@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280326104_02",
+    "group": "名仕",
+    "series": "内部3.0",
+    "path": "原图/2026-11-19/280326104_02.jpg",
+    "title": "名仕，财道，金项链",
+    "post_id": "280326104",
+    "received": null,
+    "published": "2026-11-19 16:35",
+    "sha256": "d8c69aede1e85c7057c189b2039982f2285297a84678f5d3021cffc0b8dbe390",
+    "duplicate_of": null,
+    "header": "名仕 | 内部3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "名仕",
+      "series": "内部3.0",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "2.3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "002 2.3球 + 004 让负",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": null,
+      "shown_amount": 3110,
+      "odds": null,
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280326104_02",
+      "images": [
+        "280326104_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:35",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "名仕 | 内部3.0",
+    "today": [
+      "11月19号 | 周四 | 002.2.3球 004让负 | 3110 | 关注"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d8c69aede1e85c7057c189b2039982f2285297a84678f5d3021cffc0b8dbe390",
+    "plans": [
+      {
+        "group": "名仕",
+        "series": "内部3.0",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "2.3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "002 2.3球 + 004 让负",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": null,
+        "shown_amount": 3110,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

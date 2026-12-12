@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280324795_03",
+    "group": "智慧",
+    "series": "半全场",
+    "path": "原图/2026-11-19/280324795_03.jpg",
+    "title": "智慧",
+    "post_id": "280324795",
+    "received": null,
+    "published": "2026-11-19 16:07",
+    "sha256": "42e28059f86535458c735e02e74849d928432b9e26b94c4529f3d6d65349407e",
+    "duplicate_of": null,
+    "header": "智慧",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "负胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜平胜负胜",
+          "odds": null
+        }
+      ],
+      "raw": "001 胜胜平胜负胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2360.0,
+      "unclear": [],
+      "printed": null,
+      "group": "智慧",
+      "series": "半全场",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280324795_03",
+      "images": [
+        "280324795_03"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "智慧",
+    "today": [
+      "11.19 | 001 胜胜 平胜 负胜 | 1000 | 2360 | 智慧"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "42e28059f86535458c735e02e74849d928432b9e26b94c4529f3d6d65349407e",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "负胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜胜平胜负胜",
+            "odds": null
+          }
+        ],
+        "raw": "001 胜胜平胜负胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2360.0,
+        "unclear": [],
+        "printed": null,
+        "group": "智慧",
+        "series": "半全场",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

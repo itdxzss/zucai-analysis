@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280400987_01",
+    "group": "超级前锋",
+    "series": "总进球",
+    "path": "原图/2026-11-19/280400987_01.jpg",
+    "title": "超级前锋",
+    "post_id": "280400987",
+    "received": null,
+    "published": "2026-11-19 18:56",
+    "sha256": "c0c5851a2fc0f134c0ed060fca07238308df2483613ebc8993f5e3b46b2d3d26",
+    "duplicate_of": null,
+    "header": "超级前锋 总进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2球3球",
+          "odds": null
+        }
+      ],
+      "raw": "004 2球3球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1755.0,
+      "unclear": [],
+      "printed": null,
+      "group": "超级前锋",
+      "series": "总进球",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280400987_01",
+      "images": [
+        "280400987_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:56",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "超级前锋 总进球",
+    "today": [
+      "11月19 | 004 2球3球 | 1000 | 1755 | 期待命中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c0c5851a2fc0f134c0ed060fca07238308df2483613ebc8993f5e3b46b2d3d26",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "2球3球",
+            "odds": null
+          }
+        ],
+        "raw": "004 2球3球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1755.0,
+        "unclear": [],
+        "printed": null,
+        "group": "超级前锋",
+        "series": "总进球",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

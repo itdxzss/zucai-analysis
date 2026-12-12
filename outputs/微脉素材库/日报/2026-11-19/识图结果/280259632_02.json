@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280259632_02",
+    "group": "连润",
+    "series": "5.0",
+    "path": "原图/2026-11-19/280259632_02.jpg",
+    "title": "连润",
+    "post_id": "280259632",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "d8b04f4a7338344bd68ff7cf989beb7de0cbae9c0befcef15243346ebd91a214",
+    "duplicate_of": null,
+    "header": "连润克彩 | 连润5.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "三球",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "selection": "二球",
+          "odds": null
+        }
+      ],
+      "raw": "001 三球 + 004 二球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 11495.0,
+      "unclear": [],
+      "printed": null,
+      "group": "连润",
+      "series": "5.0",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280259632_02",
+      "images": [
+        "280259632_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "连润克彩 | 连润5.0",
+    "today": [
+      "11.19 | 001三球/004二球 | 1000 | 11495 | ？ | ？ | ？"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d8b04f4a7338344bd68ff7cf989beb7de0cbae9c0befcef15243346ebd91a214",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "三球",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "selection": "二球",
+            "odds": null
+          }
+        ],
+        "raw": "001 三球 + 004 二球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 11495.0,
+        "unclear": [],
+        "printed": null,
+        "group": "连润",
+        "series": "5.0",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

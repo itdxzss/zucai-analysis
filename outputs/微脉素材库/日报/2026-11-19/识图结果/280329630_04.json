@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280329630_04",
+    "group": "小姐姐",
+    "series": "最稳进球数分享",
+    "path": "原图/2026-11-19/280329630_04.jpg",
+    "title": "小姐姐",
+    "post_id": "280329630",
+    "received": null,
+    "published": "2026-11-19 18:56",
+    "sha256": "2eaedcbd219c9907b95793063487688f968f0583ed2d16de6dff14e33eaa1036",
+    "duplicate_of": null,
+    "header": "最稳迸球数分享",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小姐姐",
+      "series": "最稳进球数分享",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "进球三四球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "002 进球三四球",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": 1000,
+      "shown_amount": null,
+      "odds": null,
+      "shown_amount_text": "1650-3150",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280329630_04",
+      "images": [
+        "280329630_04"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:56",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "最稳迸球数分享",
+    "today": [
+      "11月19日 | 002进球三四球 | 1000 | 1650-3150"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2eaedcbd219c9907b95793063487688f968f0583ed2d16de6dff14e33eaa1036",
+    "plans": [
+      {
+        "group": "小姐姐",
+        "series": "最稳进球数分享",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "进球三四球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "002 进球三四球",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": 1000,
+        "shown_amount": null,
+        "odds": null,
+        "shown_amount_text": "1650-3150",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ]
+}

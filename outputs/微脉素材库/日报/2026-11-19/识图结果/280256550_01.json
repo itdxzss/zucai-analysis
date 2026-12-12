@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280256550_01",
+    "group": "策划团队",
+    "series": "5倍王炸",
+    "path": "原图/2026-11-19/280256550_01.jpg",
+    "title": "策划",
+    "post_id": "280256550",
+    "received": null,
+    "published": "2026-11-19 16:07",
+    "sha256": "fb907a8a77be0d7cb34277a1c4ace1ef7d8f8b3be6676fb08a17968c49f84071",
+    "duplicate_of": null,
+    "header": "惊喜不断 好运连连 时时在线第一时",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "策划团队",
+      "series": "5倍王炸",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "001",
+          "selection": "3.4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "004 平 + 001 3.4球",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": 1000,
+      "shown_amount": 7200,
+      "odds": null,
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280256550_01",
+      "images": [
+        "280256550_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "惊喜不断 好运连连 时时在线第一时",
+    "today": [
+      "11月19日 | 004平- | 001的3.4球 | 1000 | 7200 | 策划分析师"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "fb907a8a77be0d7cb34277a1c4ace1ef7d8f8b3be6676fb08a17968c49f84071",
+    "plans": [
+      {
+        "group": "策划团队",
+        "series": "5倍王炸",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "001",
+            "selection": "3.4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "004 平 + 001 3.4球",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": 1000,
+        "shown_amount": 7200,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

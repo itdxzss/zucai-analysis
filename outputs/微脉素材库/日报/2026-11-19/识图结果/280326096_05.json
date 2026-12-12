@@ -1,0 +1,69 @@
+{
+  "image": {
+    "id": "280326096_05",
+    "group": "元宝",
+    "series": "2.3进球数",
+    "path": "原图/2026-11-19/280326096_05.jpg",
+    "title": "米兰",
+    "post_id": "280326096",
+    "received": null,
+    "published": "2026-11-19 16:35",
+    "sha256": "c5860a73598d691fa467361546c7540a975ce0952313c48485a27d4a947365d5",
+    "duplicate_of": null,
+    "header": "元宝2.3进球数",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "元宝2.3进球数",
+    "today": [
+      "11月19日 | 002进球2.3球 | 1700 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c5860a73598d691fa467361546c7540a975ce0952313c48485a27d4a947365d5",
+    "plans": [
+      {
+        "group": "元宝",
+        "series": "2.3进球数",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "进球2.3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "002 进球2.3球",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": null,
+        "shown_amount": 1700,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ],
+  "reference": "280325482_06"
+}

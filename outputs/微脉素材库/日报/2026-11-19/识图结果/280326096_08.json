@@ -1,0 +1,77 @@
+{
+  "image": {
+    "id": "280326096_08",
+    "group": "米兰",
+    "series": "专业抄底3.0（1）",
+    "path": "原图/2026-11-19/280326096_08.jpg",
+    "title": "米兰",
+    "post_id": "280326096",
+    "received": null,
+    "published": "2026-11-19 16:35",
+    "sha256": "e8595cac86c8ad70fdf0df05dc761daa79b7ec977d6e22006ffef7825a22b69a",
+    "duplicate_of": null,
+    "header": "米兰专业抄底3.0（1）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "米兰专业抄底3.0（1）",
+    "today": [
+      "11月19日 | 001负002让负 | 3020 | 原单黑6 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e8595cac86c8ad70fdf0df05dc761daa79b7ec977d6e22006ffef7825a22b69a",
+    "plans": [
+      {
+        "group": "米兰",
+        "series": "专业抄底3.0（1）",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "001 负 + 002 让负",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": null,
+        "shown_amount": 3020,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ],
+  "reference": "280325482_09"
+}

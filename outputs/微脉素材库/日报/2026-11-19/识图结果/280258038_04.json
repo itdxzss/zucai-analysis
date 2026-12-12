@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280258038_04",
+    "group": "木易",
+    "series": "进球",
+    "path": "原图/2026-11-19/280258038_04.jpg",
+    "title": "木易",
+    "post_id": "280258038",
+    "received": null,
+    "published": "2026-11-19 17:33",
+    "sha256": "d5ef02066bacaf95fe4cf61a7df1c246153ccc0a7f78cc4e47217fa7153fe363",
+    "duplicate_of": null,
+    "header": "木易进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "3/4球",
+          "odds": null
+        }
+      ],
+      "raw": "004 3/4球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1840.0,
+      "unclear": [],
+      "printed": null,
+      "group": "木易",
+      "series": "进球",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280258038_04",
+      "images": [
+        "280258038_04"
+      ],
+      "received": null,
+      "published": "2026-11-19 17:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "木易进球",
+    "today": [
+      "11月19日 | 004.3/4球 | 1000 | 1840 | 收米"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004.3/4球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "3/4球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1840.0,
+      "odds": null,
+      "printed": "收米",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "d5ef02066bacaf95fe4cf61a7df1c246153ccc0a7f78cc4e47217fa7153fe363",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "selection": "3/4球",
+            "odds": null
+          }
+        ],
+        "raw": "004 3/4球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1840.0,
+        "unclear": [],
+        "printed": null,
+        "group": "木易",
+        "series": "进球",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

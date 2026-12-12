@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280330812_01",
+    "group": "非你莫属",
+    "series": "单关进球",
+    "path": "原图/2026-11-19/280330812_01.jpg",
+    "title": "非你莫属",
+    "post_id": "280330812",
+    "received": null,
+    "published": "2026-11-19 19:42",
+    "sha256": "55bb925e4f4f24ec823ea33db9d5d648d7b8e73e669168cd8d32f03b754533dd",
+    "duplicate_of": null,
+    "header": "非你莫属单关进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2.3球",
+          "odds": null
+        }
+      ],
+      "raw": "001 2.3球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1750.0,
+      "unclear": [],
+      "printed": null,
+      "group": "非你莫属",
+      "series": "单关进球",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280330812_01",
+      "images": [
+        "280330812_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 19:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "非你莫属单关进球",
+    "today": [
+      "11月19日 | 001 | 2.3球 | 1000 | 1750 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "55bb925e4f4f24ec823ea33db9d5d648d7b8e73e669168cd8d32f03b754533dd",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "2.3球",
+            "odds": null
+          }
+        ],
+        "raw": "001 2.3球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1750.0,
+        "unclear": [],
+        "printed": null,
+        "group": "非你莫属",
+        "series": "单关进球",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

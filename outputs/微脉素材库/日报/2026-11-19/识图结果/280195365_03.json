@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280195365_03",
+    "group": "红中联盟",
+    "series": "平局搭进球",
+    "path": "原图/2026-11-19/280195365_03.jpg",
+    "title": "吉利红中",
+    "post_id": "280195365",
+    "received": null,
+    "published": "2026-11-19 15:31",
+    "sha256": "007be03a07e3136a96564960765c245cd14ad4e8f41f2917506d0087a96c7570",
+    "duplicate_of": null,
+    "header": "6月4日 | 202平 | 204 | 3球 | 100 | 1056 | 红中联盟",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "3球",
+          "odds": null
+        }
+      ],
+      "raw": "002 平 + 004 3球",
+      "odds": null,
+      "shown_stake": 100,
+      "shown_amount": 1037.0,
+      "unclear": [],
+      "printed": null,
+      "group": "红中联盟",
+      "series": "平局搭进球",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280195365_03",
+      "images": [
+        "280195365_03"
+      ],
+      "received": null,
+      "published": "2026-11-19 15:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "6月4日 | 202平 | 204 | 3球 | 100 | 1056 | 红中联盟",
+    "today": [
+      "11月19日 | 002平 004 3球 | 100 | 1037"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "007be03a07e3136a96564960765c245cd14ad4e8f41f2917506d0087a96c7570",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "平",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "3球",
+            "odds": null
+          }
+        ],
+        "raw": "002 平 + 004 3球",
+        "odds": null,
+        "shown_stake": 100,
+        "shown_amount": 1037.0,
+        "unclear": [],
+        "printed": null,
+        "group": "红中联盟",
+        "series": "平局搭进球",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

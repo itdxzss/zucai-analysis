@@ -1,0 +1,172 @@
+{
+  "image": {
+    "id": "280325482_04",
+    "group": "米兰",
+    "series": "低赔",
+    "path": "原图/2026-11-19/280325482_04.jpg",
+    "title": "米兰——\n知人者智，自知者明。\n看懂别人，是小聪明；看清自己，才是大智慧。不必总盯着别人的生活，向内审视，才是一生的修行。",
+    "post_id": "280325482",
+    "received": null,
+    "published": "2026-11-19 16:22",
+    "sha256": "8151961927bf5523c866822152f817018d647675e5c169c10250407893696cd1",
+    "duplicate_of": null,
+    "header": "米兰低赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "raw": "002 让负 + 003 让负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2040.0,
+      "unclear": [],
+      "printed": null,
+      "group": "米兰",
+      "series": "低赔",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280325482_04",
+      "images": [
+        "280325482_04",
+        "280326096_03"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:22",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280325482_04",
+          "published": "2026-11-19 16:22",
+          "shown_stake": 1000,
+          "shown_amount": 2040.0,
+          "odds": null
+        },
+        {
+          "id": "280326096_03",
+          "published": "2026-11-19 16:35",
+          "shown_stake": 1000,
+          "shown_amount": 2040.0,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "米兰低赔",
+    "today": [
+      "11月19日 | 002让负003让负 | 1000 | 2040 | 要中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002让负003让负",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2040.0,
+      "odds": null,
+      "printed": "要中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "8151961927bf5523c866822152f817018d647675e5c169c10250407893696cd1",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让负",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让负",
+            "odds": null
+          }
+        ],
+        "raw": "002 让负 + 003 让负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2040.0,
+        "unclear": [],
+        "printed": null,
+        "group": "米兰",
+        "series": "低赔",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280324787_03",
+    "group": "牛头",
+    "series": "3.0",
+    "path": "原图/2026-11-19/280324787_03.jpg",
+    "title": "牛头，飞跃，飞虎队，老彩民",
+    "post_id": "280324787",
+    "received": null,
+    "published": "2026-11-19 16:07",
+    "sha256": "2bb36fe59ff95f93d8f43b834473c6190adcfbab7ba359f0c8b99f3cc948cf49",
+    "duplicate_of": null,
+    "header": "牛头3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "raw": "001 负 + 002 让负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3017.0,
+      "unclear": [],
+      "printed": null,
+      "group": "牛头",
+      "series": "3.0",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280324787_03",
+      "images": [
+        "280324787_03"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "牛头3.0",
+    "today": [
+      "11月19日 | 001负.002让负 | 1000 | 3017 | 必胜"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001负.002让负",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3017.0,
+      "odds": null,
+      "printed": "必胜",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "2bb36fe59ff95f93d8f43b834473c6190adcfbab7ba359f0c8b99f3cc948cf49",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          },
+          {
+            "number": "002",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让负",
+            "odds": null
+          }
+        ],
+        "raw": "001 负 + 002 让负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3017.0,
+        "unclear": [],
+        "printed": null,
+        "group": "牛头",
+        "series": "3.0",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

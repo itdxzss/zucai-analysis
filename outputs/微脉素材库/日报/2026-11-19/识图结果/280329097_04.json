@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280329097_04",
+    "group": "亮剑",
+    "series": "半全场",
+    "path": "原图/2026-11-19/280329097_04.jpg",
+    "title": "亮剑",
+    "post_id": "280329097",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "c88c738c9821f743f0af9efae5f110e66d4bdd4ea3183bf3e42037cb4317dee5",
+    "duplicate_of": null,
+    "header": "2a0U",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平平平负",
+          "odds": null
+        }
+      ],
+      "raw": "001 平平平负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2500.0,
+      "unclear": [],
+      "printed": null,
+      "group": "亮剑",
+      "series": "半全场",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280329097_04",
+      "images": [
+        "280329097_04"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "2a0U",
+    "today": [
+      "11月19日 | 001 | 平平 | 平负 | 1000 | 2500 | 亮剑"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c88c738c9821f743f0af9efae5f110e66d4bdd4ea3183bf3e42037cb4317dee5",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "selection": "平平平负",
+            "odds": null
+          }
+        ],
+        "raw": "001 平平平负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2500.0,
+        "unclear": [],
+        "printed": null,
+        "group": "亮剑",
+        "series": "半全场",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

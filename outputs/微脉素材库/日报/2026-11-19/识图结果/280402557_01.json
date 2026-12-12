@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280402557_01",
+    "group": "佑财",
+    "series": "5.0",
+    "path": "原图/2026-11-19/280402557_01.jpg",
+    "title": "佑财",
+    "post_id": "280402557",
+    "received": null,
+    "published": "2026-11-19 20:02",
+    "sha256": "1b3bbab2748e1180f75b16c1a52849f73aa44438279e1298bbc944335e636c4c",
+    "duplicate_of": null,
+    "header": "佑财5倍",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "佑财",
+      "series": "5.0",
+      "sport": "足球",
+      "raw": "002 双平 + 004 让平",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 6300,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280402557_01",
+      "images": [
+        "280402557_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 20:02",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "佑财5倍",
+    "today": [
+      "11.19 | 002双平004让平 | 1000 | 6300 | 佑财"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002双平004让平",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 6300.0,
+      "odds": null,
+      "printed": "佑财",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "1b3bbab2748e1180f75b16c1a52849f73aa44438279e1298bbc944335e636c4c",
+    "plans": [
+      {
+        "group": "佑财",
+        "series": "5.0",
+        "sport": "足球",
+        "raw": "002 双平 + 004 让平",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 6300,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

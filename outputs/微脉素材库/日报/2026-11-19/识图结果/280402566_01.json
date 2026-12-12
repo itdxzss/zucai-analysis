@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280402566_01",
+    "group": "日照金山",
+    "series": "3.0",
+    "path": "原图/2026-11-19/280402566_01.jpg",
+    "title": "日照金山",
+    "post_id": "280402566",
+    "received": null,
+    "published": "2026-11-19 20:02",
+    "sha256": "aba9a3dbe383936cf9f8fc643fcddebec72d4286488be7bedb6c2033e752da9d",
+    "duplicate_of": null,
+    "header": "日照金山",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "日照金山",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "001 平胜/平平",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "平胜/平平",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": null,
+      "odds": 2.8,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280402566_01",
+      "images": [
+        "280402566_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 20:02",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "日照金山",
+    "today": [
+      "11月19日 | 001平胜 | 001平平 | 1000 | 2.80 | 583050"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "aba9a3dbe383936cf9f8fc643fcddebec72d4286488be7bedb6c2033e752da9d",
+    "plans": [
+      {
+        "group": "日照金山",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "001 平胜/平平",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "平胜/平平",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": null,
+        "odds": 2.8,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

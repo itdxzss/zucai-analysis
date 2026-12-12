@@ -1,0 +1,65 @@
+{
+  "image": {
+    "id": "280326096_06",
+    "group": "米兰",
+    "series": "单关",
+    "path": "原图/2026-11-19/280326096_06.jpg",
+    "title": "米兰",
+    "post_id": "280326096",
+    "received": null,
+    "published": "2026-11-19 16:35",
+    "sha256": "887ad6b315b7835f5499ddbd31c870b2867c9343d56593bd6dedccb8833d8322",
+    "duplicate_of": null,
+    "header": "米兰单关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "米兰单关",
+    "today": [
+      "11月19日 | 001平平平负 | 1000 | 2600 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "887ad6b315b7835f5499ddbd31c870b2867c9343d56593bd6dedccb8833d8322",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "selection": "平平平负",
+            "odds": null
+          }
+        ],
+        "raw": "001 平平平负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2600.0,
+        "unclear": [],
+        "printed": null,
+        "group": "米兰",
+        "series": "单关",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280325482_07"
+}

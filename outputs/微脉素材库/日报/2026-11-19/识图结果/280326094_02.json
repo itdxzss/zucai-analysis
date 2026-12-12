@@ -1,0 +1,68 @@
+{
+  "image": {
+    "id": "280326094_02",
+    "group": "十三朝",
+    "series": "总进球2.0+",
+    "path": "原图/2026-11-19/280326094_02.jpg",
+    "title": "十三朝，大四喜",
+    "post_id": "280326094",
+    "received": null,
+    "published": "2026-11-19 16:35",
+    "sha256": "03e09133c2a80fe5abe7a4383685959eb82bfd0f1192cb72a578ebb498fc3925",
+    "duplicate_of": null,
+    "header": "十三朝",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "十三朝",
+    "today": [
+      "11月19日 | 002圣保罗总进球13 | 1.92 | 加油"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "03e09133c2a80fe5abe7a4383685959eb82bfd0f1192cb72a578ebb498fc3925",
+    "plans": [
+      {
+        "group": "十三朝",
+        "series": "总进球2.0+",
+        "sport": "足球",
+        "raw": "002 1、3球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "1、3球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 1.92,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ],
+  "reference": "280325480_02"
+}

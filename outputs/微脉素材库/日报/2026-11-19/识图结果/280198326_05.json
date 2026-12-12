@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280198326_05",
+    "group": "雷神",
+    "series": "二串一",
+    "path": "原图/2026-11-19/280198326_05.jpg",
+    "title": "雷神，小目标",
+    "post_id": "280198326",
+    "received": null,
+    "published": "2026-11-19 17:10",
+    "sha256": "9cea27763936111f33a0cda7d7aef3881d3e95b9dd927867803451df036f6810",
+    "duplicate_of": null,
+    "header": "雷 神3 | 0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "雷神",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "001 平平/平负 + 003 让负",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "平平/平负",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 200,
+      "shown_amount": 740,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280198326_05",
+      "images": [
+        "280198326_05"
+      ],
+      "received": null,
+      "published": "2026-11-19 17:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "雷 神3 | 0",
+    "today": [
+      "11月19日 | 4001平平平负4003让 | 22:00 | 200 | 740"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "9cea27763936111f33a0cda7d7aef3881d3e95b9dd927867803451df036f6810",
+    "plans": [
+      {
+        "group": "雷神",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "001 平平/平负 + 003 让负",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "平平/平负",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 200,
+        "shown_amount": 740,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280329109_02",
+    "group": "女主角",
+    "series": "3.0",
+    "path": "原图/2026-11-19/280329109_02.jpg",
+    "title": "女主角，老凤祥，公牛",
+    "post_id": "280329109",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "acbb8731aabe947d4195f6504a7d31136ea21baead9f332c2702df6a1c79c7e1",
+    "duplicate_of": null,
+    "header": "8.18 | 002双平003双平 | 1000 | 3000 | 女主角",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "raw": "002 双平 + 004 胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3000.0,
+      "unclear": [],
+      "printed": null,
+      "group": "女主角",
+      "series": "3.0",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280329109_02",
+      "images": [
+        "280329109_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "8.18 | 002双平003双平 | 1000 | 3000 | 女主角",
+    "today": [
+      "11.19 | 002双平004胜 | 1000 | 3000 | 女主角"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002双平004胜",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3000.0,
+      "odds": null,
+      "printed": "女主角",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "acbb8731aabe947d4195f6504a7d31136ea21baead9f332c2702df6a1c79c7e1",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "双平",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "002 双平 + 004 胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3000.0,
+        "unclear": [],
+        "printed": null,
+        "group": "女主角",
+        "series": "3.0",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

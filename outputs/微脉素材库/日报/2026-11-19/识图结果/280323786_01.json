@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280323786_01",
+    "group": "毒液",
+    "series": "二串一",
+    "path": "原图/2026-11-19/280323786_01.jpg",
+    "title": "毒液",
+    "post_id": "280323786",
+    "received": null,
+    "published": "2026-11-19 15:31",
+    "sha256": "69de4044df3c6d5bfafd5aece4076cbac0839db96e80700a65dbdc1224aca2ee",
+    "duplicate_of": null,
+    "header": "毒液论球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ],
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜+让负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        }
+      ],
+      "raw": "002 胜+让负 + 003 平",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3095.0,
+      "unclear": [],
+      "printed": null,
+      "group": "毒液",
+      "series": "二串一",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280323786_01",
+      "images": [
+        "280323786_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 15:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "毒液论球",
+    "today": [
+      "11月19日 | 002胜＋让负003平 | 1000 | 3095 | 毒液"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "69de4044df3c6d5bfafd5aece4076cbac0839db96e80700a65dbdc1224aca2ee",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ],
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜+让负",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "平",
+            "odds": null
+          }
+        ],
+        "raw": "002 胜+让负 + 003 平",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3095.0,
+        "unclear": [],
+        "printed": null,
+        "group": "毒液",
+        "series": "二串一",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

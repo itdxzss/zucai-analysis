@@ -1,0 +1,55 @@
+{
+  "image": {
+    "id": "280258035_06",
+    "group": "竞胜",
+    "series": "篮球",
+    "path": "原图/2026-11-19/280258035_06.jpg",
+    "title": "竞胜",
+    "post_id": "280258035",
+    "received": null,
+    "published": "2026-11-19 17:33",
+    "sha256": "1bd58ee14bfbe4ef09bece8725beae4ed2615300c25f5dab64e85349da208513",
+    "duplicate_of": null,
+    "header": "确定（F1）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球重复",
+  "vision": {
+    "header": "确定（F1）",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "1bd58ee14bfbe4ef09bece8725beae4ed2615300c25f5dab64e85349da208513",
+    "plans": [],
+    "ticket_of": "280258035_05",
+    "basketball": {
+      "group": "竞胜",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "306 大226.5 + 308 小217.5",
+      "legs": [
+        {
+          "number": "306",
+          "selection": "大226.5"
+        },
+        {
+          "number": "308",
+          "selection": "小217.5"
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 289,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "ticket_of": "280258035_05",
+      "subseries": "3.0"
+    },
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "280258035_05"
+}

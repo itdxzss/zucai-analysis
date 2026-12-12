@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280329105_02",
+    "group": "红日",
+    "series": "高",
+    "path": "原图/2026-11-19/280329105_02.jpg",
+    "title": "红日，飞龙在天，喜盈盈",
+    "post_id": "280329105",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "c1927c3452eb7749e0ec32f2865a0016e6c296a65872ecf90dfbdf30e9021d78",
+    "duplicate_of": null,
+    "header": "社会主义核心价值观",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平负",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平平平胜",
+          "odds": null
+        }
+      ],
+      "raw": "001 平负 + 002 平平平胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 10900.0,
+      "unclear": [],
+      "printed": null,
+      "group": "红日",
+      "series": "高",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280329105_02",
+      "images": [
+        "280329105_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "社会主义核心价值观",
+    "today": [
+      "11月19日 | 001平负002平平平胜 | 1000 | 10900 | 红日"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c1927c3452eb7749e0ec32f2865a0016e6c296a65872ecf90dfbdf30e9021d78",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "selection": "平负",
+            "odds": null
+          },
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "平平平胜",
+            "odds": null
+          }
+        ],
+        "raw": "001 平负 + 002 平平平胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 10900.0,
+        "unclear": [],
+        "printed": null,
+        "group": "红日",
+        "series": "高",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

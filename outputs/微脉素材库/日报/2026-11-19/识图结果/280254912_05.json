@@ -1,0 +1,104 @@
+{
+  "image": {
+    "id": "280254912_05",
+    "group": "红前串",
+    "series": "2.0",
+    "path": "原图/2026-11-19/280254912_05.jpg",
+    "title": "红豆，红前串",
+    "post_id": "280254912",
+    "received": null,
+    "published": "2026-11-19 14:30",
+    "sha256": "c78af6f60c0b66b99bad37017527da98d5bf16b49abd478ececcf1ffa34a8a65",
+    "duplicate_of": null,
+    "header": "鼎无歲",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "3.4球",
+          "odds": null
+        }
+      ],
+      "raw": "001 3.4球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2000.0,
+      "unclear": [],
+      "printed": null,
+      "group": "红前串",
+      "series": "2.0",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280254912_05",
+      "images": [
+        "280254912_05",
+        "280329631_03"
+      ],
+      "received": null,
+      "published": "2026-11-19 14:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "鼎无歲",
+    "today": [
+      "11.19 | 001 | 3.4球 | 1000 | 2000"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c78af6f60c0b66b99bad37017527da98d5bf16b49abd478ececcf1ffa34a8a65",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "selection": "3.4球",
+            "odds": null
+          }
+        ],
+        "raw": "001 3.4球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2000.0,
+        "unclear": [],
+        "printed": null,
+        "group": "红前串",
+        "series": "2.0",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

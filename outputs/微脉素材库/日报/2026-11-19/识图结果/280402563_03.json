@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280402563_03",
+    "group": "海棠溪",
+    "series": "半全场",
+    "path": "原图/2026-11-19/280402563_03.jpg",
+    "title": "海棠溪",
+    "post_id": "280402563",
+    "received": null,
+    "published": "2026-11-19 20:02",
+    "sha256": "324fb2be8b40aaf1be7b6dd4c1783090ca5d13edd7bf6850e39be0bc18d6058f",
+    "duplicate_of": null,
+    "header": "海棠溪竞彩半全场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "海棠溪",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "004 平平/平胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "平平/平胜",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280402563_03",
+      "images": [
+        "280402563_03"
+      ],
+      "received": null,
+      "published": "2026-11-19 20:02",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "海棠溪竞彩半全场",
+    "today": [
+      "11月19日 | 004平平/平胜 | 1000 | 3000 | 收米"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004平平/平胜",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平平/平胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3000.0,
+      "odds": null,
+      "printed": "收米",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "324fb2be8b40aaf1be7b6dd4c1783090ca5d13edd7bf6850e39be0bc18d6058f",
+    "plans": [
+      {
+        "group": "海棠溪",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "004 平平/平胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

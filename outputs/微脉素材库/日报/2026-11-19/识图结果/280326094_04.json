@@ -1,0 +1,81 @@
+{
+  "image": {
+    "id": "280326094_04",
+    "group": "十三朝",
+    "series": "中赔稳健版3.0",
+    "path": "原图/2026-11-19/280326094_04.jpg",
+    "title": "十三朝，大四喜",
+    "post_id": "280326094",
+    "received": null,
+    "published": "2026-11-19 16:35",
+    "sha256": "c863b9329bf83dee1552005ac9fd15060e13050d7b2225b224749f5f40912a5f",
+    "duplicate_of": null,
+    "header": "十三朗 | 中赔稳健版 3.D",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "十三朗 | 中赔稳健版 3.D",
+    "today": [
+      "11月19日 | 002圣保罗胜 | 004西雅图总进球34 | 4.11-5.56 | 加油"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c863b9329bf83dee1552005ac9fd15060e13050d7b2225b224749f5f40912a5f",
+    "plans": [
+      {
+        "group": "十三朝",
+        "series": "中赔稳健版3.0",
+        "sport": "足球",
+        "raw": "002 胜 + 004 3、4球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。 图示赔率区间 4.11-5.56。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ],
+  "reference": "280325480_04"
+}

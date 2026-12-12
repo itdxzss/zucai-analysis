@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280400633_02",
+    "group": "队长",
+    "series": "总进球",
+    "path": "原图/2026-11-19/280400633_02.jpg",
+    "title": "队长，烽火篮球，前程似锦",
+    "post_id": "280400633",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "dbe3de8a6cc96c9f2553659194def93208875d772a9a4b5d4cdd67851f60f558",
+    "duplicate_of": null,
+    "header": "队长足球方案",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "三四球",
+          "odds": null
+        }
+      ],
+      "raw": "004 三四球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1900.0,
+      "unclear": [],
+      "printed": null,
+      "group": "队长",
+      "series": "总进球",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280400633_02",
+      "images": [
+        "280400633_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "队长足球方案",
+    "today": [
+      "11.19 | 4004三四球 | 1000 | 1900 | 队长"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "dbe3de8a6cc96c9f2553659194def93208875d772a9a4b5d4cdd67851f60f558",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "selection": "三四球",
+            "odds": null
+          }
+        ],
+        "raw": "004 三四球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1900.0,
+        "unclear": [],
+        "printed": null,
+        "group": "队长",
+        "series": "总进球",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

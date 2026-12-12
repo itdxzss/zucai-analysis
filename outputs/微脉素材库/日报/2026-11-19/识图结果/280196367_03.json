@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "280196367_03",
+    "group": "福地",
+    "series": "单选3.0",
+    "path": "原图/2026-11-19/280196367_03.png",
+    "title": "福地系列，期待🥰",
+    "post_id": "280196367",
+    "received": null,
+    "published": "2026-11-19 16:07",
+    "sha256": "ebca875f5e1c76fc5382b7dd12577cb7b88e14b6301c0e1ca2f4679e5ad27824",
+    "duplicate_of": null,
+    "header": "福地单选3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "福地",
+      "series": "单选3.0",
+      "sport": "足球",
+      "raw": "002 2球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3050,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280196367_03",
+      "images": [
+        "280196367_03"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "福地单选3.0",
+    "today": [
+      "11月19日 | 002圣保罗7S弗罗米嫩塞 | 2球 | 1000 | 3050"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ebca875f5e1c76fc5382b7dd12577cb7b88e14b6301c0e1ca2f4679e5ad27824",
+    "plans": [
+      {
+        "group": "福地",
+        "series": "单选3.0",
+        "sport": "足球",
+        "raw": "002 2球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3050,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

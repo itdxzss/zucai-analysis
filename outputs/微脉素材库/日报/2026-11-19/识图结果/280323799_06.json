@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280323799_06",
+    "group": "老崔",
+    "series": "进球数预测",
+    "path": "原图/2026-11-19/280323799_06.jpg",
+    "title": "老崔扫盘系列更新",
+    "post_id": "280323799",
+    "received": null,
+    "published": "2026-11-19 15:31",
+    "sha256": "17f8f8d9a7bea11ec848570253a2356721803eb78d9d234dacf964b82f646061",
+    "duplicate_of": null,
+    "header": "Qe6oe",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "selection": "1/2球",
+          "odds": null
+        }
+      ],
+      "raw": "002 1/2球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2150.0,
+      "unclear": [],
+      "printed": null,
+      "group": "老崔",
+      "series": "进球数预测",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280323799_06",
+      "images": [
+        "280323799_06"
+      ],
+      "received": null,
+      "published": "2026-11-19 15:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "Qe6oe",
+    "today": [
+      "11月19日 | 002 | 1/2球 | 1000 | 2150 | 待吃肉"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "17f8f8d9a7bea11ec848570253a2356721803eb78d9d234dacf964b82f646061",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "selection": "1/2球",
+            "odds": null
+          }
+        ],
+        "raw": "002 1/2球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2150.0,
+        "unclear": [],
+        "printed": null,
+        "group": "老崔",
+        "series": "进球数预测",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

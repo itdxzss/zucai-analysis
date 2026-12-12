@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "280326107_02",
+    "group": "星光足球",
+    "series": "4.0",
+    "path": "原图/2026-11-19/280326107_02.jpg",
+    "title": "星光系列",
+    "post_id": "280326107",
+    "received": null,
+    "published": "2026-11-19 16:35",
+    "sha256": "ad04661e3c42b86863fdbd41037245e25a56707f71adf2b85d64469f961b868e",
+    "duplicate_of": null,
+    "header": "星光冤跡",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "星光足球",
+      "series": "4.0",
+      "sport": "足球",
+      "raw": "002 平平",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "平平",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4350,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280326107_02",
+      "images": [
+        "280326107_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:35",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "星光冤跡",
+    "today": [
+      "11月19日 | 002平平（半全场） | 1000 | 要中 | 4350元"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ad04661e3c42b86863fdbd41037245e25a56707f71adf2b85d64469f961b868e",
+    "plans": [
+      {
+        "group": "星光足球",
+        "series": "4.0",
+        "sport": "足球",
+        "raw": "002 平平",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平平",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4350,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

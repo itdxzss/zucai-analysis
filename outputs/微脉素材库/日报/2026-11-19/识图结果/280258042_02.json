@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280258042_02",
+    "group": "路哥",
+    "series": "篮球",
+    "path": "原图/2026-11-19/280258042_02.jpg",
+    "title": "金淼，路哥篮球",
+    "post_id": "280258042",
+    "received": null,
+    "published": "2026-11-19 17:33",
+    "sha256": "70bcee27a7844a1b3275573891a9861c5cea2e043ba21330efbeb5e876cdde57",
+    "duplicate_of": null,
+    "header": "路哥篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "路哥篮球",
+    "today": [
+      "11.19日 | 4305大分（228.5） 4306小分（227.5） | 1000 | 2890 | 路哥"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "70bcee27a7844a1b3275573891a9861c5cea2e043ba21330efbeb5e876cdde57",
+    "plans": [],
+    "basketball": {
+      "group": "路哥",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "305 大228.5 + 306 小227.5",
+      "legs": [
+        {
+          "number": "305",
+          "selection": "大228.5"
+        },
+        {
+          "number": "306",
+          "selection": "小227.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2890,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "3.0"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "路哥",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "305 大228.5 + 306 小227.5",
+    "legs": [
+      {
+        "number": "305",
+        "selection": "大228.5",
+        "mid": 2042875,
+        "score": "112:124",
+        "checked_lines": [
+          228.5
+        ],
+        "verdict": "命中"
+      },
+      {
+        "number": "306",
+        "selection": "小227.5",
+        "mid": 2042876,
+        "score": "98:126",
+        "checked_lines": [
+          227.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2890,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "3.0",
+    "id": "basket-280258042_02",
+    "image_id": "280258042_02",
+    "images": [
+      "280258042_02"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-19",
+    "published": "2026-11-19 17:33",
+    "first_kickoff": "2026-11-20 09:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "命中"
+  }
+}

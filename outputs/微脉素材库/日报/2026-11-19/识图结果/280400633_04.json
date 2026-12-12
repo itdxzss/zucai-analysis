@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280400633_04",
+    "group": "队长",
+    "series": "半全场",
+    "path": "原图/2026-11-19/280400633_04.jpg",
+    "title": "队长，烽火篮球，前程似锦",
+    "post_id": "280400633",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "38eff6343dbe51fab28045d4ad9bd5bb957439b977f8401eee4b21d9092a2d8d",
+    "duplicate_of": null,
+    "header": "队长足球方案",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "队长",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "002 平胜、平胜、平负",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "平胜/平负",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1700,
+      "odds": null,
+      "note": "原图平胜、平胜、平负。保留明列两选，重复平胜去重，不补平平。",
+      "printed": null,
+      "unclear": [],
+      "id": "280400633_04",
+      "images": [
+        "280400633_04"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "队长足球方案",
+    "today": [
+      "11.19 | 4002平胜、平胜、平负 | 1000 | 1700 | 队长"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "4002平胜、平胜、平负",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜、平胜、平负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1700.0,
+      "odds": null,
+      "printed": "队长",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "38eff6343dbe51fab28045d4ad9bd5bb957439b977f8401eee4b21d9092a2d8d",
+    "plans": [
+      {
+        "group": "队长",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "002 平胜、平胜、平负",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1700,
+        "odds": null,
+        "note": "原图平胜、平胜、平负。保留明列两选，重复平胜去重，不补平平。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

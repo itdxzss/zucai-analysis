@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280258028_01",
+    "group": "小五",
+    "series": "足球3.0",
+    "path": "原图/2026-11-19/280258028_01.jpg",
+    "title": "小五",
+    "post_id": "280258028",
+    "received": null,
+    "published": "2026-11-19 17:32",
+    "sha256": "de400610039006101bf156eb8c4667fe76507ac4735675c6ff3b6e799d274433",
+    "duplicate_of": null,
+    "header": "小.五足球3.。",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "raw": "001 负 + 004 胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3530.0,
+      "unclear": [],
+      "printed": null,
+      "group": "小五",
+      "series": "足球3.0",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280258028_01",
+      "images": [
+        "280258028_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 17:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "小.五足球3.。",
+    "today": [
+      "11月19日 | 001负004胜 | 1000 | 3530 | 小五"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001负004胜",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3530.0,
+      "odds": null,
+      "printed": "小五",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "de400610039006101bf156eb8c4667fe76507ac4735675c6ff3b6e799d274433",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "001 负 + 004 胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3530.0,
+        "unclear": [],
+        "printed": null,
+        "group": "小五",
+        "series": "足球3.0",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

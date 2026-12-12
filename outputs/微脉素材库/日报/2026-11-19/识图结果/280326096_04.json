@@ -1,0 +1,73 @@
+{
+  "image": {
+    "id": "280326096_04",
+    "group": "米兰",
+    "series": "高赔",
+    "path": "原图/2026-11-19/280326096_04.jpg",
+    "title": "米兰",
+    "post_id": "280326096",
+    "received": null,
+    "published": "2026-11-19 16:35",
+    "sha256": "06a788853d3fa092d5f97e4a16a3213f49400b6572c5c87550408183035fc625",
+    "duplicate_of": null,
+    "header": "米兰10.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "米兰10.0",
+    "today": [
+      "11月19日 | 001平002进球2球 | 1000 | 9760 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "06a788853d3fa092d5f97e4a16a3213f49400b6572c5c87550408183035fc625",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "平",
+            "odds": null
+          },
+          {
+            "number": "002",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "selection": "进球2球",
+            "odds": null
+          }
+        ],
+        "raw": "001 平 + 002 进球2球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 9760.0,
+        "unclear": [],
+        "printed": null,
+        "group": "米兰",
+        "series": "高赔",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280325482_05"
+}

@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280401853_01",
+    "group": "胡总",
+    "series": "单关",
+    "path": "原图/2026-11-19/280401853_01.jpg",
+    "title": "胡总单关[加油]",
+    "post_id": "280401853",
+    "received": null,
+    "published": "2026-11-19 19:42",
+    "sha256": "103a60691f0b40e875ca70987091e9af9c84b8670738cc0932972624b0fcb629",
+    "duplicate_of": null,
+    "header": "胡总单关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "胡总",
+      "series": "单关",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "004 胜胜",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": null,
+      "shown_amount": 23500,
+      "odds": null,
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280401853_01",
+      "images": [
+        "280401853_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 19:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "胡总单关",
+    "today": [
+      "11月19日 | 4004胜胜 | 23500 | 22点"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "103a60691f0b40e875ca70987091e9af9c84b8670738cc0932972624b0fcb629",
+    "plans": [
+      {
+        "group": "胡总",
+        "series": "单关",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "004 胜胜",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": null,
+        "shown_amount": 23500,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

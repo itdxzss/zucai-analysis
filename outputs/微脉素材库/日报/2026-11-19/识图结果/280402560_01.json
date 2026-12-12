@@ -1,0 +1,73 @@
+{
+  "image": {
+    "id": "280402560_01",
+    "group": "金桔足球",
+    "series": "金桔足球",
+    "path": "原图/2026-11-19/280402560_01.jpg",
+    "title": "金桔更新  宝利休息",
+    "post_id": "280402560",
+    "received": null,
+    "published": "2026-11-19 20:02",
+    "sha256": "a0b7d236aba7d199a263c4a088ba3d12d86159a3218983be7cdc4f0ea5980280",
+    "duplicate_of": null,
+    "header": "金桔足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "金桔足球",
+    "today": [
+      "11月19日 | 01负02让负 | 1000 | 3140 | 金桔"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a0b7d236aba7d199a263c4a088ba3d12d86159a3218983be7cdc4f0ea5980280",
+    "plans": [
+      {
+        "group": "金桔足球",
+        "series": "金桔足球",
+        "sport": "足球",
+        "raw": "001 负 + 002 让负",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3140,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280198746_01"
+}

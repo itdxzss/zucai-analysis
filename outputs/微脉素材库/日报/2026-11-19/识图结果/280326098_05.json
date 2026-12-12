@@ -1,0 +1,69 @@
+{
+  "image": {
+    "id": "280326098_05",
+    "group": "云计算",
+    "series": "总进球",
+    "path": "原图/2026-11-19/280326098_05.jpg",
+    "title": "云计算，红中",
+    "post_id": "280326098",
+    "received": null,
+    "published": "2026-11-19 16:35",
+    "sha256": "f6e9bab070ae1f5681bc89f634624f18ac6ecf4e8eeecb1ff74ed39a9eaae63d",
+    "duplicate_of": null,
+    "header": "09月10日 | 005（456） | 1000 | 2000.00 | 中",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "09月10日 | 005（456） | 1000 | 2000.00 | 中",
+    "today": [
+      "11月19日 | 003 （456） | 1000 | 2000.00"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f6e9bab070ae1f5681bc89f634624f18ac6ecf4e8eeecb1ff74ed39a9eaae63d",
+    "plans": [
+      {
+        "group": "云计算",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "003 4、5、6球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "4、5、6球",
+            "main": [
+              [
+                "TTG",
+                "4"
+              ],
+              [
+                "TTG",
+                "5"
+              ],
+              [
+                "TTG",
+                "6"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280325483_01"
+}

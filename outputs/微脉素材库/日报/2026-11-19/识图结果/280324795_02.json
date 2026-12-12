@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "280324795_02",
+    "group": "智慧",
+    "series": "3.0",
+    "path": "原图/2026-11-19/280324795_02.jpg",
+    "title": "智慧",
+    "post_id": "280324795",
+    "received": null,
+    "published": "2026-11-19 16:07",
+    "sha256": "607c1f64604649f8c6500710424b838def58fd52a46a32d23e9267aa76123b5c",
+    "duplicate_of": null,
+    "header": "智慧 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "selection": "2球",
+          "odds": null
+        }
+      ],
+      "raw": "004 2球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3650.0,
+      "unclear": [],
+      "printed": null,
+      "group": "智慧",
+      "series": "3.0",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280324795_02",
+      "images": [
+        "280324795_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "智慧 | 3.0",
+    "today": [
+      "11.19 | 004 | 2球 | 1000 | 3650 | 智慧"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "607c1f64604649f8c6500710424b838def58fd52a46a32d23e9267aa76123b5c",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "selection": "2球",
+            "odds": null
+          }
+        ],
+        "raw": "004 2球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3650.0,
+        "unclear": [],
+        "printed": null,
+        "group": "智慧",
+        "series": "3.0",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

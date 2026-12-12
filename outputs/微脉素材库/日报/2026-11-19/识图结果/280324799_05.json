@@ -1,0 +1,144 @@
+{
+  "image": {
+    "id": "280324799_05",
+    "group": "星巴克",
+    "series": "3.0",
+    "path": "原图/2026-11-19/280324799_05.jpg",
+    "title": "彤宝＋星巴克",
+    "post_id": "280324799",
+    "received": null,
+    "published": "2026-11-19 16:07",
+    "sha256": "ab491906d98783725e80e187b2fb9bb3d25e8f05ebdd888bd3d4157cc7639239",
+    "duplicate_of": null,
+    "header": "星巴克3.0 眼",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ],
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜.平",
+          "odds": null
+        },
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "raw": "003 胜.平 + 001 负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3050.0,
+      "unclear": [],
+      "printed": null,
+      "group": "星巴克",
+      "series": "3.0",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280324799_05",
+      "images": [
+        "280324799_05",
+        "280196952_05"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280324799_05",
+          "published": "2026-11-19 16:07",
+          "shown_stake": 1000,
+          "shown_amount": 3050.0,
+          "odds": null
+        },
+        {
+          "id": "280196952_05",
+          "published": "2026-11-19 16:25",
+          "shown_stake": 1000,
+          "shown_amount": 3050.0,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "星巴克3.0 眼",
+    "today": [
+      "11月19 | 003胜.平/001负 | 1000 | 3050 | 星巴克"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ab491906d98783725e80e187b2fb9bb3d25e8f05ebdd888bd3d4157cc7639239",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ],
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜.平",
+            "odds": null
+          },
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          }
+        ],
+        "raw": "003 胜.平 + 001 负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3050.0,
+        "unclear": [],
+        "printed": null,
+        "group": "星巴克",
+        "series": "3.0",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

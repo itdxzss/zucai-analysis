@@ -1,0 +1,69 @@
+{
+  "image": {
+    "id": "280196952_02",
+    "group": "彤宝",
+    "series": "足球总进球",
+    "path": "原图/2026-11-19/280196952_02.jpg",
+    "title": "彤宝＋星巴克",
+    "post_id": "280196952",
+    "received": null,
+    "published": "2026-11-19 16:25",
+    "sha256": "3e7c2f3398ecc7abed5e6bf857372ee0f8b10f38e2bb24b94b4e250b06653b20",
+    "duplicate_of": null,
+    "header": "彤宝",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "彤宝",
+    "today": [
+      "11月19日 | 001维多利亚vs布拉干 | 1/3球 | 2070 | 彤宝"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3e7c2f3398ecc7abed5e6bf857372ee0f8b10f38e2bb24b94b4e250b06653b20",
+    "plans": [
+      {
+        "group": "彤宝",
+        "series": "足球总进球",
+        "sport": "足球",
+        "raw": "001 1、3球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "1、3球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 2070,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ],
+  "reference": "280324799_02"
+}

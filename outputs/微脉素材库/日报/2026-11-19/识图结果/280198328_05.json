@@ -1,0 +1,125 @@
+{
+  "image": {
+    "id": "280198328_05",
+    "group": "福星",
+    "series": "4.0",
+    "path": "原图/2026-11-19/280198328_05.jpg",
+    "title": "首发十四场，福星",
+    "post_id": "280198328",
+    "received": null,
+    "published": "2026-11-19 17:10",
+    "sha256": "73a257a0667de6e6c3630a87cb26b162c7e2fed4c9ca0922d15699da2269398b",
+    "duplicate_of": null,
+    "header": "福星 | 4.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "福星",
+      "series": "4.0",
+      "sport": "足球",
+      "raw": "002 让负 + 004 胜胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": null,
+      "odds": null,
+      "note": "金额有遮挡。",
+      "printed": null,
+      "unclear": [],
+      "id": "280198328_05",
+      "images": [
+        "280198328_05"
+      ],
+      "received": null,
+      "published": "2026-11-19 17:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "福星 | 4.0",
+    "today": [
+      "11月19日 | 002让负004胜胜 | 1000"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "73a257a0667de6e6c3630a87cb26b162c7e2fed4c9ca0922d15699da2269398b",
+    "plans": [
+      {
+        "group": "福星",
+        "series": "4.0",
+        "sport": "足球",
+        "raw": "002 让负 + 004 胜胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": null,
+        "odds": null,
+        "note": "金额有遮挡。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ]
+}

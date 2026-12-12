@@ -1,0 +1,98 @@
+{
+  "image": {
+    "id": "280324798_01",
+    "group": "耕耘足球A",
+    "series": "篮球",
+    "path": "原图/2026-11-19/280324798_01.jpg",
+    "title": "🔥耕耘足球A 🔥足⚽球休息、篮🏀球更新",
+    "post_id": "280324798",
+    "received": null,
+    "published": "2026-11-19 16:07",
+    "sha256": "c904baa12321caebf69f71cd8e95e33f51f1a8f61b4d09fef7f4167e87b1bb5d",
+    "duplicate_of": null,
+    "header": "耕耘足球 | A | （笠球）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "耕耘足球 | A | （笠球）",
+    "today": [
+      "11月19日 | 307 | 主负 | 306（-9.5）让胜 | 1728"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c904baa12321caebf69f71cd8e95e33f51f1a8f61b4d09fef7f4167e87b1bb5d",
+    "plans": [],
+    "basketball": {
+      "group": "耕耘足球A",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "307 主负 + 306 让胜-9.5",
+      "legs": [
+        {
+          "number": "307",
+          "selection": "主负"
+        },
+        {
+          "number": "306",
+          "selection": "让胜-9.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1728,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "耕耘足球A",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "307 主负 + 306 让胜-9.5",
+    "legs": [
+      {
+        "number": "307",
+        "selection": "主负",
+        "mid": 2042877,
+        "score": "124:114",
+        "checked_lines": [],
+        "verdict": "命中"
+      },
+      {
+        "number": "306",
+        "selection": "让胜-9.5",
+        "mid": 2042876,
+        "score": "98:126",
+        "checked_lines": [
+          -9.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 1728,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "二串一",
+    "id": "basket-280324798_01",
+    "image_id": "280324798_01",
+    "images": [
+      "280324798_01"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-19",
+    "published": "2026-11-19 16:07",
+    "first_kickoff": "2026-11-20 09:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "命中"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280329107_01",
+    "group": "情人",
+    "series": "二串一",
+    "path": "原图/2026-11-19/280329107_01.jpg",
+    "title": "情人，桂花酿",
+    "post_id": "280329107",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "279d885d0717849691d502c5f1d3470541262321f9cf086673afd1812a8bd1ec",
+    "duplicate_of": null,
+    "header": "最近冒充情人单子太多（进球数 半全场 排三）都不是本团队分析 特此声明！",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平让负",
+          "odds": null
+        }
+      ],
+      "raw": "002 胜 + 004 让平让负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2900.0,
+      "unclear": [],
+      "printed": null,
+      "group": "情人",
+      "series": "二串一",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280329107_01",
+      "images": [
+        "280329107_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "最近冒充情人单子太多（进球数 半全场 排三）都不是本团队分析 特此声明！",
+    "today": [
+      "11月19日 | 002胜004让平让负 | 1000 | 2900 | 情人"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "279d885d0717849691d502c5f1d3470541262321f9cf086673afd1812a8bd1ec",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让平让负",
+            "odds": null
+          }
+        ],
+        "raw": "002 胜 + 004 让平让负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2900.0,
+        "unclear": [],
+        "printed": null,
+        "group": "情人",
+        "series": "二串一",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

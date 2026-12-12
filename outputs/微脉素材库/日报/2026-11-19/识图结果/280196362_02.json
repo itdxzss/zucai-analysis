@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280196362_02",
+    "group": "幸运星",
+    "series": "单关",
+    "path": "原图/2026-11-19/280196362_02.jpg",
+    "title": "幸运星",
+    "post_id": "280196362",
+    "received": null,
+    "published": "2026-11-19 16:07",
+    "sha256": "cc114ac4350d125075d6fb1a32a213c57cb5e2193f0a95dc04e241e30a616d6e",
+    "duplicate_of": null,
+    "header": "幸运星",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平平",
+          "odds": null
+        }
+      ],
+      "raw": "002 平平",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 4600.0,
+      "unclear": [],
+      "printed": null,
+      "group": "幸运星",
+      "series": "单关",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280196362_02",
+      "images": [
+        "280196362_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "幸运星",
+    "today": [
+      "11.19 | 002平平 | 1000 | 4600 | 幸运星"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002平平",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4600.0,
+      "odds": null,
+      "printed": "幸运星",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "cc114ac4350d125075d6fb1a32a213c57cb5e2193f0a95dc04e241e30a616d6e",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ]
+            ],
+            "cover": [],
+            "selection": "平平",
+            "odds": null
+          }
+        ],
+        "raw": "002 平平",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 4600.0,
+        "unclear": [],
+        "printed": null,
+        "group": "幸运星",
+        "series": "单关",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

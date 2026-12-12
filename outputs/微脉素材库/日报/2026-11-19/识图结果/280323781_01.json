@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280323781_01",
+    "group": "人工智能",
+    "series": "比分攻防",
+    "path": "原图/2026-11-19/280323781_01.jpg",
+    "title": "人工智能，其他休息",
+    "post_id": "280323781",
+    "received": null,
+    "published": "2026-11-19 15:31",
+    "sha256": "8cc31efe0bab3a33f562c90e1e8cc12069646f2cd021c9dbfbd74e56d58823a4",
+    "duplicate_of": null,
+    "header": "人工智能",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "人工智能",
+      "series": "比分攻防",
+      "sport": "足球",
+      "raw": "002 1:0/1:1/2:1 防1:2",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "1:0/1:1/2:1 防1:2",
+          "main": [
+            [
+              "CRS",
+              "1:0"
+            ],
+            [
+              "CRS",
+              "1:1"
+            ],
+            [
+              "CRS",
+              "2:1"
+            ]
+          ],
+          "cover": [
+            [
+              "CRS",
+              "1:2"
+            ]
+          ],
+          "odds": null,
+          "cover_text": "1:2"
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 1950,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280323781_01",
+      "images": [
+        "280323781_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 15:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "人工智能",
+    "today": [
+      "11月19日 | 002圣保罗 | 1:01:1 2:1防1:2 | 1950 | 要收"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "8cc31efe0bab3a33f562c90e1e8cc12069646f2cd021c9dbfbd74e56d58823a4",
+    "plans": [
+      {
+        "group": "人工智能",
+        "series": "比分攻防",
+        "sport": "足球",
+        "raw": "002 1:0/1:1/2:1 防1:2",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "1:0/1:1/2:1 防1:2",
+            "main": [
+              [
+                "CRS",
+                "1:0"
+              ],
+              [
+                "CRS",
+                "1:1"
+              ],
+              [
+                "CRS",
+                "2:1"
+              ]
+            ],
+            "cover": [
+              [
+                "CRS",
+                "1:2"
+              ]
+            ],
+            "odds": null,
+            "cover_text": "1:2"
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 1950,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

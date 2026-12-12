@@ -1,0 +1,144 @@
+{
+  "image": {
+    "id": "280323802_02",
+    "group": "天赋吉运",
+    "series": "2.0",
+    "path": "原图/2026-11-19/280323802_02.png",
+    "title": "老湾吉运，其他休息",
+    "post_id": "280323802",
+    "received": null,
+    "published": "2026-11-19 15:31",
+    "sha256": "677c7c6c1508675606112b270374eb0337c1caba06a447f9d2a388a4dbca05f7",
+    "duplicate_of": null,
+    "header": "gameil",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "天赋吉运",
+      "series": "2.0",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "2/3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "001 2/3球 + 002 让负",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": 1000,
+      "shown_amount": 2250,
+      "odds": null,
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280323802_02",
+      "images": [
+        "280323802_02",
+        "280323802_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 15:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280323802_02",
+          "published": "2026-11-19 15:31",
+          "shown_stake": 1000,
+          "shown_amount": 2250,
+          "odds": null
+        },
+        {
+          "id": "280323802_01",
+          "published": "2026-11-19 15:31",
+          "shown_stake": 200,
+          "shown_amount": 450.5,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "gameil",
+    "today": [
+      "11月19日 | 4001（2/3球）4002让负 | 1000 | 2250 | 吉运来"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "677c7c6c1508675606112b270374eb0337c1caba06a447f9d2a388a4dbca05f7",
+    "plans": [
+      {
+        "group": "天赋吉运",
+        "series": "2.0",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "2/3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "001 2/3球 + 002 让负",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": 1000,
+        "shown_amount": 2250,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

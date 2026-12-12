@@ -1,0 +1,63 @@
+{
+  "image": {
+    "id": "280197257_02",
+    "group": "下酒菜",
+    "series": "进球数",
+    "path": "原图/2026-11-19/280197257_02.jpg",
+    "title": "下酒菜",
+    "post_id": "280197257",
+    "received": null,
+    "published": "2026-11-19 16:35",
+    "sha256": "12a50c0aa0273326266d8d9f458002e5adf860f807a82cc3294fb5f63bfbb6cd",
+    "duplicate_of": null,
+    "header": "进 | 下场菜",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "进 | 下场菜",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "12a50c0aa0273326266d8d9f458002e5adf860f807a82cc3294fb5f63bfbb6cd",
+    "plans": [
+      {
+        "group": "下酒菜",
+        "series": "进球数",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "2.3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "004 2.3球",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": 1000,
+        "shown_amount": 1710,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280196814_02"
+}

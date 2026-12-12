@@ -1,0 +1,120 @@
+{
+  "image": {
+    "id": "280196814_02",
+    "group": "下酒菜",
+    "series": "进球数",
+    "path": "原图/2026-11-19/280196814_02.png",
+    "title": "下酒菜3.0休息",
+    "post_id": "280196814",
+    "received": null,
+    "published": "2026-11-19 16:22",
+    "sha256": "378881dac3b256066b02e66a9084d551a0a06457b42fc741955893e78c10d819",
+    "duplicate_of": null,
+    "header": "下场菜",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "下酒菜",
+      "series": "进球数",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "2.3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "004 2.3球",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": 1000,
+      "shown_amount": 1710,
+      "odds": null,
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280196814_02",
+      "images": [
+        "280196814_02",
+        "280197257_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:22",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280196814_02",
+          "published": "2026-11-19 16:22",
+          "shown_stake": 1000,
+          "shown_amount": 1710,
+          "odds": null
+        },
+        {
+          "id": "280197257_02",
+          "published": "2026-11-19 16:35",
+          "shown_stake": 1000,
+          "shown_amount": 1710,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "下场菜",
+    "today": [
+      "11.19 | 004 2.3球 平均优化 | 1000 | 1710 | 下酒菜"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "378881dac3b256066b02e66a9084d551a0a06457b42fc741955893e78c10d819",
+    "plans": [
+      {
+        "group": "下酒菜",
+        "series": "进球数",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "2.3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "004 2.3球",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": 1000,
+        "shown_amount": 1710,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

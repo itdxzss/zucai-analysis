@@ -1,0 +1,56 @@
+{
+  "image": {
+    "id": "280329090_02",
+    "group": "定海神针",
+    "series": "篮球",
+    "path": "原图/2026-11-19/280329090_02.jpg",
+    "title": "定海神针",
+    "post_id": "280329090",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "5512418ecce92456809c7d26f60abc1626cf3d9caeddb6a438c52c22f2fc88f7",
+    "duplicate_of": null,
+    "header": "10E1日 | 303大分「168.51301主负 | 1000. | 1960 | 3",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球重复",
+  "vision": {
+    "header": "10E1日 | 303大分「168.51301主负 | 1000. | 1960 | 3",
+    "today": [
+      "11月19日 | 307大分【219.5】 | 304胜 | 1000 | 1830 | 定海神针",
+      "11月19日 | 310大分【226.51311主负 | 1000 | 2000 | 定海神针"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "5512418ecce92456809c7d26f60abc1626cf3d9caeddb6a438c52c22f2fc88f7",
+    "plans": [],
+    "basketball": {
+      "group": "定海神针",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "307 大224.5 + 304 主胜",
+      "legs": [
+        {
+          "number": "307",
+          "selection": "大224.5"
+        },
+        {
+          "number": "304",
+          "selection": "主胜"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1820,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "reference": "280322588_01"
+}

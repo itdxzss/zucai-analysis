@@ -1,0 +1,47 @@
+{
+  "image": {
+    "id": "280327192_01",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-19/280327192_01.jpg",
+    "title": "蓝白扫盘",
+    "post_id": "280327192",
+    "received": null,
+    "published": "2026-11-19 17:10",
+    "sha256": "1e4a7d343ec5d11f5a2661f3b8cc910df7045cb04994895cee3a746e98f0b986",
+    "duplicate_of": null,
+    "header": "WIN DRAW WIN",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "扫盘留档",
+  "vision": {
+    "header": "WIN DRAW WIN",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "1e4a7d343ec5d11f5a2661f3b8cc910df7045cb04994895cee3a746e98f0b986",
+    "plans": [],
+    "sweep": {
+      "group": "蓝白扫盘",
+      "sport": "足球",
+      "items": {
+        "001": "负",
+        "002": "胜",
+        "003": "胜",
+        "004": "负"
+      },
+      "note": "逐场方向只留档，不另拆单。",
+      "by_region": {
+        "澳门": "负 胜 胜 负",
+        "香港": "负 负 平 胜",
+        "win draw win": "负 负 平 平"
+      }
+    },
+    "prior_reason": "须核整页"
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "image": {
+    "id": "280400644_03",
+    "group": "富贵",
+    "series": "十倍大米",
+    "path": "原图/2026-11-19/280400644_03.jpg",
+    "title": "富贵",
+    "post_id": "280400644",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "fe3af633b2b4a1c1dec648b8a5fcb7a81b26ffcf9c4a46f671f15a833ad35686",
+    "duplicate_of": null,
+    "header": "LL6",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "富贵",
+      "series": "十倍大米",
+      "sport": "足球",
+      "raw": "002 让平 + 003 平",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": null,
+      "odds": null,
+      "note": "原图返还133690与同档偏离过大，金额不进入模拟，按原单判输赢。",
+      "printed": null,
+      "unclear": [],
+      "shown_amount_text": "133690（原图如此，异常不计）",
+      "id": "280400644_03",
+      "images": [
+        "280400644_03"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "LL6",
+    "today": [
+      "11.19 | 002让平003平 | 1000 | 133690 | 要中奖"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002让平003平",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 133690.0,
+      "odds": null,
+      "printed": "要中奖",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "fe3af633b2b4a1c1dec648b8a5fcb7a81b26ffcf9c4a46f671f15a833ad35686",
+    "plans": [
+      {
+        "group": "富贵",
+        "series": "十倍大米",
+        "sport": "足球",
+        "raw": "002 让平 + 003 平",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": null,
+        "odds": null,
+        "note": "原图返还133690与同档偏离过大，金额不进入模拟，按原单判输赢。",
+        "printed": null,
+        "unclear": [],
+        "shown_amount_text": "133690（原图如此，异常不计）"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ]
+}

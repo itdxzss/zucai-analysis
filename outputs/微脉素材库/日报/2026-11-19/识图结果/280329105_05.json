@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280329105_05",
+    "group": "喜盈盈",
+    "series": "喜盈盈",
+    "path": "原图/2026-11-19/280329105_05.jpg",
+    "title": "红日，飞龙在天，喜盈盈",
+    "post_id": "280329105",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "4ddd0f2aaf70e507f595b0bd2b80ef0964ccce844b12c2d65ee40da651a47183",
+    "duplicate_of": null,
+    "header": "喜盈盈",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ],
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜+负",
+          "odds": null
+        }
+      ],
+      "raw": "002 双平 + 003 胜+负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2000.0,
+      "unclear": [],
+      "printed": null,
+      "group": "喜盈盈",
+      "series": "喜盈盈",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280329105_05",
+      "images": [
+        "280329105_05"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "喜盈盈",
+    "today": [
+      "11月19日 | 002双平003胜+负 | 1000 | 2000 | 中奖 | 喜盈盈"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4ddd0f2aaf70e507f595b0bd2b80ef0964ccce844b12c2d65ee40da651a47183",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "双平",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ],
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜+负",
+            "odds": null
+          }
+        ],
+        "raw": "002 双平 + 003 胜+负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2000.0,
+        "unclear": [],
+        "printed": null,
+        "group": "喜盈盈",
+        "series": "喜盈盈",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

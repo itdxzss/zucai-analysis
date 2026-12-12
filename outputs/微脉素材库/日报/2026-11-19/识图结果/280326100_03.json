@@ -1,0 +1,109 @@
+{
+  "image": {
+    "id": "280326100_03",
+    "group": "阳光里",
+    "series": "二串一",
+    "path": "原图/2026-11-19/280326100_03.jpg",
+    "title": "阳光里",
+    "post_id": "280326100",
+    "received": null,
+    "published": "2026-11-19 16:35",
+    "sha256": "f0d2486005fb143fd4767339bc016afd3efaa3f142e05c4df18c025d271e57e3",
+    "duplicate_of": null,
+    "header": "10月12日 | 002胜 | 003胜 | 1000 | 2110 | 阳光里",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "10月12日 | 002胜 | 003胜 | 1000 | 2110 | 阳光里",
+    "today": [
+      "11月19日 | 002让负 | 003让负 | 1000 | 2070"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002让负 | 003让负",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2070.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "f0d2486005fb143fd4767339bc016afd3efaa3f142e05c4df18c025d271e57e3",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让负",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让负",
+            "odds": null
+          }
+        ],
+        "raw": "002 让负 + 003 让负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2070.0,
+        "unclear": [],
+        "printed": null,
+        "group": "阳光里",
+        "series": "二串一",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280325484_03"
+}

@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "280254909_01",
+    "group": "木鱼石",
+    "series": "3.0",
+    "path": "原图/2026-11-19/280254909_01.jpg",
+    "title": "木鱼石，追梦",
+    "post_id": "280254909",
+    "received": null,
+    "published": "2026-11-19 14:30",
+    "sha256": "35c27eb4fc37893225f80b1abf2cdfdf195f3a986bf84c88064b61f2c4e70f9e",
+    "duplicate_of": null,
+    "header": "木鱼石 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "3球",
+          "odds": null
+        }
+      ],
+      "raw": "001 3球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3350.0,
+      "unclear": [],
+      "printed": null,
+      "group": "木鱼石",
+      "series": "3.0",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280254909_01",
+      "images": [
+        "280254909_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 14:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "木鱼石 | 3.0",
+    "today": [
+      "11.19 | 001 | 3球 | 1000 | 3350"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "35c27eb4fc37893225f80b1abf2cdfdf195f3a986bf84c88064b61f2c4e70f9e",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "3球",
+            "odds": null
+          }
+        ],
+        "raw": "001 3球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3350.0,
+        "unclear": [],
+        "printed": null,
+        "group": "木鱼石",
+        "series": "3.0",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

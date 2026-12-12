@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280325477_02",
+    "group": "红冠",
+    "series": "半全场",
+    "path": "原图/2026-11-19/280325477_02.jpg",
+    "title": "红冠",
+    "post_id": "280325477",
+    "received": null,
+    "published": "2026-11-19 16:22",
+    "sha256": "ca0cc0d6a05933e6e0ec973eaffec5cac252314a11cd066ba5b4c12a70a199ad",
+    "duplicate_of": null,
+    "header": "红冠",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ],
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜/负负",
+          "odds": null
+        }
+      ],
+      "raw": "001 胜胜/负负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2100.0,
+      "unclear": [],
+      "printed": null,
+      "group": "红冠",
+      "series": "半全场",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280325477_02",
+      "images": [
+        "280325477_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:22",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红冠",
+    "today": [
+      "11月19日 | 4001胜胜/负负 | 1000 | 2100 | 中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "4001胜胜/负负",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ],
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜/负负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2100.0,
+      "odds": null,
+      "printed": "中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "ca0cc0d6a05933e6e0ec973eaffec5cac252314a11cd066ba5b4c12a70a199ad",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ],
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜胜/负负",
+            "odds": null
+          }
+        ],
+        "raw": "001 胜胜/负负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2100.0,
+        "unclear": [],
+        "printed": null,
+        "group": "红冠",
+        "series": "半全场",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

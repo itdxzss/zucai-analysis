@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280329104_05",
+    "group": "星象",
+    "series": "篮球",
+    "path": "原图/2026-11-19/280329104_05.jpg",
+    "title": "星象",
+    "post_id": "280329104",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "8a3c39681ccbef31eb64b5b7725ac75b6bfe7b1d60c00fe951764ec86de920dc",
+    "duplicate_of": null,
+    "header": "星象篮球中赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "305写让11.5分负，体彩305未查到这一分值，保留不判，不挪到别场。"
+  ],
+  "status": "待人工",
+  "vision": {
+    "header": "星象篮球中赔",
+    "today": [
+      "11-19日 | 3021178.5分30日送11.5分 A | T08g | 星燊"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "8a3c39681ccbef31eb64b5b7725ac75b6bfe7b1d60c00fe951764ec86de920dc",
+    "plans": [],
+    "basketball": {
+      "group": "星象",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "302 小178.5 + 305 让负11.5",
+      "legs": [
+        {
+          "number": "302",
+          "selection": "小178.5"
+        },
+        {
+          "number": "305",
+          "selection": "让负11.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2960,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "中赔",
+      "conflict": "305写让11.5分负，体彩305未查到这一分值，保留不判，不挪到别场。"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "星象",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "302 小178.5 + 305 让负11.5",
+    "legs": [
+      {
+        "number": "302",
+        "selection": "小178.5",
+        "mid": 2042872,
+        "score": "81:100",
+        "checked_lines": [
+          178.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "305",
+        "selection": "让负11.5",
+        "mid": 2042875,
+        "score": "112:124",
+        "checked_lines": [],
+        "verdict": "待核对"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2960,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "中赔",
+    "conflict": "305写让11.5分负，体彩305未查到这一分值，保留不判，不挪到别场。",
+    "id": "basket-280329104_05",
+    "image_id": "280329104_05",
+    "images": [
+      "280329104_05",
+      "280329197_01"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-19",
+    "published": "2026-11-19 18:42",
+    "first_kickoff": "2026-11-20 03:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "待核对"
+  }
+}

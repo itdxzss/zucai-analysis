@@ -1,0 +1,65 @@
+{
+  "image": {
+    "id": "280258035_02",
+    "group": "竞胜",
+    "series": "总进球",
+    "path": "原图/2026-11-19/280258035_02.jpg",
+    "title": "竞胜",
+    "post_id": "280258035",
+    "received": null,
+    "published": "2026-11-19 17:33",
+    "sha256": "07387430cdfdc95c6d0733819f2e9b5b561cf5d4835e82adfd096feb11b80b61",
+    "duplicate_of": null,
+    "header": "体花北城",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "体花北城",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "07387430cdfdc95c6d0733819f2e9b5b561cf5d4835e82adfd096feb11b80b61",
+    "plans": [
+      {
+        "group": "竞胜",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "004 2、3球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 200,
+        "shown_amount": 365,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "ticket_of": "280258035_01",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "280258035_01",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "280258035_01"
+}

@@ -1,0 +1,77 @@
+{
+  "image": {
+    "id": "280323802_01",
+    "group": "天赋吉运",
+    "series": "2.0",
+    "path": "原图/2026-11-19/280323802_01.jpg",
+    "title": "老湾吉运，其他休息",
+    "post_id": "280323802",
+    "received": null,
+    "published": "2026-11-19 15:31",
+    "sha256": "acb45ef59b8cca8a46e450996ba8cba6fb703918fec4ec08ad81496cca47b2c0",
+    "duplicate_of": null,
+    "header": "第2611191期 | 竟彩是球混合过关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "第2611191期 | 竟彩是球混合过关",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "acb45ef59b8cca8a46e450996ba8cba6fb703918fec4ec08ad81496cca47b2c0",
+    "plans": [
+      {
+        "group": "天赋吉运",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "001 2、3球 + 002 让负",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 200,
+        "shown_amount": 450.5,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "ticket_of": "280323802_02",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "280323802_02",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "280323802_02"
+}

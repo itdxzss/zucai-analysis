@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280260693_01",
+    "group": "任姓小姐姐",
+    "series": "5.0抄底",
+    "path": "原图/2026-11-19/280260693_01.jpg",
+    "title": "任姓小姐姐",
+    "post_id": "280260693",
+    "received": null,
+    "published": "2026-11-19 19:42",
+    "sha256": "556abdc047441ef656f1f781b730d2d3ce25a7d1125a29238e1c85a3071b3611",
+    "duplicate_of": null,
+    "header": "姓",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "任姓小姐姐",
+      "series": "5.0抄底",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "002 双平 + 004 让平",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": null,
+      "shown_amount": 5124,
+      "odds": null,
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280260693_01",
+      "images": [
+        "280260693_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 19:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "姓",
+    "today": [
+      "11月19日 | 002双平004让平 | 5124 | 原单间隔16期"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "556abdc047441ef656f1f781b730d2d3ce25a7d1125a29238e1c85a3071b3611",
+    "plans": [
+      {
+        "group": "任姓小姐姐",
+        "series": "5.0抄底",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "002 双平 + 004 让平",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": null,
+        "shown_amount": 5124,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

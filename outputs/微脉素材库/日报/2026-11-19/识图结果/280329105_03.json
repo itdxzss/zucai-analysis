@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280329105_03",
+    "group": "飞龙在天",
+    "series": "专家精选",
+    "path": "原图/2026-11-19/280329105_03.jpg",
+    "title": "红日，飞龙在天，喜盈盈",
+    "post_id": "280329105",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "b16a56e6c2f528807fb6eb1ecba3931a0c1ef44d1c07e1852eea9db4cc4c3e66",
+    "duplicate_of": null,
+    "header": "飞龙在关 | 龍",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ],
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜+平",
+          "odds": null
+        }
+      ],
+      "raw": "001 让胜 + 002 胜+平",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2050.0,
+      "unclear": [],
+      "printed": null,
+      "group": "飞龙在天",
+      "series": "专家精选",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280329105_03",
+      "images": [
+        "280329105_03"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "飞龙在关 | 龍",
+    "today": [
+      "11月19日 | 001让胜002胜+平 | 1000 | 2050 | 中奖 | 飞龙在天"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b16a56e6c2f528807fb6eb1ecba3931a0c1ef44d1c07e1852eea9db4cc4c3e66",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "让胜",
+            "odds": null
+          },
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ],
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜+平",
+            "odds": null
+          }
+        ],
+        "raw": "001 让胜 + 002 胜+平",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2050.0,
+        "unclear": [],
+        "printed": null,
+        "group": "飞龙在天",
+        "series": "专家精选",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "image": {
+    "id": "280400641_01",
+    "group": "南枝",
+    "series": "3.0",
+    "path": "原图/2026-11-19/280400641_01.jpg",
+    "title": "南枝，青衣",
+    "post_id": "280400641",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "d0a5944359f3a92bdcd07c0a27cdb0e89b23e24b841f67d8b02f38a6e184d995",
+    "duplicate_of": null,
+    "header": "南枝",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "南枝",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "001 让胜 + 002 3、4球",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": null,
+      "odds": null,
+      "note": "返还区遮挡不推算。",
+      "printed": null,
+      "unclear": [],
+      "id": "280400641_01",
+      "images": [
+        "280400641_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "南枝",
+    "today": [
+      "11月19日 | 01 让 +02.3444 | 1000"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d0a5944359f3a92bdcd07c0a27cdb0e89b23e24b841f67d8b02f38a6e184d995",
+    "plans": [
+      {
+        "group": "南枝",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "001 让胜 + 002 3、4球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": null,
+        "odds": null,
+        "note": "返还区遮挡不推算。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ]
+}

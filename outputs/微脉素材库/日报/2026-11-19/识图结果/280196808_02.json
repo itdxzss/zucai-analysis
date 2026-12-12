@@ -1,0 +1,130 @@
+{
+  "image": {
+    "id": "280196808_02",
+    "group": "东方明珠",
+    "series": "足球",
+    "path": "原图/2026-11-19/280196808_02.jpg",
+    "title": "东方明珠",
+    "post_id": "280196808",
+    "received": null,
+    "published": "2026-11-19 16:22",
+    "sha256": "eaf161d0cb4419c716557af386a63e133f97dff5ac6001162c6316c77adcd769",
+    "duplicate_of": null,
+    "header": "东方明珠",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "东方明珠",
+      "series": "足球",
+      "sport": "足球",
+      "raw": "001 1、2球 + 003 让负",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "1、2球",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 29500,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280196808_02",
+      "images": [
+        "280196808_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:22",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "东方明珠",
+    "today": [
+      "11月19日 | 4001 二球+4003让负 | 10000 | 29500 | 东方明珠"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "eaf161d0cb4419c716557af386a63e133f97dff5ac6001162c6316c77adcd769",
+    "plans": [
+      {
+        "group": "东方明珠",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "001 1、2球 + 003 让负",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "1、2球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 29500,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "核差说明": {
+      "de2b32bc95cd73bd": "核红字原图，4001后明确并列一二球，首个一横与前面号码贴近被漏识别。"
+    }
+  }
+}

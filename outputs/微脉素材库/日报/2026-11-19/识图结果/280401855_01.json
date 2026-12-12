@@ -1,0 +1,223 @@
+{
+  "image": {
+    "id": "280401855_01",
+    "group": "解语花",
+    "series": null,
+    "path": "原图/2026-11-19/280401855_01.jpg",
+    "title": "解语花",
+    "post_id": "280401855",
+    "received": null,
+    "published": "2026-11-19 19:42",
+    "sha256": "d7df36a24f8dec6bb2d333ae4798d74609937fa80a115879e7fe44a607c5100f",
+    "duplicate_of": null,
+    "header": "解语花足球呤",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "解语花",
+      "series": "足球3.0",
+      "sport": "足球",
+      "raw": "001 双平 + 004 让负",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 3380,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280401855_01-1",
+      "images": [
+        "280401855_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 19:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    },
+    {
+      "group": "解语花",
+      "series": "足球10.0",
+      "sport": "足球",
+      "raw": "001 平 + 004 负",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 12595,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280401855_01-2",
+      "images": [
+        "280401855_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 19:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "解语花足球呤",
+    "today": [
+      "11.19 | 001双平+004让负 | 3380 | 001平+004负 | 12595 | 待开花"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d7df36a24f8dec6bb2d333ae4798d74609937fa80a115879e7fe44a607c5100f",
+    "plans": [
+      {
+        "group": "解语花",
+        "series": "足球3.0",
+        "sport": "足球",
+        "raw": "001 双平 + 004 让负",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 3380,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "解语花",
+        "series": "足球10.0",
+        "sport": "足球",
+        "raw": "001 平 + 004 负",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 12595,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

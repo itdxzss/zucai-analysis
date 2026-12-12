@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280329097_01",
+    "group": "亮剑",
+    "series": "总进球",
+    "path": "原图/2026-11-19/280329097_01.jpg",
+    "title": "亮剑",
+    "post_id": "280329097",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "f0cb3b5ad1f23e18adb617941b5ae3fa2f19683b33f417cdf53edb287dfccf06",
+    "duplicate_of": null,
+    "header": "007 | 1000 | 1020 | 完四",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2球3球",
+          "odds": null
+        }
+      ],
+      "raw": "002 2球3球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1650.0,
+      "unclear": [],
+      "printed": null,
+      "group": "亮剑",
+      "series": "总进球",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280329097_01",
+      "images": [
+        "280329097_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "007 | 1000 | 1020 | 完四",
+    "today": [
+      "11月19日 | 002 | 2球3球 | 1000 | 1650 | 亮剑"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f0cb3b5ad1f23e18adb617941b5ae3fa2f19683b33f417cdf53edb287dfccf06",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "2球3球",
+            "odds": null
+          }
+        ],
+        "raw": "002 2球3球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1650.0,
+        "unclear": [],
+        "printed": null,
+        "group": "亮剑",
+        "series": "总进球",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

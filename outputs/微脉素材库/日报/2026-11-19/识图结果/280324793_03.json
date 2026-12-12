@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280324793_03",
+    "group": "少林足球",
+    "series": "方丈高赔",
+    "path": "原图/2026-11-19/280324793_03.jpg",
+    "title": "少林足球",
+    "post_id": "280324793",
+    "received": null,
+    "published": "2026-11-19 16:07",
+    "sha256": "f2c8917a6c6d9f0d3075707e4b99752d9164a77f2a42f5abb0dfec42396cb250",
+    "duplicate_of": null,
+    "header": "少林足球 | 之方夾高婚",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        }
+      ],
+      "raw": "001 让平 + 002 平",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 11600.0,
+      "unclear": [],
+      "printed": null,
+      "group": "少林足球",
+      "series": "方丈高赔",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280324793_03",
+      "images": [
+        "280324793_03"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "少林足球 | 之方夾高婚",
+    "today": [
+      "11月19号 | 001让平 | 002平 | 1000 | 11600 | 少林寺"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f2c8917a6c6d9f0d3075707e4b99752d9164a77f2a42f5abb0dfec42396cb250",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "让平",
+            "odds": null
+          },
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "平",
+            "odds": null
+          }
+        ],
+        "raw": "001 让平 + 002 平",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 11600.0,
+        "unclear": [],
+        "printed": null,
+        "group": "少林足球",
+        "series": "方丈高赔",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

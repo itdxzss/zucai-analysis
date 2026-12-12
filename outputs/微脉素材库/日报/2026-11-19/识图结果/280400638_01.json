@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280400638_01",
+    "group": "江湖",
+    "series": "总球数",
+    "path": "原图/2026-11-19/280400638_01.jpg",
+    "title": "江湖，金蝉",
+    "post_id": "280400638",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "19723fec6bddfcc8b831dc6aa8939215926c9290c97991743a47f67e1f8dde54",
+    "duplicate_of": null,
+    "header": "日期 | 方業 | 投入 | 收入 | 单博 | 结果",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "江湖",
+      "series": "总球数",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "2、4球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "004 2、4球",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": 1000,
+      "shown_amount": 1980,
+      "odds": null,
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280400638_01",
+      "images": [
+        "280400638_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "日期 | 方業 | 投入 | 收入 | 单博 | 结果",
+    "today": [
+      "11月19日 | 0042-4球 | 1000 | 1980 | 4燕 | 江脚"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "19723fec6bddfcc8b831dc6aa8939215926c9290c97991743a47f67e1f8dde54",
+    "plans": [
+      {
+        "group": "江湖",
+        "series": "总球数",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "2、4球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "004 2、4球",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": 1000,
+        "shown_amount": 1980,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

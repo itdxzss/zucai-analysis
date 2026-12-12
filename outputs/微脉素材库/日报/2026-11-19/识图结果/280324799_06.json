@@ -1,0 +1,101 @@
+{
+  "image": {
+    "id": "280324799_06",
+    "group": "星巴克",
+    "series": "篮球",
+    "path": "原图/2026-11-19/280324799_06.jpg",
+    "title": "彤宝＋星巴克",
+    "post_id": "280324799",
+    "received": null,
+    "published": "2026-11-19 16:07",
+    "sha256": "d53a04472efc641b7faf8b8d810a896e37b66ff6198bf0b495434eda9d9aa761",
+    "duplicate_of": null,
+    "header": "星巴克篮球（3.0）形生国队",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "星巴克篮球（3.0）形生国队",
+    "today": [
+      "11月19日 | 308森林狼＋1.5让胜 | 306灰熊226.5大 | 2900 | 星巴克"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d53a04472efc641b7faf8b8d810a896e37b66ff6198bf0b495434eda9d9aa761",
+    "plans": [],
+    "basketball": {
+      "group": "星巴克",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "308 让胜+1.5 + 306 大226.5",
+      "legs": [
+        {
+          "number": "308",
+          "selection": "让胜+1.5"
+        },
+        {
+          "number": "306",
+          "selection": "大226.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2900,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "3.0"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "星巴克",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "308 让胜+1.5 + 306 大226.5",
+    "legs": [
+      {
+        "number": "308",
+        "selection": "让胜+1.5",
+        "mid": 2042878,
+        "score": "102:99",
+        "checked_lines": [
+          1.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "306",
+        "selection": "大226.5",
+        "mid": 2042876,
+        "score": "98:126",
+        "checked_lines": [
+          226.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2900,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "3.0",
+    "id": "basket-280324799_06",
+    "image_id": "280324799_06",
+    "images": [
+      "280324799_06",
+      "280196952_06"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-19",
+    "published": "2026-11-19 16:07",
+    "first_kickoff": "2026-11-20 09:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

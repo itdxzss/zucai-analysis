@@ -1,0 +1,77 @@
+{
+  "image": {
+    "id": "280196952_05",
+    "group": "星巴克",
+    "series": "3.0",
+    "path": "原图/2026-11-19/280196952_05.jpg",
+    "title": "彤宝＋星巴克",
+    "post_id": "280196952",
+    "received": null,
+    "published": "2026-11-19 16:25",
+    "sha256": "fff34cbdefcdd0bc0b0eca3be202511395792bc942d87434a4a3b5e4716310be",
+    "duplicate_of": null,
+    "header": "星巴克3.0枚生國队",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "星巴克3.0枚生國队",
+    "today": [
+      "11月19 | 003胜.平/001负 | 1000 | 3050 | 星巴克"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "fff34cbdefcdd0bc0b0eca3be202511395792bc942d87434a4a3b5e4716310be",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ],
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜.平",
+            "odds": null
+          },
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          }
+        ],
+        "raw": "003 胜.平 + 001 负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3050.0,
+        "unclear": [],
+        "printed": null,
+        "group": "星巴克",
+        "series": "3.0",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280324799_05"
+}

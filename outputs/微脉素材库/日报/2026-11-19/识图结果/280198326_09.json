@@ -1,0 +1,84 @@
+{
+  "image": {
+    "id": "280198326_09",
+    "group": "雷神",
+    "series": "篮球",
+    "path": "原图/2026-11-19/280198326_09.jpg",
+    "title": "雷神，小目标",
+    "post_id": "280198326",
+    "received": null,
+    "published": "2026-11-19 17:10",
+    "sha256": "c7f175745fad54fafefd0ca3799a7e9c0ffac64e7acce981be583ab20fa825fb",
+    "duplicate_of": null,
+    "header": "雷神篮球单关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "雷神篮球单关",
+    "today": [
+      "11月19日 | 4303客胜1-5 | 6-10 | 1000 | 1872"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c7f175745fad54fafefd0ca3799a7e9c0ffac64e7acce981be583ab20fa825fb",
+    "plans": [],
+    "basketball": {
+      "group": "雷神",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "303 客胜1-5或6-10",
+      "legs": [
+        {
+          "number": "303",
+          "selection": "客胜1-5或6-10"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1872,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "单关胜分差"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "雷神",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "303 客胜1-5或6-10",
+    "legs": [
+      {
+        "number": "303",
+        "selection": "客胜1-5或6-10",
+        "mid": 2042873,
+        "score": "70:78",
+        "checked_lines": [],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 1872,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "单关胜分差",
+    "id": "basket-280198326_09",
+    "image_id": "280198326_09",
+    "images": [
+      "280198326_09"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-19",
+    "published": "2026-11-19 17:10",
+    "first_kickoff": "2026-11-20 03:30",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

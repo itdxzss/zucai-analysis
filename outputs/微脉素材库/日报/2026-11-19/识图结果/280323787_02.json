@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280323787_02",
+    "group": "鸿运当头",
+    "series": "总进球",
+    "path": "原图/2026-11-19/280323787_02.jpg",
+    "title": "鸿运当头",
+    "post_id": "280323787",
+    "received": null,
+    "published": "2026-11-19 15:31",
+    "sha256": "d52915abc6806424a250e3da58c8eb032d0bd1795cd2d8eaf0c55d0a8265245d",
+    "duplicate_of": null,
+    "header": "頭當運鴻",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "鸿运当头",
+      "series": "总进球",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "进3.4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "004 进3.4球",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": 100,
+      "shown_amount": null,
+      "odds": null,
+      "shown_amount_text": "170-230",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280323787_02",
+      "images": [
+        "280323787_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 15:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "頭當運鴻",
+    "today": [
+      "11.19 | 004进3.4球 | 100 | 170-230 | 鸿运当头"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d52915abc6806424a250e3da58c8eb032d0bd1795cd2d8eaf0c55d0a8265245d",
+    "plans": [
+      {
+        "group": "鸿运当头",
+        "series": "总进球",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "进3.4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "004 进3.4球",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": 100,
+        "shown_amount": null,
+        "odds": null,
+        "shown_amount_text": "170-230",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ]
+}

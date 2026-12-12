@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280262486_02",
+    "group": "抄底风暴",
+    "series": "中赔",
+    "path": "原图/2026-11-19/280262486_02.png",
+    "title": "抄底风暴",
+    "post_id": "280262486",
+    "received": null,
+    "published": "2026-11-19 21:00",
+    "sha256": "026c1f9245c7f329f5df8d6e5f787bae77c043fafc5c13f7f728f3c633723bc4",
+    "duplicate_of": null,
+    "header": "日期 | 今日推荐 | 原单周期 | 本期可中 | 中否",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "抄底风暴",
+      "series": "中赔",
+      "sport": "足球",
+      "raw": "001 让胜 + 002 胜",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 3750,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280262486_02",
+      "images": [
+        "280262486_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 21:00",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "日期 | 今日推荐 | 原单周期 | 本期可中 | 中否",
+    "today": [
+      "11月19日 | 001让胜002胜 | 17期 | 3750 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "026c1f9245c7f329f5df8d6e5f787bae77c043fafc5c13f7f728f3c633723bc4",
+    "plans": [
+      {
+        "group": "抄底风暴",
+        "series": "中赔",
+        "sport": "足球",
+        "raw": "001 让胜 + 002 胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 3750,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

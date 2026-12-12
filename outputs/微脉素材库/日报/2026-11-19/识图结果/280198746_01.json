@@ -1,0 +1,136 @@
+{
+  "image": {
+    "id": "280198746_01",
+    "group": "金桔足球",
+    "series": "金桔足球",
+    "path": "原图/2026-11-19/280198746_01.jpg",
+    "title": "金桔",
+    "post_id": "280198746",
+    "received": null,
+    "published": "2026-11-19 17:33",
+    "sha256": "6695c1abb6d62e95310c201b690566a8184aae0a7d9c5b579a4b481f641cea65",
+    "duplicate_of": null,
+    "header": "金桔足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "金桔足球",
+      "series": "金桔足球",
+      "sport": "足球",
+      "raw": "001 负 + 002 让负",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3140,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280198746_01",
+      "images": [
+        "280198746_01",
+        "280402560_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 17:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280198746_01",
+          "published": "2026-11-19 17:33",
+          "shown_stake": 1000,
+          "shown_amount": 3140,
+          "odds": null
+        },
+        {
+          "id": "280402560_01",
+          "published": "2026-11-19 20:02",
+          "shown_stake": 1000,
+          "shown_amount": 3140,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "金桔足球",
+    "today": [
+      "11月19日 | 01负02让负 | 1000 | 3140 | 金桔"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "6695c1abb6d62e95310c201b690566a8184aae0a7d9c5b579a4b481f641cea65",
+    "plans": [
+      {
+        "group": "金桔足球",
+        "series": "金桔足球",
+        "sport": "足球",
+        "raw": "001 负 + 002 让负",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3140,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

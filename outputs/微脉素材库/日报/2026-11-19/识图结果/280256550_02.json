@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280256550_02",
+    "group": "策划团队",
+    "series": "足球",
+    "path": "原图/2026-11-19/280256550_02.jpg",
+    "title": "策划",
+    "post_id": "280256550",
+    "received": null,
+    "published": "2026-11-19 16:07",
+    "sha256": "2dede188bd086813a8558b3163ad8c802e80fead480adf5e60855d2c14776dbb",
+    "duplicate_of": null,
+    "header": "惊喜不断 好运连连 时时在线 第一时",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "策划团队",
+      "series": "足球",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "001",
+          "selection": "3.4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "004 让负 + 001 3.4球",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": 1000,
+      "shown_amount": 3700,
+      "odds": null,
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280256550_02",
+      "images": [
+        "280256550_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "惊喜不断 好运连连 时时在线 第一时",
+    "today": [
+      "11月19日 | 004让负 | 001的3.4球 | 1000 | 3700 | 策划分析师"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2dede188bd086813a8558b3163ad8c802e80fead480adf5e60855d2c14776dbb",
+    "plans": [
+      {
+        "group": "策划团队",
+        "series": "足球",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "001",
+            "selection": "3.4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "004 让负 + 001 3.4球",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": 1000,
+        "shown_amount": 3700,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

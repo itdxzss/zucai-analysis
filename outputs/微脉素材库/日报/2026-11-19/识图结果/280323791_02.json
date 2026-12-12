@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280323791_02",
+    "group": "北哥",
+    "series": "2.0",
+    "path": "原图/2026-11-19/280323791_02.jpg",
+    "title": "北哥",
+    "post_id": "280323791",
+    "received": null,
+    "published": "2026-11-19 15:31",
+    "sha256": "91d5473a747cbdd94e1ff230069c888dd581bc93e94db74a9323ea5ccf7d52dc",
+    "duplicate_of": null,
+    "header": "北哥2.0赔率",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "北哥",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "002 让负 + 003 让负",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2070,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280323791_02",
+      "images": [
+        "280323791_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 15:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "北哥2.0赔率",
+    "today": [
+      "11月19日 | 002让负 003让负 | 1000 | 2070 | 北哥"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002让负003让负",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2070.0,
+      "odds": null,
+      "printed": "北哥",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "91d5473a747cbdd94e1ff230069c888dd581bc93e94db74a9323ea5ccf7d52dc",
+    "plans": [
+      {
+        "group": "北哥",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "002 让负 + 003 让负",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2070,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

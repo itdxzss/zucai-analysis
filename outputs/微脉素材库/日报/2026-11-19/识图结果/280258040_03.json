@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280258040_03",
+    "group": "财鑫",
+    "series": "足球二串一",
+    "path": "原图/2026-11-19/280258040_03.jpg",
+    "title": "阿里山，财鑫，豫西北",
+    "post_id": "280258040",
+    "received": null,
+    "published": "2026-11-19 17:33",
+    "sha256": "7fd57216e8cc20fd4b4b50db72c27e992c4e951c376fab957a488ee82df45345",
+    "duplicate_of": null,
+    "header": "財鑫足球 二串一",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "1/2/3球",
+          "odds": null
+        }
+      ],
+      "raw": "004 胜 + 002 1/2/3球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1976.0,
+      "unclear": [],
+      "printed": null,
+      "group": "财鑫",
+      "series": "足球二串一",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280258040_03",
+      "images": [
+        "280258040_03"
+      ],
+      "received": null,
+      "published": "2026-11-19 17:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "財鑫足球 二串一",
+    "today": [
+      "11月19日 | 004胜 | 002 1/2/3球 | 1000 | 1976 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7fd57216e8cc20fd4b4b50db72c27e992c4e951c376fab957a488ee82df45345",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          },
+          {
+            "number": "002",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "1/2/3球",
+            "odds": null
+          }
+        ],
+        "raw": "004 胜 + 002 1/2/3球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1976.0,
+        "unclear": [],
+        "printed": null,
+        "group": "财鑫",
+        "series": "足球二串一",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

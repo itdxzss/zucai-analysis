@@ -1,0 +1,61 @@
+{
+  "image": {
+    "id": "280195354_03",
+    "group": "神灯妹妹",
+    "series": "篮球",
+    "path": "原图/2026-11-19/280195354_03.jpg",
+    "title": "神灯",
+    "post_id": "280195354",
+    "received": null,
+    "published": "2026-11-19 15:31",
+    "sha256": "78edfd28b0964681c22f04ea243c16966d34e390155af4134ab79043eba9b060",
+    "duplicate_of": null,
+    "header": "神灯妹妹篮球3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "篮球两腿均写4306，无法确认第二场，不猜场次。"
+  ],
+  "status": "待人工",
+  "vision": {
+    "header": "神灯妹妹篮球3.0",
+    "today": [
+      "11.19号 | 4306让负-8.5串4306负 | ¥1,000 | 2,805 | 必中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "78edfd28b0964681c22f04ea243c16966d34e390155af4134ab79043eba9b060",
+    "plans": [],
+    "pending": "篮球两腿均写4306，无法确认第二场，不猜场次。",
+    "uncertain_choices": [
+      {
+        "group": "神灯妹妹",
+        "series": "篮球",
+        "sport": "篮球",
+        "raw": "306 让负-8.5 + 306 主负",
+        "legs": [
+          {
+            "number": "306",
+            "selection": "让负-8.5"
+          },
+          {
+            "number": "306",
+            "selection": "主负"
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2805,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "subseries": "二串一"
+      }
+    ],
+    "reviewed_group": "神灯妹妹",
+    "reviewed_series": "篮球",
+    "prior_reason": "逐图核对"
+  }
+}

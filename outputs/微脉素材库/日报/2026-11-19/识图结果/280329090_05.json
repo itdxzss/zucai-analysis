@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280329090_05",
+    "group": "定海神针",
+    "series": "5.0",
+    "path": "原图/2026-11-19/280329090_05.jpg",
+    "title": "定海神针",
+    "post_id": "280329090",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "b16422fd27734519dea8a98b0d5888ade7b779e890ff8aee49325506c60f0701",
+    "duplicate_of": null,
+    "header": "DLDU",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "定海神针",
+      "series": "5.0",
+      "sport": "足球",
+      "raw": "002 双平 + 004 让平",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5700,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280329090_05",
+      "images": [
+        "280329090_05"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "DLDU",
+    "today": [
+      "11月19日 | 003让平004双平 | 1000 | 5700. | 3"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b16422fd27734519dea8a98b0d5888ade7b779e890ff8aee49325506c60f0701",
+    "plans": [
+      {
+        "group": "定海神针",
+        "series": "5.0",
+        "sport": "足球",
+        "raw": "002 双平 + 004 让平",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5700,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

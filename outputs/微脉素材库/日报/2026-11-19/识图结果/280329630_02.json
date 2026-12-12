@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280329630_02",
+    "group": "小姐姐",
+    "series": "自购",
+    "path": "原图/2026-11-19/280329630_02.jpg",
+    "title": "小姐姐",
+    "post_id": "280329630",
+    "received": null,
+    "published": "2026-11-19 18:56",
+    "sha256": "b8dd6fbcac479360c038545d2411dfcb11099363f5ec852f7ab25471b1ee47b1",
+    "duplicate_of": null,
+    "header": "小姐姐目购",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小姐姐",
+      "series": "自购",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "平+负",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "001 平+负 + 004 让负",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": 1000,
+      "shown_amount": null,
+      "odds": null,
+      "shown_amount_text": "2045-3085",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280329630_02",
+      "images": [
+        "280329630_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:56",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "小姐姐目购",
+    "today": [
+      "11月19日 | 001平+负 004让负 | 1000 | 2045-3085"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b8dd6fbcac479360c038545d2411dfcb11099363f5ec852f7ab25471b1ee47b1",
+    "plans": [
+      {
+        "group": "小姐姐",
+        "series": "自购",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "平+负",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "001 平+负 + 004 让负",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": 1000,
+        "shown_amount": null,
+        "odds": null,
+        "shown_amount_text": "2045-3085",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ]
+}

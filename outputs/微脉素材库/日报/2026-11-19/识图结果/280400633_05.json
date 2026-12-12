@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280400633_05",
+    "group": "烽火",
+    "series": "篮球",
+    "path": "原图/2026-11-19/280400633_05.jpg",
+    "title": "队长，烽火篮球，前程似锦",
+    "post_id": "280400633",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "a3963eae65a323603bff2551b13e9ef3616350619750abec85d1fe44f2d9b1ea",
+    "duplicate_of": null,
+    "header": "烽火篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "烽火篮球",
+    "today": [
+      "11.19 | 302小（178.5） 308大（216.5） | 1000 | 2950 | 要收米"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a3963eae65a323603bff2551b13e9ef3616350619750abec85d1fe44f2d9b1ea",
+    "plans": [],
+    "basketball": {
+      "group": "烽火",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "302 小178.5 + 308 大216.5",
+      "legs": [
+        {
+          "number": "302",
+          "selection": "小178.5"
+        },
+        {
+          "number": "308",
+          "selection": "大216.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2950,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "3.0"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "烽火",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "302 小178.5 + 308 大216.5",
+    "legs": [
+      {
+        "number": "302",
+        "selection": "小178.5",
+        "mid": 2042872,
+        "score": "81:100",
+        "checked_lines": [
+          178.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "308",
+        "selection": "大216.5",
+        "mid": 2042878,
+        "score": "102:99",
+        "checked_lines": [
+          216.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2950,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "3.0",
+    "id": "basket-280400633_05",
+    "image_id": "280400633_05",
+    "images": [
+      "280400633_05"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-19",
+    "published": "2026-11-19 18:42",
+    "first_kickoff": "2026-11-20 03:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

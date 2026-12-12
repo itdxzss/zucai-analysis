@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280401851_02",
+    "group": "巴萨俱乐部团队",
+    "series": "3.5",
+    "path": "原图/2026-11-19/280401851_02.jpg",
+    "title": "巴萨",
+    "post_id": "280401851",
+    "received": null,
+    "published": "2026-11-19 19:42",
+    "sha256": "87600a7ff658ab79450c09b34c68eb319fdb3a816639b3b9b77af95bba91d80d",
+    "duplicate_of": null,
+    "header": "巴萨具乐部团队 | 3.5",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "巴萨俱乐部团队",
+      "series": "3.5",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "004 胜 + 003 双平",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": null,
+      "shown_amount": 3230,
+      "odds": null,
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280401851_02",
+      "images": [
+        "280401851_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 19:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "巴萨具乐部团队 | 3.5",
+    "today": [
+      "2026/11/19 | 004胜 | 003双平 | 3230元 | 巴萨具乐部"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "87600a7ff658ab79450c09b34c68eb319fdb3a816639b3b9b77af95bba91d80d",
+    "plans": [
+      {
+        "group": "巴萨俱乐部团队",
+        "series": "3.5",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "004 胜 + 003 双平",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": null,
+        "shown_amount": 3230,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

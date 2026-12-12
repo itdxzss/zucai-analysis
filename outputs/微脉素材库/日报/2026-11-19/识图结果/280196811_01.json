@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280196811_01",
+    "group": "王老五",
+    "series": "3.0",
+    "path": "原图/2026-11-19/280196811_01.jpg",
+    "title": "王老五",
+    "post_id": "280196811",
+    "received": null,
+    "published": "2026-11-19 16:22",
+    "sha256": "cc42dd99c5fc6cbf64c8f1d9dc945c71f43a098bce1f4f673bfb25a457061a26",
+    "duplicate_of": null,
+    "header": "最值得您信赖的",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "raw": "001 双平 + 004 胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3300.0,
+      "unclear": [],
+      "printed": null,
+      "group": "王老五",
+      "series": "3.0",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280196811_01",
+      "images": [
+        "280196811_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:22",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "最值得您信赖的",
+    "today": [
+      "11.19 | 001双平004胜 | 1000 | 3300 | 中奖"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001双平004胜",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3300.0,
+      "odds": null,
+      "printed": "中奖",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "cc42dd99c5fc6cbf64c8f1d9dc945c71f43a098bce1f4f673bfb25a457061a26",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "双平",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "001 双平 + 004 胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3300.0,
+        "unclear": [],
+        "printed": null,
+        "group": "王老五",
+        "series": "3.0",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

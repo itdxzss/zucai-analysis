@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280256079_03",
+    "group": "光明",
+    "series": "半全场",
+    "path": "原图/2026-11-19/280256079_03.jpg",
+    "title": "光明系列",
+    "post_id": "280256079",
+    "received": null,
+    "published": "2026-11-19 15:31",
+    "sha256": "fce89e13834d99e3678e40610f70418d19e612b5913a4bebb3e1612b29dc8ade",
+    "duplicate_of": null,
+    "header": "光 | 明半囹场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜/平负",
+          "odds": null
+        }
+      ],
+      "raw": "003 平胜/平负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2900.0,
+      "unclear": [],
+      "printed": null,
+      "group": "光明",
+      "series": "半全场",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280256079_03",
+      "images": [
+        "280256079_03"
+      ],
+      "received": null,
+      "published": "2026-11-19 15:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "光 | 明半囹场",
+    "today": [
+      "11.19 | 003/平胜/平负 | 1000 | 2900 | 要中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003/平胜/平负",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜/平负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2900.0,
+      "odds": null,
+      "printed": "要中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "fce89e13834d99e3678e40610f70418d19e612b5913a4bebb3e1612b29dc8ade",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "selection": "平胜/平负",
+            "odds": null
+          }
+        ],
+        "raw": "003 平胜/平负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2900.0,
+        "unclear": [],
+        "printed": null,
+        "group": "光明",
+        "series": "半全场",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

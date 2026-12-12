@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280323791_03",
+    "group": "北哥",
+    "series": "半全场",
+    "path": "原图/2026-11-19/280323791_03.jpg",
+    "title": "北哥",
+    "post_id": "280323791",
+    "received": null,
+    "published": "2026-11-19 15:31",
+    "sha256": "ec5d884d8d1050ad465264c2e8edd4433f5999824600920e616a4e95522bd339",
+    "duplicate_of": null,
+    "header": "北哥半全场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ],
+            [
+              "HAFU",
+              "胜平"
+            ],
+            [
+              "HAFU",
+              "负平"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜胜平负平",
+          "odds": null
+        }
+      ],
+      "raw": "004 胜胜胜平负平",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2020.0,
+      "unclear": [],
+      "printed": null,
+      "group": "北哥",
+      "series": "半全场",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280323791_03",
+      "images": [
+        "280323791_03"
+      ],
+      "received": null,
+      "published": "2026-11-19 15:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "北哥半全场",
+    "today": [
+      "11月19日 | 004胜胜 胜平负平 | 1000 | 2020 | 北哥"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ec5d884d8d1050ad465264c2e8edd4433f5999824600920e616a4e95522bd339",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ],
+              [
+                "HAFU",
+                "胜平"
+              ],
+              [
+                "HAFU",
+                "负平"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜胜胜平负平",
+            "odds": null
+          }
+        ],
+        "raw": "004 胜胜胜平负平",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2020.0,
+        "unclear": [],
+        "printed": null,
+        "group": "北哥",
+        "series": "半全场",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

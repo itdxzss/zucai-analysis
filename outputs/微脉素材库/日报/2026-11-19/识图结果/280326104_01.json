@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280326104_01",
+    "group": "名仕",
+    "series": "二串一",
+    "path": "原图/2026-11-19/280326104_01.jpg",
+    "title": "名仕，财道，金项链",
+    "post_id": "280326104",
+    "received": null,
+    "published": "2026-11-19 16:35",
+    "sha256": "72ebed64a27e9b758b811cdfe133dcb0a87e64dc22aa755ab1ab67f3c4ca0c7b",
+    "duplicate_of": null,
+    "header": "名 | 仕",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "名仕",
+      "series": "二串一",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "003 平 + 004 让负",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": null,
+      "shown_amount": 6350,
+      "odds": null,
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280326104_01",
+      "images": [
+        "280326104_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:35",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "名 | 仕",
+    "today": [
+      "11月19号 | 周四 | 003平004让负 | 6350 | 关注"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "72ebed64a27e9b758b811cdfe133dcb0a87e64dc22aa755ab1ab67f3c4ca0c7b",
+    "plans": [
+      {
+        "group": "名仕",
+        "series": "二串一",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "003 平 + 004 让负",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": null,
+        "shown_amount": 6350,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

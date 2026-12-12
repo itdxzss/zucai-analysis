@@ -1,0 +1,97 @@
+{
+  "image": {
+    "id": "280326098_04",
+    "group": "红中",
+    "series": "总进球",
+    "path": "原图/2026-11-19/280326098_04.jpg",
+    "title": "云计算，红中",
+    "post_id": "280326098",
+    "received": null,
+    "published": "2026-11-19 16:35",
+    "sha256": "4207e9d9d36e75fe35fe076b1b2a8ae99eb36bbb684abc922224f823b6f804a1",
+    "duplicate_of": null,
+    "header": "09月24日 | 007.23球 | 1000 | 1800.00",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "09月24日 | 007.23球 | 1000 | 1800.00",
+    "today": [
+      "11月19日 | 002.23球 | 1000 | 1800.00 | 中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002.23球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "23球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1800.0,
+      "odds": null,
+      "printed": "中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "4207e9d9d36e75fe35fe076b1b2a8ae99eb36bbb684abc922224f823b6f804a1",
+    "plans": [
+      {
+        "group": "红中",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "002 2、3球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1800,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280325483_04",
+  "check_against": [
+    "280325483_02",
+    "280326098_01"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "image": {
+    "id": "280258035_01",
+    "group": "竞胜",
+    "series": "总进球",
+    "path": "原图/2026-11-19/280258035_01.jpg",
+    "title": "竞胜",
+    "post_id": "280258035",
+    "received": null,
+    "published": "2026-11-19 17:33",
+    "sha256": "aefb6366172163909d4966310d39078b95315d62b7ffae6822671bbb7cf1a637",
+    "duplicate_of": null,
+    "header": "竟胜总进球 | 体𦭒 | 北城",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "竞胜",
+      "series": "总进球",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "2.3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "004 2.3球",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": null,
+      "shown_amount": 176,
+      "odds": null,
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280258035_01",
+      "images": [
+        "280258035_01",
+        "280258035_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 17:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "quotes": [
+        {
+          "id": "280258035_01",
+          "published": "2026-11-19 17:33",
+          "shown_stake": null,
+          "shown_amount": 176,
+          "odds": null
+        },
+        {
+          "id": "280258035_02",
+          "published": "2026-11-19 17:33",
+          "shown_stake": 200,
+          "shown_amount": 365,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "竟胜总进球 | 体𦭒 | 北城",
+    "today": [
+      "11月19日 | 周四004西雅图海湾人 2.3球 | 176 | 22:00截止"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "aefb6366172163909d4966310d39078b95315d62b7ffae6822671bbb7cf1a637",
+    "plans": [
+      {
+        "group": "竞胜",
+        "series": "总进球",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "2.3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "004 2.3球",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": null,
+        "shown_amount": 176,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

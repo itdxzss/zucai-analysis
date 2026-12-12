@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280329630_05",
+    "group": "梦工厂",
+    "series": "2.0",
+    "path": "原图/2026-11-19/280329630_05.jpg",
+    "title": "小姐姐",
+    "post_id": "280329630",
+    "received": null,
+    "published": "2026-11-19 18:56",
+    "sha256": "77d64eb752a4567365907c6420a6c7bf4a4e8432fac4c0835f41d2562d46edfe",
+    "duplicate_of": null,
+    "header": "梦工厂2.02",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "梦工厂",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "001 2、3球 + 002 让负",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2190,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280329630_05",
+      "images": [
+        "280329630_05"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:56",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "梦工厂2.02",
+    "today": [
+      "11月19日 | 001（2+3） 002让负 | 1000 | 2190"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "77d64eb752a4567365907c6420a6c7bf4a4e8432fac4c0835f41d2562d46edfe",
+    "plans": [
+      {
+        "group": "梦工厂",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "001 2、3球 + 002 让负",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2190,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

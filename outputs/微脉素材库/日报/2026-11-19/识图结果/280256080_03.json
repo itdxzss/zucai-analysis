@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280256080_03",
+    "group": "柠檬",
+    "series": "柠檬",
+    "path": "原图/2026-11-19/280256080_03.jpg",
+    "title": "柠檬",
+    "post_id": "280256080",
+    "received": null,
+    "published": "2026-11-19 15:31",
+    "sha256": "c4f34ef71f1a763f4bdf5a37a0aea1e12e988efa43d45d648af47dd26234e38b",
+    "duplicate_of": null,
+    "header": "柠檬",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2/3球",
+          "odds": null
+        }
+      ],
+      "raw": "004 2/3球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1768.0,
+      "unclear": [],
+      "printed": null,
+      "group": "柠檬",
+      "series": "柠檬",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280256080_03",
+      "images": [
+        "280256080_03"
+      ],
+      "received": null,
+      "published": "2026-11-19 15:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "柠檬",
+    "today": [
+      "11.19 | 004/2/3球 | 1000 | 1768"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004/2/3球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2/3球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1768.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "c4f34ef71f1a763f4bdf5a37a0aea1e12e988efa43d45d648af47dd26234e38b",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "2/3球",
+            "odds": null
+          }
+        ],
+        "raw": "004 2/3球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1768.0,
+        "unclear": [],
+        "printed": null,
+        "group": "柠檬",
+        "series": "柠檬",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

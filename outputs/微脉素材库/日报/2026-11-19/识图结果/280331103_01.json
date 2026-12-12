@@ -1,0 +1,143 @@
+{
+  "image": {
+    "id": "280331103_01",
+    "group": "豹富",
+    "series": "足球",
+    "path": "原图/2026-11-19/280331103_01.jpg",
+    "title": "豹富",
+    "post_id": "280331103",
+    "received": null,
+    "published": "2026-11-19 20:02",
+    "sha256": "ece2e8729e5aeae520d646063452ec481af82c082d990e2cbaa0e95d6bb8bb19",
+    "duplicate_of": null,
+    "header": "豹富足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "豹富",
+      "series": "足球",
+      "sport": "足球",
+      "raw": "003 胜 + 004 1、2、3球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "1、2、3球",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 3000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280331103_01",
+      "images": [
+        "280331103_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 20:02",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "豹富足球",
+    "today": [
+      "11月19日 | 003胜 004 1球2球3球3 | 竹富防伪码 | 3000 | 豹富"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ece2e8729e5aeae520d646063452ec481af82c082d990e2cbaa0e95d6bb8bb19",
+    "plans": [
+      {
+        "group": "豹富",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "003 胜 + 004 1、2、3球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "1、2、3球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 3000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

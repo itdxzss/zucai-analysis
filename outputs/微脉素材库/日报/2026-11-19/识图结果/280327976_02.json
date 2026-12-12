@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280327976_02",
+    "group": "老张",
+    "series": "篮球",
+    "path": "原图/2026-11-19/280327976_02.jpg",
+    "title": "老张篮球",
+    "post_id": "280327976",
+    "received": null,
+    "published": "2026-11-19 17:33",
+    "sha256": "363487851e60fde6311c479933aaefcd687b97348a64fd393de776076823a42b",
+    "duplicate_of": null,
+    "header": "W 伟哥体彩 | 老张篮球3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "W 伟哥体彩 | 老张篮球3.0",
+    "today": [
+      "11月19日 | 306小分（226.5） 308让负（+1.5） | 1000 | 2870 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "363487851e60fde6311c479933aaefcd687b97348a64fd393de776076823a42b",
+    "plans": [],
+    "basketball": {
+      "group": "老张",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "306 小226.5 + 308 让负+1.5",
+      "legs": [
+        {
+          "number": "306",
+          "selection": "小226.5"
+        },
+        {
+          "number": "308",
+          "selection": "让负+1.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2870,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "3.0"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "老张",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "306 小226.5 + 308 让负+1.5",
+    "legs": [
+      {
+        "number": "306",
+        "selection": "小226.5",
+        "mid": 2042876,
+        "score": "98:126",
+        "checked_lines": [
+          226.5
+        ],
+        "verdict": "命中"
+      },
+      {
+        "number": "308",
+        "selection": "让负+1.5",
+        "mid": 2042878,
+        "score": "102:99",
+        "checked_lines": [
+          1.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2870,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "3.0",
+    "id": "basket-280327976_02",
+    "image_id": "280327976_02",
+    "images": [
+      "280327976_02"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-19",
+    "published": "2026-11-19 17:33",
+    "first_kickoff": "2026-11-20 09:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "命中"
+  }
+}

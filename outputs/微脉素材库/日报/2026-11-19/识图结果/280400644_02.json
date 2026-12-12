@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280400644_02",
+    "group": "富贵",
+    "series": "单吊二球",
+    "path": "原图/2026-11-19/280400644_02.jpg",
+    "title": "富贵",
+    "post_id": "280400644",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "0d4cfce829dbb63629f72a8bf1b233b673d1171f2fc14515bfb24664d959d168",
+    "duplicate_of": null,
+    "header": "8.24 | 30 | 中奖啦",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "富贵",
+      "series": "单吊二球",
+      "sport": "足球",
+      "raw": "003 6、7+球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "6、7+球",
+          "main": [
+            [
+              "TTG",
+              "6"
+            ],
+            [
+              "TTG",
+              "7+"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4540,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280400644_02",
+      "images": [
+        "280400644_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "8.24 | 30 | 中奖啦",
+    "today": [
+      "11.19 | 003 | 67球 | 1000 | 4540 | 要中奖"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0d4cfce829dbb63629f72a8bf1b233b673d1171f2fc14515bfb24664d959d168",
+    "plans": [
+      {
+        "group": "富贵",
+        "series": "单吊二球",
+        "sport": "足球",
+        "raw": "003 6、7+球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "6、7+球",
+            "main": [
+              [
+                "TTG",
+                "6"
+              ],
+              [
+                "TTG",
+                "7+"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4540,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280323789_02",
+    "group": "五彩石",
+    "series": "总进球",
+    "path": "原图/2026-11-19/280323789_02.jpg",
+    "title": "五彩石，没出的休息",
+    "post_id": "280323789",
+    "received": null,
+    "published": "2026-11-19 15:31",
+    "sha256": "6a30d8d86c5e689638c68ca8074f48570224bf6bd03feec6e3010dcccbee7ada",
+    "duplicate_of": null,
+    "header": "五彩石",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "五彩石",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "004 3、4球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1958,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280323789_02",
+      "images": [
+        "280323789_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 15:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "五彩石",
+    "today": [
+      "11月19日 | 004.3.4球 | 1000 | 1958 | 五彩石"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004.3.4球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "3.4球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1958.0,
+      "odds": null,
+      "printed": "五彩石",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "6a30d8d86c5e689638c68ca8074f48570224bf6bd03feec6e3010dcccbee7ada",
+    "plans": [
+      {
+        "group": "五彩石",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "004 3、4球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1958,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

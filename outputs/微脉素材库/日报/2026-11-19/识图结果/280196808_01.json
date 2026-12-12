@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280196808_01",
+    "group": "东方明珠",
+    "series": "篮球",
+    "path": "原图/2026-11-19/280196808_01.jpg",
+    "title": "东方明珠",
+    "post_id": "280196808",
+    "received": null,
+    "published": "2026-11-19 16:22",
+    "sha256": "b1991b93a76fe81961563bc6ac87a4d9b3bac17b07135099c58d0953a2d60814",
+    "duplicate_of": null,
+    "header": "东方明珠 篮球/3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "东方明珠 篮球/3.0",
+    "today": [
+      "11月19日 | 周四302小分（177.5） | 308小分 （217.5） | 10000 | 30950 | 东方明珠"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b1991b93a76fe81961563bc6ac87a4d9b3bac17b07135099c58d0953a2d60814",
+    "plans": [],
+    "basketball": {
+      "group": "东方明珠",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "302 小177.5 + 308 小217.5",
+      "legs": [
+        {
+          "number": "302",
+          "selection": "小177.5"
+        },
+        {
+          "number": "308",
+          "selection": "小217.5"
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 30950,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "3.0"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "东方明珠",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "302 小177.5 + 308 小217.5",
+    "legs": [
+      {
+        "number": "302",
+        "selection": "小177.5",
+        "mid": 2042872,
+        "score": "81:100",
+        "checked_lines": [
+          177.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "308",
+        "selection": "小217.5",
+        "mid": 2042878,
+        "score": "102:99",
+        "checked_lines": [
+          217.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 10000,
+    "shown_amount": 30950,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "3.0",
+    "id": "basket-280196808_01",
+    "image_id": "280196808_01",
+    "images": [
+      "280196808_01"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-19",
+    "published": "2026-11-19 16:22",
+    "first_kickoff": "2026-11-20 03:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

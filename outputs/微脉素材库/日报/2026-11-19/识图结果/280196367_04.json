@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280196367_04",
+    "group": "福地",
+    "series": "比分",
+    "path": "原图/2026-11-19/280196367_04.png",
+    "title": "福地系列，期待🥰",
+    "post_id": "280196367",
+    "received": null,
+    "published": "2026-11-19 16:07",
+    "sha256": "0b58b401a5cb9350be713ed644976befb57f61493c1c310c72976cfbfe5a7057",
+    "duplicate_of": null,
+    "header": "福地比分",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "福地",
+      "series": "比分",
+      "sport": "足球",
+      "raw": "002 1:1/1:2",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "1:1/1:2",
+          "main": [
+            [
+              "CRS",
+              "1:1"
+            ],
+            [
+              "CRS",
+              "1:2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4565,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280196367_04",
+      "images": [
+        "280196367_04"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "福地比分",
+    "today": [
+      "11月19日 | 002圣保罗7S弗罗米嫩塞 | 1比1和0比2 | 1000 | 4565"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0b58b401a5cb9350be713ed644976befb57f61493c1c310c72976cfbfe5a7057",
+    "plans": [
+      {
+        "group": "福地",
+        "series": "比分",
+        "sport": "足球",
+        "raw": "002 1:1/1:2",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "1:1/1:2",
+            "main": [
+              [
+                "CRS",
+                "1:1"
+              ],
+              [
+                "CRS",
+                "1:2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4565,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

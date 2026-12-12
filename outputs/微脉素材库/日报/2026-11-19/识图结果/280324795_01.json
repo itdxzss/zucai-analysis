@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280324795_01",
+    "group": "智慧",
+    "series": "总进球",
+    "path": "原图/2026-11-19/280324795_01.jpg",
+    "title": "智慧",
+    "post_id": "280324795",
+    "received": null,
+    "published": "2026-11-19 16:07",
+    "sha256": "3f02c7996bb061f6cf066bb4b1954cbba91b4e602e766e40ba2d5a4456f145c3",
+    "duplicate_of": null,
+    "header": "智慧",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2.3球",
+          "odds": null
+        }
+      ],
+      "raw": "004 2.3球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 1760.0,
+      "unclear": [],
+      "printed": null,
+      "group": "智慧",
+      "series": "总进球",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280324795_01",
+      "images": [
+        "280324795_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "智慧",
+    "today": [
+      "11.19 | 004 | 2.3球 | 1000 | 1760 | 智慧"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3f02c7996bb061f6cf066bb4b1954cbba91b4e602e766e40ba2d5a4456f145c3",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "2.3球",
+            "odds": null
+          }
+        ],
+        "raw": "004 2.3球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 1760.0,
+        "unclear": [],
+        "printed": null,
+        "group": "智慧",
+        "series": "总进球",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280324793_02",
+    "group": "少林足球",
+    "series": "少林足球",
+    "path": "原图/2026-11-19/280324793_02.jpg",
+    "title": "少林足球",
+    "post_id": "280324793",
+    "received": null,
+    "published": "2026-11-19 16:07",
+    "sha256": "8e9e3704c011ed9e553f602c190318b709d9f1b195889642cf475e78ae3ac279",
+    "duplicate_of": null,
+    "header": "买彩票",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "少林足球",
+      "series": "少林足球",
+      "sport": "足球",
+      "raw": "001 3、4球",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280324793_02",
+      "images": [
+        "280324793_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "买彩票",
+    "today": [
+      "11月19日 | 001维多利亚VS布拉干蒂诺 | 3球4球 | 1000 | 2000 | 中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "8e9e3704c011ed9e553f602c190318b709d9f1b195889642cf475e78ae3ac279",
+    "plans": [
+      {
+        "group": "少林足球",
+        "series": "少林足球",
+        "sport": "足球",
+        "raw": "001 3、4球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

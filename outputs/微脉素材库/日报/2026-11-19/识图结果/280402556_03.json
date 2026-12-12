@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280402556_03",
+    "group": "火龙果",
+    "series": "2.0",
+    "path": "原图/2026-11-19/280402556_03.jpg",
+    "title": "火龙果",
+    "post_id": "280402556",
+    "received": null,
+    "published": "2026-11-19 20:02",
+    "sha256": "0128ae4562eaa71063ccb23b182aca1500ab6dec4a70b8a59705b1585436ef4c",
+    "duplicate_of": null,
+    "header": "火龙果 | 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "火龙果",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "002 让负 + 003 让负",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2040,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280402556_03",
+      "images": [
+        "280402556_03"
+      ],
+      "received": null,
+      "published": "2026-11-19 20:02",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "火龙果 | 2.0",
+    "today": [
+      "11.19 | 002让负 003让负 | 1000 | 2040 | 要收米"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002让负003让负",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2040.0,
+      "odds": null,
+      "printed": "要收米",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "0128ae4562eaa71063ccb23b182aca1500ab6dec4a70b8a59705b1585436ef4c",
+    "plans": [
+      {
+        "group": "火龙果",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "002 让负 + 003 让负",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2040,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

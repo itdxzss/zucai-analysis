@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280259630_02",
+    "group": "和信大帝",
+    "series": "3.0",
+    "path": "原图/2026-11-19/280259630_02.jpg",
+    "title": "和信大帝",
+    "post_id": "280259630",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "fc0c59829ddc420f919d9c3f16356558ce7ad65b93c606384bd83714b28864c7",
+    "duplicate_of": null,
+    "header": "和信大帝（3.0）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "和信大帝",
+      "series": "3.0",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "2球3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "004 胜 + 002 2球3球",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": 1000,
+      "shown_amount": 2800,
+      "odds": null,
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280259630_02",
+      "images": [
+        "280259630_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "和信大帝（3.0）",
+    "today": [
+      "11月19日 | 004胜/002（2球3球） | 1000 | 2800 | 阶红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "fc0c59829ddc420f919d9c3f16356558ce7ad65b93c606384bd83714b28864c7",
+    "plans": [
+      {
+        "group": "和信大帝",
+        "series": "3.0",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "2球3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "004 胜 + 002 2球3球",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": 1000,
+        "shown_amount": 2800,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

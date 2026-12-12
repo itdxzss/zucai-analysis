@@ -1,0 +1,125 @@
+{
+  "image": {
+    "id": "280262484_01",
+    "group": "世家",
+    "series": "二串一",
+    "path": "原图/2026-11-19/280262484_01.jpg",
+    "title": "世家",
+    "post_id": "280262484",
+    "received": null,
+    "published": "2026-11-19 21:00",
+    "sha256": "e98230d93d59812dd4f423d9f9fefd60c0d0d9903fbc21cc05b7ca38b07404b4",
+    "duplicate_of": null,
+    "header": "生期 | 001 | 002 风 | 泅早巴逐",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "世家",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "001 负 + 002 2、3球",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3510,
+      "odds": null,
+      "note": "11月19日周四，当日行左侧001负、右侧002 2.3球，投入1000，图示3510。",
+      "printed": null,
+      "unclear": [],
+      "id": "280262484_01",
+      "images": [
+        "280262484_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 21:00",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "生期 | 001 | 002 风 | 泅早巴逐",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e98230d93d59812dd4f423d9f9fefd60c0d0d9903fbc21cc05b7ca38b07404b4",
+    "plans": [
+      {
+        "group": "世家",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "001 负 + 002 2、3球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3510,
+        "odds": null,
+        "note": "11月19日周四，当日行左侧001负、右侧002 2.3球，投入1000，图示3510。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

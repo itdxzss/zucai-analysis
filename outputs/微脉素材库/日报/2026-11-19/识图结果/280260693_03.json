@@ -1,0 +1,143 @@
+{
+  "image": {
+    "id": "280260693_03",
+    "group": "任姓小姐姐",
+    "series": "3.0抄底",
+    "path": "原图/2026-11-19/280260693_03.jpg",
+    "title": "任姓小姐姐",
+    "post_id": "280260693",
+    "received": null,
+    "published": "2026-11-19 19:42",
+    "sha256": "4d336b5c7ad03bf0fa6b5453cc5d982e10b1792a4f2ea8ef52684648c23af25c",
+    "duplicate_of": null,
+    "header": "姓",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "任姓小姐姐",
+      "series": "3.0抄底",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "进3.4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "002 双平 + 004 进3.4球",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": null,
+      "shown_amount": 3210,
+      "odds": null,
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280260693_03",
+      "images": [
+        "280260693_03"
+      ],
+      "received": null,
+      "published": "2026-11-19 19:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "姓",
+    "today": [
+      "11月19日 | 002双平004进3.4球 | 3210 | 原单间隔5期"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4d336b5c7ad03bf0fa6b5453cc5d982e10b1792a4f2ea8ef52684648c23af25c",
+    "plans": [
+      {
+        "group": "任姓小姐姐",
+        "series": "3.0抄底",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "进3.4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "002 双平 + 004 进3.4球",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": null,
+        "shown_amount": 3210,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

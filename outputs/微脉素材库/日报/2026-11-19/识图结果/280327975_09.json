@@ -1,0 +1,172 @@
+{
+  "image": {
+    "id": "280327975_09",
+    "group": "任性小小余",
+    "series": "低赔",
+    "path": "原图/2026-11-19/280327975_09.jpg",
+    "title": "任性小小余",
+    "post_id": "280327975",
+    "received": null,
+    "published": "2026-11-19 17:33",
+    "sha256": "8fdafe2b28cf11f2f6feaf5f8d55992f2e31fca2256d8093db6934cda7ba7edc",
+    "duplicate_of": null,
+    "header": "任性小小余 | 低赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "raw": "002 让负 + 003 让负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2060.0,
+      "unclear": [],
+      "printed": null,
+      "group": "任性小小余",
+      "series": "低赔",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280327975_09",
+      "images": [
+        "280327975_09",
+        "280327975_03"
+      ],
+      "received": null,
+      "published": "2026-11-19 17:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280327975_09",
+          "published": "2026-11-19 17:33",
+          "shown_stake": 1000,
+          "shown_amount": 2060.0,
+          "odds": null
+        },
+        {
+          "id": "280327975_03",
+          "published": "2026-11-19 17:33",
+          "shown_stake": 100,
+          "shown_amount": 206,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "任性小小余 | 低赔",
+    "today": [
+      "11月19日 | 002让负，003让负 | 1000 | 2060 | 期待"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002让负,003让负",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2060.0,
+      "odds": null,
+      "printed": "期待",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "8fdafe2b28cf11f2f6feaf5f8d55992f2e31fca2256d8093db6934cda7ba7edc",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让负",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让负",
+            "odds": null
+          }
+        ],
+        "raw": "002 让负 + 003 让负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2060.0,
+        "unclear": [],
+        "printed": null,
+        "group": "任性小小余",
+        "series": "低赔",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

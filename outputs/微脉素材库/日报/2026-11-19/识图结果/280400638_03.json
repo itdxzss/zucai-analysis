@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280400638_03",
+    "group": "金蝉",
+    "series": "单关",
+    "path": "原图/2026-11-19/280400638_03.jpg",
+    "title": "江湖，金蝉",
+    "post_id": "280400638",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "adcb875a47fdcdea53e6d27e66ef2a67727a2c821f754d511db1869ddd80f40f",
+    "duplicate_of": null,
+    "header": "金蝉 | 单*",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负负",
+          "odds": null
+        }
+      ],
+      "raw": "002 负负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 4700.0,
+      "unclear": [],
+      "printed": null,
+      "group": "金蝉",
+      "series": "单关",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280400638_03",
+      "images": [
+        "280400638_03"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "金蝉 | 单*",
+    "today": [
+      "11月19日 | 002负负 | 1000 | 4700 | 金蝉"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002负负",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4700.0,
+      "odds": null,
+      "printed": "金蝉",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "adcb875a47fdcdea53e6d27e66ef2a67727a2c821f754d511db1869ddd80f40f",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负负",
+            "odds": null
+          }
+        ],
+        "raw": "002 负负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 4700.0,
+        "unclear": [],
+        "printed": null,
+        "group": "金蝉",
+        "series": "单关",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

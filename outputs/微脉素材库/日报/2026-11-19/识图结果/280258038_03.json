@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280258038_03",
+    "group": "木易",
+    "series": "半全场",
+    "path": "原图/2026-11-19/280258038_03.jpg",
+    "title": "木易",
+    "post_id": "280258038",
+    "received": null,
+    "published": "2026-11-19 17:33",
+    "sha256": "b92a9bf5c86a37749def13ae5d6bef3b1dfe21aec570fa9e1ea3ff289d091071",
+    "duplicate_of": null,
+    "header": "木易心水",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "木易",
+      "series": "半全场",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "平平/平负",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "002 平平/平负",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": 1000,
+      "shown_amount": 2520,
+      "odds": null,
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280258038_03",
+      "images": [
+        "280258038_03"
+      ],
+      "received": null,
+      "published": "2026-11-19 17:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "木易心水",
+    "today": [
+      "11月19日 | 002圣保罗 | 平平/平负 | 1000 | 2520 | 吃肉"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b92a9bf5c86a37749def13ae5d6bef3b1dfe21aec570fa9e1ea3ff289d091071",
+    "plans": [
+      {
+        "group": "木易",
+        "series": "半全场",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平平/平负",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "002 平平/平负",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": 1000,
+        "shown_amount": 2520,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

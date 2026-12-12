@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280400633_06",
+    "group": "前程似锦",
+    "series": "3.0",
+    "path": "原图/2026-11-19/280400633_06.jpg",
+    "title": "队长，烽火篮球，前程似锦",
+    "post_id": "280400633",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "a7833947ee95ff6b5ff7e0ecb3698bb466e477a13fdaf03196bb5e9556bdc56b",
+    "duplicate_of": null,
+    "header": "前程似锦",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "3.4球",
+          "odds": null
+        }
+      ],
+      "raw": "001 负 + 004 3.4球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 4110.0,
+      "unclear": [],
+      "printed": null,
+      "group": "前程似锦",
+      "series": "3.0",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280400633_06",
+      "images": [
+        "280400633_06"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "前程似锦",
+    "today": [
+      "11.19 | 001负 004 3.4球 | 1000 | 4110 | 要收米"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a7833947ee95ff6b5ff7e0ecb3698bb466e477a13fdaf03196bb5e9556bdc56b",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "负",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "selection": "3.4球",
+            "odds": null
+          }
+        ],
+        "raw": "001 负 + 004 3.4球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 4110.0,
+        "unclear": [],
+        "printed": null,
+        "group": "前程似锦",
+        "series": "3.0",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

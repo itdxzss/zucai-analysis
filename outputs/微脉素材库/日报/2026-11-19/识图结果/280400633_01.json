@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280400633_01",
+    "group": "队长",
+    "series": "二串一",
+    "path": "原图/2026-11-19/280400633_01.jpg",
+    "title": "队长，烽火篮球，前程似锦",
+    "post_id": "280400633",
+    "received": null,
+    "published": "2026-11-19 18:42",
+    "sha256": "6093ffb8a888b6a0b173877aaaf42254bb37485964d8f5ded8496d41d99dfea4",
+    "duplicate_of": null,
+    "header": "队长足球方案",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "raw": "001 让胜 + 003 胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 3420.0,
+      "unclear": [],
+      "printed": null,
+      "group": "队长",
+      "series": "二串一",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280400633_01",
+      "images": [
+        "280400633_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "队长足球方案",
+    "today": [
+      "11.19 | 4001让胜4003胜 | 1000 | 3420 | 队卡"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "4001让胜4003胜",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3420.0,
+      "odds": null,
+      "printed": "队卡",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "6093ffb8a888b6a0b173877aaaf42254bb37485964d8f5ded8496d41d99dfea4",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "让胜",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "001 让胜 + 003 胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 3420.0,
+        "unclear": [],
+        "printed": null,
+        "group": "队长",
+        "series": "二串一",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

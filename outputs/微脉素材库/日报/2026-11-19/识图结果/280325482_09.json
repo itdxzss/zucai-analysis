@@ -1,0 +1,144 @@
+{
+  "image": {
+    "id": "280325482_09",
+    "group": "米兰",
+    "series": "专业抄底3.0（1）",
+    "path": "原图/2026-11-19/280325482_09.jpg",
+    "title": "米兰——\n知人者智，自知者明。\n看懂别人，是小聪明；看清自己，才是大智慧。不必总盯着别人的生活，向内审视，才是一生的修行。",
+    "post_id": "280325482",
+    "received": null,
+    "published": "2026-11-19 16:22",
+    "sha256": "97c9b66bfdaf1421f87de18b72fb27af9850b76dc5a5d53f50e517bdcb40a6bf",
+    "duplicate_of": null,
+    "header": "米兰专业抄底3.0（1）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "米兰",
+      "series": "专业抄底3.0（1）",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "001 负 + 002 让负",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": null,
+      "shown_amount": 3020,
+      "odds": null,
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280325482_09",
+      "images": [
+        "280325482_09",
+        "280326096_08"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:22",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "quotes": [
+        {
+          "id": "280325482_09",
+          "published": "2026-11-19 16:22",
+          "shown_stake": null,
+          "shown_amount": 3020,
+          "odds": null
+        },
+        {
+          "id": "280326096_08",
+          "published": "2026-11-19 16:35",
+          "shown_stake": null,
+          "shown_amount": 3020,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "米兰专业抄底3.0（1）",
+    "today": [
+      "11月19日 | 001负002让负 | 3020 | 原单黑6 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "97c9b66bfdaf1421f87de18b72fb27af9850b76dc5a5d53f50e517bdcb40a6bf",
+    "plans": [
+      {
+        "group": "米兰",
+        "series": "专业抄底3.0（1）",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "001 负 + 002 让负",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": null,
+        "shown_amount": 3020,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

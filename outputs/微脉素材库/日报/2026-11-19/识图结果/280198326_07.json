@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280198326_07",
+    "group": "雷神",
+    "series": "进球",
+    "path": "原图/2026-11-19/280198326_07.jpg",
+    "title": "雷神，小目标",
+    "post_id": "280198326",
+    "received": null,
+    "published": "2026-11-19 17:10",
+    "sha256": "99ff1e9e78efe7ffbbfa7353eec8936ac627c55b798773f929ee06c77f07e0ca",
+    "duplicate_of": null,
+    "header": "雷神进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "一三球",
+          "odds": null
+        }
+      ],
+      "raw": "001 一三球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2035.0,
+      "unclear": [],
+      "printed": null,
+      "group": "雷神",
+      "series": "进球",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280198326_07",
+      "images": [
+        "280198326_07"
+      ],
+      "received": null,
+      "published": "2026-11-19 17:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "雷神进球",
+    "today": [
+      "11月19日 | 4001一三球 | 22:00 | 1000 | 2035"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "99ff1e9e78efe7ffbbfa7353eec8936ac627c55b798773f929ee06c77f07e0ca",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "selection": "一三球",
+            "odds": null
+          }
+        ],
+        "raw": "001 一三球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2035.0,
+        "unclear": [],
+        "printed": null,
+        "group": "雷神",
+        "series": "进球",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

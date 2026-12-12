@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280254908_01",
+    "group": "龙吟",
+    "series": "3.0",
+    "path": "原图/2026-11-19/280254908_01.jpg",
+    "title": "龙吟，高速公路，特殊指数",
+    "post_id": "280254908",
+    "received": null,
+    "published": "2026-11-19 14:30",
+    "sha256": "404b2a0895d4512e116757e2a9914641861c5b1f957015cb53b7e63dbdde7e52",
+    "duplicate_of": null,
+    "header": "龙吟",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "龙吟",
+      "series": "3.0",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "002 让负 + 003 胜",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": 1000,
+      "shown_amount": 3365,
+      "odds": null,
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280254908_01",
+      "images": [
+        "280254908_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 14:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "龙吟",
+    "today": [
+      "11月19日 | 002让负*003胜 | 1000 | 3365 | 龙吟"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "404b2a0895d4512e116757e2a9914641861c5b1f957015cb53b7e63dbdde7e52",
+    "plans": [
+      {
+        "group": "龙吟",
+        "series": "3.0",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "002 让负 + 003 胜",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": 1000,
+        "shown_amount": 3365,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

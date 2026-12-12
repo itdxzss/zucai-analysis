@@ -1,0 +1,117 @@
+{
+  "image": {
+    "id": "280326100_02",
+    "group": "阳光里",
+    "series": "让球二串",
+    "path": "原图/2026-11-19/280326100_02.jpg",
+    "title": "阳光里",
+    "post_id": "280326100",
+    "received": null,
+    "published": "2026-11-19 16:35",
+    "sha256": "83f57cbb49e33dc6f98e7cfd51011a34f41fd808c1f0986afdd4f1bce64154e8",
+    "duplicate_of": null,
+    "header": "UUO | ULOU",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "UUO | ULOU",
+    "today": [
+      "11月19日 | 004胜 | 001双平 | 1000 | 2970"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004胜 | 001双平",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2970.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "83f57cbb49e33dc6f98e7cfd51011a34f41fd808c1f0986afdd4f1bce64154e8",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          },
+          {
+            "number": "001",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "双平",
+            "odds": null
+          }
+        ],
+        "raw": "004 胜 + 001 双平",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2970.0,
+        "unclear": [],
+        "printed": null,
+        "group": "阳光里",
+        "series": "让球二串",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280325484_02"
+}

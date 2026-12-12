@@ -1,0 +1,93 @@
+{
+  "image": {
+    "id": "280256085_04",
+    "group": "相遇",
+    "series": "进球",
+    "path": "原图/2026-11-19/280256085_04.jpg",
+    "title": "五月花，稳中求胜，相遇",
+    "post_id": "280256085",
+    "received": null,
+    "published": "2026-11-19 15:31",
+    "sha256": "99d2125f849f6869559ee2cce64b90f446a28840959579ec7558599395cdcc81",
+    "duplicate_of": null,
+    "header": "相遇 单吊",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "相遇",
+      "series": "进球",
+      "sport": "足球",
+      "raw": "002 2球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3100,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280256085_04",
+      "images": [
+        "280256085_04"
+      ],
+      "received": null,
+      "published": "2026-11-19 15:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "相遇 单吊",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "99d2125f849f6869559ee2cce64b90f446a28840959579ec7558599395cdcc81",
+    "plans": [
+      {
+        "group": "相遇",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "002 2球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3100,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "image": {
+    "id": "280196952_01",
+    "group": "彤宝",
+    "series": "足球2串1推荐单",
+    "path": "原图/2026-11-19/280196952_01.jpg",
+    "title": "彤宝＋星巴克",
+    "post_id": "280196952",
+    "received": null,
+    "published": "2026-11-19 16:25",
+    "sha256": "972daf07fa9091ae574ca511c641b813858499b7cb993f16cb28b0b9f2ee473a",
+    "duplicate_of": null,
+    "header": "彤宝足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "彤宝足球",
+    "today": [
+      "11月19日 | 001负/002让负 | 3150 | 形宝"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "972daf07fa9091ae574ca511c641b813858499b7cb993f16cb28b0b9f2ee473a",
+    "plans": [
+      {
+        "group": "彤宝",
+        "series": "足球2串1推荐单",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "001 负 + 002 让负",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": null,
+        "shown_amount": 3150,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ],
+  "reference": "280324799_01"
+}

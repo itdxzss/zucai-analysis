@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280196357_01",
+    "group": "锦鲤附体",
+    "series": "锦鲤高倍",
+    "path": "原图/2026-11-19/280196357_01.jpg",
+    "title": "锦鲤附体",
+    "post_id": "280196357",
+    "received": null,
+    "published": "2026-11-19 16:07",
+    "sha256": "c458d4e36ab341b31fc3cfea7b44af1a1eee155e437cd452c523288d60fef0ef",
+    "duplicate_of": null,
+    "header": "锦鲤高倍",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        }
+      ],
+      "raw": "001 让平 + 004 让平",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 12320.0,
+      "unclear": [],
+      "printed": null,
+      "group": "锦鲤附体",
+      "series": "锦鲤高倍",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280196357_01",
+      "images": [
+        "280196357_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "锦鲤高倍",
+    "today": [
+      "11月19日 | 001让平.004让平 | 1000 | 12320 | 待中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001让平.004让平",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 12320.0,
+      "odds": null,
+      "printed": "待中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "c458d4e36ab341b31fc3cfea7b44af1a1eee155e437cd452c523288d60fef0ef",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "让平",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "selection": "让平",
+            "odds": null
+          }
+        ],
+        "raw": "001 让平 + 004 让平",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 12320.0,
+        "unclear": [],
+        "printed": null,
+        "group": "锦鲤附体",
+        "series": "锦鲤高倍",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

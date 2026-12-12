@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280324789_02",
+    "group": "百亩良田",
+    "series": "2.0",
+    "path": "原图/2026-11-19/280324789_02.jpg",
+    "title": "百亩良田，智能团队",
+    "post_id": "280324789",
+    "received": null,
+    "published": "2026-11-19 16:07",
+    "sha256": "602fdac25a32eaaada352e0fe555a4563683cd990d66144831763e4b7d370c58",
+    "duplicate_of": null,
+    "header": "百亩良田",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "raw": "001 让胜 + 003 让负",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2100.0,
+      "unclear": [],
+      "printed": null,
+      "group": "百亩良田",
+      "series": "2.0",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280324789_02",
+      "images": [
+        "280324789_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:07",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "百亩良田",
+    "today": [
+      "11月19日 | 001让胜 | 003让负 | 1000 | 2100 | 年年有余"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001让胜 | 003让负",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2100.0,
+      "odds": null,
+      "printed": "年年有余",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "602fdac25a32eaaada352e0fe555a4563683cd990d66144831763e4b7d370c58",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "001",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "让胜",
+            "odds": null
+          },
+          {
+            "number": "003",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让负",
+            "odds": null
+          }
+        ],
+        "raw": "001 让胜 + 003 让负",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2100.0,
+        "unclear": [],
+        "printed": null,
+        "group": "百亩良田",
+        "series": "2.0",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

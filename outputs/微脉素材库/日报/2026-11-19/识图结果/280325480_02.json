@@ -1,0 +1,126 @@
+{
+  "image": {
+    "id": "280325480_02",
+    "group": "十三朝",
+    "series": "总进球2.0+",
+    "path": "原图/2026-11-19/280325480_02.jpg",
+    "title": "十三朝，大四喜",
+    "post_id": "280325480",
+    "received": null,
+    "published": "2026-11-19 16:22",
+    "sha256": "7d7460104b6ea61643deda143943fe457ad3c0bc63b6690ac8c4db1580663364",
+    "duplicate_of": null,
+    "header": "十三朝",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "十三朝",
+      "series": "总进球2.0+",
+      "sport": "足球",
+      "raw": "002 1、3球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "1、3球",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 1.92,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280325480_02",
+      "images": [
+        "280325480_02",
+        "280326094_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 16:22",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ],
+      "quotes": [
+        {
+          "id": "280325480_02",
+          "published": "2026-11-19 16:22",
+          "shown_stake": null,
+          "shown_amount": null,
+          "odds": 1.92
+        },
+        {
+          "id": "280326094_02",
+          "published": "2026-11-19 16:35",
+          "shown_stake": null,
+          "shown_amount": null,
+          "odds": 1.92
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "十三朝",
+    "today": [
+      "11月19日 | 002圣保罗总进球13 | 1.92 | 加油"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7d7460104b6ea61643deda143943fe457ad3c0bc63b6690ac8c4db1580663364",
+    "plans": [
+      {
+        "group": "十三朝",
+        "series": "总进球2.0+",
+        "sport": "足球",
+        "raw": "002 1、3球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "1、3球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 1.92,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

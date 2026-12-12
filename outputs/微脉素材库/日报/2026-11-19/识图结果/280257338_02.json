@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280257338_02",
+    "group": "雨花石",
+    "series": "2.0",
+    "path": "原图/2026-11-19/280257338_02.jpg",
+    "title": "雨花石",
+    "post_id": "280257338",
+    "received": null,
+    "published": "2026-11-19 17:10",
+    "sha256": "0fca0e0184bfbd93616abeebc5317516a49417a24e8bb273ab9b65941dd19ca8",
+    "duplicate_of": null,
+    "header": "雨花石",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "raw": "002 让负 + 004 胜",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2325.0,
+      "unclear": [],
+      "printed": null,
+      "group": "雨花石",
+      "series": "2.0",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280257338_02",
+      "images": [
+        "280257338_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 17:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "雨花石",
+    "today": [
+      "11月19号 | 002让负 | 004胜 | 1000 | 2325 | 要收"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0fca0e0184bfbd93616abeebc5317516a49417a24e8bb273ab9b65941dd19ca8",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "selection": "让负",
+            "odds": null
+          },
+          {
+            "number": "004",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "selection": "胜",
+            "odds": null
+          }
+        ],
+        "raw": "002 让负 + 004 胜",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2325.0,
+        "unclear": [],
+        "printed": null,
+        "group": "雨花石",
+        "series": "2.0",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

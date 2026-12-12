@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280254912_01",
+    "group": "红豆",
+    "series": "10.0",
+    "path": "原图/2026-11-19/280254912_01.jpg",
+    "title": "红豆，红前串",
+    "post_id": "280254912",
+    "received": null,
+    "published": "2026-11-19 14:30",
+    "sha256": "ea7f4494d2fad7ce67132e4ef051caaeab5633ee33cd61782058f727c5e102a0",
+    "duplicate_of": null,
+    "header": "红豆 | 10.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红豆",
+      "series": "10.0",
+      "sport": "足球",
+      "raw": "001 3球 + 002 让平",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "3球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 12460,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280254912_01",
+      "images": [
+        "280254912_01"
+      ],
+      "received": null,
+      "published": "2026-11-19 14:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红豆 | 10.0",
+    "today": [
+      "11.19 | 001 3球 002i平 | 1000 | 12460"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ea7f4494d2fad7ce67132e4ef051caaeab5633ee33cd61782058f727c5e102a0",
+    "plans": [
+      {
+        "group": "红豆",
+        "series": "10.0",
+        "sport": "足球",
+        "raw": "001 3球 + 002 让平",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 12460,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280195365_02",
+    "group": "红中联盟",
+    "series": "平局搭进球",
+    "path": "原图/2026-11-19/280195365_02.jpg",
+    "title": "吉利红中",
+    "post_id": "280195365",
+    "received": null,
+    "published": "2026-11-19 15:31",
+    "sha256": "55217fe76342638c3ac2b9f3d069db2270a0d48affffb9ae758263266395c6e9",
+    "duplicate_of": null,
+    "header": "9月19日 | 020平 007 2.3球 | 487-552 | 红中联盟",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红中联盟",
+      "series": "平局搭进球",
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "001",
+          "selection": "2.3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "raw": "002 平 + 001 2.3球",
+      "printed": null,
+      "unclear": [],
+      "shown_stake": null,
+      "shown_amount": 480,
+      "odds": null,
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280195365_02",
+      "images": [
+        "280195365_02"
+      ],
+      "received": null,
+      "published": "2026-11-19 15:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "9月19日 | 020平 007 2.3球 | 487-552 | 红中联盟",
+    "today": [
+      "11月19日 | 002平 001 2.3球 | 480"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "55217fe76342638c3ac2b9f3d069db2270a0d48affffb9ae758263266395c6e9",
+    "plans": [
+      {
+        "group": "红中联盟",
+        "series": "平局搭进球",
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "001",
+            "selection": "2.3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "002 平 + 001 2.3球",
+        "printed": null,
+        "unclear": [],
+        "shown_stake": null,
+        "shown_amount": 480,
+        "odds": null,
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

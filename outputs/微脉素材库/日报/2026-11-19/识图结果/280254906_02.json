@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280254906_02",
+    "group": "热浪",
+    "series": "篮球",
+    "path": "原图/2026-11-19/280254906_02.jpg",
+    "title": "热浪篮球",
+    "post_id": "280254906",
+    "received": null,
+    "published": "2026-11-19 14:30",
+    "sha256": "d36672b206fc74e78d1d3eb2084d2f032d06fdb2dcd8ad425621f5a38e1f3ad5",
+    "duplicate_of": null,
+    "header": "热浪 篮球 | 大小分",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "热浪 篮球 | 大小分",
+    "today": [
+      "11月19日 | 301小（196.5） 302小（177.5） | 10 | 1000 | 2958 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d36672b206fc74e78d1d3eb2084d2f032d06fdb2dcd8ad425621f5a38e1f3ad5",
+    "plans": [],
+    "basketball": {
+      "group": "热浪",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "301 小196.5 + 302 小177.5",
+      "legs": [
+        {
+          "number": "301",
+          "selection": "小196.5"
+        },
+        {
+          "number": "302",
+          "selection": "小177.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2958,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "大小分"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "热浪",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "301 小196.5 + 302 小177.5",
+    "legs": [
+      {
+        "number": "301",
+        "selection": "小196.5",
+        "mid": 2042871,
+        "score": "97:103",
+        "checked_lines": [
+          196.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "302",
+        "selection": "小177.5",
+        "mid": 2042872,
+        "score": "81:100",
+        "checked_lines": [
+          177.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2958,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "大小分",
+    "id": "basket-280254906_02",
+    "image_id": "280254906_02",
+    "images": [
+      "280254906_02"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-19",
+    "published": "2026-11-19 14:30",
+    "first_kickoff": "2026-11-19 16:30",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

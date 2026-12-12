@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280322591_03",
+    "group": "狼图腾",
+    "series": "2.0",
+    "path": "原图/2026-11-19/280322591_03.jpg",
+    "title": "狼图腾",
+    "post_id": "280322591",
+    "received": null,
+    "published": "2026-11-19 14:30",
+    "sha256": "8c7e48da3ffe9aca903aff17f4abe50d9c8aa3dd094dd2a7a24339805bf74a96",
+    "duplicate_of": null,
+    "header": "很图腾 | 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "sport": "足球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "3.4球",
+          "odds": null
+        }
+      ],
+      "raw": "002 3.4球",
+      "odds": null,
+      "shown_stake": 1000,
+      "shown_amount": 2180.0,
+      "unclear": [],
+      "printed": null,
+      "group": "狼图腾",
+      "series": "2.0",
+      "note": "逐图核当期，前日只用于对照。",
+      "id": "280322591_03",
+      "images": [
+        "280322591_03"
+      ],
+      "received": null,
+      "published": "2026-11-19 14:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "很图腾 | 2.0",
+    "today": [
+      "11.19 | 002 3.4球 | 1000 | 2180"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "8c7e48da3ffe9aca903aff17f4abe50d9c8aa3dd094dd2a7a24339805bf74a96",
+    "plans": [
+      {
+        "sport": "足球",
+        "legs": [
+          {
+            "number": "002",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "selection": "3.4球",
+            "odds": null
+          }
+        ],
+        "raw": "002 3.4球",
+        "odds": null,
+        "shown_stake": 1000,
+        "shown_amount": 2180.0,
+        "unclear": [],
+        "printed": null,
+        "group": "狼图腾",
+        "series": "2.0",
+        "note": "逐图核当期，前日只用于对照。"
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}
