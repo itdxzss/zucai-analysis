@@ -97,6 +97,7 @@ def report(doc,records,folder,write):
         state='实票已合并' if v.get('ticket_of') else r['status']
         if v.get('plans') and len(items)>1:state+=f' {len(items)} 单'
         if r['status']=='待人工':category='未计入'
+        if r['status']=='已跳过':category='已跳过'
         audited.append([k,im['published'],im['title'],kind(reason),reason,state,raw,amount,why,refs])
         pages[category].append('<article><div class="meta">'+e(im['published'][11:])+'　'+e(im['title'])+'　<b>'+e(state)+'</b>　<a target="_blank" href="../'+e(im['path'])+'">打开原图 '+e(k)+'</a></div><div>'+e(raw)+'</div><div class="note">'+e(why)+'</div>'+
              ('<small>图示投入 / 金额　'+e(amount)+'</small>' if amount else '')+
@@ -108,10 +109,10 @@ def report(doc,records,folder,write):
     html='''<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>佳佳 · 逐图核对</title>
 <style>body{font:16px/1.65 system-ui;color:#183438;background:#f5f8f7;margin:3% auto;padding:0 4%;max-width:1040px}a,b{color:#00665b}details{background:white;border:1px solid #d9e4e2;border-radius:10px;margin:12px 0}summary{cursor:pointer;font-weight:650;padding:14px 20px}article{border-top:1px solid #e2e8e7;padding:15px 20px}small,.note{color:#526671}.meta{font-size:15px;margin-bottom:6px}.note{margin-bottom:5px}#hold b{color:#a43f15}a{display:inline-block}input{padding:10px;width:75%;max-width:520px;font:inherit;border:1px solid #8ca8a6;border-radius:6px}h1{font-size:24px}</style>
 '''
-    html+=f'<h1>佳佳 · {doc["date"]} 原待核 {len(audited)} 张</h1><p>未计入 {len(pages["未计入"])} 张。只要能确认当天选择，缺金额也保留方案。原图在本机，点击图号可看全图。</p><input placeholder="搜家名、场号或原图编号" type="search">'
-    for title in ['未计入','金额','家名、系列或日期','玩法、场次、遮挡或金额','扫盘、汇总或实票','篮球']:
+    html+=f'<h1>佳佳 · {doc["date"]} 原待核 {len(audited)} 张</h1><p>已跳过 {len(pages["已跳过"])} 张，待核 {len(pages["未计入"])} 张。只要能确认当天选择，缺金额也保留方案。原图在本机，点击图号可看全图。</p><input placeholder="搜家名、场号或原图编号" type="search">'
+    for title in ['已跳过','未计入','金额','家名、系列或日期','玩法、场次、遮挡或金额','扫盘、汇总或实票','篮球']:
         cards=pages[title]
-        if cards:html+='<details '+('open id="hold"' if title=='未计入' else '')+'><summary>'+title+f'　{len(cards)} 张</summary>'+''.join(cards)+'</details>'
+        if cards:html+='<details '+('open id="hold"' if title in ('未计入','已跳过') else '')+'><summary>'+title+f'　{len(cards)} 张</summary>'+''.join(cards)+'</details>'
     html+='''<script>document.querySelector("input").oninput=ev=>{let q=ev.target.value.trim().toLowerCase();for(let d of document.querySelectorAll("details")){for(let a of d.querySelectorAll("article"))a.hidden=!a.textContent.toLowerCase().includes(q);d.hidden=!d.querySelector("article:not([hidden])");d.open=q?true:d.id==="hold"}}</script></html>'''
     save(LOCAL/(doc['date']+'待核原图索引.html'),html.encode())
     print('逐图分类',Counter(x[3] for x in audited),'当前状态',Counter(r['status'] for r in records.values()))

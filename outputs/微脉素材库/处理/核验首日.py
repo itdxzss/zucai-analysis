@@ -84,13 +84,17 @@ def main():
         vs=[篮球.settle(l,games[l['number']])[0] for l in p['legs']]
         assert p['verdict']==('待核对' if None in vs or p.get('conflict') else '命中' if all(vs) else '未中')
         assert p['post_elig']==elig_of(p['published'],[games[l['number']]['kickoff'] for l in p['legs']])
-    print('篮球赛果及分表核对通过',len(games),'场',len(b['rows']),'条含存疑')
+    print('篮球赛果及分表核对通过',len(games),'场',len(b['rows']),'条')
     folder=ROOT/'日报'/DAY
     def lines(name):
         with (folder/name).open(encoding='utf-8-sig') as f:return list(csv.DictReader(f))
     a=lines('原待核逐图处理.csv')
     assert len(a)==len({r['图号'] for r in a})==211
     assert {r['原图编号'] for r in lines('待人工.csv')}=={r['图号'] for r in a if r['现在状态']=='待人工'}
+    assert not lines('待人工.csv') and len(b['rows'])==49
+    skipped={row['原图编号'] for row in lines('已跳过.csv')}
+    assert skipped=={'279948821_06','280024071_06','280104944_01'}
+    assert all(not skipped.intersection(p['images']) for p in plans+b['rows'])
     assert len(lines('汇总逐项查重.csv'))==144
     groups=[set(p['images']) for p in plans+b['rows']]
     for row in lines('实票查重.csv'):

@@ -204,6 +204,10 @@ def project(day,files,prior):
             im['confirmed']=True
             record['review']=decision
             choices=decision['plans']
+            if decision.get('skip_reason'):
+                if choices or decision.get('basketball'):raise ValueError('已跳过的图片不参与收单')
+                record.update(status='已跳过',issues=[decision['skip_reason']])
+                continue
             if decision.get('basketball'):
                 if choices:raise ValueError('混合项目需逐项登记')
                 im.update(group=decision['basketball']['group'],series='篮球')
@@ -347,6 +351,8 @@ def run(day,prepare=False,online=False):
         dump(folder/'识图结果'/(k+'.json'),r)
     header=['原图编号','原帖时间','帖标题','识别表头','当日行','状态','原因','参考图号']
     write_csv(folder/'待人工.csv',header,pending)
+    skipped=[line for line in audit if line[5]=='已跳过']
+    write_csv(folder/'已跳过.csv',header,skipped)
     write_csv(folder/'识图复核.csv',header,audit)
     dup=[]
     for k,r in records.items():
@@ -366,7 +372,7 @@ def run(day,prepare=False,online=False):
     report_results(doc,folder,known,prior_series)
     forwarded=sum(isinstance(r.get('reference'),str) for r in records.values())
     text=(f"{day}　{len({r['帖子编号'] for r in rows})} 帖，{len(files)} 张图，足球 {len(doc['plans'])} 单，篮球已核 {ball} 单，"
-          f"重复图 {forwarded} 张，待核 {len(pending)} 张（各一单，未计入），历史补采单列。\n")
+          f"重复图 {forwarded} 张，跳过 {len(skipped)} 张，待核 {len(pending)} 张，历史补采单列。\n")
     save(folder/'每日小结.md',text.encode())
     print(text)
 

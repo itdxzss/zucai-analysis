@@ -28,10 +28,6 @@
     "url": "https://webapi.sporttery.cn/gateway/uniform/basketball/getUniformMatchResultV1.qry?matchBeginDate=2026-11-13&matchEndDate=2026-11-14&leagueId=&pageSize=100&pageNo=1&isFix=0&matchPage=1&pcOrWap=1"
   },
   "images": {
-    "279948821_06": {
-      "path": "原图/2026-11-13/279948821_06.jpg",
-      "sha256": "2ddae17803b5c02865f59f0b795c054955c97901d4159296f2149608c082b770"
-    },
     "279948823_02": {
       "path": "原图/2026-11-13/279948823_02.jpg",
       "sha256": "71870dfbb7a1ae94add24fe7afb28f13eb11bbb57badb45f442d1ed551abcc02"
@@ -544,49 +540,6 @@
     }
   ],
   "rows": [
-    {
-      "group": "MVP竞技",
-      "series": "篮球",
-      "raw": "305 伊斯坦胜 + 309 热火胜",
-      "legs": [
-        {
-          "number": "305",
-          "selection": "伊斯坦胜",
-          "mid": 2042741,
-          "score": "95:91",
-          "checked_lines": [],
-          "verdict": "待核对"
-        },
-        {
-          "number": "309",
-          "selection": "热火胜",
-          "mid": 2042745,
-          "score": "121:133",
-          "checked_lines": [],
-          "verdict": "待核对"
-        }
-      ],
-      "shown_stake": null,
-      "shown_amount": null,
-      "odds": 2.07,
-      "note": "图片写5305伊斯坦胜、5309热火胜。体彩周五305主队为阿斯维尔，伊斯坦布尔埃菲斯在302。第一场的编号与队名冲突，保留原话，整单不判。",
-      "subseries": "篮彩二串一",
-      "sport": "篮球",
-      "conflict": "图片写5305伊斯坦胜、5309热火胜。体彩周五305主队为阿斯维尔，伊斯坦布尔埃菲斯在302。第一场的编号与队名冲突，保留原话，整单不判。",
-      "id": "basket-279948821_06",
-      "image_id": "279948821_06",
-      "images": [
-        "279948821_06"
-      ],
-      "kind": "历史原帖",
-      "date": "2026-11-13",
-      "published": "2026-11-13 13:57",
-      "first_kickoff": "2026-11-14 03:30",
-      "received": null,
-      "elig": "历史原帖",
-      "post_elig": "赛前",
-      "verdict": "待核对"
-    },
     {
       "group": "人工智能",
       "series": "篮球",
