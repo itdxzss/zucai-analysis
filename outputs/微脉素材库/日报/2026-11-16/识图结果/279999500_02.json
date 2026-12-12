@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "279999500_02",
+    "group": "毒液",
+    "series": "半全场",
+    "path": "原图/2026-11-16/279999500_02.jpg",
+    "title": "毒液",
+    "post_id": "279999500",
+    "received": null,
+    "published": "2026-11-16 15:45",
+    "sha256": "43e5f1de2c517be9901ef290313ad32c799f0aba8532295002242f5e5954ee1b",
+    "duplicate_of": null,
+    "header": "毒液论球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "毒液",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "002 平负/平平",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "平负/平平",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ],
+            [
+              "HAFU",
+              "平平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2448,
+      "odds": null,
+      "note": "回顾新增的007平负、平平，在15日原表日期写成16日，不反推。",
+      "printed": null,
+      "unclear": [],
+      "id": "279999500_02",
+      "images": [
+        "279999500_02"
+      ],
+      "received": null,
+      "published": "2026-11-16 15:45",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "毒液论球",
+    "today": [
+      "11月16日 | 002平负平平 | 1000 | 2448 | 毒液"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "43e5f1de2c517be9901ef290313ad32c799f0aba8532295002242f5e5954ee1b",
+    "plans": [
+      {
+        "group": "毒液",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "002 平负/平平",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平负/平平",
+            "main": [
+              [
+                "HAFU",
+                "平负"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2448,
+        "odds": null,
+        "note": "回顾新增的007平负、平平，在15日原表日期写成16日，不反推。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

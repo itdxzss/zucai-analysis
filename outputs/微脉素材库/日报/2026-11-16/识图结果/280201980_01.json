@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280201980_01",
+    "group": "好运鸿鲤",
+    "series": "半全场",
+    "path": "原图/2026-11-16/280201980_01.jpg",
+    "title": "好运鸿鲤",
+    "post_id": "280201980",
+    "received": null,
+    "published": "2026-11-16 17:30",
+    "sha256": "8f6d705f764a2eb15243bebdf7686971bdc9c99ffdf858ec022aae6f44fa6dea",
+    "duplicate_of": null,
+    "header": "好运鸿鲤 | 半全场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "好运鸿鲤",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "003 平平/平胜",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "平平/平胜",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2050,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280201980_01",
+      "images": [
+        "280201980_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "好运鸿鲤 | 半全场",
+    "today": [
+      "11月16日 | 003 平平/平胜 | 1000 | 2050 | 好运鸿鲤"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003平平/平胜",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平平/平胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2050.0,
+      "odds": null,
+      "printed": "好运鸿鲤",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "8f6d705f764a2eb15243bebdf7686971bdc9c99ffdf858ec022aae6f44fa6dea",
+    "plans": [
+      {
+        "group": "好运鸿鲤",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "003 平平/平胜",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2050,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

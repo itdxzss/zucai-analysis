@@ -1,0 +1,48 @@
+{
+  "image": {
+    "id": "280070159_01",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-16/280070159_01.jpg",
+    "title": "老崔",
+    "post_id": "280070159",
+    "received": null,
+    "published": "2026-11-16 15:45",
+    "sha256": "f05a8a97c28a92c0e4d9da509f6f035ae8896db7704586f439b46e77b8ef6eef",
+    "duplicate_of": null,
+    "header": "1960 -00",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "扫盘留档",
+  "vision": {
+    "header": "1960 -00",
+    "today": [
+      "11月16日 | 老崔说球号"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f05a8a97c28a92c0e4d9da509f6f035ae8896db7704586f439b46e77b8ef6eef",
+    "plans": [],
+    "sweep": {
+      "group": "老崔",
+      "sport": "足球",
+      "items": {
+        "001": "胜",
+        "002": "负",
+        "003": "双平",
+        "004": "胜",
+        "005": "胜",
+        "006": "让负",
+        "007": "负",
+        "008": "胜"
+      },
+      "note": "逐场方向只作扫盘存档，不拆成独立方案。"
+    },
+    "prior_reason": "须核整页"
+  }
+}

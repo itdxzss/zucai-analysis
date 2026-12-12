@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280154107_01",
+    "group": "利柏",
+    "series": "推荐方案",
+    "path": "原图/2026-11-16/280154107_01.jpg",
+    "title": "利柏",
+    "post_id": "280154107",
+    "received": null,
+    "published": "2026-11-16 19:10",
+    "sha256": "eb3ef5e4fd229abcaa0b89b74d97b4a1796396e2089935d42abc05333a0471ba",
+    "duplicate_of": null,
+    "header": "利柏足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "利柏",
+      "series": "推荐方案",
+      "sport": "足球",
+      "raw": "005 胜 + 006 让负",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2680,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280154107_01",
+      "images": [
+        "280154107_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 19:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "利柏足球",
+    "today": [
+      "11/16 | 005胜+006让负 | 1000 | 2680 | 利柏"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005胜+006让负",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "006",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2680.0,
+      "odds": null,
+      "printed": "利柏",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "eb3ef5e4fd229abcaa0b89b74d97b4a1796396e2089935d42abc05333a0471ba",
+    "plans": [
+      {
+        "group": "利柏",
+        "series": "推荐方案",
+        "sport": "足球",
+        "raw": "005 胜 + 006 让负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2680,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

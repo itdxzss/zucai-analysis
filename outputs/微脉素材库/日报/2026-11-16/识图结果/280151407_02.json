@@ -1,0 +1,65 @@
+{
+  "image": {
+    "id": "280151407_02",
+    "group": "竞胜",
+    "series": "总进球",
+    "path": "原图/2026-11-16/280151407_02.jpg",
+    "title": "竞胜",
+    "post_id": "280151407",
+    "received": null,
+    "published": "2026-11-16 17:38",
+    "sha256": "6d67cf0f637faca81f1eb8bfc6670eb2fae84108ba6feb28730cb22250ddf61f",
+    "duplicate_of": null,
+    "header": "八连红 | 北城",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "八连红 | 北城",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "6d67cf0f637faca81f1eb8bfc6670eb2fae84108ba6feb28730cb22250ddf61f",
+    "plans": [
+      {
+        "group": "竞胜",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "005 2、3球",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 200,
+        "shown_amount": 335,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "ticket_of": "280151407_01",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "280151407_01",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "280151407_01"
+}

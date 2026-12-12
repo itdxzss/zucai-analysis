@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280074298_02",
+    "group": "柒月",
+    "series": "篮球",
+    "path": "原图/2026-11-16/280074298_02.jpg",
+    "title": "小米 柒月",
+    "post_id": "280074298",
+    "received": null,
+    "published": "2026-11-16 17:51",
+    "sha256": "605ace4760f425a909c49ec7dc258c8d92dbe76f35f20bc5aaae64d49bdebaee",
+    "duplicate_of": null,
+    "header": "柒月篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "柒月篮球",
+    "today": [
+      "11月16日 | 302大（230.5）303让胜（-10.5） | 1000 | 2754"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "605ace4760f425a909c49ec7dc258c8d92dbe76f35f20bc5aaae64d49bdebaee",
+    "plans": [],
+    "basketball": {
+      "group": "柒月",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "302 大230.5 + 303 让胜-10.5",
+      "legs": [
+        {
+          "number": "302",
+          "selection": "大230.5"
+        },
+        {
+          "number": "303",
+          "selection": "让胜-10.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2754,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "大小分"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "柒月",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "302 大230.5 + 303 让胜-10.5",
+    "legs": [
+      {
+        "number": "302",
+        "selection": "大230.5",
+        "mid": 2042821,
+        "score": "136:120",
+        "checked_lines": [
+          230.5
+        ],
+        "verdict": "命中"
+      },
+      {
+        "number": "303",
+        "selection": "让胜-10.5",
+        "mid": 2042822,
+        "score": "115:126",
+        "checked_lines": [
+          -10.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2754,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "大小分",
+    "id": "basket-280074298_02",
+    "image_id": "280074298_02",
+    "images": [
+      "280074298_02"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-16",
+    "published": "2026-11-16 17:51",
+    "first_kickoff": "2026-11-17 08:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "命中"
+  }
+}

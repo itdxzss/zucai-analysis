@@ -1,0 +1,793 @@
+{
+  "image": {
+    "id": "279996564_01",
+    "group": "胡子哥",
+    "series": null,
+    "path": "原图/2026-11-16/279996564_01.jpg",
+    "title": "胡子哥",
+    "post_id": "279996564",
+    "received": null,
+    "published": "2026-11-16 13:04",
+    "sha256": "1d96fdb8eb49a2ef2a8bb8fc8a2bc1ac557e6e43a9a4d69980cc258c8e67ee6c",
+    "duplicate_of": null,
+    "header": "11月16日 胡子哥扫盘精选",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "胡子哥",
+      "series": "低赔",
+      "sport": "足球",
+      "raw": "007 负 + 008 胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 1.81,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279996564_01-1",
+      "images": [
+        "279996564_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 13:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    },
+    {
+      "group": "胡子哥",
+      "series": "中赔",
+      "sport": "足球",
+      "raw": "004 让胜 + 008 3、4球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 3.07,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279996564_01-2",
+      "images": [
+        "279996564_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 13:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    },
+    {
+      "group": "胡子哥",
+      "series": "中赔",
+      "sport": "足球",
+      "raw": "007 负 + 008 3、4球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 2.61,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279996564_01-3",
+      "images": [
+        "279996564_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 13:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    },
+    {
+      "group": "胡子哥",
+      "series": "多串",
+      "sport": "足球",
+      "raw": "001 让平/让负 + 002 负 + 003 胜/平 + 004 胜 + 005 胜 + 006 胜/平 + 007 负 + 008 胜",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "让平/让负",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "胜/平",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ],
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "胜/平",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ],
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279996564_01-4",
+      "images": [
+        "279996564_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 13:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    },
+    {
+      "group": "胡子哥",
+      "series": "多串",
+      "sport": "足球",
+      "raw": "004 让胜 + 005 胜 + 007 负 + 008 胜 + 001 让平/让负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "001",
+          "selection": "让平/让负",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279996564_01-5",
+      "images": [
+        "279996564_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 13:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "11月16日 胡子哥扫盘精选",
+    "today": [
+      "11月16日 胡子哥扫盘精选"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "1d96fdb8eb49a2ef2a8bb8fc8a2bc1ac557e6e43a9a4d69980cc258c8e67ee6c",
+    "plans": [
+      {
+        "group": "胡子哥",
+        "series": "低赔",
+        "sport": "足球",
+        "raw": "007 负 + 008 胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 1.81,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "胡子哥",
+        "series": "中赔",
+        "sport": "足球",
+        "raw": "004 让胜 + 008 3、4球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 3.07,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "胡子哥",
+        "series": "中赔",
+        "sport": "足球",
+        "raw": "007 负 + 008 3、4球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 2.61,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "胡子哥",
+        "series": "多串",
+        "sport": "足球",
+        "raw": "001 让平/让负 + 002 负 + 003 胜/平 + 004 胜 + 005 胜 + 006 胜/平 + 007 负 + 008 胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "让平/让负",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "胜/平",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ],
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "胜/平",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ],
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "胡子哥",
+        "series": "多串",
+        "sport": "足球",
+        "raw": "004 让胜 + 005 胜 + 007 负 + 008 胜 + 001 让平/让负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "001",
+            "selection": "让平/让负",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "also_shown": [
+      "279996564_03"
+    ],
+    "summary": [
+      {
+        "name": "胡子哥",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "004 让胜 + 008 胜"
+      }
+    ],
+    "sweep": {
+      "group": "胡子哥",
+      "sport": "足球",
+      "items": {
+        "001": "让平/让负",
+        "002": "负",
+        "003": "胜/平",
+        "004": "胜",
+        "005": "胜",
+        "006": "胜",
+        "007": "负",
+        "008": "胜"
+      },
+      "note": "逐场方向只作扫盘存档，不拆成独立方案。"
+    },
+    "prior_reason": "须核整页"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ],
+  "summary_check": {
+    "同家选号相同": 1
+  }
+}

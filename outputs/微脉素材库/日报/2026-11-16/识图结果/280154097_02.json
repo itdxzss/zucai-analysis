@@ -1,0 +1,125 @@
+{
+  "image": {
+    "id": "280154097_02",
+    "group": "十三朝",
+    "series": "高赔梦想版10.0+",
+    "path": "原图/2026-11-16/280154097_02.jpg",
+    "title": "十三朝，大四喜",
+    "post_id": "280154097",
+    "received": null,
+    "published": "2026-11-16 19:10",
+    "sha256": "abf7b21c836301ced8c505110e3ad9218a1c3b2c216ceca8592819af1e81c9b7",
+    "duplicate_of": null,
+    "header": "十三朝",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "十三朝",
+      "series": "高赔梦想版10.0+",
+      "sport": "足球",
+      "raw": "004 让平 + 006 负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 13.97,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280154097_02",
+      "images": [
+        "280154097_02"
+      ],
+      "received": null,
+      "published": "2026-11-16 19:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "十三朝",
+    "today": [
+      "11月16日 | 004冰岛让平 | 006德国负 | 13.97 | 加油"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "abf7b21c836301ced8c505110e3ad9218a1c3b2c216ceca8592819af1e81c9b7",
+    "plans": [
+      {
+        "group": "十三朝",
+        "series": "高赔梦想版10.0+",
+        "sport": "足球",
+        "raw": "004 让平 + 006 负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 13.97,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

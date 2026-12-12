@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280202710_03",
+    "group": "Miss张",
+    "series": "高赔",
+    "path": "原图/2026-11-16/280202710_03.jpg",
+    "title": "Miss张",
+    "post_id": "280202710",
+    "received": null,
+    "published": "2026-11-16 17:51",
+    "sha256": "bfa2c0468340438b9f6c0a9cc81db1923d26a1dc540747638a0fe4c8dd707697",
+    "duplicate_of": null,
+    "header": "MISS张高赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "Miss张",
+      "series": "高赔",
+      "sport": "足球",
+      "raw": "001 平 + 002 平",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 1196,
+      "odds": null,
+      "note": "15日的空白日期行在新图补了日期。按原单留疑，不倒填。",
+      "printed": null,
+      "unclear": [],
+      "id": "280202710_03",
+      "images": [
+        "280202710_03"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:51",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "MISS张高赔",
+    "today": [
+      "11月16日 | 001平＋002平 | 100 | 1196 | 要中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001平+002平",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 1196.0,
+      "odds": null,
+      "printed": "要中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "bfa2c0468340438b9f6c0a9cc81db1923d26a1dc540747638a0fe4c8dd707697",
+    "plans": [
+      {
+        "group": "Miss张",
+        "series": "高赔",
+        "sport": "足球",
+        "raw": "001 平 + 002 平",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 1196,
+        "odds": null,
+        "note": "15日的空白日期行在新图补了日期。按原单留疑，不倒填。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

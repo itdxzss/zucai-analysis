@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280202698_05",
+    "group": "当家的",
+    "series": "篮球",
+    "path": "原图/2026-11-16/280202698_05.jpg",
+    "title": "行者，当家的",
+    "post_id": "280202698",
+    "received": null,
+    "published": "2026-11-16 17:51",
+    "sha256": "86b196004d017179556b4ca3137bfb786cc0511e91ec80e27b0d3f8ea3ef65dc",
+    "duplicate_of": null,
+    "header": "SPALDING",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "SPALDING",
+    "today": [
+      "11月16日 | 303 | （241.5）大分 | 307（227.5） 小分 | 1000 | 2958 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "86b196004d017179556b4ca3137bfb786cc0511e91ec80e27b0d3f8ea3ef65dc",
+    "plans": [],
+    "basketball": {
+      "group": "当家的",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "303 大241.5 + 307 小227.5",
+      "legs": [
+        {
+          "number": "303",
+          "selection": "大241.5"
+        },
+        {
+          "number": "307",
+          "selection": "小227.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2958,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "大小分"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "当家的",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "303 大241.5 + 307 小227.5",
+    "legs": [
+      {
+        "number": "303",
+        "selection": "大241.5",
+        "mid": 2042822,
+        "score": "115:126",
+        "checked_lines": [
+          241.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "307",
+        "selection": "小227.5",
+        "mid": 2042826,
+        "score": "94:115",
+        "checked_lines": [
+          227.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2958,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "大小分",
+    "id": "basket-280202698_05",
+    "image_id": "280202698_05",
+    "images": [
+      "280202698_05"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-16",
+    "published": "2026-11-16 17:51",
+    "first_kickoff": "2026-11-17 08:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

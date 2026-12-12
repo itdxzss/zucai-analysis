@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280072637_03",
+    "group": "拾利",
+    "series": "2.0",
+    "path": "原图/2026-11-16/280072637_03.jpg",
+    "title": "拾利",
+    "post_id": "280072637",
+    "received": null,
+    "published": "2026-11-16 17:04",
+    "sha256": "d0e58b9ae1556764c5c03f69ca08ac987391a01e1c877e1844d64dc72c9374f5",
+    "duplicate_of": null,
+    "header": "谷利 | 20",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "拾利",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "001 1、2球 + 008 胜",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "1、2球",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2180,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280072637_03",
+      "images": [
+        "280072637_03"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "谷利 | 20",
+    "today": [
+      "11月16 | 001 1/2球 | 008胜 | 1000 | 2180 | 拾利"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d0e58b9ae1556764c5c03f69ca08ac987391a01e1c877e1844d64dc72c9374f5",
+    "plans": [
+      {
+        "group": "拾利",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "001 1、2球 + 008 胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "1、2球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2180,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

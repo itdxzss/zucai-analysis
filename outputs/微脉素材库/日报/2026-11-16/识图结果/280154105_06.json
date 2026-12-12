@@ -1,0 +1,55 @@
+{
+  "image": {
+    "id": "280154105_06",
+    "group": "传奇",
+    "series": "篮球",
+    "path": "原图/2026-11-16/280154105_06.jpg",
+    "title": "颖宝，浩哥，传奇篮球",
+    "post_id": "280154105",
+    "received": null,
+    "published": "2026-11-16 19:10",
+    "sha256": "0b94b6a685279ef1936b0ecb44c36e78dd9c7d79b79aecd4fc41f143fd2734d1",
+    "duplicate_of": null,
+    "header": "第26 | 传奇篮球3.0 | 上关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球重复",
+  "vision": {
+    "header": "第26 | 传奇篮球3.0 | 上关",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0b94b6a685279ef1936b0ecb44c36e78dd9c7d79b79aecd4fc41f143fd2734d1",
+    "plans": [],
+    "ticket_of": "280154105_05",
+    "basketball": {
+      "group": "传奇",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "301 让胜-10.5 + 303 大242.5",
+      "legs": [
+        {
+          "number": "301",
+          "selection": "让胜-10.5"
+        },
+        {
+          "number": "303",
+          "selection": "大242.5"
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 280.5,
+      "odds": null,
+      "note": "传奇篮球3.0，单列可读实票，两腿与同帖表一致。",
+      "ticket_of": "280154105_05",
+      "subseries": "3.0"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "reference": "280154105_05"
+}

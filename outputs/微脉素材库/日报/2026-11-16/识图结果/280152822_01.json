@@ -1,0 +1,125 @@
+{
+  "image": {
+    "id": "280152822_01",
+    "group": "青衣",
+    "series": "5.0",
+    "path": "原图/2026-11-16/280152822_01.jpg",
+    "title": "南枝，青衣",
+    "post_id": "280152822",
+    "received": null,
+    "published": "2026-11-16 18:42",
+    "sha256": "0acea2061f98b89d1ba38a18ac7732d02278daef515f8ef6d512a8f18e0bc782",
+    "duplicate_of": null,
+    "header": "青衣",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "青衣",
+      "series": "5.0",
+      "sport": "足球",
+      "raw": "001 双平 + 008 让平",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5460,
+      "odds": null,
+      "note": "001双平、008让平。15日模糊行仍不补。",
+      "printed": null,
+      "unclear": [],
+      "id": "280152822_01",
+      "images": [
+        "280152822_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "青衣",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0acea2061f98b89d1ba38a18ac7732d02278daef515f8ef6d512a8f18e0bc782",
+    "plans": [
+      {
+        "group": "青衣",
+        "series": "5.0",
+        "sport": "足球",
+        "raw": "001 双平 + 008 让平",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5460,
+        "odds": null,
+        "note": "001双平、008让平。15日模糊行仍不补。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

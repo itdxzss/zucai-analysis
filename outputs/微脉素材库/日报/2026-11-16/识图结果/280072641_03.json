@@ -1,0 +1,65 @@
+{
+  "image": {
+    "id": "280072641_03",
+    "group": "雨花石",
+    "series": "进球2.0",
+    "path": "原图/2026-11-16/280072641_03.jpg",
+    "title": "雨花石，少林足球",
+    "post_id": "280072641",
+    "received": null,
+    "published": "2026-11-16 17:04",
+    "sha256": "d6a4177518de5c2cc4167e04ee000b2b3514ea08fd8a066fc25059e21f89f2e0",
+    "duplicate_of": null,
+    "header": "國花 | 石进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "國花 | 石进球",
+    "today": [
+      "11月16号 | 003（1/3球）平均优化 | 1000 | 1839 | 要收"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d6a4177518de5c2cc4167e04ee000b2b3514ea08fd8a066fc25059e21f89f2e0",
+    "plans": [
+      {
+        "group": "雨花石",
+        "series": "进球2.0",
+        "sport": "足球",
+        "raw": "003 1、3球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "1、3球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1839,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280200536_02"
+}

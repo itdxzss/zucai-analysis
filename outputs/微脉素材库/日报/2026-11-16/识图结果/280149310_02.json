@@ -1,0 +1,172 @@
+{
+  "image": {
+    "id": "280149310_02",
+    "group": "百亩良田",
+    "series": "2.0",
+    "path": "原图/2026-11-16/280149310_02.jpg",
+    "title": "智能团队，百亩良田",
+    "post_id": "280149310",
+    "received": null,
+    "published": "2026-11-16 16:30",
+    "sha256": "878d90586963a8eecb2420e33e4e3f2153d1550b3a91ccdd54377e0ab3f5af8a",
+    "duplicate_of": null,
+    "header": "百亩良田",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "百亩良田",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "004 胜胜 + 007 负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280149310_02",
+      "images": [
+        "280149310_02",
+        "280072643_02"
+      ],
+      "received": null,
+      "published": "2026-11-16 16:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280149310_02",
+          "published": "2026-11-16 16:30",
+          "shown_stake": 1000,
+          "shown_amount": 2000,
+          "odds": null
+        },
+        {
+          "id": "280072643_02",
+          "published": "2026-11-16 17:04",
+          "shown_stake": 1000,
+          "shown_amount": 2000,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "百亩良田",
+    "today": [
+      "11月16日 | 004胜胜 007负 | 1000 | 2000 | 年年有余"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004胜胜007负",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000.0,
+      "odds": null,
+      "printed": "年年有余",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "878d90586963a8eecb2420e33e4e3f2153d1550b3a91ccdd54377e0ab3f5af8a",
+    "plans": [
+      {
+        "group": "百亩良田",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "004 胜胜 + 007 负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

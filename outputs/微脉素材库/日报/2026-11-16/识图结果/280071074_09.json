@@ -1,0 +1,73 @@
+{
+  "image": {
+    "id": "280071074_09",
+    "group": "聚宝盆",
+    "series": "350倍+",
+    "path": "原图/2026-11-16/280071074_09.jpg",
+    "title": "聚宝盆系列更新",
+    "post_id": "280071074",
+    "received": null,
+    "published": "2026-11-16 16:22",
+    "sha256": "3c478860370d1618c8c7e00ac42f8c25771c48a321976ea3b365d4b208a7ca74",
+    "duplicate_of": null,
+    "header": "中 | 收米",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "中 | 收米",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3c478860370d1618c8c7e00ac42f8c25771c48a321976ea3b365d4b208a7ca74",
+    "plans": [
+      {
+        "group": "聚宝盆",
+        "series": "350倍+",
+        "sport": "足球",
+        "raw": "005 3:2 + 007 2:3",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "3:2",
+            "main": [
+              [
+                "CRS",
+                "3:2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "2:3",
+            "main": [
+              [
+                "CRS",
+                "2:3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10,
+        "shown_amount": 7280,
+        "odds": null,
+        "note": "票面10元，最高7280元，图片另标千元折算。",
+        "ticket_of": "280071074_08",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "280071074_08",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "280071074_08"
+}

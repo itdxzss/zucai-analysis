@@ -1,0 +1,112 @@
+{
+  "image": {
+    "id": "280149312_05",
+    "group": "大象",
+    "series": "半全场",
+    "path": "原图/2026-11-16/280149312_05.png",
+    "title": "大象🐘已更新。",
+    "post_id": "280149312",
+    "received": null,
+    "published": "2026-11-16 16:30",
+    "sha256": "415e83a5298c6ff1bf33ed0aa3379d6f555b93a95ad8cc6eaa7f5703c5299c60",
+    "duplicate_of": null,
+    "header": "大象",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大象",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "007 平负",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "平负",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3650,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280149312_05",
+      "images": [
+        "280149312_05",
+        "280149312_06"
+      ],
+      "received": null,
+      "published": "2026-11-16 16:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280149312_05",
+          "published": "2026-11-16 16:30",
+          "shown_stake": 1000,
+          "shown_amount": 3650,
+          "odds": null
+        },
+        {
+          "id": "280149312_06",
+          "published": "2026-11-16 16:30",
+          "shown_stake": 1000,
+          "shown_amount": 3650,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大象",
+    "today": [
+      "11月16日 周一 | 007场 北马其顿 平负 | 3650 | 大象要收米"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "415e83a5298c6ff1bf33ed0aa3379d6f555b93a95ad8cc6eaa7f5703c5299c60",
+    "plans": [
+      {
+        "group": "大象",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "007 平负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "平负",
+            "main": [
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3650,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

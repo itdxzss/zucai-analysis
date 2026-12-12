@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280147791_01",
+    "group": "旺旺",
+    "series": "3.0",
+    "path": "原图/2026-11-16/280147791_01.jpg",
+    "title": "旺旺，好运来",
+    "post_id": "280147791",
+    "received": null,
+    "published": "2026-11-16 15:08",
+    "sha256": "2b88a7aa2019c526d6ae1ab81ba2a83eb2581362e3211f1e51f71c10898bb181",
+    "duplicate_of": null,
+    "header": "单抄袭.大家注意甄别.以此为准",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "旺旺",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "003 胜 + 006 胜",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3250,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280147791_01",
+      "images": [
+        "280147791_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 15:08",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "单抄袭.大家注意甄别.以此为准",
+    "today": [
+      "11.16 | 003胜/006胜 | 1000 | 3250"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003胜/006胜",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3250.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "2b88a7aa2019c526d6ae1ab81ba2a83eb2581362e3211f1e51f71c10898bb181",
+    "plans": [
+      {
+        "group": "旺旺",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "003 胜 + 006 胜",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3250,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

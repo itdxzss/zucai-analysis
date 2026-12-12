@@ -1,0 +1,117 @@
+{
+  "image": {
+    "id": "280200552_06",
+    "group": "东升竞彩",
+    "series": "攻防进球",
+    "path": "原图/2026-11-16/280200552_06.jpg",
+    "title": "东升",
+    "post_id": "280200552",
+    "received": null,
+    "published": "2026-11-16 16:30",
+    "sha256": "4a7a4d96f7a707a20f58b465f08e5f1e89bc4c837c9315d11bdda49a21223ecf",
+    "duplicate_of": null,
+    "header": "东升竞彩政防进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "东升竞彩",
+      "series": "攻防进球",
+      "sport": "足球",
+      "raw": "005 3、4、5球",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "3、4、5球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ],
+            [
+              "TTG",
+              "5"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": null,
+      "odds": null,
+      "note": "图示攻3、4、5球，返还186.30、175.50、176元。",
+      "shown_amount_text": "175.5-186.3",
+      "printed": null,
+      "unclear": [],
+      "id": "280200552_06",
+      "images": [
+        "280200552_06"
+      ],
+      "received": null,
+      "published": "2026-11-16 16:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "东升竞彩政防进球",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4a7a4d96f7a707a20f58b465f08e5f1e89bc4c837c9315d11bdda49a21223ecf",
+    "plans": [
+      {
+        "group": "东升竞彩",
+        "series": "攻防进球",
+        "sport": "足球",
+        "raw": "005 3、4、5球",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "3、4、5球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ],
+              [
+                "TTG",
+                "5"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": null,
+        "odds": null,
+        "note": "图示攻3、4、5球，返还186.30、175.50、176元。",
+        "shown_amount_text": "175.5-186.3",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ]
+}

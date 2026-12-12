@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280205185_01",
+    "group": "辰彩",
+    "series": "单关",
+    "path": "原图/2026-11-16/280205185_01.jpg",
+    "title": "辰彩",
+    "post_id": "280205185",
+    "received": null,
+    "published": "2026-11-16 19:58",
+    "sha256": "8dd8d43c31544708116149721a23ac0571619f9162475a2fa259e526677c7e4a",
+    "duplicate_of": null,
+    "header": "辰彩足球 单关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "辰彩",
+      "series": "单关",
+      "sport": "足球",
+      "raw": "006 胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1690,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280205185_01",
+      "images": [
+        "280205185_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 19:58",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "辰彩足球 单关",
+    "today": [
+      "11月16日 | 006胜 | 1000 | 1690 | 期待"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006胜",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1690.0,
+      "odds": null,
+      "printed": "期待",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "8dd8d43c31544708116149721a23ac0571619f9162475a2fa259e526677c7e4a",
+    "plans": [
+      {
+        "group": "辰彩",
+        "series": "单关",
+        "sport": "足球",
+        "raw": "006 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1690,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

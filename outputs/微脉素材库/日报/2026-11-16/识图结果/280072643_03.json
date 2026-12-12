@@ -1,0 +1,73 @@
+{
+  "image": {
+    "id": "280072643_03",
+    "group": "智能团队",
+    "series": "10.0",
+    "path": "原图/2026-11-16/280072643_03.jpg",
+    "title": "智能团队，百亩良田",
+    "post_id": "280072643",
+    "received": null,
+    "published": "2026-11-16 17:04",
+    "sha256": "40f3d3957f879ce03649bb698dc1eaa8d39dea66ebf65332cab4de9ddc32f89a",
+    "duplicate_of": null,
+    "header": "智能 | 才 | ）队",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "智能 | 才 | ）队",
+    "today": [
+      "11月16号 | 003平006平 | 1000 | 11600 | 金马贺岁"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "40f3d3957f879ce03649bb698dc1eaa8d39dea66ebf65332cab4de9ddc32f89a",
+    "plans": [
+      {
+        "group": "智能团队",
+        "series": "10.0",
+        "sport": "足球",
+        "raw": "003 平 + 006 平",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 11600,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280149310_03"
+}

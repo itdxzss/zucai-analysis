@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280151118_02",
+    "group": "鸿运当头",
+    "series": "混合二串",
+    "path": "原图/2026-11-16/280151118_02.jpg",
+    "title": "鸿运当头",
+    "post_id": "280151118",
+    "received": null,
+    "published": "2026-11-16 17:30",
+    "sha256": "63b80b504082b75fd262a7155d65559f5bb6fda44cdc5303a5ab2b83e82d14aa",
+    "duplicate_of": null,
+    "header": "瓶當連湯",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "鸿运当头",
+      "series": "混合二串",
+      "sport": "足球",
+      "raw": "001 让负 + 007 2、3球",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 372,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280151118_02",
+      "images": [
+        "280151118_02"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "瓶當連湯",
+    "today": [
+      "11.16 | 001让负007进2.3球 | 372 | 鸿运当头"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "63b80b504082b75fd262a7155d65559f5bb6fda44cdc5303a5ab2b83e82d14aa",
+    "plans": [
+      {
+        "group": "鸿运当头",
+        "series": "混合二串",
+        "sport": "足球",
+        "raw": "001 让负 + 007 2、3球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 372,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

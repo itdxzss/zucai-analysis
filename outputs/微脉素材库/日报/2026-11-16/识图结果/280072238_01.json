@@ -1,0 +1,98 @@
+{
+  "image": {
+    "id": "280072238_01",
+    "group": "老张",
+    "series": "篮球",
+    "path": "原图/2026-11-16/280072238_01.jpg",
+    "title": "老张篮球",
+    "post_id": "280072238",
+    "received": null,
+    "published": "2026-11-16 16:55",
+    "sha256": "ca54316323ed55c857988c742728f5bfd55024933418a1e924c4b4fb5e1a3268",
+    "duplicate_of": null,
+    "header": "W伟哥体彩 | 老张篮球 单关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "W伟哥体彩 | 老张篮球 单关",
+    "today": [
+      "11月16日 | 308大分（229.5）303胜 | 1000 | 1750 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ca54316323ed55c857988c742728f5bfd55024933418a1e924c4b4fb5e1a3268",
+    "plans": [],
+    "basketball": {
+      "group": "老张",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "308 大229.5 + 303 主胜",
+      "legs": [
+        {
+          "number": "308",
+          "selection": "大229.5"
+        },
+        {
+          "number": "303",
+          "selection": "主胜"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1750,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "混合二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "老张",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "308 大229.5 + 303 主胜",
+    "legs": [
+      {
+        "number": "308",
+        "selection": "大229.5",
+        "mid": 2042827,
+        "score": "117:105",
+        "checked_lines": [
+          229.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "303",
+        "selection": "主胜",
+        "mid": 2042822,
+        "score": "115:126",
+        "checked_lines": [],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 1750,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "混合二串一",
+    "id": "basket-280072238_01",
+    "image_id": "280072238_01",
+    "images": [
+      "280072238_01"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-16",
+    "published": "2026-11-16 16:55",
+    "first_kickoff": "2026-11-17 08:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

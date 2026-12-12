@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280068749_01",
+    "group": "威龙",
+    "series": "中赔",
+    "path": "原图/2026-11-16/280068749_01.jpg",
+    "title": "威龙，阿里云",
+    "post_id": "280068749",
+    "received": null,
+    "published": "2026-11-16 14:33",
+    "sha256": "855b50428be4892cd2b7ef653aefa1dd7af14f834d6bfc07b13cfefa5ce28eab",
+    "duplicate_of": null,
+    "header": "威龙中赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "威龙",
+      "series": "中赔",
+      "sport": "足球",
+      "raw": "003 平 + 005 胜",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4350,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280068749_01",
+      "images": [
+        "280068749_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 14:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "威龙中赔",
+    "today": [
+      "11月16日 | 003平--005胜 | 1000 | 4350 | 待中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003平--005胜",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4350.0,
+      "odds": null,
+      "printed": "待中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "855b50428be4892cd2b7ef653aefa1dd7af14f834d6bfc07b13cfefa5ce28eab",
+    "plans": [
+      {
+        "group": "威龙",
+        "series": "中赔",
+        "sport": "足球",
+        "raw": "003 平 + 005 胜",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4350,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

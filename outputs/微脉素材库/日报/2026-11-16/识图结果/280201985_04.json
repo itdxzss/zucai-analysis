@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280201985_04",
+    "group": "稻草人",
+    "series": "总进球",
+    "path": "原图/2026-11-16/280201985_04.jpg",
+    "title": "稻草人",
+    "post_id": "280201985",
+    "received": null,
+    "published": "2026-11-16 17:30",
+    "sha256": "295374f068dfde700618e37abdf542968b36f4b682ac7b8d68972acf8b45f2c8",
+    "duplicate_of": null,
+    "header": "8月16日 | 009/3球4球 | 1000 | 2030 | 定海神针",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "稻草人",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "006 3、4球",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1930,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280201985_04",
+      "images": [
+        "280201985_04"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "8月16日 | 009/3球4球 | 1000 | 2030 | 定海神针",
+    "today": [
+      "11月16日 | 006/3球4球 | 1000 | 1930 | 定海神钍"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006/3球4球",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "3球4球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1930.0,
+      "odds": null,
+      "printed": "定海神钍",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "295374f068dfde700618e37abdf542968b36f4b682ac7b8d68972acf8b45f2c8",
+    "plans": [
+      {
+        "group": "稻草人",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "006 3、4球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1930,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

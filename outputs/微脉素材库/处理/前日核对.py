@@ -53,6 +53,7 @@ def compare(prior, day, files, report, folder, write):
             if row['basis']!='官方开奖' and row['verdict'] in ('命中','仅防守','未中'):
                 raise ValueError('前日缺少体彩开奖依据 '+p['id'])
         if not current:status='未见可对应的回报'
+        elif any(''.join(r.get('reported_raw',p['raw']).split())!=''.join(p['raw'].split()) for r in current):status='选号待核'
         elif len(grades)>1:status='回报有冲突'
         elif not reported:status='对方尚未标明'
         elif row['verdict'] not in ('命中','仅防守','未中'):status='官方待核'

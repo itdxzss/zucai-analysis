@@ -1,0 +1,173 @@
+{
+  "image": {
+    "id": "280069376_03",
+    "group": "柠檬",
+    "series": "2.0",
+    "path": "原图/2026-11-16/280069376_03.jpg",
+    "title": "柠檬",
+    "post_id": "280069376",
+    "received": null,
+    "published": "2026-11-16 15:08",
+    "sha256": "c7a99e477f522d2464c4d3e6cd82b53e8d8c729c4b83395d9fcfb159273fffba",
+    "duplicate_of": null,
+    "header": "柠檬 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "柠檬",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "003 双平 + 005 胜",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 226,
+      "odds": null,
+      "note": "原表写226，照录，不补零。",
+      "printed": null,
+      "unclear": [],
+      "id": "280069376_03",
+      "images": [
+        "280069376_03"
+      ],
+      "received": null,
+      "published": "2026-11-16 15:08",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "赔率超出复核范围 (1,1000]"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "柠檬 2.0",
+    "today": [
+      "11.16 | 003双平005胜 | 1000 | 226"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003双平005胜",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 226.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "c7a99e477f522d2464c4d3e6cd82b53e8d8c729c4b83395d9fcfb159273fffba",
+    "plans": [
+      {
+        "group": "柠檬",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "003 双平 + 005 胜",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 226,
+        "odds": null,
+        "note": "原表写226，照录，不补零。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "赔率超出复核范围 (1,1000]"
+  ]
+}

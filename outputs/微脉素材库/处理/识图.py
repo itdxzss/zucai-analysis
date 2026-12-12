@@ -322,7 +322,7 @@ def project(day,files,prior):
             elif len(series)<2:im['series']=ref['series']
             elif ref['series'] not in series:raise ValueError('回报栏不符 '+k)
             doc['comparison_reports'].append(dict(id='ref-'+key,image_id=k,plan_id=ref['id'],date=old,
-                series=ref['series'],group=ref['group'],plan=v['previous_raw'],amount=v['shown_amount'],
+                series=ref['series'],group=ref['group'],plan=v.get('reported_raw',v['previous_raw']),amount=v['shown_amount'],
                 result_printed=v['printed'],sweep_grade=v.get('self_grade')))
     check_doc(doc,set())
     import 篮球

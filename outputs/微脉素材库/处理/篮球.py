@@ -47,6 +47,8 @@ def settle(leg,match):
         return 1<=abs(h-a)<=5,[]
     if sel=='主胜1-5或6-10':
         return 1<=h-a<=10,[]
+    if sel=='客胜1-5或6-10':
+        return 1<=a-h<=10,[]
     m=re.fullmatch(r'(让胜|让负|大|小)([+-]?\d+(?:\.\d+)?)?',sel)
     if not m:return None,[]
     kind,s=m.groups()

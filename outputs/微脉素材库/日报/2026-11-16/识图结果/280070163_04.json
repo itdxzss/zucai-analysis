@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280070163_04",
+    "group": "专业抄底",
+    "series": "34球",
+    "path": "原图/2026-11-16/280070163_04.jpg",
+    "title": "专业抄底",
+    "post_id": "280070163",
+    "received": null,
+    "published": "2026-11-16 15:45",
+    "sha256": "4b738ba7b2a21ae3b7b8efef038b4e6f9db966016d7f9c808aae7074c1055d17",
+    "duplicate_of": null,
+    "header": "专业抄底34球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "专业抄底",
+      "series": "34球",
+      "sport": "足球",
+      "raw": "006 3、4球",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1935,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280070163_04",
+      "images": [
+        "280070163_04"
+      ],
+      "received": null,
+      "published": "2026-11-16 15:45",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "专业抄底34球",
+    "today": [
+      "11月16号 | 1006 | 34球 | 1000 | 1935 | 抄底 | 第5期"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4b738ba7b2a21ae3b7b8efef038b4e6f9db966016d7f9c808aae7074c1055d17",
+    "plans": [
+      {
+        "group": "专业抄底",
+        "series": "34球",
+        "sport": "足球",
+        "raw": "006 3、4球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1935,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

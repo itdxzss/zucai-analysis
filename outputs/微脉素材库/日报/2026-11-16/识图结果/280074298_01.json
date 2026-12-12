@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280074298_01",
+    "group": "小米",
+    "series": "3.0",
+    "path": "原图/2026-11-16/280074298_01.jpg",
+    "title": "小米 柒月",
+    "post_id": "280074298",
+    "received": null,
+    "published": "2026-11-16 17:51",
+    "sha256": "9df0ab4998a5617e26d6415d79c5c35eb5ca2ad9da02b31b38bb7ada7766fb54",
+    "duplicate_of": null,
+    "header": "小米3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小米",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "002 负 + 003 平胜/平平",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "平胜/平平",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3177,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280074298_01",
+      "images": [
+        "280074298_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:51",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "小米3.0",
+    "today": [
+      "11月16日 | 002负003平胜-平平 | 1000 | 3177"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "9df0ab4998a5617e26d6415d79c5c35eb5ca2ad9da02b31b38bb7ada7766fb54",
+    "plans": [
+      {
+        "group": "小米",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "002 负 + 003 平胜/平平",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "平胜/平平",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3177,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280072250_03",
+    "group": "和信大帝",
+    "series": "5.0",
+    "path": "原图/2026-11-16/280072250_03.jpg",
+    "title": "和信",
+    "post_id": "280072250",
+    "received": null,
+    "published": "2026-11-16 16:55",
+    "sha256": "caf20ef2aafa4a40bd355985e496676a51910882969819c527511e194c9fb823",
+    "duplicate_of": null,
+    "header": "和信大帝（5.0）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "和信大帝",
+      "series": "5.0",
+      "sport": "足球",
+      "raw": "005 让平 + 002 2、3球",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "002",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5571,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280072250_03",
+      "images": [
+        "280072250_03"
+      ],
+      "received": null,
+      "published": "2026-11-16 16:55",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "和信大帝（5.0）",
+    "today": [
+      "11月16日 | 005让平/002（2球3球） | 1000 | 5571 | 吩红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "caf20ef2aafa4a40bd355985e496676a51910882969819c527511e194c9fb823",
+    "plans": [
+      {
+        "group": "和信大帝",
+        "series": "5.0",
+        "sport": "足球",
+        "raw": "005 让平 + 002 2、3球",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "002",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5571,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280201166_04",
+    "group": "财鑫",
+    "series": "半场",
+    "path": "原图/2026-11-16/280201166_04.jpg",
+    "title": "阿里山，财鑫，豫西北",
+    "post_id": "280201166",
+    "received": null,
+    "published": "2026-11-16 16:55",
+    "sha256": "7761845c84606a6c1eae23a2dc265eaa6c90d34a821dd0f89ddf873c4b1d6b30",
+    "duplicate_of": null,
+    "header": "（供习体彩 财鑫半场致胜",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "财鑫",
+      "series": "半场",
+      "sport": "足球",
+      "raw": "003 平平/平胜/平负",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "平平/平胜/平负",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1740,
+      "odds": null,
+      "note": "旁注平平4200已含在主选内。",
+      "printed": null,
+      "unclear": [],
+      "id": "280201166_04",
+      "images": [
+        "280201166_04"
+      ],
+      "received": null,
+      "published": "2026-11-16 16:55",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "（供习体彩 财鑫半场致胜",
+    "today": [
+      "11月16日 | 003 平平 平胜 平负 | 1000 | 1740 | 平平 | 4200 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7761845c84606a6c1eae23a2dc265eaa6c90d34a821dd0f89ddf873c4b1d6b30",
+    "plans": [
+      {
+        "group": "财鑫",
+        "series": "半场",
+        "sport": "足球",
+        "raw": "003 平平/平胜/平负",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "平平/平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1740,
+        "odds": null,
+        "note": "旁注平平4200已含在主选内。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

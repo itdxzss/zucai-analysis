@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280151405_05",
+    "group": "小牛",
+    "series": "篮球",
+    "path": "原图/2026-11-16/280151405_05.jpg",
+    "title": "小牛",
+    "post_id": "280151405",
+    "received": null,
+    "published": "2026-11-16 17:38",
+    "sha256": "65132b04ab08bb6ab485b7e48c40ca3063a1936179e22271956e8289182f30f7",
+    "duplicate_of": null,
+    "header": "Ta-ToTwrrtng | LUUUU | LU0U",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "Ta-ToTwrrtng | LUUUU | LU0U",
+    "today": [
+      "11月16日 | 303 ｛242.5｝ | 306大｛229.5） | 10000 | 2820"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "65132b04ab08bb6ab485b7e48c40ca3063a1936179e22271956e8289182f30f7",
+    "plans": [],
+    "basketball": {
+      "group": "小牛",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "303 小242.5 + 306 大229.5",
+      "legs": [
+        {
+          "number": "303",
+          "selection": "小242.5"
+        },
+        {
+          "number": "306",
+          "selection": "大229.5"
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 2820,
+      "odds": null,
+      "note": "本金一万，返还栏2820，不补数字。",
+      "subseries": "大小分"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "小牛",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "303 小242.5 + 306 大229.5",
+    "legs": [
+      {
+        "number": "303",
+        "selection": "小242.5",
+        "mid": 2042822,
+        "score": "115:126",
+        "checked_lines": [
+          242.5
+        ],
+        "verdict": "命中"
+      },
+      {
+        "number": "306",
+        "selection": "大229.5",
+        "mid": 2042825,
+        "score": "98:106",
+        "checked_lines": [
+          229.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 10000,
+    "shown_amount": 2820,
+    "odds": null,
+    "note": "本金一万，返还栏2820，不补数字。",
+    "subseries": "大小分",
+    "id": "basket-280151405_05",
+    "image_id": "280151405_05",
+    "images": [
+      "280151405_05"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-16",
+    "published": "2026-11-16 17:38",
+    "first_kickoff": "2026-11-17 08:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "image": {
+    "id": "280202710_02",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-16/280202710_02.jpg",
+    "title": "Miss张",
+    "post_id": "280202710",
+    "received": null,
+    "published": "2026-11-16 17:51",
+    "sha256": "21ee0bc8d4839f69f993f8a433cc7acf99d9e1e7145429e154bee2becb10e71f",
+    "duplicate_of": null,
+    "header": "Miss张 | 心水单",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "无当日方案",
+  "vision": {
+    "header": "Miss张 | 心水单",
+    "today": [
+      "11月16日 | 002让胜十005胜胜 | 1000 | 3070 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "21ee0bc8d4839f69f993f8a433cc7acf99d9e1e7145429e154bee2becb10e71f",
+    "plans": [],
+    "superseded_by": "280075433_01",
+    "superseded_choices": [
+      {
+        "group": "Miss张",
+        "series": "心水单",
+        "sport": "足球",
+        "raw": "002 让胜 + 005 胜胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3070,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "no_plan_reason": "002让胜、005胜胜，18:32明确更正为002让胜、004胜胜。",
+    "prior_reason": "逐图核对"
+  }
+}

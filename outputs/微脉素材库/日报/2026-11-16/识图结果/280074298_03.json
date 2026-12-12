@@ -1,0 +1,76 @@
+{
+  "image": {
+    "id": "280074298_03",
+    "group": "柒月",
+    "series": "柒月",
+    "path": "原图/2026-11-16/280074298_03.jpg",
+    "title": "小米 柒月",
+    "post_id": "280074298",
+    "received": null,
+    "published": "2026-11-16 17:51",
+    "sha256": "96fb6efc159929ae8415977bac2ea67971b1f9f3d77e321a4f5a9abb13291ccc",
+    "duplicate_of": null,
+    "header": "柒月",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "柒月，11月16日帖内写11月17日。004胜、007让平，日期不清，未计。"
+  ],
+  "status": "待人工",
+  "vision": {
+    "header": "柒月",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "96fb6efc159929ae8415977bac2ea67971b1f9f3d77e321a4f5a9abb13291ccc",
+    "plans": [],
+    "pending": "柒月，11月16日帖内写11月17日。004胜、007让平，日期不清，未计。",
+    "uncertain_choices": [
+      {
+        "group": "柒月",
+        "series": "柒月",
+        "sport": "足球",
+        "raw": "004 胜 + 007 让平",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3330,
+        "odds": null,
+        "note": "柒月，11月16日帖内写11月17日。004胜、007让平，日期不清，未计。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "reviewed_group": "柒月",
+    "reviewed_series": "柒月",
+    "prior_reason": "逐图核对"
+  }
+}

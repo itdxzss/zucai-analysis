@@ -1,0 +1,57 @@
+{
+  "image": {
+    "id": "280067745_02",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-16/280067745_02.jpg",
+    "title": "篮球大数据",
+    "post_id": "280067745",
+    "received": null,
+    "published": "2026-11-16 12:30",
+    "sha256": "03aaf008b3ca30cbb61f6e4f257ccb3714bb9c1162d994c613fb2de95970c830",
+    "duplicate_of": null,
+    "header": "今日篮球（1月16日周一",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "扫盘留档",
+  "vision": {
+    "header": "今日篮球（1月16日周一",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "03aaf008b3ca30cbb61f6e4f257ccb3714bb9c1162d994c613fb2de95970c830",
+    "plans": [],
+    "times": {
+      "301": "08:00",
+      "302": "08:00",
+      "303": "08:00",
+      "304": "08:30",
+      "305": "08:30",
+      "306": "09:00",
+      "307": "09:00",
+      "308": "10:00"
+    },
+    "weekday": "周一",
+    "sweep": {
+      "group": "综合大数据",
+      "sport": "篮球",
+      "items": {
+        "301": "让胜/大",
+        "302": "负/大",
+        "303": "让胜/大",
+        "304": "负/小",
+        "305": "负/小",
+        "306": "胜/小",
+        "307": "负/小",
+        "308": "让胜/大"
+      },
+      "note": "逐场方向只作扫盘存档，不拆成独立方案。"
+    },
+    "prior_reason": "须核整页"
+  }
+}

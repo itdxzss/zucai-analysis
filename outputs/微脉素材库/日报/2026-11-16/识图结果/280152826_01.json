@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280152826_01",
+    "group": "飞龙在天",
+    "series": "专家精选",
+    "path": "原图/2026-11-16/280152826_01.jpg",
+    "title": "飞龙在天，喜盈盈",
+    "post_id": "280152826",
+    "received": null,
+    "published": "2026-11-16 18:42",
+    "sha256": "274fcb07b6310a5604bb9258799e0978b282d97c303c16bb7e09d72479a7183c",
+    "duplicate_of": null,
+    "header": "飞龙在关 | 龍",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "飞龙在天",
+      "series": "专家精选",
+      "sport": "足球",
+      "raw": "002 负 + 007 负",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280152826_01",
+      "images": [
+        "280152826_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "飞龙在关 | 龍",
+    "today": [
+      "11月16日 | 002负007负 | 1000 | 2000 | 中奖 | 飞龙在天"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002负007负",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000.0,
+      "odds": null,
+      "printed": "中奖飞龙在天",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "274fcb07b6310a5604bb9258799e0978b282d97c303c16bb7e09d72479a7183c",
+    "plans": [
+      {
+        "group": "飞龙在天",
+        "series": "专家精选",
+        "sport": "足球",
+        "raw": "002 负 + 007 负",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

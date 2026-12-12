@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280147790_03",
+    "group": "帽子戏法",
+    "series": "总进球数2.0",
+    "path": "原图/2026-11-16/280147790_03.jpg",
+    "title": "帽子戏法",
+    "post_id": "280147790",
+    "received": null,
+    "published": "2026-11-16 15:08",
+    "sha256": "5012632a2c6716a9af291591de20c2dffa2fe61760ec9b46c715004295162fc5",
+    "duplicate_of": null,
+    "header": "帽子戏法2.D | 品进",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "帽子戏法",
+      "series": "总进球数2.0",
+      "sport": "足球",
+      "raw": "006 3、4球",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1930,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280147790_03",
+      "images": [
+        "280147790_03"
+      ],
+      "received": null,
+      "published": "2026-11-16 15:08",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "帽子戏法2.D | 品进",
+    "today": [
+      "11.16 | 006（3.4）球 | 平均优化 | 1000 | 1930 | 祝红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "5012632a2c6716a9af291591de20c2dffa2fe61760ec9b46c715004295162fc5",
+    "plans": [
+      {
+        "group": "帽子戏法",
+        "series": "总进球数2.0",
+        "sport": "足球",
+        "raw": "006 3、4球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1930,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280147789_01",
+    "group": "传奇梅西",
+    "series": "单关",
+    "path": "原图/2026-11-16/280147789_01.jpg",
+    "title": "传奇梅西",
+    "post_id": "280147789",
+    "received": null,
+    "published": "2026-11-16 15:08",
+    "sha256": "3badbed4ebc836f8d7f7e91477657734e6aec1c3a4d4f4bfd074573259bd64f2",
+    "duplicate_of": null,
+    "header": "梅西 | 单关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "传奇梅西",
+      "series": "单关",
+      "sport": "足球",
+      "raw": "002 平负",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "平负",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4100,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280147789_01",
+      "images": [
+        "280147789_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 15:08",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "梅西 | 单关",
+    "today": [
+      "11.16 | 002平负 | 1000 | 4100"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002平负",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4100.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "3badbed4ebc836f8d7f7e91477657734e6aec1c3a4d4f4bfd074573259bd64f2",
+    "plans": [
+      {
+        "group": "传奇梅西",
+        "series": "单关",
+        "sport": "足球",
+        "raw": "002 平负",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平负",
+            "main": [
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4100,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

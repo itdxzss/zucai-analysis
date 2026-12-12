@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280202700_04",
+    "group": "队长",
+    "series": "二串一",
+    "path": "原图/2026-11-16/280202700_04.jpg",
+    "title": "队长",
+    "post_id": "280202700",
+    "received": null,
+    "published": "2026-11-16 17:51",
+    "sha256": "465bb802e7e622538df726f8d1470a53c873c9ce83d225bc9812a92197a88c5c",
+    "duplicate_of": null,
+    "header": "队长足球方案",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "队长",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "001 2、3球 + 006 胜",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3100,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280202700_04",
+      "images": [
+        "280202700_04"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:51",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "队长足球方案",
+    "today": [
+      "11.16 | 1001二三球1006胜 | 1000 | 3100 | 队长"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "465bb802e7e622538df726f8d1470a53c873c9ce83d225bc9812a92197a88c5c",
+    "plans": [
+      {
+        "group": "队长",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "001 2、3球 + 006 胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3100,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

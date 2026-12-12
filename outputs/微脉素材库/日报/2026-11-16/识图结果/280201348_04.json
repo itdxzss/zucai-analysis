@@ -1,0 +1,98 @@
+{
+  "image": {
+    "id": "280201348_04",
+    "group": "耕耘足球A",
+    "series": "篮球",
+    "path": "原图/2026-11-16/280201348_04.jpg",
+    "title": "耕耘",
+    "post_id": "280201348",
+    "received": null,
+    "published": "2026-11-16 17:04",
+    "sha256": "a72438005b60c665fa3ed2e45b0cb5058e66472a589628184044cc4951085f6e",
+    "duplicate_of": null,
+    "header": "耕耘足球 | A | （笠球）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "耕耘足球 | A | （笠球）",
+    "today": [
+      "11月16日 | 305 | 主负 | 303（-9.5） | 让胜 | 1963"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a72438005b60c665fa3ed2e45b0cb5058e66472a589628184044cc4951085f6e",
+    "plans": [],
+    "basketball": {
+      "group": "耕耘足球A",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "305 主负 + 303 让胜-9.5",
+      "legs": [
+        {
+          "number": "305",
+          "selection": "主负"
+        },
+        {
+          "number": "303",
+          "selection": "让胜-9.5"
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 1963,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "耕耘足球A",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "305 主负 + 303 让胜-9.5",
+    "legs": [
+      {
+        "number": "305",
+        "selection": "主负",
+        "mid": 2042824,
+        "score": "135:123",
+        "checked_lines": [],
+        "verdict": "命中"
+      },
+      {
+        "number": "303",
+        "selection": "让胜-9.5",
+        "mid": 2042822,
+        "score": "115:126",
+        "checked_lines": [
+          -9.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": null,
+    "shown_amount": 1963,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "二串一",
+    "id": "basket-280201348_04",
+    "image_id": "280201348_04",
+    "images": [
+      "280201348_04"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-16",
+    "published": "2026-11-16 17:04",
+    "first_kickoff": "2026-11-17 08:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "命中"
+  }
+}

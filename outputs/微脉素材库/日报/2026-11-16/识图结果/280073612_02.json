@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280073612_02",
+    "group": "欢鱼",
+    "series": "二仔",
+    "path": "原图/2026-11-16/280073612_02.jpg",
+    "title": "欢鱼",
+    "post_id": "280073612",
+    "received": null,
+    "published": "2026-11-16 17:30",
+    "sha256": "d9458087723e59a014f5d7c3a4d6c1cf22ca43811a10bd7173cdaa60653b8b7b",
+    "duplicate_of": null,
+    "header": "欢 | 二仔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "欢鱼",
+      "series": "二仔",
+      "sport": "足球",
+      "raw": "006 胜 + 008 胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2132,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280073612_02",
+      "images": [
+        "280073612_02"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "欢 | 二仔",
+    "today": [
+      "11月16日 | 006胜，008胜 | 1000 | 2132"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006胜,008胜",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2132.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "d9458087723e59a014f5d7c3a4d6c1cf22ca43811a10bd7173cdaa60653b8b7b",
+    "plans": [
+      {
+        "group": "欢鱼",
+        "series": "二仔",
+        "sport": "足球",
+        "raw": "006 胜 + 008 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2132,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

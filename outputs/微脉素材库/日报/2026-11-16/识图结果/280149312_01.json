@@ -1,0 +1,136 @@
+{
+  "image": {
+    "id": "280149312_01",
+    "group": "大象",
+    "series": "2.0",
+    "path": "原图/2026-11-16/280149312_01.jpg",
+    "title": "大象🐘已更新。",
+    "post_id": "280149312",
+    "received": null,
+    "published": "2026-11-16 16:30",
+    "sha256": "d6c97d3e17771ac31e8b98535a0c44b2a2b9f0a40ee635795c83097c6e52e145",
+    "duplicate_of": null,
+    "header": "大象2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大象",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "004 让胜 + 007 负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1980,
+      "odds": null,
+      "note": "票面100元，千元折算1980元。",
+      "printed": null,
+      "unclear": [],
+      "id": "280149312_01",
+      "images": [
+        "280149312_01",
+        "280149312_02"
+      ],
+      "received": null,
+      "published": "2026-11-16 16:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280149312_01",
+          "published": "2026-11-16 16:30",
+          "shown_stake": 1000,
+          "shown_amount": 1980,
+          "odds": null
+        },
+        {
+          "id": "280149312_02",
+          "published": "2026-11-16 16:30",
+          "shown_stake": 100,
+          "shown_amount": 198,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大象2.0",
+    "today": [
+      "11月16日 周一 | 004场让胜 | 007场负 | 1980 | 大象要收米"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d6c97d3e17771ac31e8b98535a0c44b2a2b9f0a40ee635795c83097c6e52e145",
+    "plans": [
+      {
+        "group": "大象",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "004 让胜 + 007 负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1980,
+        "odds": null,
+        "note": "票面100元，千元折算1980元。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280073621_02",
+    "group": "鲨嫂",
+    "series": "进球",
+    "path": "原图/2026-11-16/280073621_02.jpg",
+    "title": "大白鲨，蓝天",
+    "post_id": "280073621",
+    "received": null,
+    "published": "2026-11-16 17:30",
+    "sha256": "90d402f52bfaedc74494fcc3c7da59baa4e5144dcf945208769e537eeb29d3c8",
+    "duplicate_of": null,
+    "header": "鲨嫂 进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "鲨嫂",
+      "series": "进球",
+      "sport": "足球",
+      "raw": "007 2、3球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1825,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280073621_02",
+      "images": [
+        "280073621_02"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "鲨嫂 进球",
+    "today": [
+      "11.16 | 1007-23球 | 1000 | 1825 | 直接打"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "1007-23球",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "23球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1825.0,
+      "odds": null,
+      "printed": "直接打",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "90d402f52bfaedc74494fcc3c7da59baa4e5144dcf945208769e537eeb29d3c8",
+    "plans": [
+      {
+        "group": "鲨嫂",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "007 2、3球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1825,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

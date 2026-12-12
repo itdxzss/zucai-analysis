@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280077708_02",
+    "group": "半只狐狸",
+    "series": "半只狐狸",
+    "path": "原图/2026-11-16/280077708_02.jpg",
+    "title": "半只狐狸",
+    "post_id": "280077708",
+    "received": null,
+    "published": "2026-11-16 20:54",
+    "sha256": "1b7226f6e1dd27bb2227818968fbb483c94547acb3f46a15829392934b4ad4da",
+    "duplicate_of": null,
+    "header": "半只狐狸",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "半只狐狸",
+      "series": "半只狐狸",
+      "sport": "足球",
+      "raw": "006 胜 + 007 双平",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2990,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280077708_02",
+      "images": [
+        "280077708_02"
+      ],
+      "received": null,
+      "published": "2026-11-16 20:54",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "半只狐狸",
+    "today": [
+      "11月16日 | 006胜007双平 | 1000 | 2990 | 平均优化"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006胜007双平",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2990.0,
+      "odds": null,
+      "printed": "平均优化",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "1b7226f6e1dd27bb2227818968fbb483c94547acb3f46a15829392934b4ad4da",
+    "plans": [
+      {
+        "group": "半只狐狸",
+        "series": "半只狐狸",
+        "sport": "足球",
+        "raw": "006 胜 + 007 双平",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2990,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

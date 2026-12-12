@@ -1,0 +1,120 @@
+{
+  "image": {
+    "id": "280200536_02",
+    "group": "雨花石",
+    "series": "进球2.0",
+    "path": "原图/2026-11-16/280200536_02.jpg",
+    "title": "11.16《一等奖体彩》雨花石推荐； 今日欧国联 胜负 比分可参考",
+    "post_id": "280200536",
+    "received": null,
+    "published": "2026-11-16 16:30",
+    "sha256": "d654f1abebea74ee1747814a7c12deb888979dbb5636ff0c40def9cd839d4f4c",
+    "duplicate_of": null,
+    "header": "图 | 花 | 有进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "雨花石",
+      "series": "进球2.0",
+      "sport": "足球",
+      "raw": "003 1、3球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "1、3球",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1839,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280200536_02",
+      "images": [
+        "280200536_02",
+        "280072641_03"
+      ],
+      "received": null,
+      "published": "2026-11-16 16:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280200536_02",
+          "published": "2026-11-16 16:30",
+          "shown_stake": 1000,
+          "shown_amount": 1839,
+          "odds": null
+        },
+        {
+          "id": "280072641_03",
+          "published": "2026-11-16 17:04",
+          "shown_stake": 1000,
+          "shown_amount": 1839,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "图 | 花 | 有进球",
+    "today": [
+      "11月16号 | 003（1/3球）平均优化 | 1000 | 1839 | 要收"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d654f1abebea74ee1747814a7c12deb888979dbb5636ff0c40def9cd839d4f4c",
+    "plans": [
+      {
+        "group": "雨花石",
+        "series": "进球2.0",
+        "sport": "足球",
+        "raw": "003 1、3球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "1、3球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1839,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

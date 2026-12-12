@@ -1,0 +1,86 @@
+{
+  "image": {
+    "id": "280146688_05",
+    "group": "猴子俱乐部",
+    "series": "篮球",
+    "path": "原图/2026-11-16/280146688_05.jpg",
+    "title": "猴子",
+    "post_id": "280146688",
+    "received": null,
+    "published": "2026-11-16 14:16",
+    "sha256": "66cf9d484f3d7882a546461e0333735777b3628534d9e452cfc79a3ed1b5ee7b",
+    "duplicate_of": null,
+    "header": "猴子 | 俱乐部 | （篮球单关）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "猴子 | 俱乐部 | （篮球单关）",
+    "today": [
+      "11月16 | 304火箭vs热火＋全包 | 231.5 | 大 | 1000 | 1410 | 猴子足球篮球"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "66cf9d484f3d7882a546461e0333735777b3628534d9e452cfc79a3ed1b5ee7b",
+    "plans": [],
+    "basketball": {
+      "group": "猴子俱乐部",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "304 大231.5",
+      "legs": [
+        {
+          "number": "304",
+          "selection": "大231.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1410,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "单关"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "猴子俱乐部",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "304 大231.5",
+    "legs": [
+      {
+        "number": "304",
+        "selection": "大231.5",
+        "mid": 2042823,
+        "score": "110:128",
+        "checked_lines": [
+          231.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 1410,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "单关",
+    "id": "basket-280146688_05",
+    "image_id": "280146688_05",
+    "images": [
+      "280146688_05"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-16",
+    "published": "2026-11-16 14:16",
+    "first_kickoff": "2026-11-17 08:30",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "命中"
+  }
+}

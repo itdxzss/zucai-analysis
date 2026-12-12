@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280151406_01",
+    "group": "抄底风暴",
+    "series": "中赔",
+    "path": "原图/2026-11-16/280151406_01.png",
+    "title": "抄底风暴",
+    "post_id": "280151406",
+    "received": null,
+    "published": "2026-11-16 17:38",
+    "sha256": "79f2f83be234a2575c2d32eddba5c579d6c309b2f06ab18cc3f89692b5802343",
+    "duplicate_of": null,
+    "header": "底",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "抄底风暴",
+      "series": "中赔",
+      "sport": "足球",
+      "raw": "002 让胜 + 006 胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 3530,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280151406_01",
+      "images": [
+        "280151406_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:38",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "底",
+    "today": [
+      "11月16日 | 002让胜006胜 | 18期 | 3530 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "79f2f83be234a2575c2d32eddba5c579d6c309b2f06ab18cc3f89692b5802343",
+    "plans": [
+      {
+        "group": "抄底风暴",
+        "series": "中赔",
+        "sport": "足球",
+        "raw": "002 让胜 + 006 胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 3530,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

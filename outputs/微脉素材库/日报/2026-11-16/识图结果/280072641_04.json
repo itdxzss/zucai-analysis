@@ -1,0 +1,73 @@
+{
+  "image": {
+    "id": "280072641_04",
+    "group": "少林足球",
+    "series": "方丈高赔",
+    "path": "原图/2026-11-16/280072641_04.jpg",
+    "title": "雨花石，少林足球",
+    "post_id": "280072641",
+    "received": null,
+    "published": "2026-11-16 17:04",
+    "sha256": "cf7e7deb50625d229f7b64295cd5faf438be62b771e60c88efa09b5381bcc10d",
+    "duplicate_of": null,
+    "header": "少林足球 | 之方夾高赠",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "少林足球 | 之方夾高赠",
+    "today": [
+      "11月16号 | 001平 005平 | 1000 | 12000 | 少林寺"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "cf7e7deb50625d229f7b64295cd5faf438be62b771e60c88efa09b5381bcc10d",
+    "plans": [
+      {
+        "group": "少林足球",
+        "series": "方丈高赔",
+        "sport": "足球",
+        "raw": "001 平 + 005 平",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 12000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280200537_03"
+}

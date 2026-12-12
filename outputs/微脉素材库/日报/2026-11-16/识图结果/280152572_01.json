@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280152572_01",
+    "group": "前程似锦",
+    "series": "3.0",
+    "path": "原图/2026-11-16/280152572_01.jpg",
+    "title": "前程似锦",
+    "post_id": "280152572",
+    "received": null,
+    "published": "2026-11-16 18:32",
+    "sha256": "bfec03c899d61fffb691d4605ae92e4e7249ea6f6d4ca6e9d09ee2bfc1454c8b",
+    "duplicate_of": null,
+    "header": "前程似锦",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "前程似锦",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "004 让胜 + 007 让负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3370,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280152572_01",
+      "images": [
+        "280152572_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 18:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "前程似锦",
+    "today": [
+      "11.16 | 004让胜 | 007让负 | 1000 | 3370 | 要收米"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004让胜 | 007让负",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3370.0,
+      "odds": null,
+      "printed": "要收米",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "bfec03c899d61fffb691d4605ae92e4e7249ea6f6d4ca6e9d09ee2bfc1454c8b",
+    "plans": [
+      {
+        "group": "前程似锦",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "004 让胜 + 007 让负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3370,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280071280_02",
+    "group": "幸运星",
+    "series": "3.0",
+    "path": "原图/2026-11-16/280071280_02.jpg",
+    "title": "幸运草",
+    "post_id": "280071280",
+    "received": null,
+    "published": "2026-11-16 16:30",
+    "sha256": "aa4a5c01fb7cbebc9f791ca35d8b52fca549abe2a7e1223509cca08eac49e05b",
+    "duplicate_of": null,
+    "header": "幸运星",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "幸运星",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "002 负负 + 007 负",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "负负",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3149,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280071280_02",
+      "images": [
+        "280071280_02"
+      ],
+      "received": null,
+      "published": "2026-11-16 16:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "幸运星",
+    "today": [
+      "11.16 | 002负负 | 007负 | 1000 | 3149 | 幸运星"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002负负 | 007负",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负负",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3149.0,
+      "odds": null,
+      "printed": "幸运星",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "aa4a5c01fb7cbebc9f791ca35d8b52fca549abe2a7e1223509cca08eac49e05b",
+    "plans": [
+      {
+        "group": "幸运星",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "002 负负 + 007 负",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "负负",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3149,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280152579_03",
+    "group": "廊坊李姑娘",
+    "series": "2.0",
+    "path": "原图/2026-11-16/280152579_03.jpg",
+    "title": "红烧肉，牛总2，廊坊李姑娘",
+    "post_id": "280152579",
+    "received": null,
+    "published": "2026-11-16 18:32",
+    "sha256": "a957be6bbe9a6f260d9affe5701e4a74a307bdfecd3c97e88dbc19bc95c62067",
+    "duplicate_of": null,
+    "header": "欢鸿关注与窗询",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "廊坊李姑娘",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "001 让平/让负 + 005 胜",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "让平/让负",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1750,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280152579_03",
+      "images": [
+        "280152579_03"
+      ],
+      "received": null,
+      "published": "2026-11-16 18:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "欢鸿关注与窗询",
+    "today": [
+      "11.16日 | 1001让平让负1005胜 | 1000 | 1750 | 李姑娘"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a957be6bbe9a6f260d9affe5701e4a74a307bdfecd3c97e88dbc19bc95c62067",
+    "plans": [
+      {
+        "group": "廊坊李姑娘",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "001 让平/让负 + 005 胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "让平/让负",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1750,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

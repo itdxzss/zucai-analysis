@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280201160_03",
+    "group": "云计算",
+    "series": "3.0",
+    "path": "原图/2026-11-16/280201160_03.jpg",
+    "title": "云计算，红中",
+    "post_id": "280201160",
+    "received": null,
+    "published": "2026-11-16 16:55",
+    "sha256": "a85f9be3fd4da1f5862efb19beb8ee0523227b87b56a89ccd4d099478de297aa",
+    "duplicate_of": null,
+    "header": "8月28日 | 008让胜011负 | 1000 | 3240.00 | 中",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "云计算",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "004 胜胜 + 006 胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280201160_03",
+      "images": [
+        "280201160_03"
+      ],
+      "received": null,
+      "published": "2026-11-16 16:55",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "8月28日 | 008让胜011负 | 1000 | 3240.00 | 中",
+    "today": [
+      "11月16日 | 004胜胜006胜 | 1000 | 3000.00"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004胜胜006胜",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        },
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3000.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "a85f9be3fd4da1f5862efb19beb8ee0523227b87b56a89ccd4d099478de297aa",
+    "plans": [
+      {
+        "group": "云计算",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "004 胜胜 + 006 胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "image": {
+    "id": "279996564_03",
+    "group": "胡子哥",
+    "series": "二串一",
+    "path": "原图/2026-11-16/279996564_03.jpg",
+    "title": "胡子哥",
+    "post_id": "279996564",
+    "received": null,
+    "published": "2026-11-16 13:04",
+    "sha256": "bd0fcc48bd668ec389770654b15d84bdbe136bcbe013767d8246f07e3235f2b9",
+    "duplicate_of": null,
+    "header": "2026-08-19 | 006胜 007让负 | 2.24 | 胡子哥扫盘",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "胡子哥",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "004 让胜 + 008 胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 2.11,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279996564_03",
+      "images": [
+        "279996564_03"
+      ],
+      "received": null,
+      "published": "2026-11-16 13:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "2026-08-19 | 006胜 007让负 | 2.24 | 胡子哥扫盘",
+    "today": [
+      "2026-11-16 | 004让胜008胜 | 2.11 | 机会很大"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "bd0fcc48bd668ec389770654b15d84bdbe136bcbe013767d8246f07e3235f2b9",
+    "plans": [
+      {
+        "group": "胡子哥",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "004 让胜 + 008 胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 2.11,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

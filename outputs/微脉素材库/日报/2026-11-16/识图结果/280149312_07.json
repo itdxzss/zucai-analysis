@@ -1,0 +1,136 @@
+{
+  "image": {
+    "id": "280149312_07",
+    "group": "大象",
+    "series": "10.0",
+    "path": "原图/2026-11-16/280149312_07.jpg",
+    "title": "大象🐘已更新。",
+    "post_id": "280149312",
+    "received": null,
+    "published": "2026-11-16 16:30",
+    "sha256": "10692a36bd91b130e0caf1b7e87c55c9b67b281195b759a67796273690c4ec00",
+    "duplicate_of": null,
+    "header": "大象",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大象",
+      "series": "10.0",
+      "sport": "足球",
+      "raw": "001 2球 + 003 2球",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 961,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280149312_07",
+      "images": [
+        "280149312_07",
+        "280149312_08"
+      ],
+      "received": null,
+      "published": "2026-11-16 16:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280149312_07",
+          "published": "2026-11-16 16:30",
+          "shown_stake": 100,
+          "shown_amount": 961,
+          "odds": null
+        },
+        {
+          "id": "280149312_08",
+          "published": "2026-11-16 16:30",
+          "shown_stake": 100,
+          "shown_amount": 961,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大象",
+    "today": [
+      "11月16日 周一 | 001场 | 2球 | 003场 | 2球 | 961 | 大象要收米"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "10692a36bd91b130e0caf1b7e87c55c9b67b281195b759a67796273690c4ec00",
+    "plans": [
+      {
+        "group": "大象",
+        "series": "10.0",
+        "sport": "足球",
+        "raw": "001 2球 + 003 2球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 961,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

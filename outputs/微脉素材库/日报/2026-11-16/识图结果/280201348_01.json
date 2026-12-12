@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280201348_01",
+    "group": "耕耘足球A",
+    "series": "3.0",
+    "path": "原图/2026-11-16/280201348_01.jpg",
+    "title": "耕耘",
+    "post_id": "280201348",
+    "received": null,
+    "published": "2026-11-16 17:04",
+    "sha256": "cb70d5933ee3a3f3d4bc24691c3484689cafd31a7d1efbb669123499112c10fd",
+    "duplicate_of": null,
+    "header": "耕耘足球A",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "耕耘足球A",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "002 2、3球 + 007 2、3球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2837,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280201348_01",
+      "images": [
+        "280201348_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "耕耘足球A",
+    "today": [
+      "11月16日 | 002 | 3球 | 007 | 2、3球 | 1000 | 2837"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "cb70d5933ee3a3f3d4bc24691c3484689cafd31a7d1efbb669123499112c10fd",
+    "plans": [
+      {
+        "group": "耕耘足球A",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "002 2、3球 + 007 2、3球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2837,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

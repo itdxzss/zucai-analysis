@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280201163_06",
+    "group": "牛总",
+    "series": "混合二串",
+    "path": "原图/2026-11-16/280201163_06.jpg",
+    "title": "牛总系列",
+    "post_id": "280201163",
+    "received": null,
+    "published": "2026-11-16 16:55",
+    "sha256": "104488faad59479bcea68c187031b8b02544238aa2612853a00fb19a5ab82237",
+    "duplicate_of": null,
+    "header": "干总",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "牛总",
+      "series": "混合二串",
+      "sport": "足球",
+      "raw": "004 让胜 + 005 胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2100,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280201163_06",
+      "images": [
+        "280201163_06"
+      ],
+      "received": null,
+      "published": "2026-11-16 16:55",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "干总",
+    "today": [
+      "11月16日 | 004让胜005胜 | 1000 | 2100 | 待开奖"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004让胜005胜",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2100.0,
+      "odds": null,
+      "printed": "待开奖",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "104488faad59479bcea68c187031b8b02544238aa2612853a00fb19a5ab82237",
+    "plans": [
+      {
+        "group": "牛总",
+        "series": "混合二串",
+        "sport": "足球",
+        "raw": "004 让胜 + 005 胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2100,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

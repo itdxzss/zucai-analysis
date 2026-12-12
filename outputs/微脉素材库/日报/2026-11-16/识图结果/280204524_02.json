@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280204524_02",
+    "group": "和信",
+    "series": "抄底高赔",
+    "path": "原图/2026-11-16/280204524_02.jpg",
+    "title": "和信",
+    "post_id": "280204524",
+    "received": null,
+    "published": "2026-11-16 19:10",
+    "sha256": "1840250bd8139cd8984a3dc687da560829825c531c703399f2cb2b4be902a611",
+    "duplicate_of": null,
+    "header": "和信抄底（高赔） | 信",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "和信",
+      "series": "抄底高赔",
+      "sport": "足球",
+      "raw": "007 让平 + 008 3球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "3球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 10050,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280204524_02",
+      "images": [
+        "280204524_02"
+      ],
+      "received": null,
+      "published": "2026-11-16 19:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "和信抄底（高赔） | 信",
+    "today": [
+      "11月16日 | 007让平008三球 | 1000 | 10050 | 原单间隔37期 | 要收"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "1840250bd8139cd8984a3dc687da560829825c531c703399f2cb2b4be902a611",
+    "plans": [
+      {
+        "group": "和信",
+        "series": "抄底高赔",
+        "sport": "足球",
+        "raw": "007 让平 + 008 3球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 10050,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

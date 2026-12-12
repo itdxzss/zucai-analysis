@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280073623_02",
+    "group": "单刀",
+    "series": "3.0",
+    "path": "原图/2026-11-16/280073623_02.jpg",
+    "title": "单刀",
+    "post_id": "280073623",
+    "received": null,
+    "published": "2026-11-16 17:30",
+    "sha256": "6e36cfd5a27886b2723e369fc33b65b3bdb8ee05b52683c2f407fb51c08eb1f8",
+    "duplicate_of": null,
+    "header": "发财符 | 单刀",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "单刀",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "008 平胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "平胜",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280073623_02",
+      "images": [
+        "280073623_02"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "发财符 | 单刀",
+    "today": [
+      "11.16 | 008平胜 | 1000 | 4000"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "008平胜",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4000.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "6e36cfd5a27886b2723e369fc33b65b3bdb8ee05b52683c2f407fb51c08eb1f8",
+    "plans": [
+      {
+        "group": "单刀",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "008 平胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

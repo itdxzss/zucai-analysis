@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280204023_03",
+    "group": "策划团队",
+    "series": "足球",
+    "path": "原图/2026-11-16/280204023_03.jpg",
+    "title": "策划",
+    "post_id": "280204023",
+    "received": null,
+    "published": "2026-11-16 18:42",
+    "sha256": "22171e50e7388816f099f317acf4a4e7d00613b441d0dfd2439860b4f1787b88",
+    "duplicate_of": null,
+    "header": "惊喜不断 好运连连 时时在线第一时",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "策划团队",
+      "series": "足球",
+      "sport": "足球",
+      "raw": "002 双平 + 006 3、4球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3360,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280204023_03",
+      "images": [
+        "280204023_03"
+      ],
+      "received": null,
+      "published": "2026-11-16 18:42",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "惊喜不断 好运连连 时时在线第一时",
+    "today": [
+      "11月16日 | 002双平 | 006的3.4球 | 1000 | 3360 | 策划分析师"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "22171e50e7388816f099f317acf4a4e7d00613b441d0dfd2439860b4f1787b88",
+    "plans": [
+      {
+        "group": "策划团队",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "002 双平 + 006 3、4球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3360,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

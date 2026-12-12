@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280067748_01",
+    "group": "小刀割肉",
+    "series": "小刀割肉",
+    "path": "原图/2026-11-16/280067748_01.jpg",
+    "title": "小刀割肉",
+    "post_id": "280067748",
+    "received": null,
+    "published": "2026-11-16 12:30",
+    "sha256": "fa98a17f65d070ee1dc07f33299c3d475daf5648c1548e5b34b7df37fd24640d",
+    "duplicate_of": null,
+    "header": "小刀割肉",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小刀割肉",
+      "series": "小刀割肉",
+      "sport": "足球",
+      "raw": "002 负 + 008 胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 20400,
+      "odds": null,
+      "note": "原表本金一万。",
+      "printed": null,
+      "unclear": [],
+      "id": "280067748_01",
+      "images": [
+        "280067748_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 12:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "小刀割肉",
+    "today": [
+      "11.16 | 002负008胜 | 10000 | 20400 | 中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002负008胜",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 20400.0,
+      "odds": null,
+      "printed": "中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "fa98a17f65d070ee1dc07f33299c3d475daf5648c1548e5b34b7df37fd24640d",
+    "plans": [
+      {
+        "group": "小刀割肉",
+        "series": "小刀割肉",
+        "sport": "足球",
+        "raw": "002 负 + 008 胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 20400,
+        "odds": null,
+        "note": "原表本金一万。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

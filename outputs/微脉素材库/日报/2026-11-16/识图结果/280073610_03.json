@@ -1,0 +1,98 @@
+{
+  "image": {
+    "id": "280073610_03",
+    "group": "首发十四场",
+    "series": "篮球",
+    "path": "原图/2026-11-16/280073610_03.jpg",
+    "title": "首发十四场",
+    "post_id": "280073610",
+    "received": null,
+    "published": "2026-11-16 17:30",
+    "sha256": "5756e04ec8b0dea482eb2fda3459604e8c6d2ab675a2d761ec16452c9c9533fd",
+    "duplicate_of": null,
+    "header": "首发十四场篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "首发十四场篮球",
+    "today": [
+      "11月16日 | 301胜306让负 | 1000 | 1800"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "5756e04ec8b0dea482eb2fda3459604e8c6d2ab675a2d761ec16452c9c9533fd",
+    "plans": [],
+    "basketball": {
+      "group": "首发十四场",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "301 主胜 + 306 让负",
+      "legs": [
+        {
+          "number": "301",
+          "selection": "主胜"
+        },
+        {
+          "number": "306",
+          "selection": "让负"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1800,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "首发十四场",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "301 主胜 + 306 让负",
+    "legs": [
+      {
+        "number": "301",
+        "selection": "主胜",
+        "mid": 2042820,
+        "score": "115:105",
+        "checked_lines": [],
+        "verdict": "未中"
+      },
+      {
+        "number": "306",
+        "selection": "让负",
+        "mid": 2042825,
+        "score": "98:106",
+        "checked_lines": [
+          -2.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 1800,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "二串一",
+    "id": "basket-280073610_03",
+    "image_id": "280073610_03",
+    "images": [
+      "280073610_03"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-16",
+    "published": "2026-11-16 17:30",
+    "first_kickoff": "2026-11-17 08:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

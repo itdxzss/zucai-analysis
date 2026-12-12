@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280155767_03",
+    "group": "老凤祥",
+    "series": "老凤祥",
+    "path": "原图/2026-11-16/280155767_03.jpg",
+    "title": "女主角，老凤祥",
+    "post_id": "280155767",
+    "received": null,
+    "published": "2026-11-16 19:58",
+    "sha256": "66b238e9ee8a4150f4b7c02851d221b7bf242b9149e9baa69e81ba4c97d0e0f6",
+    "duplicate_of": null,
+    "header": "9.2 | 008让负009胜 | 1000 | 3430 | ［老凤祥］",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "老凤祥",
+      "series": "老凤祥",
+      "sport": "足球",
+      "raw": "006 平",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3750,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280155767_03",
+      "images": [
+        "280155767_03"
+      ],
+      "received": null,
+      "published": "2026-11-16 19:58",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "9.2 | 008让负009胜 | 1000 | 3430 | ［老凤祥］",
+    "today": [
+      "11.16 | 006平 | 1000 | 3750 | ［老凤祥｝"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006平",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3750.0,
+      "odds": null,
+      "printed": "[老凤祥}",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "66b238e9ee8a4150f4b7c02851d221b7bf242b9149e9baa69e81ba4c97d0e0f6",
+    "plans": [
+      {
+        "group": "老凤祥",
+        "series": "老凤祥",
+        "sport": "足球",
+        "raw": "006 平",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3750,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

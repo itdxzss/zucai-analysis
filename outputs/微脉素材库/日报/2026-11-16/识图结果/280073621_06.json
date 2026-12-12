@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280073621_06",
+    "group": "大白鲨",
+    "series": "金枪鱼",
+    "path": "原图/2026-11-16/280073621_06.jpg",
+    "title": "大白鲨，蓝天",
+    "post_id": "280073621",
+    "received": null,
+    "published": "2026-11-16 17:30",
+    "sha256": "2feb61d2671522bdb26c8abdca4c49bb2c2f4172f6ef8b4415da4ecb7e5860e8",
+    "duplicate_of": null,
+    "header": "大白鲨 | （金枪鱼",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大白鲨",
+      "series": "金枪鱼",
+      "sport": "足球",
+      "raw": "001 让平/2球 + 008 胜",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "让平/2球",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ],
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1952,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280073621_06",
+      "images": [
+        "280073621_06"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大白鲨 | （金枪鱼",
+    "today": [
+      "11.16 | 001让平-2球， | 008胜 | 1000 | 1952 | 冲连紅"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2feb61d2671522bdb26c8abdca4c49bb2c2f4172f6ef8b4415da4ecb7e5860e8",
+    "plans": [
+      {
+        "group": "大白鲨",
+        "series": "金枪鱼",
+        "sport": "足球",
+        "raw": "001 让平/2球 + 008 胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "让平/2球",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1952,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

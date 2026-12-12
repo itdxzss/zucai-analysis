@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280202704_06",
+    "group": "朵朵体育",
+    "series": "足球合单",
+    "path": "原图/2026-11-16/280202704_06.jpg",
+    "title": "雷雷，朵朵体育",
+    "post_id": "280202704",
+    "received": null,
+    "published": "2026-11-16 17:51",
+    "sha256": "09f11e46a507e2ba7bb1ee80eca052ddabca2aa4f648dc09bcbda12b171d98a5",
+    "duplicate_of": null,
+    "header": "日期 | 賽事分析 | 投入金額 | 奖金 | 是否中奖",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "朵朵体育",
+      "series": "足球合单",
+      "sport": "足球",
+      "raw": "001 让胜 + 005 胜",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 46200,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280202704_06",
+      "images": [
+        "280202704_06"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:51",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "日期 | 賽事分析 | 投入金額 | 奖金 | 是否中奖",
+    "today": [
+      "11月16日 | 1让胜5胜 | 10000 | 46200 | 朵朵体育"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "09f11e46a507e2ba7bb1ee80eca052ddabca2aa4f648dc09bcbda12b171d98a5",
+    "plans": [
+      {
+        "group": "朵朵体育",
+        "series": "足球合单",
+        "sport": "足球",
+        "raw": "001 让胜 + 005 胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 46200,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

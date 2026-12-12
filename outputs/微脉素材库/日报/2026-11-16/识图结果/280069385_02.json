@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280069385_02",
+    "group": "飞虎队",
+    "series": "3.0",
+    "path": "原图/2026-11-16/280069385_02.jpg",
+    "title": "牛头，飞跃，飞虎队，老彩民",
+    "post_id": "280069385",
+    "received": null,
+    "published": "2026-11-16 15:08",
+    "sha256": "2a8d0e82f48a8f1a4efe4fce1d03d1f61445adcb0993a24ef5a51802dad99bbf",
+    "duplicate_of": null,
+    "header": "飞虎队：0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "飞虎队",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "002 负 + 008 让胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280069385_02",
+      "images": [
+        "280069385_02"
+      ],
+      "received": null,
+      "published": "2026-11-16 15:08",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "飞虎队：0",
+    "today": [
+      "11月16日 | 002負.008让胜 | 1000 | 3000 | 飞虎队"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2a8d0e82f48a8f1a4efe4fce1d03d1f61445adcb0993a24ef5a51802dad99bbf",
+    "plans": [
+      {
+        "group": "飞虎队",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "002 负 + 008 让胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

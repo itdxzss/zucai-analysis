@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280152584_02",
+    "group": "倾沐",
+    "series": "半全场",
+    "path": "原图/2026-11-16/280152584_02.jpg",
+    "title": "倾沐",
+    "post_id": "280152584",
+    "received": null,
+    "published": "2026-11-16 18:32",
+    "sha256": "5363e8af1605ede3773f64c8962138332132cdf4678120d0d2033ef4ce471885",
+    "duplicate_of": null,
+    "header": "倾沭半金场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "倾沐",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "001 胜胜",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2500,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280152584_02",
+      "images": [
+        "280152584_02"
+      ],
+      "received": null,
+      "published": "2026-11-16 18:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "倾沭半金场",
+    "today": [
+      "11月16日 | 001胜胜 | 1000 | 2500 | 倾沐"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001胜胜",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2500.0,
+      "odds": null,
+      "printed": "倾沐",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "5363e8af1605ede3773f64c8962138332132cdf4678120d0d2033ef4ce471885",
+    "plans": [
+      {
+        "group": "倾沐",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "001 胜胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2500,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

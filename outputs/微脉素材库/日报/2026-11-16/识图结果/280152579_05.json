@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280152579_05",
+    "group": "廊坊李姑娘",
+    "series": "私房菜",
+    "path": "原图/2026-11-16/280152579_05.jpg",
+    "title": "红烧肉，牛总2，廊坊李姑娘",
+    "post_id": "280152579",
+    "received": null,
+    "published": "2026-11-16 18:32",
+    "sha256": "6a708365e76d1190ec6e5bdaa080db5020e0dc258aa5bdec15433387ab2d798a",
+    "duplicate_of": null,
+    "header": "欢迎关注与 询 | 郊坊事姑娘",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "廊坊李姑娘",
+      "series": "私房菜",
+      "sport": "足球",
+      "raw": "001 2、3球 + 003 让负",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3020,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280152579_05",
+      "images": [
+        "280152579_05"
+      ],
+      "received": null,
+      "published": "2026-11-16 18:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "欢迎关注与 询 | 郊坊事姑娘",
+    "today": [
+      "11.16日 | 1001场2.3球1003让负 | 1000 | 3020 | 李姑娘"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "1001场2.3球1003让负",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2.3球",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3020.0,
+      "odds": null,
+      "printed": "李姑娘",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "6a708365e76d1190ec6e5bdaa080db5020e0dc258aa5bdec15433387ab2d798a",
+    "plans": [
+      {
+        "group": "廊坊李姑娘",
+        "series": "私房菜",
+        "sport": "足球",
+        "raw": "001 2、3球 + 003 让负",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3020,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

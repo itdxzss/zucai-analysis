@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280068749_03",
+    "group": "阿里云",
+    "series": "3.0",
+    "path": "原图/2026-11-16/280068749_03.jpg",
+    "title": "威龙，阿里云",
+    "post_id": "280068749",
+    "received": null,
+    "published": "2026-11-16 14:33",
+    "sha256": "866cf42ff02a6473ccad446fb03fe69f3dc77c9e6f299380efad85e50486f876",
+    "duplicate_of": null,
+    "header": "阿里云",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "阿里云",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "003 平平/平胜 + 005 胜",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "平平/平胜",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2925,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280068749_03",
+      "images": [
+        "280068749_03"
+      ],
+      "received": null,
+      "published": "2026-11-16 14:33",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "阿里云",
+    "today": [
+      "11月16日 | 003平平/平胜--005胜 | 1000 | 2925 | 待中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003平平/平胜--005胜",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平平/平胜",
+          "odds": null
+        },
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2925.0,
+      "odds": null,
+      "printed": "待中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "866cf42ff02a6473ccad446fb03fe69f3dc77c9e6f299380efad85e50486f876",
+    "plans": [
+      {
+        "group": "阿里云",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "003 平平/平胜 + 005 胜",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2925,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280068487_02",
+    "group": "热浪",
+    "series": "篮球",
+    "path": "原图/2026-11-16/280068487_02.jpg",
+    "title": "热浪篮球",
+    "post_id": "280068487",
+    "received": null,
+    "published": "2026-11-16 14:16",
+    "sha256": "b0e2c094efa104f0bb24dc834c22d7016cff6a9be91784e13a7a030ac04069b9",
+    "duplicate_of": null,
+    "header": "热浪篮球 | 让分胜负",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "热浪篮球 | 让分胜负",
+    "today": [
+      "11月16日 | 301让胜（-10.5） 302让负（+5.5） | 5 | 1000 | 2805 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b0e2c094efa104f0bb24dc834c22d7016cff6a9be91784e13a7a030ac04069b9",
+    "plans": [],
+    "basketball": {
+      "group": "热浪",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "301 让胜-10.5 + 302 让负+5.5",
+      "legs": [
+        {
+          "number": "301",
+          "selection": "让胜-10.5"
+        },
+        {
+          "number": "302",
+          "selection": "让负+5.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2805,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "让分胜负"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "热浪",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "301 让胜-10.5 + 302 让负+5.5",
+    "legs": [
+      {
+        "number": "301",
+        "selection": "让胜-10.5",
+        "mid": 2042820,
+        "score": "115:105",
+        "checked_lines": [
+          -10.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "302",
+        "selection": "让负+5.5",
+        "mid": 2042821,
+        "score": "136:120",
+        "checked_lines": [
+          5.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2805,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "让分胜负",
+    "id": "basket-280068487_02",
+    "image_id": "280068487_02",
+    "images": [
+      "280068487_02"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-16",
+    "published": "2026-11-16 14:16",
+    "first_kickoff": "2026-11-17 08:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

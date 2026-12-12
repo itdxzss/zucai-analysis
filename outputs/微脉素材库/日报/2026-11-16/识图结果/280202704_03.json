@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280202704_03",
+    "group": "雷雷",
+    "series": "总进球",
+    "path": "原图/2026-11-16/280202704_03.jpg",
+    "title": "雷雷，朵朵体育",
+    "post_id": "280202704",
+    "received": null,
+    "published": "2026-11-16 17:51",
+    "sha256": "34a78accd60a6d0b1d7f5544e69e81709d6e8de5abbbff982b0ebd3ea481b4ae",
+    "duplicate_of": null,
+    "header": "雷雷",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "雷雷",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "003 1、3球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "1、3球",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1876,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280202704_03",
+      "images": [
+        "280202704_03"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:51",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "雷雷",
+    "today": [
+      "11月16日"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "34a78accd60a6d0b1d7f5544e69e81709d6e8de5abbbff982b0ebd3ea481b4ae",
+    "plans": [
+      {
+        "group": "雷雷",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "003 1、3球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "1、3球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1876,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "280155770_01",
+    "group": "富贵",
+    "series": "3.0",
+    "path": "原图/2026-11-16/280155770_01.jpg",
+    "title": "富贵",
+    "post_id": "280155770",
+    "received": null,
+    "published": "2026-11-16 19:58",
+    "sha256": "cec628c2baa50eea4d99fc6b0b3cd51a198bc559006e5368326639563719bb63",
+    "duplicate_of": null,
+    "header": "0.40 | LUUU | 00UU",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "富贵",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "007 平",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3480,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280155770_01",
+      "images": [
+        "280155770_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 19:58",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "0.40 | LUUU | 00UU",
+    "today": [
+      "11.16 | 007全场平 | 1000 | 3480 | 要中奖"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "cec628c2baa50eea4d99fc6b0b3cd51a198bc559006e5368326639563719bb63",
+    "plans": [
+      {
+        "group": "富贵",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "007 平",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3480,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

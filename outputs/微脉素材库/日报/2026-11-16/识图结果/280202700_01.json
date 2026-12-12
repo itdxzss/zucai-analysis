@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280202700_01",
+    "group": "队长",
+    "series": "半全场",
+    "path": "原图/2026-11-16/280202700_01.jpg",
+    "title": "队长",
+    "post_id": "280202700",
+    "received": null,
+    "published": "2026-11-16 17:51",
+    "sha256": "88af2d15fab87ff9f555809738bd7fa419ad29e041f9f02179ddf017bd85a475",
+    "duplicate_of": null,
+    "header": "队长足球方案",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "队长",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "002 胜胜/负负",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "胜胜/负负",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ],
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1800,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280202700_01",
+      "images": [
+        "280202700_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:51",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "队长足球方案",
+    "today": [
+      "11.16 | 1002胜胜、负负 | 1000 | 1800 | 队长"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "1002胜胜、负负",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ],
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜、负负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1800.0,
+      "odds": null,
+      "printed": "队长",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "88af2d15fab87ff9f555809738bd7fa419ad29e041f9f02179ddf017bd85a475",
+    "plans": [
+      {
+        "group": "队长",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "002 胜胜/负负",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜胜/负负",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ],
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1800,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

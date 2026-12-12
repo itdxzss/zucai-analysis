@@ -1,0 +1,136 @@
+{
+  "image": {
+    "id": "280071074_08",
+    "group": "聚宝盆",
+    "series": "350倍+",
+    "path": "原图/2026-11-16/280071074_08.jpg",
+    "title": "聚宝盆系列更新",
+    "post_id": "280071074",
+    "received": null,
+    "published": "2026-11-16 16:22",
+    "sha256": "7dd7471358f49a776f287f712077475b71b6f3367c63f0fa961ae6add4e441de",
+    "duplicate_of": null,
+    "header": "聚宝盆 | 聚宝盆",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "聚宝盆",
+      "series": "350倍+",
+      "sport": "足球",
+      "raw": "005 3:2 + 007 2:3",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "3:2",
+          "main": [
+            [
+              "CRS",
+              "3:2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "2:3",
+          "main": [
+            [
+              "CRS",
+              "2:3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 728000,
+      "odds": null,
+      "note": "表中按1000列示，票面10元，005比分3:2和007比分2:3一致。",
+      "printed": null,
+      "unclear": [],
+      "id": "280071074_08",
+      "images": [
+        "280071074_08",
+        "280071074_09"
+      ],
+      "received": null,
+      "published": "2026-11-16 16:22",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280071074_08",
+          "published": "2026-11-16 16:22",
+          "shown_stake": 1000,
+          "shown_amount": 728000,
+          "odds": null
+        },
+        {
+          "id": "280071074_09",
+          "published": "2026-11-16 16:22",
+          "shown_stake": 10,
+          "shown_amount": 7280,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "聚宝盆 | 聚宝盆",
+    "today": [
+      "2026.11.16 | 005比分3:2/007比分2:3 | 1000 | 728000 | 22:00截止"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7dd7471358f49a776f287f712077475b71b6f3367c63f0fa961ae6add4e441de",
+    "plans": [
+      {
+        "group": "聚宝盆",
+        "series": "350倍+",
+        "sport": "足球",
+        "raw": "005 3:2 + 007 2:3",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "3:2",
+            "main": [
+              [
+                "CRS",
+                "3:2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "2:3",
+            "main": [
+              [
+                "CRS",
+                "2:3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 728000,
+        "odds": null,
+        "note": "表中按1000列示，票面10元，005比分3:2和007比分2:3一致。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

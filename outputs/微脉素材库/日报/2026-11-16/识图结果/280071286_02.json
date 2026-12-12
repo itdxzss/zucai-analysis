@@ -1,0 +1,173 @@
+{
+  "image": {
+    "id": "280071286_02",
+    "group": "扫地僧",
+    "series": "足球",
+    "path": "原图/2026-11-16/280071286_02.jpg",
+    "title": "扫地僧，好运来",
+    "post_id": "280071286",
+    "received": null,
+    "published": "2026-11-16 16:30",
+    "sha256": "b5936585ac40b65a2eb576f528f67bc0c8d28c0395c1664e783433a62c6d3eb1",
+    "duplicate_of": null,
+    "header": "扫地僧 | 足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "扫地僧",
+      "series": "足球",
+      "sport": "足球",
+      "raw": "004 胜胜 + 007 让负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3495,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280071286_02",
+      "images": [
+        "280071286_02",
+        "280203863_01",
+        "280151114_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 16:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280071286_02",
+          "published": "2026-11-16 16:30",
+          "shown_stake": 1000,
+          "shown_amount": 3495,
+          "odds": null
+        },
+        {
+          "id": "280151114_01",
+          "published": "2026-11-16 17:30",
+          "shown_stake": 1000,
+          "shown_amount": 3495,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "扫地僧 | 足球",
+    "today": [
+      "11月16日 | 004胜胜007让负 | 1000 | 3495 | 收米"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004胜胜007让负",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3495.0,
+      "odds": null,
+      "printed": "收米",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "b5936585ac40b65a2eb576f528f67bc0c8d28c0395c1664e783433a62c6d3eb1",
+    "plans": [
+      {
+        "group": "扫地僧",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "004 胜胜 + 007 让负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3495,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

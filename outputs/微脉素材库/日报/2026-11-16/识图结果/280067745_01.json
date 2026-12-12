@@ -1,0 +1,48 @@
+{
+  "image": {
+    "id": "280067745_01",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-16/280067745_01.jpg",
+    "title": "篮球大数据",
+    "post_id": "280067745",
+    "received": null,
+    "published": "2026-11-16 12:30",
+    "sha256": "bd4fb148655c70a454b9b040b1fc95dacb5db865e601a93db3e1e92a51ae86ff",
+    "duplicate_of": null,
+    "header": "篮球内参",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "扫盘留档",
+  "vision": {
+    "header": "篮球内参",
+    "today": [
+      "11月16日 | 分析表"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "bd4fb148655c70a454b9b040b1fc95dacb5db865e601a93db3e1e92a51ae86ff",
+    "plans": [],
+    "sweep": {
+      "group": "篮球内参",
+      "sport": "篮球",
+      "items": {
+        "301": "胜/小",
+        "302": "负/小",
+        "303": "胜/大",
+        "304": "负/大",
+        "305": "负/大",
+        "306": "负/大",
+        "307": "胜/大",
+        "308": "胜/大"
+      },
+      "note": "逐场方向只作扫盘存档，不拆成独立方案。"
+    },
+    "prior_reason": "须核整页"
+  }
+}

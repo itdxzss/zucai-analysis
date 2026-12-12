@@ -1,0 +1,144 @@
+{
+  "image": {
+    "id": "280200539_02",
+    "group": "天赋吉运",
+    "series": "2.0",
+    "path": "原图/2026-11-16/280200539_02.png",
+    "title": "老湾吉运",
+    "post_id": "280200539",
+    "received": null,
+    "published": "2026-11-16 16:30",
+    "sha256": "abf4a17e30bf7cd4105df40f544f12b6fe5c03a336fa37efd006ef994726872d",
+    "duplicate_of": null,
+    "header": "giemed",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "天赋吉运",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "004 2、3球 + 008 胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2260,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280200539_02",
+      "images": [
+        "280200539_02",
+        "280200539_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 16:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280200539_02",
+          "published": "2026-11-16 16:30",
+          "shown_stake": 1000,
+          "shown_amount": 2260,
+          "odds": null
+        },
+        {
+          "id": "280200539_01",
+          "published": "2026-11-16 16:30",
+          "shown_stake": 200,
+          "shown_amount": 452.5,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "giemed",
+    "today": [
+      "11月16日 | 1004（2/3球）+1008胜 | 1000 | 2260 | 吉运来"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "abf4a17e30bf7cd4105df40f544f12b6fe5c03a336fa37efd006ef994726872d",
+    "plans": [
+      {
+        "group": "天赋吉运",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "004 2、3球 + 008 胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2260,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

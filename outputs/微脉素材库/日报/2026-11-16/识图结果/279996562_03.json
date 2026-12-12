@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "279996562_03",
+    "group": "木鱼石",
+    "series": "5.0",
+    "path": "原图/2026-11-16/279996562_03.jpg",
+    "title": "木鱼石，追梦",
+    "post_id": "279996562",
+    "received": null,
+    "published": "2026-11-16 13:04",
+    "sha256": "57eda4c71c6f6d4607b266129fb5d30ce32e5967d78f8a143830cdbc1a03a665",
+    "duplicate_of": null,
+    "header": "木鱼石 | 5.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "木鱼石",
+      "series": "5.0",
+      "sport": "足球",
+      "raw": "003 让负 + 004 让平",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5910,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279996562_03",
+      "images": [
+        "279996562_03"
+      ],
+      "received": null,
+      "published": "2026-11-16 13:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "木鱼石 | 5.0",
+    "today": [
+      "11.16 | 003让负 | 004让平 | 1000 | 5910"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003让负 | 004让平",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5910.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "57eda4c71c6f6d4607b266129fb5d30ce32e5967d78f8a143830cdbc1a03a665",
+    "plans": [
+      {
+        "group": "木鱼石",
+        "series": "5.0",
+        "sport": "足球",
+        "raw": "003 让负 + 004 让平",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5910,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

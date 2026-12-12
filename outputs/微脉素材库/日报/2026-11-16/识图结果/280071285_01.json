@@ -1,0 +1,46 @@
+{
+  "image": {
+    "id": "280071285_01",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-16/280071285_01.jpg",
+    "title": "蓝白扫盘",
+    "post_id": "280071285",
+    "received": null,
+    "published": "2026-11-16 16:30",
+    "sha256": "f7814db59504ce1ff35824c4b6b18dde05e699482f4662a37ade1dd77ea6d8ba",
+    "duplicate_of": null,
+    "header": "WIN DRAW | WIN",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "扫盘留档",
+  "vision": {
+    "header": "WIN DRAW | WIN",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f7814db59504ce1ff35824c4b6b18dde05e699482f4662a37ade1dd77ea6d8ba",
+    "plans": [],
+    "sweep": {
+      "group": "蓝白扫盘",
+      "sport": "足球",
+      "items": {
+        "001": "胜",
+        "002": "负",
+        "003": "胜",
+        "004": "胜",
+        "005": "胜",
+        "006": "平",
+        "007": "负",
+        "008": "胜"
+      },
+      "note": "逐场方向只作扫盘存档，不拆成独立方案。"
+    },
+    "prior_reason": "须核整页"
+  }
+}

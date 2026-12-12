@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280151124_05",
+    "group": "连润",
+    "series": "单双球",
+    "path": "原图/2026-11-16/280151124_05.jpg",
+    "title": "连润",
+    "post_id": "280151124",
+    "received": null,
+    "published": "2026-11-16 17:30",
+    "sha256": "49a974cab480095c70e9738cefee44855fd478e94f6e3c37e5defa6199132996",
+    "duplicate_of": null,
+    "header": "本调润单双球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "连润",
+      "series": "单双球",
+      "sport": "足球",
+      "raw": "001 0、2、4球",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "0、2、4球",
+          "main": [
+            [
+              "TTG",
+              "0"
+            ],
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 9000,
+      "shown_amount": null,
+      "odds": 1.714,
+      "note": "原图标1.714。",
+      "printed": null,
+      "unclear": [],
+      "id": "280151124_05",
+      "images": [
+        "280151124_05"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "本调润单双球",
+    "today": [
+      "11.16 | 001零二四球 | 平均优化 | 9000 | 1.714 | ？22 | ？22 | ？2 | ？"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "49a974cab480095c70e9738cefee44855fd478e94f6e3c37e5defa6199132996",
+    "plans": [
+      {
+        "group": "连润",
+        "series": "单双球",
+        "sport": "足球",
+        "raw": "001 0、2、4球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "0、2、4球",
+            "main": [
+              [
+                "TTG",
+                "0"
+              ],
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 9000,
+        "shown_amount": null,
+        "odds": 1.714,
+        "note": "原图标1.714。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

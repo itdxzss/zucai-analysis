@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280205177_02",
+    "group": "凌云体育",
+    "series": "二串一",
+    "path": "原图/2026-11-16/280205177_02.jpg",
+    "title": "凌云",
+    "post_id": "280205177",
+    "received": null,
+    "published": "2026-11-16 19:58",
+    "sha256": "25eeb8e21686ecc5fdfca28d0512038a5810f4be5ac8aa92c844abcaa73cc0f5",
+    "duplicate_of": null,
+    "header": "Lingyun",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "凌云体育",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "001 胜 + 005 胜",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2215,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280205177_02",
+      "images": [
+        "280205177_02"
+      ],
+      "received": null,
+      "published": "2026-11-16 19:58",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "Lingyun",
+    "today": [
+      "11.16 | 001胜/005胜 | 1000 | 2215 | 凌云"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001胜/005胜",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2215.0,
+      "odds": null,
+      "printed": "凌云",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "25eeb8e21686ecc5fdfca28d0512038a5810f4be5ac8aa92c844abcaa73cc0f5",
+    "plans": [
+      {
+        "group": "凌云体育",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "001 胜 + 005 胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2215,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "image": {
+    "id": "279998111_01",
+    "group": "糖果体育",
+    "series": "3.0",
+    "path": "原图/2026-11-16/279998111_01.jpg",
+    "title": "糖果",
+    "post_id": "279998111",
+    "received": null,
+    "published": "2026-11-16 14:16",
+    "sha256": "9b804f47d0d2a6480ae10eff888ec56eda14324909ebce92bc9386375acc673e",
+    "duplicate_of": null,
+    "header": "糖果体育3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "糖果体育",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "003 胜 + 008 让胜",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 3.63,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279998111_01",
+      "images": [
+        "279998111_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 14:16",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "糖果体育3.0",
+    "today": [
+      "11月16日 | 1003胜+1008让胜 | 3.63 | 吃糖"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "9b804f47d0d2a6480ae10eff888ec56eda14324909ebce92bc9386375acc673e",
+    "plans": [
+      {
+        "group": "糖果体育",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "003 胜 + 008 让胜",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 3.63,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

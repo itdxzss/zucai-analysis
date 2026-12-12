@@ -1,0 +1,73 @@
+{
+  "image": {
+    "id": "280149312_08",
+    "group": "大象",
+    "series": "10.0",
+    "path": "原图/2026-11-16/280149312_08.jpg",
+    "title": "大象🐘已更新。",
+    "post_id": "280149312",
+    "received": null,
+    "published": "2026-11-16 16:30",
+    "sha256": "3e42a1d58ce13c74714091af04974c562a80337d636ae9874981a4fa437a589a",
+    "duplicate_of": null,
+    "header": "金额：100元 | 结束金额：961元",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "金额：100元 | 结束金额：961元",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3e42a1d58ce13c74714091af04974c562a80337d636ae9874981a4fa437a589a",
+    "plans": [
+      {
+        "group": "大象",
+        "series": "10.0",
+        "sport": "足球",
+        "raw": "001 2球 + 003 2球",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 961,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "ticket_of": "280149312_07",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "280149312_07",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "280149312_07"
+}

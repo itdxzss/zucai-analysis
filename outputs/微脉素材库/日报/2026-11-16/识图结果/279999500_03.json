@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "279999500_03",
+    "group": "毒液",
+    "series": "总进球",
+    "path": "原图/2026-11-16/279999500_03.jpg",
+    "title": "毒液",
+    "post_id": "279999500",
+    "received": null,
+    "published": "2026-11-16 15:45",
+    "sha256": "8348fc1a24569878116c4c998f8ede7dac819f84c4b23e360a4c8efa93bf4838",
+    "duplicate_of": null,
+    "header": "毒液论球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "毒液",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "005 1、2球",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "1、2球",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2325,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279999500_03",
+      "images": [
+        "279999500_03"
+      ],
+      "received": null,
+      "published": "2026-11-16 15:45",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "毒液论球",
+    "today": [
+      "11月16日 | 005一二球 | 1000 | 2325 | 毒液"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "8348fc1a24569878116c4c998f8ede7dac819f84c4b23e360a4c8efa93bf4838",
+    "plans": [
+      {
+        "group": "毒液",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "005 1、2球",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "1、2球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2325,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

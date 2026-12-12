@@ -1,0 +1,123 @@
+{
+  "image": {
+    "id": "279998112_03",
+    "group": "人工智能",
+    "series": "比分攻防",
+    "path": "原图/2026-11-16/279998112_03.jpg",
+    "title": "皇冠，人工智能",
+    "post_id": "279998112",
+    "received": null,
+    "published": "2026-11-16 14:16",
+    "sha256": "6898e8594dc972408695bb20d6b7e0f251056acdb9b90643dae9c40b80000282",
+    "duplicate_of": null,
+    "header": "人 | 工智能",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "人工智能",
+      "series": "比分攻防",
+      "sport": "足球",
+      "raw": "001 1:1/2:0/2:1 防1:0",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "1:1/2:0/2:1 防1:0",
+          "main": [
+            [
+              "CRS",
+              "1:1"
+            ],
+            [
+              "CRS",
+              "2:0"
+            ],
+            [
+              "CRS",
+              "2:1"
+            ]
+          ],
+          "cover": [
+            [
+              "CRS",
+              "1:0"
+            ]
+          ],
+          "odds": null,
+          "cover_text": "1:0"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1800,
+      "odds": null,
+      "note": "比分主选1:1、2:0、2:1，防1:0。",
+      "printed": null,
+      "unclear": [],
+      "id": "279998112_03",
+      "images": [
+        "279998112_03"
+      ],
+      "received": null,
+      "published": "2026-11-16 14:16",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "人 | 工智能",
+    "today": [
+      "11月16日 | 001法罗群岛 | 1:12:0 2:1防1:0 | 1000 | 1800 | 要收"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "6898e8594dc972408695bb20d6b7e0f251056acdb9b90643dae9c40b80000282",
+    "plans": [
+      {
+        "group": "人工智能",
+        "series": "比分攻防",
+        "sport": "足球",
+        "raw": "001 1:1/2:0/2:1 防1:0",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "1:1/2:0/2:1 防1:0",
+            "main": [
+              [
+                "CRS",
+                "1:1"
+              ],
+              [
+                "CRS",
+                "2:0"
+              ],
+              [
+                "CRS",
+                "2:1"
+              ]
+            ],
+            "cover": [
+              [
+                "CRS",
+                "1:0"
+              ]
+            ],
+            "odds": null,
+            "cover_text": "1:0"
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1800,
+        "odds": null,
+        "note": "比分主选1:1、2:0、2:1，防1:0。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

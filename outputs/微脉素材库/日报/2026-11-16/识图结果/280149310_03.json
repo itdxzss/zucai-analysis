@@ -1,0 +1,136 @@
+{
+  "image": {
+    "id": "280149310_03",
+    "group": "智能团队",
+    "series": "10.0",
+    "path": "原图/2026-11-16/280149310_03.jpg",
+    "title": "智能团队，百亩良田",
+    "post_id": "280149310",
+    "received": null,
+    "published": "2026-11-16 16:30",
+    "sha256": "bc1bdba2cfe85ef64c581e0c7a297c675ed0d4df11f1afb7c4d06f55df504a51",
+    "duplicate_of": null,
+    "header": "智能 | 才 | ）队",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "智能团队",
+      "series": "10.0",
+      "sport": "足球",
+      "raw": "003 平 + 006 平",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 11600,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280149310_03",
+      "images": [
+        "280149310_03",
+        "280072643_03"
+      ],
+      "received": null,
+      "published": "2026-11-16 16:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280149310_03",
+          "published": "2026-11-16 16:30",
+          "shown_stake": 1000,
+          "shown_amount": 11600,
+          "odds": null
+        },
+        {
+          "id": "280072643_03",
+          "published": "2026-11-16 17:04",
+          "shown_stake": 1000,
+          "shown_amount": 11600,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "智能 | 才 | ）队",
+    "today": [
+      "11月16号 | 003平 006平 | 1000 | 11600 | 金马贺岁"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "bc1bdba2cfe85ef64c581e0c7a297c675ed0d4df11f1afb7c4d06f55df504a51",
+    "plans": [
+      {
+        "group": "智能团队",
+        "series": "10.0",
+        "sport": "足球",
+        "raw": "003 平 + 006 平",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 11600,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

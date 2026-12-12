@@ -1,0 +1,107 @@
+{
+  "image": {
+    "id": "280200552_02",
+    "group": "东升竞彩",
+    "series": "半全场2.0",
+    "path": "原图/2026-11-16/280200552_02.jpg",
+    "title": "东升",
+    "post_id": "280200552",
+    "received": null,
+    "published": "2026-11-16 16:30",
+    "sha256": "7c202fe0a264fc4d95e1aa1beb8a8455fb16bae1503dffb3b490c633c936ddbb",
+    "duplicate_of": null,
+    "header": "东升竞彩 合取2。",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "东升竞彩",
+      "series": "半全场2.0",
+      "sport": "足球",
+      "raw": "002 负负 防平负",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "负负 防平负",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "odds": null,
+          "cover_text": "平负"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1728,
+      "odds": null,
+      "note": "主负负，平负保本。",
+      "printed": null,
+      "unclear": [],
+      "id": "280200552_02",
+      "images": [
+        "280200552_02"
+      ],
+      "received": null,
+      "published": "2026-11-16 16:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "东升竞彩 合取2。",
+    "today": [
+      "11月16日 | 002平负（保本）/负负 | 1000 | 1728 | 祝中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7c202fe0a264fc4d95e1aa1beb8a8455fb16bae1503dffb3b490c633c936ddbb",
+    "plans": [
+      {
+        "group": "东升竞彩",
+        "series": "半全场2.0",
+        "sport": "足球",
+        "raw": "002 负负 防平负",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "负负 防平负",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "odds": null,
+            "cover_text": "平负"
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1728,
+        "odds": null,
+        "note": "主负负，平负保本。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

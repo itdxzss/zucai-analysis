@@ -1,0 +1,172 @@
+{
+  "image": {
+    "id": "280200539_06",
+    "group": "天赋吉运",
+    "series": "10.0",
+    "path": "原图/2026-11-16/280200539_06.png",
+    "title": "老湾吉运",
+    "post_id": "280200539",
+    "received": null,
+    "published": "2026-11-16 16:30",
+    "sha256": "97c0d4541ada460322fb288995c7518494ddc2de4637f48c845ced83b48397f4",
+    "duplicate_of": null,
+    "header": "Baketadl gamel",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "天赋吉运",
+      "series": "10.0",
+      "sport": "足球",
+      "raw": "001 平 + 006 平",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 12300,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280200539_06",
+      "images": [
+        "280200539_06",
+        "280200539_05"
+      ],
+      "received": null,
+      "published": "2026-11-16 16:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280200539_06",
+          "published": "2026-11-16 16:30",
+          "shown_stake": 1000,
+          "shown_amount": 12300,
+          "odds": null
+        },
+        {
+          "id": "280200539_05",
+          "published": "2026-11-16 16:30",
+          "shown_stake": 100,
+          "shown_amount": 1230,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "Baketadl gamel",
+    "today": [
+      "11月16日 | 1001平+1006平 | 1000 | 12300 | 吉运来"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "1001平+1006平",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 12300.0,
+      "odds": null,
+      "printed": "吉运来",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "97c0d4541ada460322fb288995c7518494ddc2de4637f48c845ced83b48397f4",
+    "plans": [
+      {
+        "group": "天赋吉运",
+        "series": "10.0",
+        "sport": "足球",
+        "raw": "001 平 + 006 平",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 12300,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

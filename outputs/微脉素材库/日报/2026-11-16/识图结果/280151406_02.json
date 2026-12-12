@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280151406_02",
+    "group": "抄底风暴",
+    "series": "高赔",
+    "path": "原图/2026-11-16/280151406_02.png",
+    "title": "抄底风暴",
+    "post_id": "280151406",
+    "received": null,
+    "published": "2026-11-16 17:38",
+    "sha256": "d9c182aeab033c3898c91d4b06a5845defd805ecbd5f38cc94b02ae19243c021",
+    "duplicate_of": null,
+    "header": "底",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "抄底风暴",
+      "series": "高赔",
+      "sport": "足球",
+      "raw": "003 平 + 006 平",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 10880,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280151406_02",
+      "images": [
+        "280151406_02"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:38",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "底",
+    "today": [
+      "11月16日 | 003平006平 | 57期 | 10880 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d9c182aeab033c3898c91d4b06a5845defd805ecbd5f38cc94b02ae19243c021",
+    "plans": [
+      {
+        "group": "抄底风暴",
+        "series": "高赔",
+        "sport": "足球",
+        "raw": "003 平 + 006 平",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 10880,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

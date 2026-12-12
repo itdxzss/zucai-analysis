@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280155767_01",
+    "group": "女主角",
+    "series": "3.0",
+    "path": "原图/2026-11-16/280155767_01.jpg",
+    "title": "女主角，老凤祥",
+    "post_id": "280155767",
+    "received": null,
+    "published": "2026-11-16 19:58",
+    "sha256": "594e3dacc9fd6f376ff1d756d1c05586c7f60171908397c359c9c8cca00c81b3",
+    "duplicate_of": null,
+    "header": "8.10. | 002双平003胜 | 1000 | 3160 | 5",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "女主角",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "003 让负 + 005 双平",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3800,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280155767_01",
+      "images": [
+        "280155767_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 19:58",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "8.10. | 002双平003胜 | 1000 | 3160 | 5",
+    "today": [
+      "11.16 | 003让负005双平 | 1000 | 3800 | 女主角"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003让负005双平",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3800.0,
+      "odds": null,
+      "printed": "女主角",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "594e3dacc9fd6f376ff1d756d1c05586c7f60171908397c359c9c8cca00c81b3",
+    "plans": [
+      {
+        "group": "女主角",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "003 让负 + 005 双平",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3800,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

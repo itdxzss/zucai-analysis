@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "280201987_01",
+    "group": "神之一手",
+    "series": "高赔",
+    "path": "原图/2026-11-16/280201987_01.jpg",
+    "title": "神之一手",
+    "post_id": "280201987",
+    "received": null,
+    "published": "2026-11-16 17:30",
+    "sha256": "5ebac6c7488967519d94fb2f3e49e0633472ec54ecc044318d214c98bc88fa79",
+    "duplicate_of": null,
+    "header": "5月13日 | 001让¥002￥ | 1000 | 10400 | 中奖",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "神之一手",
+      "series": "高赔",
+      "sport": "足球",
+      "raw": "006 7+球",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "7+球",
+          "main": [
+            [
+              "TTG",
+              "7+"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 8400,
+      "odds": null,
+      "note": "006七球及以上。",
+      "printed": null,
+      "unclear": [],
+      "id": "280201987_01",
+      "images": [
+        "280201987_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "5月13日 | 001让¥002￥ | 1000 | 10400 | 中奖",
+    "today": [
+      "11月16日 | 006进球7+ | 1000 | 8400"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "5ebac6c7488967519d94fb2f3e49e0633472ec54ecc044318d214c98bc88fa79",
+    "plans": [
+      {
+        "group": "神之一手",
+        "series": "高赔",
+        "sport": "足球",
+        "raw": "006 7+球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "7+球",
+            "main": [
+              [
+                "TTG",
+                "7+"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 8400,
+        "odds": null,
+        "note": "006七球及以上。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

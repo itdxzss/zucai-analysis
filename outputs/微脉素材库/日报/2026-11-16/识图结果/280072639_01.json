@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280072639_01",
+    "group": "吉利足球",
+    "series": "3.0",
+    "path": "原图/2026-11-16/280072639_01.jpg",
+    "title": "吉利，红中联盟，智慧",
+    "post_id": "280072639",
+    "received": null,
+    "published": "2026-11-16 17:04",
+    "sha256": "454f0273be03406574b55292fdcc9686b2eb3594bd9ea54be671547925b38a42",
+    "duplicate_of": null,
+    "header": "吉利足球3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "吉利足球",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "004 让胜 + 008 3、4球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 2960,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280072639_01",
+      "images": [
+        "280072639_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "吉利足球3.0",
+    "today": [
+      "11月16日 | 004让胜008 3.4球 | 2960"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "454f0273be03406574b55292fdcc9686b2eb3594bd9ea54be671547925b38a42",
+    "plans": [
+      {
+        "group": "吉利足球",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "004 让胜 + 008 3、4球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 2960,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

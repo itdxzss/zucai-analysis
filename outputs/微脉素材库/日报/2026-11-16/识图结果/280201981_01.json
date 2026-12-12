@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280201981_01",
+    "group": "小闫甄选",
+    "series": "足球5.0",
+    "path": "原图/2026-11-16/280201981_01.jpg",
+    "title": "小闫甄选",
+    "post_id": "280201981",
+    "received": null,
+    "published": "2026-11-16 17:30",
+    "sha256": "d82302b196c6d63c976be507e3909ab3f121a8c10f85f9b178aeada97a5f2b1f",
+    "duplicate_of": null,
+    "header": "定球5.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小闫甄选",
+      "series": "足球5.0",
+      "sport": "足球",
+      "raw": "002 2、3球 + 003 平",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5100,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280201981_01",
+      "images": [
+        "280201981_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "定球5.0",
+    "today": [
+      "11.16 | 1002二三球1003平 | 1000 | 5100 | 小闫"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d82302b196c6d63c976be507e3909ab3f121a8c10f85f9b178aeada97a5f2b1f",
+    "plans": [
+      {
+        "group": "小闫甄选",
+        "series": "足球5.0",
+        "sport": "足球",
+        "raw": "002 2、3球 + 003 平",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5100,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

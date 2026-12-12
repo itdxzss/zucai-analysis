@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280073611_04",
+    "group": "金蝉",
+    "series": "单关",
+    "path": "原图/2026-11-16/280073611_04.jpg",
+    "title": "金蝉",
+    "post_id": "280073611",
+    "received": null,
+    "published": "2026-11-16 17:30",
+    "sha256": "20eff9971385a51b4a072719496fe40f0fe2c34244006999cee34248ed91f35a",
+    "duplicate_of": null,
+    "header": "金蝉 | 单*",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "金蝉",
+      "series": "单关",
+      "sport": "足球",
+      "raw": "001 平平",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "平平",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4700,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280073611_04",
+      "images": [
+        "280073611_04"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "金蝉 | 单*",
+    "today": [
+      "11月16日 | 001平平 | 1000 | 4700 | 金蝉"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001平平",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4700.0,
+      "odds": null,
+      "printed": "金蝉",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "20eff9971385a51b4a072719496fe40f0fe2c34244006999cee34248ed91f35a",
+    "plans": [
+      {
+        "group": "金蝉",
+        "series": "单关",
+        "sport": "足球",
+        "raw": "001 平平",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "平平",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4700,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

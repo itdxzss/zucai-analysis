@@ -1,0 +1,48 @@
+{
+  "image": {
+    "id": "279995985_03",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-16/279995985_03.jpg",
+    "title": "足球大数据",
+    "post_id": "279995985",
+    "received": null,
+    "published": "2026-11-16 12:30",
+    "sha256": "eca5f8e09ba05a0a7e0f66d4276d138168eb8ca93b780d9bcc8a71c1b46e8939",
+    "duplicate_of": null,
+    "header": "足球内参",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "扫盘留档",
+  "vision": {
+    "header": "足球内参",
+    "today": [
+      "11月16日 | 分析表"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "eca5f8e09ba05a0a7e0f66d4276d138168eb8ca93b780d9bcc8a71c1b46e8939",
+    "plans": [],
+    "sweep": {
+      "group": "足球内参",
+      "sport": "足球",
+      "items": {
+        "001": "胜/平",
+        "002": "胜/平",
+        "003": "胜/平",
+        "004": "胜",
+        "005": "胜/平",
+        "006": "胜/平",
+        "007": "负",
+        "008": "胜/平"
+      },
+      "note": "逐场方向只作扫盘存档，不拆成独立方案。"
+    },
+    "prior_reason": "须核整页"
+  }
+}

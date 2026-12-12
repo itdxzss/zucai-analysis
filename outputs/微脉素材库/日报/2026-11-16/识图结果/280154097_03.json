@@ -1,0 +1,109 @@
+{
+  "image": {
+    "id": "280154097_03",
+    "group": "十三朝",
+    "series": "总进球2.0+",
+    "path": "原图/2026-11-16/280154097_03.jpg",
+    "title": "十三朝，大四喜",
+    "post_id": "280154097",
+    "received": null,
+    "published": "2026-11-16 19:10",
+    "sha256": "89a0b06ebcfaaa806725ea3ef46617fa527df5c49132d4f3a74984b7b63908a5",
+    "duplicate_of": null,
+    "header": "十三朝",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "十三朝",
+      "series": "总进球2.0+",
+      "sport": "足球",
+      "raw": "008 1、2球",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "1、2球",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 2.5,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280154097_03",
+      "images": [
+        "280154097_03"
+      ],
+      "received": null,
+      "published": "2026-11-16 19:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "十三朝",
+    "today": [
+      "11月16日 | 008希腊总进球12 | 2.50 | 加油"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "89a0b06ebcfaaa806725ea3ef46617fa527df5c49132d4f3a74984b7b63908a5",
+    "plans": [
+      {
+        "group": "十三朝",
+        "series": "总进球2.0+",
+        "sport": "足球",
+        "raw": "008 1、2球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "1、2球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 2.5,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

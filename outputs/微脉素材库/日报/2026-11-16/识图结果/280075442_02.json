@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280075442_02",
+    "group": "胖哥竞彩",
+    "series": "5.0中赔",
+    "path": "原图/2026-11-16/280075442_02.jpg",
+    "title": "胖哥，禧悦",
+    "post_id": "280075442",
+    "received": null,
+    "published": "2026-11-16 18:32",
+    "sha256": "1d14a654c366f06cbb3180af7582bf2729a6b6a09ca9ca904140b5f442927f2a",
+    "duplicate_of": null,
+    "header": "胖哥竞彩5.0中赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "胖哥竞彩",
+      "series": "5.0中赔",
+      "sport": "足球",
+      "raw": "003 让负 + 006 让平",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5915,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280075442_02",
+      "images": [
+        "280075442_02"
+      ],
+      "received": null,
+      "published": "2026-11-16 18:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "胖哥竞彩5.0中赔",
+    "today": [
+      "11月16日 | 003让负 | 006让平 | 11.83 | 1000 | 5915 | 20"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "1d14a654c366f06cbb3180af7582bf2729a6b6a09ca9ca904140b5f442927f2a",
+    "plans": [
+      {
+        "group": "胖哥竞彩",
+        "series": "5.0中赔",
+        "sport": "足球",
+        "raw": "003 让负 + 006 让平",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5915,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

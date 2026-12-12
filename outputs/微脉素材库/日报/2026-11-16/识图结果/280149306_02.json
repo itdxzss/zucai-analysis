@@ -1,0 +1,136 @@
+{
+  "image": {
+    "id": "280149306_02",
+    "group": "智慧",
+    "series": "半全场",
+    "path": "原图/2026-11-16/280149306_02.jpg",
+    "title": "智慧",
+    "post_id": "280149306",
+    "received": null,
+    "published": "2026-11-16 16:30",
+    "sha256": "5478520ab46712547f2b8eeac9af225a43ef51838c31a314d4f94f72c3ff7d96",
+    "duplicate_of": null,
+    "header": "智慧",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "智慧",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "005 胜胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2100,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280149306_02",
+      "images": [
+        "280149306_02",
+        "280072639_06"
+      ],
+      "received": null,
+      "published": "2026-11-16 16:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280149306_02",
+          "published": "2026-11-16 16:30",
+          "shown_stake": 1000,
+          "shown_amount": 2100,
+          "odds": null
+        },
+        {
+          "id": "280072639_06",
+          "published": "2026-11-16 17:04",
+          "shown_stake": 1000,
+          "shown_amount": 2100,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "智慧",
+    "today": [
+      "11.16 | 005 胜胜 | 1000 | 2100 | 智慧"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005胜胜",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2100.0,
+      "odds": null,
+      "printed": "智慧",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "5478520ab46712547f2b8eeac9af225a43ef51838c31a314d4f94f72c3ff7d96",
+    "plans": [
+      {
+        "group": "智慧",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "005 胜胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2100,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

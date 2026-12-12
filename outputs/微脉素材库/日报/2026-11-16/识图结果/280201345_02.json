@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "280201345_02",
+    "group": "福地",
+    "series": "单选3.0",
+    "path": "原图/2026-11-16/280201345_02.jpg",
+    "title": "福地",
+    "post_id": "280201345",
+    "received": null,
+    "published": "2026-11-16 17:04",
+    "sha256": "b126fc05eb3387e7e7f6ea8db36f342d21cb42664a22bef12e0f069fcb63eba8",
+    "duplicate_of": null,
+    "header": "福地单选3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "福地",
+      "series": "单选3.0",
+      "sport": "足球",
+      "raw": "005 2球",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3250,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280201345_02",
+      "images": [
+        "280201345_02"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "福地单选3.0",
+    "today": [
+      "11月16日 | 005瑞士TS苏格兰 | 2球 | 1000 | 3250"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b126fc05eb3387e7e7f6ea8db36f342d21cb42664a22bef12e0f069fcb63eba8",
+    "plans": [
+      {
+        "group": "福地",
+        "series": "单选3.0",
+        "sport": "足球",
+        "raw": "005 2球",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3250,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

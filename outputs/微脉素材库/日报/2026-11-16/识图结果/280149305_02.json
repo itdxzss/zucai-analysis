@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280149305_02",
+    "group": "先知",
+    "series": "二串3.0",
+    "path": "原图/2026-11-16/280149305_02.jpg",
+    "title": "先知",
+    "post_id": "280149305",
+    "received": null,
+    "published": "2026-11-16 16:30",
+    "sha256": "cbd97b5aa2999a81e63fefecbf0494cc6530dd34f9e3957788e4fbcb187b49fc",
+    "duplicate_of": null,
+    "header": "日期、 | 二串3.0推荐 | 投入， | 可中- | 中/- | 备注",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "先知",
+      "series": "二串3.0",
+      "sport": "足球",
+      "raw": "001 胜 + 006 双平",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2910,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280149305_02",
+      "images": [
+        "280149305_02"
+      ],
+      "received": null,
+      "published": "2026-11-16 16:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "日期、 | 二串3.0推荐 | 投入， | 可中- | 中/- | 备注",
+    "today": [
+      "11月16日 | 001胜+006双平 | 1000 | 2910 | 先知 | 平均优化"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001胜+006双平",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2910.0,
+      "odds": null,
+      "printed": "先知平均优化",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "cbd97b5aa2999a81e63fefecbf0494cc6530dd34f9e3957788e4fbcb187b49fc",
+    "plans": [
+      {
+        "group": "先知",
+        "series": "二串3.0",
+        "sport": "足球",
+        "raw": "001 胜 + 006 双平",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2910,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

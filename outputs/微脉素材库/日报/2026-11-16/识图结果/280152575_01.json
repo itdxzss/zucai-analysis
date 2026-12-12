@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280152575_01",
+    "group": "大柒",
+    "series": "混合二串一",
+    "path": "原图/2026-11-16/280152575_01.jpg",
+    "title": "大柒",
+    "post_id": "280152575",
+    "received": null,
+    "published": "2026-11-16 18:32",
+    "sha256": "b27cc5868e11d5731fe40826b77d9f90919c034cabc7b3692b7cac2bf592bf8a",
+    "duplicate_of": null,
+    "header": "大森足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大柒",
+      "series": "混合二串一",
+      "sport": "足球",
+      "raw": "004 胜胜 + 007 负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1965,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280152575_01",
+      "images": [
+        "280152575_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 18:32",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大森足球",
+    "today": [
+      "11月16日 | 004胜胜 007负 | 1000 | 1965 | 大柒"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004胜胜007负",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1965.0,
+      "odds": null,
+      "printed": "大柒",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "b27cc5868e11d5731fe40826b77d9f90919c034cabc7b3692b7cac2bf592bf8a",
+    "plans": [
+      {
+        "group": "大柒",
+        "series": "混合二串一",
+        "sport": "足球",
+        "raw": "004 胜胜 + 007 负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1965,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

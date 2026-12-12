@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280151124_03",
+    "group": "连润",
+    "series": "进球数",
+    "path": "原图/2026-11-16/280151124_03.jpg",
+    "title": "连润",
+    "post_id": "280151124",
+    "received": null,
+    "published": "2026-11-16 17:30",
+    "sha256": "fa51de83049f7d69a75ceb8b2c432c6763943b85b8ae3d7368acea655d02cfa4",
+    "duplicate_of": null,
+    "header": "逐润足球进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "连润",
+      "series": "进球数",
+      "sport": "足球",
+      "raw": "002 1、3球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "1、3球",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2022,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280151124_03",
+      "images": [
+        "280151124_03"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "逐润足球进球",
+    "today": [
+      "11.16 | 002一三球 | 平均优化 | 1000 | 2022 | ？"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "fa51de83049f7d69a75ceb8b2c432c6763943b85b8ae3d7368acea655d02cfa4",
+    "plans": [
+      {
+        "group": "连润",
+        "series": "进球数",
+        "sport": "足球",
+        "raw": "002 1、3球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "1、3球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2022,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280204524_03",
+    "group": "和信",
+    "series": "抄底3.0",
+    "path": "原图/2026-11-16/280204524_03.jpg",
+    "title": "和信",
+    "post_id": "280204524",
+    "received": null,
+    "published": "2026-11-16 19:10",
+    "sha256": "7cbabae799e01b36af40daa5f2d418483e6289c582b8802fdc8dccc41660f90c",
+    "duplicate_of": null,
+    "header": "和信抄底（3.0） | 8信",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "和信",
+      "series": "抄底3.0",
+      "sport": "足球",
+      "raw": "003 胜 + 006 双平",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3386,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280204524_03",
+      "images": [
+        "280204524_03"
+      ],
+      "received": null,
+      "published": "2026-11-16 19:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "和信抄底（3.0） | 8信",
+    "today": [
+      "11月16日 | 003胜006双平 | 1000 | 3386 | 原单第31期 | 祝红"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003胜006双平",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3386.0,
+      "odds": null,
+      "printed": "原单第31期祝红",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "7cbabae799e01b36af40daa5f2d418483e6289c582b8802fdc8dccc41660f90c",
+    "plans": [
+      {
+        "group": "和信",
+        "series": "抄底3.0",
+        "sport": "足球",
+        "raw": "003 胜 + 006 双平",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3386,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280201987_02",
+    "group": "神之一手",
+    "series": "中赔",
+    "path": "原图/2026-11-16/280201987_02.jpg",
+    "title": "神之一手",
+    "post_id": "280201987",
+    "received": null,
+    "published": "2026-11-16 17:30",
+    "sha256": "c23a6fcefdcb4258a4b6104742cf1d126bcfe0a2e5001bc81fee94a212dd651e",
+    "duplicate_of": null,
+    "header": "WULAIWULLLN | LUUU | 0100 | 中大",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "神之一手",
+      "series": "中赔",
+      "sport": "足球",
+      "raw": "006 6、7+球",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "6、7+球",
+          "main": [
+            [
+              "TTG",
+              "6"
+            ],
+            [
+              "TTG",
+              "7+"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4200,
+      "odds": null,
+      "note": "006六球或七球及以上。",
+      "printed": null,
+      "unclear": [],
+      "id": "280201987_02",
+      "images": [
+        "280201987_02"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "WULAIWULLLN | LUUU | 0100 | 中大",
+    "today": [
+      "11月16日 | 006进球6/7+ | 1000 | 4200"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c23a6fcefdcb4258a4b6104742cf1d126bcfe0a2e5001bc81fee94a212dd651e",
+    "plans": [
+      {
+        "group": "神之一手",
+        "series": "中赔",
+        "sport": "足球",
+        "raw": "006 6、7+球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "6、7+球",
+            "main": [
+              [
+                "TTG",
+                "6"
+              ],
+              [
+                "TTG",
+                "7+"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4200,
+        "odds": null,
+        "note": "006六球或七球及以上。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

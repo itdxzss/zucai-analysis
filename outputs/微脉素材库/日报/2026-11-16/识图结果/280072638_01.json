@@ -1,0 +1,105 @@
+{
+  "image": {
+    "id": "280072638_01",
+    "group": "拾利",
+    "series": "半全场",
+    "path": "原图/2026-11-16/280072638_01.jpg",
+    "title": "拾利以此为准",
+    "post_id": "280072638",
+    "received": null,
+    "published": "2026-11-16 17:04",
+    "sha256": "0eefbc81a0831753624e339157c3c4f73f065f8a21892fdf637f8e37081ed857",
+    "duplicate_of": null,
+    "header": "抢利半场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "拾利",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "006 平平/平胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "平平/平胜",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2900,
+      "odds": null,
+      "note": "同分钟后帖明示以此为准，007改006。",
+      "printed": null,
+      "unclear": [],
+      "id": "280072638_01",
+      "images": [
+        "280072638_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:04",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "replaces": "280072637_02"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "抢利半场",
+    "today": [
+      "11月16 | 006平平 平胜 | 1000 | 2900 | 拾利"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0eefbc81a0831753624e339157c3c4f73f065f8a21892fdf637f8e37081ed857",
+    "plans": [
+      {
+        "group": "拾利",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "006 平平/平胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2900,
+        "odds": null,
+        "note": "同分钟后帖明示以此为准，007改006。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "replaces": "280072637_02",
+    "prior_reason": "逐图核对"
+  }
+}

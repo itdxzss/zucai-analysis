@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "280072237_04",
+    "group": "木易",
+    "series": "单吊比分",
+    "path": "原图/2026-11-16/280072237_04.jpg",
+    "title": "木易",
+    "post_id": "280072237",
+    "received": null,
+    "published": "2026-11-16 16:55",
+    "sha256": "e2ee2043e7e5d75dd1f9a4d38c591a7656d8809569c461df401670bbc2e6149d",
+    "duplicate_of": null,
+    "header": "木易单吊",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "木易",
+      "series": "单吊比分",
+      "sport": "足球",
+      "raw": "003 1:1",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "1:1",
+          "main": [
+            [
+              "CRS",
+              "1:1"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 6300,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280072237_04",
+      "images": [
+        "280072237_04"
+      ],
+      "received": null,
+      "published": "2026-11-16 16:55",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "木易单吊",
+    "today": [
+      "11月16日 | 003爱沙尼亚 | 1； | 1 | 1000 | 6300 | 收米"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e2ee2043e7e5d75dd1f9a4d38c591a7656d8809569c461df401670bbc2e6149d",
+    "plans": [
+      {
+        "group": "木易",
+        "series": "单吊比分",
+        "sport": "足球",
+        "raw": "003 1:1",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "1:1",
+            "main": [
+              [
+                "CRS",
+                "1:1"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 6300,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

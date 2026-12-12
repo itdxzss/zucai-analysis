@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280073621_09",
+    "group": "大白鲨",
+    "series": "金龙鱼",
+    "path": "原图/2026-11-16/280073621_09.jpg",
+    "title": "大白鲨，蓝天",
+    "post_id": "280073621",
+    "received": null,
+    "published": "2026-11-16 17:30",
+    "sha256": "d8310f4d7c9c608700669df8ab4e7e4a433d6fe93b20bdacc66ca5c4f682779f",
+    "duplicate_of": null,
+    "header": "大白鲨",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大白鲨",
+      "series": "金龙鱼",
+      "sport": "足球",
+      "raw": "004 让胜 + 007 让平",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 4440,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280073621_09",
+      "images": [
+        "280073621_09"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大白鲨",
+    "today": [
+      "11.16 | 004让胜 | 007让平 | 4440 | 直打 | 祝红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d8310f4d7c9c608700669df8ab4e7e4a433d6fe93b20bdacc66ca5c4f682779f",
+    "plans": [
+      {
+        "group": "大白鲨",
+        "series": "金龙鱼",
+        "sport": "足球",
+        "raw": "004 让胜 + 007 让平",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 4440,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

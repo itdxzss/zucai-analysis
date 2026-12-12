@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "279999497_01",
+    "group": "武神",
+    "series": "进球",
+    "path": "原图/2026-11-16/279999497_01.jpg",
+    "title": "武神",
+    "post_id": "279999497",
+    "received": null,
+    "published": "2026-11-16 15:45",
+    "sha256": "239d85b63614bcb9f8b67c2e7848cff68d562daacc0ca6be5d1220e1543f796d",
+    "duplicate_of": null,
+    "header": "武神进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "武神",
+      "series": "进球",
+      "sport": "足球",
+      "raw": "005 2、3、4球",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "2、3、4球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1360,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "279999497_01",
+      "images": [
+        "279999497_01"
+      ],
+      "received": null,
+      "published": "2026-11-16 15:45",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "武神进球",
+    "today": [
+      "11月16月 | 005 | 2/3/4球 | 1000 | 1360 | 怼红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "239d85b63614bcb9f8b67c2e7848cff68d562daacc0ca6be5d1220e1543f796d",
+    "plans": [
+      {
+        "group": "武神",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "005 2、3、4球",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "2、3、4球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1360,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

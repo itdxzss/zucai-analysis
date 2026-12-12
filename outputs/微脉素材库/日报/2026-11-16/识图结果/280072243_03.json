@@ -1,0 +1,73 @@
+{
+  "image": {
+    "id": "280072243_03",
+    "group": "任性小小余",
+    "series": "低赔",
+    "path": "原图/2026-11-16/280072243_03.jpg",
+    "title": "任性小小余",
+    "post_id": "280072243",
+    "received": null,
+    "published": "2026-11-16 16:55",
+    "sha256": "234fb109e36321e83f86c4b93cf803767f2f9285fba4834727fdcf726e9e1abf",
+    "duplicate_of": null,
+    "header": "体彩 是乐",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "体彩 是乐",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "234fb109e36321e83f86c4b93cf803767f2f9285fba4834727fdcf726e9e1abf",
+    "plans": [
+      {
+        "group": "任性小小余",
+        "series": "低赔",
+        "sport": "足球",
+        "raw": "001 胜 + 007 负",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 211.5,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "ticket_of": "280072243_09",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "280072243_09",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "280072243_09"
+}

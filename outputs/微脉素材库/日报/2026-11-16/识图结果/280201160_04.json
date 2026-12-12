@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280201160_04",
+    "group": "红中",
+    "series": "半全场",
+    "path": "原图/2026-11-16/280201160_04.jpg",
+    "title": "云计算，红中",
+    "post_id": "280201160",
+    "received": null,
+    "published": "2026-11-16 16:55",
+    "sha256": "3fbdc4e2d787318b60158b141503e29cc465339a6f3a0163adac81ba555a2790",
+    "duplicate_of": null,
+    "header": "9月20日 | 009胜胜/负负 | 1000 | 1900.00 | 4",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红中",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "008 胜胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280201160_04",
+      "images": [
+        "280201160_04"
+      ],
+      "received": null,
+      "published": "2026-11-16 16:55",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "9月20日 | 009胜胜/负负 | 1000 | 1900.00 | 4",
+    "today": [
+      "11月16日 | 008胜胜 | 1000 | 2000.00"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "008胜胜",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "3fbdc4e2d787318b60158b141503e29cc465339a6f3a0163adac81ba555a2790",
+    "plans": [
+      {
+        "group": "红中",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "008 胜胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

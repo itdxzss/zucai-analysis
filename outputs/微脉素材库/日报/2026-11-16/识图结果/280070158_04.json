@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280070158_04",
+    "group": "彤宝",
+    "series": "2.0专属",
+    "path": "原图/2026-11-16/280070158_04.jpg",
+    "title": "彤宝，星巴克",
+    "post_id": "280070158",
+    "received": null,
+    "published": "2026-11-16 15:45",
+    "sha256": "9abd1d059386ad9cf0db54998878d48e0c071888ed7b4085c10826c536a752b8",
+    "duplicate_of": null,
+    "header": "彤宝2.0专属",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "彤宝",
+      "series": "2.0专属",
+      "sport": "足球",
+      "raw": "002 负 + 005 胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2290,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280070158_04",
+      "images": [
+        "280070158_04"
+      ],
+      "received": null,
+      "published": "2026-11-16 15:45",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "彤宝2.0专属",
+    "today": [
+      "11月16日 | 002负/005胜 | 1000 | 2290 | 彤宝"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002负/005胜",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2290.0,
+      "odds": null,
+      "printed": "彤宝",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "9abd1d059386ad9cf0db54998878d48e0c071888ed7b4085c10826c536a752b8",
+    "plans": [
+      {
+        "group": "彤宝",
+        "series": "2.0专属",
+        "sport": "足球",
+        "raw": "002 负 + 005 胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2290,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280077704_02",
+    "group": "巴萨俱乐部团队",
+    "series": "3.5",
+    "path": "原图/2026-11-16/280077704_02.jpg",
+    "title": "巴萨",
+    "post_id": "280077704",
+    "received": null,
+    "published": "2026-11-16 20:54",
+    "sha256": "7f7526a3291309921cbf86a645a3390758899fad3b6fe8432073121b9d66f5bc",
+    "duplicate_of": null,
+    "header": "巴萨具乐部团队 3.5",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "巴萨俱乐部团队",
+      "series": "3.5",
+      "sport": "足球",
+      "raw": "008 胜胜 + 005 胜胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 3780,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280077704_02",
+      "images": [
+        "280077704_02"
+      ],
+      "received": null,
+      "published": "2026-11-16 20:54",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "巴萨具乐部团队 3.5",
+    "today": [
+      "2026/11/16 | 008胜胜 | 005胜胜 | 3780元 | 巴萨具乐部"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "7f7526a3291309921cbf86a645a3390758899fad3b6fe8432073121b9d66f5bc",
+    "plans": [
+      {
+        "group": "巴萨俱乐部团队",
+        "series": "3.5",
+        "sport": "足球",
+        "raw": "008 胜胜 + 005 胜胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 3780,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280202717_03",
+    "group": "聚焦.足球",
+    "series": "4倍",
+    "path": "原图/2026-11-16/280202717_03.jpg",
+    "title": "聚焦",
+    "post_id": "280202717",
+    "received": null,
+    "published": "2026-11-16 17:51",
+    "sha256": "6df19c06998d0e2f9def43450169478636a6d302eca256bdbb0f740e602e4b50",
+    "duplicate_of": null,
+    "header": "聚焦.足球 | 聚焦",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "聚焦.足球",
+      "series": "4倍",
+      "sport": "足球",
+      "raw": "005 让负 + 006 胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3955,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280202717_03",
+      "images": [
+        "280202717_03"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:51",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "聚焦.足球 | 聚焦",
+    "today": [
+      "11月16日 | 1005让负1006胜 | 1000 | 3955 | 聚焦.足球"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "1005让负1006胜",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3955.0,
+      "odds": null,
+      "printed": "聚焦.足球",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "6df19c06998d0e2f9def43450169478636a6d302eca256bdbb0f740e602e4b50",
+    "plans": [
+      {
+        "group": "聚焦.足球",
+        "series": "4倍",
+        "sport": "足球",
+        "raw": "005 让负 + 006 胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3955,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

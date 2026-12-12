@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280070163_03",
+    "group": "专业抄底",
+    "series": "3.0",
+    "path": "原图/2026-11-16/280070163_03.jpg",
+    "title": "专业抄底",
+    "post_id": "280070163",
+    "received": null,
+    "published": "2026-11-16 15:45",
+    "sha256": "06f655bc9a429034c0c770587403f85ba5e270681e3f8edffae698747dc39c9e",
+    "duplicate_of": null,
+    "header": "专业抄底 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "专业抄底",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "002 负 + 003 胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2955,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280070163_03",
+      "images": [
+        "280070163_03"
+      ],
+      "received": null,
+      "published": "2026-11-16 15:45",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "专业抄底 3.0",
+    "today": [
+      "11月16号 | 002负 | 003胜 | 1000 | 2955 | 抄底 | 第10期"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "06f655bc9a429034c0c770587403f85ba5e270681e3f8edffae698747dc39c9e",
+    "plans": [
+      {
+        "group": "专业抄底",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "002 负 + 003 胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2955,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

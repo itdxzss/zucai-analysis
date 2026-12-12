@@ -1,0 +1,128 @@
+{
+  "image": {
+    "id": "280151407_01",
+    "group": "竞胜",
+    "series": "总进球",
+    "path": "原图/2026-11-16/280151407_01.jpg",
+    "title": "竞胜",
+    "post_id": "280151407",
+    "received": null,
+    "published": "2026-11-16 17:38",
+    "sha256": "318d18b217a8fc35bb3ee551e810bb49591bf8690b9d7fb5cc1a3f986bb1b864",
+    "duplicate_of": null,
+    "header": "低体",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "竞胜",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "005 2、3球",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 160,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280151407_01",
+      "images": [
+        "280151407_01",
+        "280151407_02"
+      ],
+      "received": null,
+      "published": "2026-11-16 17:38",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "quotes": [
+        {
+          "id": "280151407_01",
+          "published": "2026-11-16 17:38",
+          "shown_stake": null,
+          "shown_amount": 160,
+          "odds": null
+        },
+        {
+          "id": "280151407_02",
+          "published": "2026-11-16 17:38",
+          "shown_stake": 200,
+          "shown_amount": 335,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "低体",
+    "today": [
+      "11月16日 | 周一005瑞士2.3球 | 160 | 22:00截止"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "318d18b217a8fc35bb3ee551e810bb49591bf8690b9d7fb5cc1a3f986bb1b864",
+    "plans": [
+      {
+        "group": "竞胜",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "005 2、3球",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 160,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}
