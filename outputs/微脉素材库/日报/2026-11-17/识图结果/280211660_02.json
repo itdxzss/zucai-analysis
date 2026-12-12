@@ -1,0 +1,95 @@
+{
+  "image": {
+    "id": "280211660_02",
+    "group": "红豆",
+    "series": "3.0",
+    "path": "原图/2026-11-17/280211660_02.jpg",
+    "title": "红豆，红前串",
+    "post_id": "280211660",
+    "received": null,
+    "published": "2026-11-17 12:31",
+    "sha256": "af9820a9a2835e34651fe1264e3e26a6f8fd287b67e237b50d500c23ba57a205",
+    "duplicate_of": null,
+    "header": "红豆 | 3.（",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红豆",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "004 3球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "3球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3400,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280211660_02",
+      "images": [
+        "280211660_02"
+      ],
+      "received": null,
+      "published": "2026-11-17 12:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红豆 | 3.（",
+    "today": [
+      "11.17 | 004 | 3球 | 1000 | 3400"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "af9820a9a2835e34651fe1264e3e26a6f8fd287b67e237b50d500c23ba57a205",
+    "plans": [
+      {
+        "group": "红豆",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "004 3球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3400,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

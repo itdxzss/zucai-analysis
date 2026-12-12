@@ -1,0 +1,719 @@
+{
+  "image": {
+    "id": "280174532_02",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-17/280174532_02.jpg",
+    "title": "财神爷",
+    "post_id": "280174532",
+    "received": null,
+    "published": "2026-11-17 21:02",
+    "sha256": "434995ea534abd84440208054e7d40ce930d32d5c0c5724f5ced5f53daf1fb38",
+    "duplicate_of": null,
+    "header": "财神爷",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "汇总对照",
+  "vision": {
+    "header": "财神爷",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "434995ea534abd84440208054e7d40ce930d32d5c0c5724f5ced5f53daf1fb38",
+    "plans": [],
+    "summary": [
+      {
+        "name": "小冬5.0",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "003 让胜 + 007 让负"
+      },
+      {
+        "name": "顺风",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "胜平/负平",
+            "main": [
+              [
+                "HAFU",
+                "胜平"
+              ],
+              [
+                "HAFU",
+                "负平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "008 胜平/负平"
+      },
+      {
+        "name": "狂人5.0",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "004 双平 + 006 平"
+      },
+      {
+        "name": "梅西单关",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "005 平胜"
+      },
+      {
+        "name": "王老五4.0",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "004 平胜"
+      },
+      {
+        "name": "狼图腾单关",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "008 平胜"
+      },
+      {
+        "name": "聚宝盆5.0",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "008 让平 + 009 平"
+      },
+      {
+        "name": "紫悦5.0",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "003 让胜 + 006 胜"
+      },
+      {
+        "name": "幸运草5.0",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "004 胜 + 009 平"
+      },
+      {
+        "name": "热浪5.0",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "006 让胜 + 007 让平"
+      },
+      {
+        "name": "佑财5倍",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "008 让平 + 010 双平"
+      },
+      {
+        "name": "江南",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "胜平/负平",
+            "main": [
+              [
+                "HAFU",
+                "胜平"
+              ],
+              [
+                "HAFU",
+                "负平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "006 胜平/负平"
+      },
+      {
+        "name": "小姑娘十倍",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "005 平 + 008 平"
+      },
+      {
+        "name": "鸿运当头8-10倍",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "007 让平 + 010 让平"
+      },
+      {
+        "name": "貔貅10.0",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "007 让平 + 009 平"
+      },
+      {
+        "name": "少林足球方丈高赔",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "004 平 + 010 平"
+      },
+      {
+        "name": "李老师高赔",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "010 平 + 004 平"
+      },
+      {
+        "name": "智能团队10.0",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "004 让平 + 009 平"
+      },
+      {
+        "name": "佑财十倍",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "008 让平 + 010 让平"
+      },
+      {
+        "name": "石破惊天4号单",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "平负",
+            "main": [
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "009 平平/平胜 + 007 平负"
+      },
+      {
+        "name": "一触即发高赔",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "008 平 + 009 平"
+      },
+      {
+        "name": "梅西半全场",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "008 平胜 + 009 平胜"
+      },
+      {
+        "name": "富贵3号",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "005 平 + 007 让平"
+      },
+      {
+        "name": "聚宝盆350倍",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "2:3",
+            "main": [
+              [
+                "CRS",
+                "2:3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "3:2",
+            "main": [
+              [
+                "CRS",
+                "3:2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "004 2:3 + 008 3:2"
+      }
+    ],
+    "summary_note": "跨家汇总逐行留档，不作为任何一家的独立原单。",
+    "prior_reason": "须核整页"
+  },
+  "summary_check": {
+    "无同名原单佐证": 12,
+    "同家选号相同": 10,
+    "同家未见相同单": 2
+  }
+}

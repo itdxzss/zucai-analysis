@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280093650_02",
+    "group": "神兽姐",
+    "series": "青龙",
+    "path": "原图/2026-11-17/280093650_02.jpg",
+    "title": "神兽",
+    "post_id": "280093650",
+    "received": null,
+    "published": "2026-11-17 20:54",
+    "sha256": "58b9872d18c822d5da0de5002aa97deaf578bbf8d0a433641ac84a3e3d602992",
+    "duplicate_of": null,
+    "header": "8月23日 | 日 | 022平/让平、024负 | 1000 | 2080 | 神兽姐",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "神兽姐",
+      "series": "青龙",
+      "sport": "足球",
+      "raw": "007 负 + 010 让胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2130,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280093650_02",
+      "images": [
+        "280093650_02"
+      ],
+      "received": null,
+      "published": "2026-11-17 20:54",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "8月23日 | 日 | 022平/让平、024负 | 1000 | 2080 | 神兽姐",
+    "today": [
+      "11月17日 | 007负、010让雅 | 1000 | 2130 | 盼红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "58b9872d18c822d5da0de5002aa97deaf578bbf8d0a433641ac84a3e3d602992",
+    "plans": [
+      {
+        "group": "神兽姐",
+        "series": "青龙",
+        "sport": "足球",
+        "raw": "007 负 + 010 让胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2130,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

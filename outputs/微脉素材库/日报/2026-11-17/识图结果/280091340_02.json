@@ -1,0 +1,179 @@
+{
+  "image": {
+    "id": "280091340_02",
+    "group": "倾沐",
+    "series": "双平",
+    "path": "原图/2026-11-17/280091340_02.jpg",
+    "title": "倾沐",
+    "post_id": "280091340",
+    "received": null,
+    "published": "2026-11-17 19:11",
+    "sha256": "9f7dcc58e2ee4ff677388cf38bd3860d0753af44708992760d69b2d70ed1bdb9",
+    "duplicate_of": null,
+    "header": "倾沐双平",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "倾沐",
+      "series": "双平",
+      "sport": "足球",
+      "raw": "004 双平 + 009 双平",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2860,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280091340_02",
+      "images": [
+        "280091340_02"
+      ],
+      "received": null,
+      "published": "2026-11-17 19:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "倾沐双平",
+    "today": [
+      "11月17日 | 004双平009双平 | 1000 | 2860 | 倾沐"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004双平009双平",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2860.0,
+      "odds": null,
+      "printed": "倾沐",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "9f7dcc58e2ee4ff677388cf38bd3860d0753af44708992760d69b2d70ed1bdb9",
+    "plans": [
+      {
+        "group": "倾沐",
+        "series": "双平",
+        "sport": "足球",
+        "raw": "004 双平 + 009 双平",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2860,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

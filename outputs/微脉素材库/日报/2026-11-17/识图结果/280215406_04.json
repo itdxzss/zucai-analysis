@@ -1,0 +1,115 @@
+{
+  "image": {
+    "id": "280215406_04",
+    "group": "杰哥球探",
+    "series": "内部半全场",
+    "path": "原图/2026-11-17/280215406_04.jpg",
+    "title": "武杰",
+    "post_id": "280215406",
+    "received": null,
+    "published": "2026-11-17 15:10",
+    "sha256": "094c55db9312b73d9306a2486967b56cf13119beff5f7b65f510d2f5d9f93c16",
+    "duplicate_of": null,
+    "header": "斑茶",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "杰哥球探",
+      "series": "内部半全场",
+      "sport": "足球",
+      "raw": "008 平胜/平平 防平负",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "平胜/平平 防平负",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平平"
+            ]
+          ],
+          "cover": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "odds": null,
+          "cover_text": "平负"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1852,
+      "odds": null,
+      "note": "平负保本。",
+      "printed": null,
+      "unclear": [],
+      "id": "280215406_04",
+      "images": [
+        "280215406_04"
+      ],
+      "received": null,
+      "published": "2026-11-17 15:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "斑茶",
+    "today": [
+      "11月17号 | 008 平胜 平平 平负 半全场 | 1000 | 1852 | 祝红"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "094c55db9312b73d9306a2486967b56cf13119beff5f7b65f510d2f5d9f93c16",
+    "plans": [
+      {
+        "group": "杰哥球探",
+        "series": "内部半全场",
+        "sport": "足球",
+        "raw": "008 平胜/平平 防平负",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "平胜/平平 防平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平平"
+              ]
+            ],
+            "cover": [
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "odds": null,
+            "cover_text": "平负"
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1852,
+        "odds": null,
+        "note": "平负保本。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

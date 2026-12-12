@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280171837_04",
+    "group": "可乐",
+    "series": "篮球",
+    "path": "原图/2026-11-17/280171837_04.jpg",
+    "title": "大柒",
+    "post_id": "280171837",
+    "received": null,
+    "published": "2026-11-17 19:11",
+    "sha256": "f3724f9fa973f9438fb8d56010b59dc5adf9bf19fa9916ee3c3efe4894d59375",
+    "duplicate_of": null,
+    "header": "可乐悠货",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "可乐悠货",
+    "today": [
+      "2026年11月17日 | 302（166.5）大304（187.5）小 | 1000 | 2960 | 可乐"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f3724f9fa973f9438fb8d56010b59dc5adf9bf19fa9916ee3c3efe4894d59375",
+    "plans": [],
+    "basketball": {
+      "group": "可乐",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "302 大166.5 + 304 小187.5",
+      "legs": [
+        {
+          "number": "302",
+          "selection": "大166.5"
+        },
+        {
+          "number": "304",
+          "selection": "小187.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2960,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "可乐",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "302 大166.5 + 304 小187.5",
+    "legs": [
+      {
+        "number": "302",
+        "selection": "大166.5",
+        "mid": 2042847,
+        "score": "81:115",
+        "checked_lines": [
+          166.5
+        ],
+        "verdict": "命中"
+      },
+      {
+        "number": "304",
+        "selection": "小187.5",
+        "mid": 2042849,
+        "score": "89:86",
+        "checked_lines": [
+          187.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2960,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "二串一",
+    "id": "basket-280171837_04",
+    "image_id": "280171837_04",
+    "images": [
+      "280171837_04"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-17",
+    "published": "2026-11-17 19:11",
+    "first_kickoff": "2026-11-18 02:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "命中"
+  }
+}

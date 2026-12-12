@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280213411_05",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-17/280213411_05.jpg",
+    "title": "上岸，柠檬，传奇梅西",
+    "post_id": "280213411",
+    "received": null,
+    "published": "2026-11-17 14:17",
+    "sha256": "81c545f0de7282f9889e06bcc33b23a16846be984633978080eb41ea6ca9d8f4",
+    "duplicate_of": null,
+    "header": "柠檬3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "无当日方案",
+  "vision": {
+    "header": "柠檬3.0",
+    "today": [
+      "11.17 | 008胜009负 | 1000 | 3564"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "008胜009负",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3564.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "81c545f0de7282f9889e06bcc33b23a16846be984633978080eb41ea6ca9d8f4",
+    "plans": [],
+    "superseded_by": "280086658_01",
+    "superseded_choices": [
+      {
+        "group": "柠檬",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "008 胜 + 009 负",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3564,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "no_plan_reason": "柠檬首图008胜、009负，14:49明确换为010负。",
+    "prior_reason": "逐图核对"
+  }
+}

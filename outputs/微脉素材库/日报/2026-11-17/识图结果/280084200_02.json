@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280084200_02",
+    "group": "光明鼎",
+    "series": "3.0",
+    "path": "原图/2026-11-17/280084200_02.jpg",
+    "title": "光明鼎",
+    "post_id": "280084200",
+    "received": null,
+    "published": "2026-11-17 12:31",
+    "sha256": "1bd8465753b9445e040f58c86536323c59880b9021a9d93ce2b4b344340bd2e8",
+    "duplicate_of": null,
+    "header": "•財",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "光明鼎",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "009 平胜/平负",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "平胜/平负",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2850,
+      "odds": null,
+      "note": "16日回顾仅金额不同，3150改为3000。",
+      "printed": null,
+      "unclear": [],
+      "id": "280084200_02",
+      "images": [
+        "280084200_02"
+      ],
+      "received": null,
+      "published": "2026-11-17 12:31",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "•財",
+    "today": [
+      "11.17 | 009平胜平資 | 1000 | 2850 | 光明鼎"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "1bd8465753b9445e040f58c86536323c59880b9021a9d93ce2b4b344340bd2e8",
+    "plans": [
+      {
+        "group": "光明鼎",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "009 平胜/平负",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "平胜/平负",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2850,
+        "odds": null,
+        "note": "16日回顾仅金额不同，3150改为3000。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

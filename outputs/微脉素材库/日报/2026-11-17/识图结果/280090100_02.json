@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280090100_02",
+    "group": "曼城",
+    "series": "半全场",
+    "path": "原图/2026-11-17/280090100_02.jpg",
+    "title": "曼城",
+    "post_id": "280090100",
+    "received": null,
+    "published": "2026-11-17 18:00",
+    "sha256": "4e8e2aff58c9cac21cb172bfdd49c09f1ba49211509124b5b86b731cf147a146",
+    "duplicate_of": null,
+    "header": "曼城俱乐部竞彩团队",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "曼城",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "008 平平/平胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "平平/平胜",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280090100_02",
+      "images": [
+        "280090100_02"
+      ],
+      "received": null,
+      "published": "2026-11-17 18:00",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "曼城俱乐部竞彩团队",
+    "today": [
+      "11.17号 | 平均优化 | 0-1.0-1"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4e8e2aff58c9cac21cb172bfdd49c09f1ba49211509124b5b86b731cf147a146",
+    "plans": [
+      {
+        "group": "曼城",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "008 平平/平胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

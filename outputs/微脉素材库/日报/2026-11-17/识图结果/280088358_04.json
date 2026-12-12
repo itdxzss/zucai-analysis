@@ -1,0 +1,193 @@
+{
+  "image": {
+    "id": "280088358_04",
+    "group": "狂人",
+    "series": "3串4",
+    "path": "原图/2026-11-17/280088358_04.jpg",
+    "title": "狂人",
+    "post_id": "280088358",
+    "received": null,
+    "published": "2026-11-17 16:47",
+    "sha256": "dd324d6fcf354d52ed7cd8c54edbf7629e6c5c2e04943e66b95fd12236ea963b",
+    "duplicate_of": null,
+    "header": "狂人 | 3关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "狂人",
+      "series": "3串4",
+      "sport": "足球",
+      "raw": "004 平 + 006 平 + 008 平",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 2000,
+      "shown_amount": 38710,
+      "odds": null,
+      "note": "三串四，至少两腿命中。",
+      "minimum_hits": 2,
+      "printed": null,
+      "unclear": [],
+      "id": "280088358_04",
+      "images": [
+        "280088358_04"
+      ],
+      "received": null,
+      "published": "2026-11-17 16:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "狂人 | 3关",
+    "today": [
+      "11月17日 | 004平/006平/008平 | 2000 | 38710 | 期待"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004平/006平/008平",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 2000,
+      "shown_amount": 38710.0,
+      "odds": null,
+      "printed": "期待",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "dd324d6fcf354d52ed7cd8c54edbf7629e6c5c2e04943e66b95fd12236ea963b",
+    "plans": [
+      {
+        "group": "狂人",
+        "series": "3串4",
+        "sport": "足球",
+        "raw": "004 平 + 006 平 + 008 平",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 2000,
+        "shown_amount": 38710,
+        "odds": null,
+        "note": "三串四，至少两腿命中。",
+        "minimum_hits": 2,
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

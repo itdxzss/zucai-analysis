@@ -1,0 +1,115 @@
+{
+  "image": {
+    "id": "280214616_02",
+    "group": "五彩石",
+    "series": "半全场",
+    "path": "原图/2026-11-17/280214616_02.jpg",
+    "title": "五彩石，旺旺，好运来",
+    "post_id": "280214616",
+    "received": null,
+    "published": "2026-11-17 14:49",
+    "sha256": "69e4a59eff65c0d9413b75f4bc3580c1b0540855df6169ecfe21c98aa9c83a6a",
+    "duplicate_of": null,
+    "header": "五彩石",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "五彩石",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "010 平平/平负 防平胜",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "平平/平负 防平胜",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "odds": null,
+          "cover_text": "平胜"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1950,
+      "odds": null,
+      "note": "上半场平，平胜保本。",
+      "printed": null,
+      "unclear": [],
+      "id": "280214616_02",
+      "images": [
+        "280214616_02"
+      ],
+      "received": null,
+      "published": "2026-11-17 14:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "五彩石",
+    "today": [
+      "11月17日 | 010上半场平 | 1000 | 1950 | 五彩石"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "69e4a59eff65c0d9413b75f4bc3580c1b0540855df6169ecfe21c98aa9c83a6a",
+    "plans": [
+      {
+        "group": "五彩石",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "010 平平/平负 防平胜",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "平平/平负 防平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "odds": null,
+            "cover_text": "平胜"
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1950,
+        "odds": null,
+        "note": "上半场平，平胜保本。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

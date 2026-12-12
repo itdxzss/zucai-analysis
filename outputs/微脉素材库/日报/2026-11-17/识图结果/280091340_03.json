@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280091340_03",
+    "group": "倾沐",
+    "series": "半全场",
+    "path": "原图/2026-11-17/280091340_03.jpg",
+    "title": "倾沐",
+    "post_id": "280091340",
+    "received": null,
+    "published": "2026-11-17 19:11",
+    "sha256": "e782c9cdfa6fa42bc9b7b820126eea5a2132ee0a2692cd3c4d4b66aaf8cc4e9a",
+    "duplicate_of": null,
+    "header": "倾沭半金场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "倾沐",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "005 平平/平负",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "平平/平负",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3130,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280091340_03",
+      "images": [
+        "280091340_03"
+      ],
+      "received": null,
+      "published": "2026-11-17 19:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "倾沭半金场",
+    "today": [
+      "11月17日 | 005平平/平负 | 1000 | 3130 | 倾沐"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005平平/平负",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平平/平负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3130.0,
+      "odds": null,
+      "printed": "倾沐",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "e782c9cdfa6fa42bc9b7b820126eea5a2132ee0a2692cd3c4d4b66aaf8cc4e9a",
+    "plans": [
+      {
+        "group": "倾沐",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "005 平平/平负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "平平/平负",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3130,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

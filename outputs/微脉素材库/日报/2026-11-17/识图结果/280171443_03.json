@@ -1,0 +1,135 @@
+{
+  "image": {
+    "id": "280171443_03",
+    "group": "任姓小姐姐",
+    "series": "3.0抄底",
+    "path": "原图/2026-11-17/280171443_03.jpg",
+    "title": "任姓小姐姐",
+    "post_id": "280171443",
+    "received": null,
+    "published": "2026-11-17 18:52",
+    "sha256": "eb54680451916ac138f21afdb49660b10dc07e1715155369cabbd75f4bb219bf",
+    "duplicate_of": null,
+    "header": "任",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "任姓小姐姐",
+      "series": "3.0抄底",
+      "sport": "足球",
+      "raw": "004 胜 + 007 3、4球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 3046,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280171443_03",
+      "images": [
+        "280171443_03"
+      ],
+      "received": null,
+      "published": "2026-11-17 18:52",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "任",
+    "today": [
+      "11月17日 | 004胜007进3.4球 | 3046 | 原单间隔15期"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "eb54680451916ac138f21afdb49660b10dc07e1715155369cabbd75f4bb219bf",
+    "plans": [
+      {
+        "group": "任姓小姐姐",
+        "series": "3.0抄底",
+        "sport": "足球",
+        "raw": "004 胜 + 007 3、4球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 3046,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

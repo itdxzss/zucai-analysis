@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280089555_05",
+    "group": "金蟾献宝",
+    "series": "混合二串",
+    "path": "原图/2026-11-17/280089555_05.jpg",
+    "title": "一触即发，金蟾",
+    "post_id": "280089555",
+    "received": null,
+    "published": "2026-11-17 17:37",
+    "sha256": "43ebef52eb9e3e63e8d7abec2eea2a61cf99710ce283f0b1620060bd772b3d0d",
+    "duplicate_of": null,
+    "header": "金蟾献宝",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "金蟾献宝",
+      "series": "混合二串",
+      "sport": "足球",
+      "raw": "005 让平/让负 + 008 让胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让平/让负",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4050,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280089555_05",
+      "images": [
+        "280089555_05"
+      ],
+      "received": null,
+      "published": "2026-11-17 17:37",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "金蟾献宝",
+    "today": [
+      "11月17日 | 005让平+让负008让胜 | 1000 | 4050 | 金蟾"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "43ebef52eb9e3e63e8d7abec2eea2a61cf99710ce283f0b1620060bd772b3d0d",
+    "plans": [
+      {
+        "group": "金蟾献宝",
+        "series": "混合二串",
+        "sport": "足球",
+        "raw": "005 让平/让负 + 008 让胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让平/让负",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4050,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

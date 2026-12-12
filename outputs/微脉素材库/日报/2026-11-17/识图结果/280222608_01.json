@@ -1,0 +1,144 @@
+{
+  "image": {
+    "id": "280222608_01",
+    "group": "彤宝",
+    "series": "足球2串1推荐单",
+    "path": "原图/2026-11-17/280222608_01.jpg",
+    "title": "彤宝，星巴克",
+    "post_id": "280222608",
+    "received": null,
+    "published": "2026-11-17 17:37",
+    "sha256": "d32bba1a6daddb3e9682e3bbe78a69f0b226b9d4b91156a27acea3f305a92ca9",
+    "duplicate_of": null,
+    "header": "彤宝足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "彤宝",
+      "series": "足球2串1推荐单",
+      "sport": "足球",
+      "raw": "009 胜 + 010 让胜",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 2990,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280222608_01",
+      "images": [
+        "280222608_01",
+        "280223738_01"
+      ],
+      "received": null,
+      "published": "2026-11-17 17:37",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "quotes": [
+        {
+          "id": "280222608_01",
+          "published": "2026-11-17 17:37",
+          "shown_stake": null,
+          "shown_amount": 2990,
+          "odds": null
+        },
+        {
+          "id": "280223738_01",
+          "published": "2026-11-17 18:00",
+          "shown_stake": null,
+          "shown_amount": 2990,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "彤宝足球",
+    "today": [
+      "11月17日 | 009胜/010让胜 | 2990 | 形宝"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d32bba1a6daddb3e9682e3bbe78a69f0b226b9d4b91156a27acea3f305a92ca9",
+    "plans": [
+      {
+        "group": "彤宝",
+        "series": "足球2串1推荐单",
+        "sport": "足球",
+        "raw": "009 胜 + 010 让胜",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 2990,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

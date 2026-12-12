@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280222033_01",
+    "group": "拾光",
+    "series": "双场方案",
+    "path": "原图/2026-11-17/280222033_01.jpg",
+    "title": "拾光",
+    "post_id": "280222033",
+    "received": null,
+    "published": "2026-11-17 17:22",
+    "sha256": "8d18b32b2f18a84cafc9449de8e98a05404bea340e83e157e7b9bc63b86640f4",
+    "duplicate_of": null,
+    "header": "拾光•双场方案",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "拾光",
+      "series": "双场方案",
+      "sport": "足球",
+      "raw": "007 让负 + 008 胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3175,
+      "odds": null,
+      "note": "16日休息。17日赛前图末栏已写中，不能用来判奖。",
+      "printed": null,
+      "unclear": [],
+      "id": "280222033_01",
+      "images": [
+        "280222033_01"
+      ],
+      "received": null,
+      "published": "2026-11-17 17:22",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "拾光•双场方案",
+    "today": [
+      "11月17日 | 007 让负 008胜 | 1,000 | 3,175 | 中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "8d18b32b2f18a84cafc9449de8e98a05404bea340e83e157e7b9bc63b86640f4",
+    "plans": [
+      {
+        "group": "拾光",
+        "series": "双场方案",
+        "sport": "足球",
+        "raw": "007 让负 + 008 胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3175,
+        "odds": null,
+        "note": "16日休息。17日赛前图末栏已写中，不能用来判奖。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

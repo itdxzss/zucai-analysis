@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280088363_06",
+    "group": "当家的",
+    "series": "2.0",
+    "path": "原图/2026-11-17/280088363_06.jpg",
+    "title": "行者，当家的",
+    "post_id": "280088363",
+    "received": null,
+    "published": "2026-11-17 16:47",
+    "sha256": "f3732744d466e7d95f754076293a1aad3feb51df37262fdd8648a52a755ff84b",
+    "duplicate_of": null,
+    "header": "当家的2.",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "当家的",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "006 让胜 + 009 胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2520,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280088363_06",
+      "images": [
+        "280088363_06"
+      ],
+      "received": null,
+      "published": "2026-11-17 16:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "当家的2.",
+    "today": [
+      "11月17日 | 006让胜/009胜 | 1000 | 2520 | 期待"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006让胜/009胜",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2520.0,
+      "odds": null,
+      "printed": "期待",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "f3732744d466e7d95f754076293a1aad3feb51df37262fdd8648a52a755ff84b",
+    "plans": [
+      {
+        "group": "当家的",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "006 让胜 + 009 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2520,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

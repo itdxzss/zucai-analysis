@@ -1,0 +1,89 @@
+{
+  "image": {
+    "id": "280170084_02",
+    "group": "财神",
+    "series": "半全场",
+    "path": "原图/2026-11-17/280170084_02.jpg",
+    "title": "财神",
+    "post_id": "280170084",
+    "received": null,
+    "published": "2026-11-17 17:20",
+    "sha256": "427ddfd037856b6020fe6ceedfad5d821c616f55e72cf8d2d3f7cc126e9a509e",
+    "duplicate_of": null,
+    "header": "4:20 ？ •",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "4:20 ？ •",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "427ddfd037856b6020fe6ceedfad5d821c616f55e72cf8d2d3f7cc126e9a509e",
+    "plans": [
+      {
+        "group": "财神",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "005 胜负 + 008 负胜 + 010 负平",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "胜负",
+            "main": [
+              [
+                "HAFU",
+                "胜负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "负胜",
+            "main": [
+              [
+                "HAFU",
+                "负胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "负平",
+            "main": [
+              [
+                "HAFU",
+                "负平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 888,
+        "shown_amount": 3176820,
+        "odds": null,
+        "note": "同选澳客截图，与表合并。",
+        "minimum_hits": 2,
+        "ticket_of": "280170084_01",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "280170084_01",
+    "prior_reason": "票面与原表查重"
+  },
+  "amount_notes": [
+    "赔率超出复核范围 (1,1000]"
+  ],
+  "reference": "280170084_01"
+}

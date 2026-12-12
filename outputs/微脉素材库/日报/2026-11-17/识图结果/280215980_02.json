@@ -1,0 +1,53 @@
+{
+  "image": {
+    "id": "280215980_02",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-17/280215980_02.jpg",
+    "title": "蓝白扫盘",
+    "post_id": "280215980",
+    "received": null,
+    "published": "2026-11-17 15:24",
+    "sha256": "a31f99c53524c9624564dcd6a07146cddcc3ad590051dcced65583753706f0aa",
+    "duplicate_of": null,
+    "header": "WIN DRAW | WIN",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "扫盘留档",
+  "vision": {
+    "header": "WIN DRAW | WIN",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a31f99c53524c9624564dcd6a07146cddcc3ad590051dcced65583753706f0aa",
+    "plans": [],
+    "sweep": {
+      "group": "蓝白扫盘",
+      "sport": "足球",
+      "items": {
+        "001": "负",
+        "002": "胜",
+        "003": "胜",
+        "004": "胜",
+        "005": "平",
+        "006": "平",
+        "007": "负",
+        "008": "胜",
+        "009": "胜",
+        "010": "负"
+      },
+      "note": "欧洲栏002留空，该场列香港、澳门共同的胜。其余列欧洲方向，三地意见分列留存，不拆单。",
+      "by_region": {
+        "欧洲": "负 — 胜 胜 平 平 负 胜 胜 负",
+        "香港": "负 胜 平 胜 胜 平 平 胜 胜 负",
+        "澳门": "负 胜 胜 胜 胜 胜 负 平 胜 负"
+      }
+    },
+    "prior_reason": "须核整页"
+  }
+}

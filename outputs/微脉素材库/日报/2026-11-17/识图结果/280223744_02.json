@@ -1,0 +1,79 @@
+{
+  "image": {
+    "id": "280223744_02",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-17/280223744_02.jpg",
+    "title": "红日",
+    "post_id": "280223744",
+    "received": null,
+    "published": "2026-11-17 18:00",
+    "sha256": "1b12125c575bd1ca63042f0ea994a8cec48d0bbd2854b0603ce78b2e2c159e09",
+    "duplicate_of": null,
+    "header": "上会主义核心价值观 | 2.",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "无当日方案",
+  "vision": {
+    "header": "上会主义核心价值观 | 2.",
+    "today": [
+      "11月17日 | 008平胜0011平平平负 | 1000 | 8500 | 红日"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "1b12125c575bd1ca63042f0ea994a8cec48d0bbd2854b0603ce78b2e2c159e09",
+    "plans": [],
+    "superseded_by": "280225356_01",
+    "superseded_choices": [
+      {
+        "group": "红日",
+        "series": "高",
+        "sport": "足球",
+        "raw": "008 平胜 + 0011 平平/平负",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "0011",
+            "selection": "平平/平负",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 8500,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "no_plan_reason": "红日首图008平胜加0011平平或平负，无该场号。18:52明示改为010。",
+    "prior_reason": "逐图核对"
+  }
+}

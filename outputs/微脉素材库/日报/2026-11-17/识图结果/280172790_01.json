@@ -1,0 +1,68 @@
+{
+  "image": {
+    "id": "280172790_01",
+    "group": "颖宝",
+    "series": "半全场",
+    "path": "原图/2026-11-17/280172790_01.jpg",
+    "title": "颖宝，浩哥，传奇篮球",
+    "post_id": "280172790",
+    "received": null,
+    "published": "2026-11-17 19:49",
+    "sha256": "4c1572ba4eebb3131f7c57c4c273247638112acfee45314c7ae77960773524d4",
+    "duplicate_of": null,
+    "header": "颖宝半全场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "颖宝半全场末行日期为12.16，不能认作11月17日。"
+  ],
+  "status": "待人工",
+  "vision": {
+    "header": "颖宝半全场",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "4c1572ba4eebb3131f7c57c4c273247638112acfee45314c7ae77960773524d4",
+    "plans": [],
+    "pending": "颖宝半全场末行日期为12.16，不能认作11月17日。",
+    "uncertain_choices": [
+      {
+        "group": "颖宝",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "008 胜胜/负负",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "胜胜/负负",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ],
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2100,
+        "odds": null,
+        "note": "颖宝半全场末行日期为12.16，不能认作11月17日。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "reviewed_group": "颖宝",
+    "reviewed_series": "半全场",
+    "prior_reason": "逐图核对"
+  }
+}

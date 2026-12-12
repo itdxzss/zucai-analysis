@@ -1,0 +1,161 @@
+{
+  "image": {
+    "id": "280214618_04",
+    "group": "大象",
+    "series": "2.0",
+    "path": "原图/2026-11-17/280214618_04.jpg",
+    "title": "下酒菜，大象",
+    "post_id": "280214618",
+    "received": null,
+    "published": "2026-11-17 14:49",
+    "sha256": "c2ee5fe80b85d612da4e1258c3291f2b34be98823a524a16b1f05d8324bfc05e",
+    "duplicate_of": null,
+    "header": "大象",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大象",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "005 让负 + 007 负",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 1850,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280214618_04",
+      "images": [
+        "280214618_04",
+        "280214616_09",
+        "280214618_05",
+        "280223725_01",
+        "280223725_02"
+      ],
+      "received": null,
+      "published": "2026-11-17 14:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "quotes": [
+        {
+          "id": "280214618_04",
+          "published": "2026-11-17 14:49",
+          "shown_stake": null,
+          "shown_amount": 1850,
+          "odds": null
+        },
+        {
+          "id": "280214616_09",
+          "published": "2026-11-17 14:49",
+          "shown_stake": 100,
+          "shown_amount": 185.5,
+          "odds": null
+        },
+        {
+          "id": "280223725_01",
+          "published": "2026-11-17 18:00",
+          "shown_stake": 1000,
+          "shown_amount": 1855,
+          "odds": null
+        },
+        {
+          "id": "280223725_02",
+          "published": "2026-11-17 18:00",
+          "shown_stake": 100,
+          "shown_amount": 185.5,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大象",
+    "today": [
+      "11月17日 周二 | 005场让负 | 007场负 | 1850 | 大象要收米"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c2ee5fe80b85d612da4e1258c3291f2b34be98823a524a16b1f05d8324bfc05e",
+    "plans": [
+      {
+        "group": "大象",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "005 让负 + 007 负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 1850,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

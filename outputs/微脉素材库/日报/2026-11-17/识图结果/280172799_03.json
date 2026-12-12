@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280172799_03",
+    "group": "辰彩",
+    "series": "半全场",
+    "path": "原图/2026-11-17/280172799_03.jpg",
+    "title": "辰彩",
+    "post_id": "280172799",
+    "received": null,
+    "published": "2026-11-17 19:49",
+    "sha256": "58ea6e669d7c4cd316309d3226058045837d99108ff05c74981f26b4f6fdefd6",
+    "duplicate_of": null,
+    "header": "辰彩足球 半全场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "辰彩",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "007 负负",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "负负",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1800,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280172799_03",
+      "images": [
+        "280172799_03"
+      ],
+      "received": null,
+      "published": "2026-11-17 19:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "辰彩足球 半全场",
+    "today": [
+      "11月17日 | 007负负 | 1000 | 1800 | 期待"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007负负",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1800.0,
+      "odds": null,
+      "printed": "期待",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "58ea6e669d7c4cd316309d3226058045837d99108ff05c74981f26b4f6fdefd6",
+    "plans": [
+      {
+        "group": "辰彩",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "007 负负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "负负",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1800,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

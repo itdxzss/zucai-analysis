@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280222020_03",
+    "group": "单刀",
+    "series": "2.0",
+    "path": "原图/2026-11-17/280222020_03.jpg",
+    "title": "单刀，八方",
+    "post_id": "280222020",
+    "received": null,
+    "published": "2026-11-17 17:22",
+    "sha256": "258bd67e4bd3e176f6ad5a4fdc5abac69c484448d4b043d9bbd41b2103d10169",
+    "duplicate_of": null,
+    "header": "单，",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "单刀",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "003 胜 + 005 让负",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2073,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280222020_03",
+      "images": [
+        "280222020_03"
+      ],
+      "received": null,
+      "published": "2026-11-17 17:22",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "单，",
+    "today": [
+      "11.17 | 003胜 | 005让负 | 1000 | 2073 | 单刀"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003胜 | 005让负",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "005",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2073.0,
+      "odds": null,
+      "printed": "单刀",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "258bd67e4bd3e176f6ad5a4fdc5abac69c484448d4b043d9bbd41b2103d10169",
+    "plans": [
+      {
+        "group": "单刀",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "003 胜 + 005 让负",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2073,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

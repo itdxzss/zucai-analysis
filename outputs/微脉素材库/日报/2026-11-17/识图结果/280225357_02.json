@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280225357_02",
+    "group": "重炮",
+    "series": "7.0",
+    "path": "原图/2026-11-17/280225357_02.jpg",
+    "title": "重炮",
+    "post_id": "280225357",
+    "received": null,
+    "published": "2026-11-17 18:52",
+    "sha256": "2cee96a772b6d9bf511e918e1890e54bbbdda585848e8b96323088498e90b50a",
+    "duplicate_of": null,
+    "header": "重炮 7.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "重炮",
+      "series": "7.0",
+      "sport": "足球",
+      "raw": "006 负负 + 008 让负",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "负负",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 6845,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280225357_02",
+      "images": [
+        "280225357_02"
+      ],
+      "received": null,
+      "published": "2026-11-17 18:52",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "重炮 7.0",
+    "today": [
+      "11月17号 | 006负负 008让负 | 6845 | 看好"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2cee96a772b6d9bf511e918e1890e54bbbdda585848e8b96323088498e90b50a",
+    "plans": [
+      {
+        "group": "重炮",
+        "series": "7.0",
+        "sport": "足球",
+        "raw": "006 负负 + 008 让负",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "负负",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 6845,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

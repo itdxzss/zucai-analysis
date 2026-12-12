@@ -1,0 +1,170 @@
+{
+  "image": {
+    "id": "280170084_01",
+    "group": "财神",
+    "series": "半全场",
+    "path": "原图/2026-11-17/280170084_01.jpg",
+    "title": "财神",
+    "post_id": "280170084",
+    "received": null,
+    "published": "2026-11-17 17:20",
+    "sha256": "3c455f0f8acd034f9bb9504519d18aa72da268fc161f3f852cbeabf3d6241aa9",
+    "duplicate_of": null,
+    "header": "财神半全场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "财神",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "005 胜负 + 008 负胜 + 010 负平",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "胜负",
+          "main": [
+            [
+              "HAFU",
+              "胜负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "负胜",
+          "main": [
+            [
+              "HAFU",
+              "负胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "负平",
+          "main": [
+            [
+              "HAFU",
+              "负平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 888,
+      "shown_amount": 3176820,
+      "odds": null,
+      "note": "两关及三关，888元最高3176820元。",
+      "minimum_hits": 2,
+      "printed": null,
+      "unclear": [],
+      "id": "280170084_01",
+      "images": [
+        "280170084_01",
+        "280170084_03",
+        "280170084_02",
+        "280170084_04"
+      ],
+      "received": null,
+      "published": "2026-11-17 17:20",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "赔率超出复核范围 (1,1000]"
+      ],
+      "quotes": [
+        {
+          "id": "280170084_01",
+          "published": "2026-11-17 17:20",
+          "shown_stake": 888,
+          "shown_amount": 3176820,
+          "odds": null
+        },
+        {
+          "id": "280170084_02",
+          "published": "2026-11-17 17:20",
+          "shown_stake": 888,
+          "shown_amount": 3176820,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "财神半全场",
+    "today": [
+      "11.17 | 005胜负+008负胜+010负平888（2.3关） | 3176820 | 财神"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "3c455f0f8acd034f9bb9504519d18aa72da268fc161f3f852cbeabf3d6241aa9",
+    "plans": [
+      {
+        "group": "财神",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "005 胜负 + 008 负胜 + 010 负平",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "胜负",
+            "main": [
+              [
+                "HAFU",
+                "胜负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "负胜",
+            "main": [
+              [
+                "HAFU",
+                "负胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "负平",
+            "main": [
+              [
+                "HAFU",
+                "负平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 888,
+        "shown_amount": 3176820,
+        "odds": null,
+        "note": "两关及三关，888元最高3176820元。",
+        "minimum_hits": 2,
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "赔率超出复核范围 (1,1000]"
+  ]
+}

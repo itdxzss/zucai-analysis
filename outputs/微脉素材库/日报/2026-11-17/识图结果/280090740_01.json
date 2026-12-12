@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280090740_01",
+    "group": "红中",
+    "series": "总进球",
+    "path": "原图/2026-11-17/280090740_01.jpg",
+    "title": "红中",
+    "post_id": "280090740",
+    "received": null,
+    "published": "2026-11-17 18:52",
+    "sha256": "aa1261ad6ba6714de2d208924d5d9df30bbe39492e281e4b77d55fba124cee27",
+    "duplicate_of": null,
+    "header": "09月18日 | 休息 | 1000 | 1800.00",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红中",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "002 2、3球",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1800,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280090740_01",
+      "images": [
+        "280090740_01"
+      ],
+      "received": null,
+      "published": "2026-11-17 18:52",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "09月18日 | 休息 | 1000 | 1800.00",
+    "today": [
+      "11月17日 | 002.23球 | 1000 | 1800.00"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002.23球",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "23球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1800.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "aa1261ad6ba6714de2d208924d5d9df30bbe39492e281e4b77d55fba124cee27",
+    "plans": [
+      {
+        "group": "红中",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "002 2、3球",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1800,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

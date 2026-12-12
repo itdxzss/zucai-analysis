@@ -1,0 +1,159 @@
+{
+  "image": {
+    "id": "280090102_02",
+    "group": "神之一手",
+    "series": "中赔",
+    "path": "原图/2026-11-17/280090102_02.jpg",
+    "title": "神之一手",
+    "post_id": "280090102",
+    "received": null,
+    "published": "2026-11-17 18:00",
+    "sha256": "f4ad33bf813d521c1bc7ff0fcdcc3db2f79d03726f2c2c0062eae3a77fb45cf4",
+    "duplicate_of": null,
+    "header": "6月4日 | 002平004让平负 | 1000 | 6065 | 中奖",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "神之一手",
+      "series": "中赔",
+      "sport": "足球",
+      "raw": "001 让胜 + 003 胜",
+      "legs": [
+        {
+          "number": "001",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4725,
+      "odds": null,
+      "note": "18:00与001开球同分钟，只存档。",
+      "printed": null,
+      "unclear": [],
+      "id": "280090102_02",
+      "images": [
+        "280090102_02"
+      ],
+      "received": null,
+      "published": "2026-11-17 18:00",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "timing_notes": [
+        "001 发布时间未早于开球"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "6月4日 | 002平004让平负 | 1000 | 6065 | 中奖",
+    "today": [
+      "11月17日 | 001让胜003胜 | 1000 | 4725"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "001让胜003胜",
+      "legs": [
+        {
+          "number": "001",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "让胜",
+          "odds": null
+        },
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4725.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "f4ad33bf813d521c1bc7ff0fcdcc3db2f79d03726f2c2c0062eae3a77fb45cf4",
+    "plans": [
+      {
+        "group": "神之一手",
+        "series": "中赔",
+        "sport": "足球",
+        "raw": "001 让胜 + 003 胜",
+        "legs": [
+          {
+            "number": "001",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4725,
+        "odds": null,
+        "note": "18:00与001开球同分钟，只存档。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对",
+    "archive_late": true
+  }
+}

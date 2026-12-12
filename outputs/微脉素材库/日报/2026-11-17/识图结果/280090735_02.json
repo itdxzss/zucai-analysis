@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280090735_02",
+    "group": "红橘子",
+    "series": "2.0",
+    "path": "原图/2026-11-17/280090735_02.jpg",
+    "title": "红橘子",
+    "post_id": "280090735",
+    "received": null,
+    "published": "2026-11-17 18:52",
+    "sha256": "69fc1851a85efc4eefa2642280ab9f7d41b18b03fe9483f4af3e7f7e473c9650",
+    "duplicate_of": null,
+    "header": "红橘子 | 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红橘子",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "006 胜胜/负负",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "胜胜/负负",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ],
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1950,
+      "odds": null,
+      "note": "回顾补改16日日期，未补登。",
+      "printed": null,
+      "unclear": [],
+      "id": "280090735_02",
+      "images": [
+        "280090735_02"
+      ],
+      "received": null,
+      "published": "2026-11-17 18:52",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "红橘子 | 2.0",
+    "today": [
+      "11月17 | 006胜胜、负负 | 1000 | 1950 | 红橘子〇"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006胜胜、负负",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ],
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜、负负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1950.0,
+      "odds": null,
+      "printed": "红橘子〇",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "69fc1851a85efc4eefa2642280ab9f7d41b18b03fe9483f4af3e7f7e473c9650",
+    "plans": [
+      {
+        "group": "红橘子",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "006 胜胜/负负",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "胜胜/负负",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ],
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1950,
+        "odds": null,
+        "note": "回顾补改16日日期，未补登。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

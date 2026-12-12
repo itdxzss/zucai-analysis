@@ -1,0 +1,133 @@
+{
+  "image": {
+    "id": "280213408_03",
+    "group": "胡子哥",
+    "series": "二串一",
+    "path": "原图/2026-11-17/280213408_03.jpg",
+    "title": "胡子哥",
+    "post_id": "280213408",
+    "received": null,
+    "published": "2026-11-17 14:17",
+    "sha256": "169b1fa90b5c0a00bc54242bac3ce21837b734297e9e6acb75bd1d03fd2b8cc9",
+    "duplicate_of": null,
+    "header": "胡子哥",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "胡子哥",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "006 让胜 + 009 双平",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 2.33,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280213408_03",
+      "images": [
+        "280213408_03"
+      ],
+      "received": null,
+      "published": "2026-11-17 14:17",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "胡子哥",
+    "today": [
+      "2026-11-17 | 006让胜009双平 | 2.33"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "169b1fa90b5c0a00bc54242bac3ce21837b734297e9e6acb75bd1d03fd2b8cc9",
+    "plans": [
+      {
+        "group": "胡子哥",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "006 让胜 + 009 双平",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 2.33,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

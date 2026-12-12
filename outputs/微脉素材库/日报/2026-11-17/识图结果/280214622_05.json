@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280214622_05",
+    "group": "稳中",
+    "series": "半全场",
+    "path": "原图/2026-11-17/280214622_05.jpg",
+    "title": "稳中，相遇，五月花",
+    "post_id": "280214622",
+    "received": null,
+    "published": "2026-11-17 14:49",
+    "sha256": "1aecdaaf31e22fcc0cd625a976e70c829f39470420e2448ba389a0302392cff6",
+    "duplicate_of": null,
+    "header": "稳中中高赔 | 我爱你",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "稳中",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "008 平平",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "平平",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4450,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280214622_05",
+      "images": [
+        "280214622_05"
+      ],
+      "received": null,
+      "published": "2026-11-17 14:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "稳中中高赔 | 我爱你",
+    "today": [
+      "11.17 | 008平平 | 1000 | 4450"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "008平平",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4450.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "1aecdaaf31e22fcc0cd625a976e70c829f39470420e2448ba389a0302392cff6",
+    "plans": [
+      {
+        "group": "稳中",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "008 平平",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "平平",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4450,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

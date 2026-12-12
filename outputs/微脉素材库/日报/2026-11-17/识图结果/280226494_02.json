@@ -1,0 +1,161 @@
+{
+  "image": {
+    "id": "280226494_02",
+    "group": "金迪体育",
+    "series": "原小番茄",
+    "path": "原图/2026-11-17/280226494_02.jpg",
+    "title": "金迪",
+    "post_id": "280226494",
+    "received": null,
+    "published": "2026-11-17 19:49",
+    "sha256": "8f146f80725882ebf73459f399892143f6a6da163e43d9daf69aca24e7ce7dbe",
+    "duplicate_of": null,
+    "header": "金迪体育",
+    "confirmed": true,
+    "reported_series": [
+      "二串一"
+    ]
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "金迪体育",
+      "series": "原小番茄",
+      "sport": "足球",
+      "raw": "007 负负 + 009 让负",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "负负",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3270,
+      "odds": null,
+      "note": "007负负指半全场。",
+      "printed": null,
+      "unclear": [],
+      "id": "280226494_02",
+      "images": [
+        "280226494_02"
+      ],
+      "received": null,
+      "published": "2026-11-17 19:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "金迪体育",
+    "today": [
+      "11月17日 | 007负负009让负 | 1000 | 3270 | 金迪体育"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007负负009让负",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负负",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3270.0,
+      "odds": null,
+      "printed": "金迪体育",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "8f146f80725882ebf73459f399892143f6a6da163e43d9daf69aca24e7ce7dbe",
+    "plans": [
+      {
+        "group": "金迪体育",
+        "series": "原小番茄",
+        "sport": "足球",
+        "raw": "007 负负 + 009 让负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "负负",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3270,
+        "odds": null,
+        "note": "007负负指半全场。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "reported_series": [
+      "二串一"
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

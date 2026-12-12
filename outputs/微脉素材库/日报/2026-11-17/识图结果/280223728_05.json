@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280223728_05",
+    "group": "Miss张",
+    "series": "心水单",
+    "path": "原图/2026-11-17/280223728_05.jpg",
+    "title": "Miss张",
+    "post_id": "280223728",
+    "received": null,
+    "published": "2026-11-17 18:00",
+    "sha256": "a3341f24c75a28c0892608f3cf8162bc936de318434cb5374326328dff23743a",
+    "duplicate_of": null,
+    "header": "Miss张 | 心水单",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "Miss张",
+      "series": "心水单",
+      "sport": "足球",
+      "raw": "005 胜 + 006 让胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3230,
+      "odds": null,
+      "note": "沿用16日更正后的004。",
+      "printed": null,
+      "unclear": [],
+      "id": "280223728_05",
+      "images": [
+        "280223728_05"
+      ],
+      "received": null,
+      "published": "2026-11-17 18:00",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "Miss张 | 心水单",
+    "today": [
+      "11月17日 | 005胜十006让胜 | 1000 | 3230 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a3341f24c75a28c0892608f3cf8162bc936de318434cb5374326328dff23743a",
+    "plans": [
+      {
+        "group": "Miss张",
+        "series": "心水单",
+        "sport": "足球",
+        "raw": "005 胜 + 006 让胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3230,
+        "odds": null,
+        "note": "沿用16日更正后的004。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

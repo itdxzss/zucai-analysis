@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280220208_08",
+    "group": "野火",
+    "series": "高赔10.0",
+    "path": "原图/2026-11-17/280220208_08.jpg",
+    "title": "光明系列",
+    "post_id": "280220208",
+    "received": null,
+    "published": "2026-11-17 16:47",
+    "sha256": "dd247120488e1089a0bb0a23150930572ba3d4aad01a3a9dd1406dc5056bd009",
+    "duplicate_of": null,
+    "header": "野火高赔1.。",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "野火",
+      "series": "高赔10.0",
+      "sport": "足球",
+      "raw": "010 2球 + 007 3球",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "3球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 1000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280220208_08",
+      "images": [
+        "280220208_08"
+      ],
+      "received": null,
+      "published": "2026-11-17 16:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "野火高赔1.。",
+    "today": [
+      "11.17 | 010.2球007.3.球 | 100 | 1000 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "dd247120488e1089a0bb0a23150930572ba3d4aad01a3a9dd1406dc5056bd009",
+    "plans": [
+      {
+        "group": "野火",
+        "series": "高赔10.0",
+        "sport": "足球",
+        "raw": "010 2球 + 007 3球",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 1000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

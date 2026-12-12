@@ -1,0 +1,117 @@
+{
+  "image": {
+    "id": "280086977_06",
+    "group": "东升竞彩",
+    "series": "攻防进球",
+    "path": "原图/2026-11-17/280086977_06.jpg",
+    "title": "东升体育",
+    "post_id": "280086977",
+    "received": null,
+    "published": "2026-11-17 15:10",
+    "sha256": "dd0b03e4568576465f54b9b3d497ec50170451afdbe5e72db122170a5c400fe7",
+    "duplicate_of": null,
+    "header": "东升竞彩奶防进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "东升竞彩",
+      "series": "攻防进球",
+      "sport": "足球",
+      "raw": "003 3、4、5球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "3、4、5球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ],
+            [
+              "TTG",
+              "5"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": null,
+      "odds": null,
+      "note": "3、4、5球分别返168、168、175。",
+      "shown_amount_text": "168-175",
+      "printed": null,
+      "unclear": [],
+      "id": "280086977_06",
+      "images": [
+        "280086977_06"
+      ],
+      "received": null,
+      "published": "2026-11-17 15:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "东升竞彩奶防进球",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "dd0b03e4568576465f54b9b3d497ec50170451afdbe5e72db122170a5c400fe7",
+    "plans": [
+      {
+        "group": "东升竞彩",
+        "series": "攻防进球",
+        "sport": "足球",
+        "raw": "003 3、4、5球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "3、4、5球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ],
+              [
+                "TTG",
+                "5"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": null,
+        "odds": null,
+        "note": "3、4、5球分别返168、168、175。",
+        "shown_amount_text": "168-175",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ]
+}

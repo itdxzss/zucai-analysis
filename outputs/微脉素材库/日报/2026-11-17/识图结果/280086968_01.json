@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280086968_01",
+    "group": "飞龙在天",
+    "series": "专家精选",
+    "path": "原图/2026-11-17/280086968_01.jpg",
+    "title": "少林足球",
+    "post_id": "280086968",
+    "received": null,
+    "published": "2026-11-17 15:10",
+    "sha256": "a28504decd7d2476952d70d1fbc98018cb3d1bd3a30a727188893118f171a007",
+    "duplicate_of": null,
+    "header": "少林足球 | 之方夾高赠",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "飞龙在天",
+      "series": "专家精选",
+      "sport": "足球",
+      "raw": "004 平 + 010 平",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 10440,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280086968_01",
+      "images": [
+        "280086968_01"
+      ],
+      "received": null,
+      "published": "2026-11-17 15:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "少林足球 | 之方夾高赠",
+    "today": [
+      "11月17号 | 004平 010平 | 1000 | 10440 | 少林寺"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a28504decd7d2476952d70d1fbc98018cb3d1bd3a30a727188893118f171a007",
+    "plans": [
+      {
+        "group": "飞龙在天",
+        "series": "专家精选",
+        "sport": "足球",
+        "raw": "004 平 + 010 平",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 10440,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280088354_03",
+    "group": "米兰",
+    "series": "专业抄底3.0（2）",
+    "path": "原图/2026-11-17/280088354_03.jpg",
+    "title": "米兰",
+    "post_id": "280088354",
+    "received": null,
+    "published": "2026-11-17 16:47",
+    "sha256": "b3e4832dd408a274aeebdec8ef44a0b37ec5b8fd036eda943085ab0f303fe095",
+    "duplicate_of": null,
+    "header": "米兰专业抄底3.0 | （2）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "米兰",
+      "series": "专业抄底3.0（2）",
+      "sport": "足球",
+      "raw": "007 3球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "3球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 3300,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280088354_03",
+      "images": [
+        "280088354_03"
+      ],
+      "received": null,
+      "published": "2026-11-17 16:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "米兰专业抄底3.0 | （2）",
+    "today": [
+      "11月17日 | 007进球3球 | 3300 | 原单黑5 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b3e4832dd408a274aeebdec8ef44a0b37ec5b8fd036eda943085ab0f303fe095",
+    "plans": [
+      {
+        "group": "米兰",
+        "series": "专业抄底3.0（2）",
+        "sport": "足球",
+        "raw": "007 3球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 3300,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

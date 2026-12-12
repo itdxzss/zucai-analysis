@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280220190_03",
+    "group": "拾利",
+    "series": "半全场",
+    "path": "原图/2026-11-17/280220190_03.jpg",
+    "title": "拾利",
+    "post_id": "280220190",
+    "received": null,
+    "published": "2026-11-17 16:47",
+    "sha256": "16cd01681ac464cd8fb1f233e749fb7e4538c566bc9ac7e9aaee833a164229de",
+    "duplicate_of": null,
+    "header": "抢利半场",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "拾利",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "002 平平/平胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "平平/平胜",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2300,
+      "odds": null,
+      "note": "沿用16日更正后的006。",
+      "printed": null,
+      "unclear": [],
+      "id": "280220190_03",
+      "images": [
+        "280220190_03"
+      ],
+      "received": null,
+      "published": "2026-11-17 16:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "抢利半场",
+    "today": [
+      "11月17 | 002平平 平胜 | 1000 | 2300 | 拾利"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "16cd01681ac464cd8fb1f233e749fb7e4538c566bc9ac7e9aaee833a164229de",
+    "plans": [
+      {
+        "group": "拾利",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "002 平平/平胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平平/平胜",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2300,
+        "odds": null,
+        "note": "沿用16日更正后的006。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

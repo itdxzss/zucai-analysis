@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280171439_01",
+    "group": "江湖",
+    "series": "总球数",
+    "path": "原图/2026-11-17/280171439_01.jpg",
+    "title": "江湖，蓝钻",
+    "post_id": "280171439",
+    "received": null,
+    "published": "2026-11-17 18:52",
+    "sha256": "cda21835b73d2f444d33be72fa82c37b65ccb78c5f966d14d03aad2524963dc0",
+    "duplicate_of": null,
+    "header": "日期 | 方業 | 投入 | 收入 | 单博 | 结米",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "江湖",
+      "series": "总球数",
+      "sport": "足球",
+      "raw": "004 2、4球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "2、4球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2030,
+      "odds": null,
+      "note": "图示2-4，另表三项列2-3-4，按2、4球。",
+      "printed": null,
+      "unclear": [],
+      "id": "280171439_01",
+      "images": [
+        "280171439_01"
+      ],
+      "received": null,
+      "published": "2026-11-17 18:52",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "日期 | 方業 | 投入 | 收入 | 单博 | 结米",
+    "today": [
+      "11月17日 | 004 2-4球 | 1000 | 2030 | 2米 | 江除"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "cda21835b73d2f444d33be72fa82c37b65ccb78c5f966d14d03aad2524963dc0",
+    "plans": [
+      {
+        "group": "江湖",
+        "series": "总球数",
+        "sport": "足球",
+        "raw": "004 2、4球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "2、4球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2030,
+        "odds": null,
+        "note": "图示2-4，另表三项列2-3-4，按2、4球。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

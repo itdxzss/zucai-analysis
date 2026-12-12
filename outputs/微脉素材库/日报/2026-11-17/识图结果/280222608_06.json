@@ -1,0 +1,101 @@
+{
+  "image": {
+    "id": "280222608_06",
+    "group": "星巴克",
+    "series": "篮球",
+    "path": "原图/2026-11-17/280222608_06.jpg",
+    "title": "彤宝，星巴克",
+    "post_id": "280222608",
+    "received": null,
+    "published": "2026-11-17 17:37",
+    "sha256": "92fc2ce8c547810d6c0539c46e11a7eaa9795a6211d8f812493a49bb1671e792",
+    "duplicate_of": null,
+    "header": "星巴克篮球（3.0）粉生開队",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "星巴克篮球（3.0）粉生開队",
+    "today": [
+      "11月17日 | 307猛龙+3.5让负 | 308森林狼227.5大 | 2720 | 星巴克"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "92fc2ce8c547810d6c0539c46e11a7eaa9795a6211d8f812493a49bb1671e792",
+    "plans": [],
+    "basketball": {
+      "group": "星巴克",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "307 让负+3.5 + 308 大227.5",
+      "legs": [
+        {
+          "number": "307",
+          "selection": "让负+3.5"
+        },
+        {
+          "number": "308",
+          "selection": "大227.5"
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 2720,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "3.0"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "星巴克",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "307 让负+3.5 + 308 大227.5",
+    "legs": [
+      {
+        "number": "307",
+        "selection": "让负+3.5",
+        "mid": 2042852,
+        "score": "111:102",
+        "checked_lines": [
+          3.5
+        ],
+        "verdict": "命中"
+      },
+      {
+        "number": "308",
+        "selection": "大227.5",
+        "mid": 2042853,
+        "score": "105:106",
+        "checked_lines": [
+          227.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": null,
+    "shown_amount": 2720,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "3.0",
+    "id": "basket-280222608_06",
+    "image_id": "280222608_06",
+    "images": [
+      "280222608_06",
+      "280223738_06"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-17",
+    "published": "2026-11-17 17:37",
+    "first_kickoff": "2026-11-18 08:30",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

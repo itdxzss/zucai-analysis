@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280215993_02",
+    "group": "王老五",
+    "series": "3.0",
+    "path": "原图/2026-11-17/280215993_02.jpg",
+    "title": "王老五",
+    "post_id": "280215993",
+    "received": null,
+    "published": "2026-11-17 15:24",
+    "sha256": "002e3ec5de374c8b107b1c6d53463f9b7fbb5fc5c8580569a3b9632ae3c2834c",
+    "duplicate_of": null,
+    "header": "最值得您信赖的",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "王老五",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "008 胜 + 009 胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3060,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280215993_02",
+      "images": [
+        "280215993_02"
+      ],
+      "received": null,
+      "published": "2026-11-17 15:24",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "最值得您信赖的",
+    "today": [
+      "11.17 | 008胜009胜 | 1000 | 3060 | 中奖"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "008胜009胜",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3060.0,
+      "odds": null,
+      "printed": "中奖",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "002e3ec5de374c8b107b1c6d53463f9b7fbb5fc5c8580569a3b9632ae3c2834c",
+    "plans": [
+      {
+        "group": "王老五",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "008 胜 + 009 胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3060,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

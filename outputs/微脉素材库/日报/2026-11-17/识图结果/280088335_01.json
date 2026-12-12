@@ -1,0 +1,109 @@
+{
+  "image": {
+    "id": "280088335_01",
+    "group": null,
+    "series": null,
+    "path": "原图/2026-11-17/280088335_01.jpg",
+    "title": "帽子戏法",
+    "post_id": "280088335",
+    "received": null,
+    "published": "2026-11-17 16:47",
+    "sha256": "c3b60ce46209e54535c03d6c49b44aa34051afdad64af051af5e580b28d451ff",
+    "duplicate_of": null,
+    "header": "帽子欢法 | 今日",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "扫盘留档",
+  "vision": {
+    "header": "帽子欢法 | 今日",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c3b60ce46209e54535c03d6c49b44aa34051afdad64af051af5e580b28d451ff",
+    "plans": [],
+    "also_shown": [
+      "280088335_02",
+      "280088335_03"
+    ],
+    "summary": [
+      {
+        "name": "帽子戏法",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "007 3、4球"
+      },
+      {
+        "name": "帽子戏法",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "raw": "008 胜 + 009 胜"
+      }
+    ],
+    "sweep": {
+      "group": "帽子戏法",
+      "sport": "足球",
+      "items": {
+        "001": "让负/让平",
+        "002": "让负",
+        "003": "胜",
+        "004": "让负",
+        "005": "让负",
+        "006": "负/平",
+        "007": "负",
+        "008": "胜/平",
+        "009": "胜/平",
+        "010": "负/平"
+      },
+      "note": "逐场方向只作扫盘存档，不拆成独立方案。"
+    },
+    "prior_reason": "须核整页"
+  },
+  "summary_check": {
+    "同家选号相同": 2
+  }
+}

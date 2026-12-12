@@ -1,0 +1,81 @@
+{
+  "image": {
+    "id": "280172790_03",
+    "group": "浩哥",
+    "series": "自购",
+    "path": "原图/2026-11-17/280172790_03.jpg",
+    "title": "颖宝，浩哥，传奇篮球",
+    "post_id": "280172790",
+    "received": null,
+    "published": "2026-11-17 19:49",
+    "sha256": "1b45588dfeed9c54955f89427558afd132c6c928c9fcb003b119b09268c4917a",
+    "duplicate_of": null,
+    "header": "浩哥自购",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "浩哥自购",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "1b45588dfeed9c54955f89427558afd132c6c928c9fcb003b119b09268c4917a",
+    "plans": [
+      {
+        "group": "浩哥",
+        "series": "自购",
+        "sport": "足球",
+        "raw": "002 双平 + 007 负",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": null,
+        "odds": null,
+        "note": "同图两票合成002双平，平48元返194.88元，主让一平52元返198.12元。007均负。",
+        "shown_amount_text": "194.88-198.12",
+        "ticket_of": "280172790_02",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "280172790_02",
+    "prior_reason": "票面与原表查重"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ],
+  "reference": "280172790_02"
+}

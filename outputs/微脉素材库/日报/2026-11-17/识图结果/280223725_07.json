@@ -1,0 +1,136 @@
+{
+  "image": {
+    "id": "280223725_07",
+    "group": "大象",
+    "series": "10.0",
+    "path": "原图/2026-11-17/280223725_07.jpg",
+    "title": "大象",
+    "post_id": "280223725",
+    "received": null,
+    "published": "2026-11-17 18:00",
+    "sha256": "c318de45d2d654bf0ae99243f3ad32e8ab5710468ea44e2dd46cb316e7f1bfa0",
+    "duplicate_of": null,
+    "header": "大象",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大象",
+      "series": "10.0",
+      "sport": "足球",
+      "raw": "008 2球 + 009 2球",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 945,
+      "odds": null,
+      "note": "表上945，票面900，选号相同。",
+      "printed": null,
+      "unclear": [],
+      "id": "280223725_07",
+      "images": [
+        "280223725_07",
+        "280223725_08"
+      ],
+      "received": null,
+      "published": "2026-11-17 18:00",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280223725_07",
+          "published": "2026-11-17 18:00",
+          "shown_stake": 100,
+          "shown_amount": 945,
+          "odds": null
+        },
+        {
+          "id": "280223725_08",
+          "published": "2026-11-17 18:00",
+          "shown_stake": 100,
+          "shown_amount": 900,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大象",
+    "today": [
+      "11月17日 周二 | 008场2球 | 009场 | 2球 | 945 | 大象要收米"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c318de45d2d654bf0ae99243f3ad32e8ab5710468ea44e2dd46cb316e7f1bfa0",
+    "plans": [
+      {
+        "group": "大象",
+        "series": "10.0",
+        "sport": "足球",
+        "raw": "008 2球 + 009 2球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 945,
+        "odds": null,
+        "note": "表上945，票面900，选号相同。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

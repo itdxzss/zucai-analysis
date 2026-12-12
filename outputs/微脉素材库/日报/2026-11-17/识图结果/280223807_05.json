@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280223807_05",
+    "group": "小五",
+    "series": "足球10.0",
+    "path": "原图/2026-11-17/280223807_05.jpg",
+    "title": "小五足球",
+    "post_id": "280223807",
+    "received": null,
+    "published": "2026-11-17 18:03",
+    "sha256": "b679c63efa69705bbc502836b5405dbb421f23d5377f0e1ad7f71eed3887c50f",
+    "duplicate_of": null,
+    "header": "小.五足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小五",
+      "series": "足球10.0",
+      "sport": "足球",
+      "raw": "009 平 + 010 3球",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "3球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1181,
+      "odds": null,
+      "note": "表列1181，照录。",
+      "printed": null,
+      "unclear": [],
+      "id": "280223807_05",
+      "images": [
+        "280223807_05"
+      ],
+      "received": null,
+      "published": "2026-11-17 18:03",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "小.五足球",
+    "today": [
+      "11月17日 | 009平010三球 | 1000 | 1181 | 小五"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b679c63efa69705bbc502836b5405dbb421f23d5377f0e1ad7f71eed3887c50f",
+    "plans": [
+      {
+        "group": "小五",
+        "series": "足球10.0",
+        "sport": "足球",
+        "raw": "009 平 + 010 3球",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1181,
+        "odds": null,
+        "note": "表列1181，照录。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280090752_05",
+    "group": "热浪",
+    "series": "3.0",
+    "path": "原图/2026-11-17/280090752_05.jpg",
+    "title": "热浪",
+    "post_id": "280090752",
+    "received": null,
+    "published": "2026-11-17 18:52",
+    "sha256": "0930a5bb7c603199d5c730ae9018799efd1a7084f9e0f83043c4331dc3aff877",
+    "duplicate_of": null,
+    "header": "热浪 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "热浪",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "008 让负 + 009 胜",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3306,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280090752_05",
+      "images": [
+        "280090752_05"
+      ],
+      "received": null,
+      "published": "2026-11-17 18:52",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "热浪 | 3.0",
+    "today": [
+      "11月17日 | 008让负 009胜 | 22:00 | 1000 | 3306 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0930a5bb7c603199d5c730ae9018799efd1a7084f9e0f83043c4331dc3aff877",
+    "plans": [
+      {
+        "group": "热浪",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "008 让负 + 009 胜",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3306,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

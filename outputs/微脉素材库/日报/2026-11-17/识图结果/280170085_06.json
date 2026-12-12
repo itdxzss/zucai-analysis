@@ -1,0 +1,120 @@
+{
+  "image": {
+    "id": "280170085_06",
+    "group": "聚宝盆",
+    "series": "半全场",
+    "path": "原图/2026-11-17/280170085_06.jpg",
+    "title": "聚宝盆系列更新",
+    "post_id": "280170085",
+    "received": null,
+    "published": "2026-11-17 17:20",
+    "sha256": "d2816f0147e172f276f6a9b76c4b62af35869166e43a768711e94780389c2541",
+    "duplicate_of": null,
+    "header": "聚宝盆 | 聚富盆",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "聚宝盆",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "005 胜平/负平",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "胜平/负平",
+          "main": [
+            [
+              "HAFU",
+              "胜平"
+            ],
+            [
+              "HAFU",
+              "负平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 6500,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280170085_06",
+      "images": [
+        "280170085_06",
+        "280092470_06"
+      ],
+      "received": null,
+      "published": "2026-11-17 17:20",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280170085_06",
+          "published": "2026-11-17 17:20",
+          "shown_stake": 1000,
+          "shown_amount": 6500,
+          "odds": null
+        },
+        {
+          "id": "280092470_06",
+          "published": "2026-11-17 19:49",
+          "shown_stake": 1000,
+          "shown_amount": 6500,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "聚宝盆 | 聚富盆",
+    "today": [
+      "2026.11.17 | 005胜平+负平 | 1000 | 6500 | 22:00截止"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d2816f0147e172f276f6a9b76c4b62af35869166e43a768711e94780389c2541",
+    "plans": [
+      {
+        "group": "聚宝盆",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "005 胜平/负平",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "胜平/负平",
+            "main": [
+              [
+                "HAFU",
+                "胜平"
+              ],
+              [
+                "HAFU",
+                "负平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 6500,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

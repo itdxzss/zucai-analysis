@@ -1,0 +1,136 @@
+{
+  "image": {
+    "id": "280170085_08",
+    "group": "聚宝盆",
+    "series": "350倍+",
+    "path": "原图/2026-11-17/280170085_08.jpg",
+    "title": "聚宝盆系列更新",
+    "post_id": "280170085",
+    "received": null,
+    "published": "2026-11-17 17:20",
+    "sha256": "19b325a613c2762ef1b6821046190c8a09bc556eb7836cafe20381660b46bf07",
+    "duplicate_of": null,
+    "header": "聚宝盆 | 聚宝盆",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "聚宝盆",
+      "series": "350倍+",
+      "sport": "足球",
+      "raw": "004 2:3 + 008 3:2",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "2:3",
+          "main": [
+            [
+              "CRS",
+              "2:3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "3:2",
+          "main": [
+            [
+              "CRS",
+              "3:2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 900000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280170085_08",
+      "images": [
+        "280170085_08",
+        "280092470_08"
+      ],
+      "received": null,
+      "published": "2026-11-17 17:20",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280170085_08",
+          "published": "2026-11-17 17:20",
+          "shown_stake": 1000,
+          "shown_amount": 900000,
+          "odds": null
+        },
+        {
+          "id": "280092470_08",
+          "published": "2026-11-17 19:49",
+          "shown_stake": 1000,
+          "shown_amount": 900000,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "聚宝盆 | 聚宝盆",
+    "today": [
+      "2026.11.17 | 004比分2:3/008比分3:2 | 1000 | 900000 | 22:00截止"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "19b325a613c2762ef1b6821046190c8a09bc556eb7836cafe20381660b46bf07",
+    "plans": [
+      {
+        "group": "聚宝盆",
+        "series": "350倍+",
+        "sport": "足球",
+        "raw": "004 2:3 + 008 3:2",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "2:3",
+            "main": [
+              [
+                "CRS",
+                "2:3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "3:2",
+            "main": [
+              [
+                "CRS",
+                "3:2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 900000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

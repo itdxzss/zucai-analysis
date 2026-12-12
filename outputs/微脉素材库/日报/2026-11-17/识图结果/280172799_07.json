@@ -1,0 +1,96 @@
+{
+  "image": {
+    "id": "280172799_07",
+    "group": "辰彩",
+    "series": "篮球",
+    "path": "原图/2026-11-17/280172799_07.jpg",
+    "title": "辰彩",
+    "post_id": "280172799",
+    "received": null,
+    "published": "2026-11-17 19:49",
+    "sha256": "c1fb3e9fe73d51eb685d4c3e4c32eef795df04a450ff06aa39d7faa68724840c",
+    "duplicate_of": null,
+    "header": "辰彩篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "辰彩篮球",
+    "today": [
+      "11月17日 | 303负307负 | 1000 | 2115 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "c1fb3e9fe73d51eb685d4c3e4c32eef795df04a450ff06aa39d7faa68724840c",
+    "plans": [],
+    "basketball": {
+      "group": "辰彩",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "303 主负 + 307 主负",
+      "legs": [
+        {
+          "number": "303",
+          "selection": "主负"
+        },
+        {
+          "number": "307",
+          "selection": "主负"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2115,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "辰彩",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "303 主负 + 307 主负",
+    "legs": [
+      {
+        "number": "303",
+        "selection": "主负",
+        "mid": 2042848,
+        "score": "77:91",
+        "checked_lines": [],
+        "verdict": "未中"
+      },
+      {
+        "number": "307",
+        "selection": "主负",
+        "mid": 2042852,
+        "score": "111:102",
+        "checked_lines": [],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2115,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "二串一",
+    "id": "basket-280172799_07",
+    "image_id": "280172799_07",
+    "images": [
+      "280172799_07"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-17",
+    "published": "2026-11-17 19:49",
+    "first_kickoff": "2026-11-18 03:30",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

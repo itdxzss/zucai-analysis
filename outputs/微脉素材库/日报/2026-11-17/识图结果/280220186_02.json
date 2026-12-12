@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280220186_02",
+    "group": "雨花石",
+    "series": "2.0",
+    "path": "原图/2026-11-17/280220186_02.jpg",
+    "title": "雨花石",
+    "post_id": "280220186",
+    "received": null,
+    "published": "2026-11-17 16:47",
+    "sha256": "a23d207e3dc4fe1dab4e6e4e4c06667f8518547dfec79f255cbcb876dacc9455",
+    "duplicate_of": null,
+    "header": "雨花",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "雨花石",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "007 负 + 008 2、3球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2280,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280220186_02",
+      "images": [
+        "280220186_02"
+      ],
+      "received": null,
+      "published": "2026-11-17 16:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "雨花",
+    "today": [
+      "11月17号 | 007负 | 008 2/3球 | 1000 | 2280 | 要收"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a23d207e3dc4fe1dab4e6e4e4c06667f8518547dfec79f255cbcb876dacc9455",
+    "plans": [
+      {
+        "group": "雨花石",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "007 负 + 008 2、3球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2280,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

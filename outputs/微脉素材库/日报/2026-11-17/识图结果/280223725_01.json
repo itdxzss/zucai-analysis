@@ -1,0 +1,73 @@
+{
+  "image": {
+    "id": "280223725_01",
+    "group": "大象",
+    "series": "2.0",
+    "path": "原图/2026-11-17/280223725_01.jpg",
+    "title": "大象",
+    "post_id": "280223725",
+    "received": null,
+    "published": "2026-11-17 18:00",
+    "sha256": "bd989d9fdaa75fe886f2439113bd09ba3e747d010d81cbd021f12913e429909e",
+    "duplicate_of": null,
+    "header": "大象 | 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "大象 | 2.0",
+    "today": [
+      "11月17日 周二 | 005场让负 | 007场负 | 1855 | 大象要收米"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "bd989d9fdaa75fe886f2439113bd09ba3e747d010d81cbd021f12913e429909e",
+    "plans": [
+      {
+        "group": "大象",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "005 让负 + 007 负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1855,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280214618_04"
+}

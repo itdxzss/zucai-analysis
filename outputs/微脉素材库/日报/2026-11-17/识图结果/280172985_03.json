@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280172985_03",
+    "group": "小牛",
+    "series": "半全场二串",
+    "path": "原图/2026-11-17/280172985_03.jpg",
+    "title": "小牛",
+    "post_id": "280172985",
+    "received": null,
+    "published": "2026-11-17 20:01",
+    "sha256": "566f52df941d19e892c018ddea4a2d6a4b0af7b6806bb7100b61e56b2b97c0a0",
+    "duplicate_of": null,
+    "header": "2026/8/22 | 021¥米 | 027半负 | 10000 | 18040 | 中",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小牛",
+      "series": "半全场二串",
+      "sport": "足球",
+      "raw": "004 平胜 + 010 平负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "平胜",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "平负",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 20400,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280172985_03",
+      "images": [
+        "280172985_03"
+      ],
+      "received": null,
+      "published": "2026-11-17 20:01",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "2026/8/22 | 021¥米 | 027半负 | 10000 | 18040 | 中",
+    "today": [
+      "2026/11/17 | 004平胜 | 010平负 | 10000 | 20400"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004平胜 | 010平负",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "selection": "平负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 20400.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "566f52df941d19e892c018ddea4a2d6a4b0af7b6806bb7100b61e56b2b97c0a0",
+    "plans": [
+      {
+        "group": "小牛",
+        "series": "半全场二串",
+        "sport": "足球",
+        "raw": "004 平胜 + 010 平负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "平负",
+            "main": [
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 20400,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

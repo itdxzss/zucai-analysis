@@ -1,0 +1,160 @@
+{
+  "image": {
+    "id": "280226490_01",
+    "group": "和信",
+    "series": "抄底3.0",
+    "path": "原图/2026-11-17/280226490_01.jpg",
+    "title": "和信以此为准",
+    "post_id": "280226490",
+    "received": null,
+    "published": "2026-11-17 19:49",
+    "sha256": "f37bb57d520479b6e5e98825daaf322872fd617de445103a668783ab9d75d1b4",
+    "duplicate_of": null,
+    "header": "和信抄底（3.0）",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "和信",
+      "series": "抄底3.0",
+      "sport": "足球",
+      "raw": "004 胜 + 008 让负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3155,
+      "odds": null,
+      "note": "同分钟明确改008让平为让负，金额3155未变。",
+      "printed": null,
+      "unclear": [],
+      "id": "280226490_01",
+      "images": [
+        "280226490_01"
+      ],
+      "received": null,
+      "published": "2026-11-17 19:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "replaces": "280226488_04"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "和信抄底（3.0）",
+    "today": [
+      "11月17日 | 004胜008让负 | 1000 | 3155 | 原单第32期 | 祝红"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004胜008让负",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3155.0,
+      "odds": null,
+      "printed": "原单第32期祝红",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "f37bb57d520479b6e5e98825daaf322872fd617de445103a668783ab9d75d1b4",
+    "plans": [
+      {
+        "group": "和信",
+        "series": "抄底3.0",
+        "sport": "足球",
+        "raw": "004 胜 + 008 让负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3155,
+        "odds": null,
+        "note": "同分钟明确改008让平为让负，金额3155未变。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "replaces": "280226488_04",
+    "prior_reason": "逐图核对"
+  },
+  "check_against": [
+    "280226488_04"
+  ]
+}

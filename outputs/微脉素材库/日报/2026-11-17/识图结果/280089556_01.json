@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280089556_01",
+    "group": "超级前锋",
+    "series": "2.0",
+    "path": "原图/2026-11-17/280089556_01.jpg",
+    "title": "超级前锋，牛牛",
+    "post_id": "280089556",
+    "received": null,
+    "published": "2026-11-17 17:37",
+    "sha256": "6ac298bc9fa4496292dc2e96eab95d5234166a2193f3544b44dd96c153b195e4",
+    "duplicate_of": null,
+    "header": "超级前锋 | 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "超级前锋",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "007 负负",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "负负",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1850,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280089556_01",
+      "images": [
+        "280089556_01"
+      ],
+      "received": null,
+      "published": "2026-11-17 17:37",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "超级前锋 | 2.0",
+    "today": [
+      "11月17 | 007 负负 | 1000 | 1850 | 期待命中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007负负",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1850.0,
+      "odds": null,
+      "printed": "期待命中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "6ac298bc9fa4496292dc2e96eab95d5234166a2193f3544b44dd96c153b195e4",
+    "plans": [
+      {
+        "group": "超级前锋",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "007 负负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "负负",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1850,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

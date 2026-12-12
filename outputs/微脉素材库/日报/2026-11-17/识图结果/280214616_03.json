@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280214616_03",
+    "group": "五彩石",
+    "series": "总进球",
+    "path": "原图/2026-11-17/280214616_03.jpg",
+    "title": "五彩石，旺旺，好运来",
+    "post_id": "280214616",
+    "received": null,
+    "published": "2026-11-17 14:49",
+    "sha256": "2b8675deefd71a3754b347840373aa54e90d423d3535bd221edc0272cc8a5636",
+    "duplicate_of": null,
+    "header": "五彩石",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "五彩石",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "007 2、3球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1875,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280214616_03",
+      "images": [
+        "280214616_03"
+      ],
+      "received": null,
+      "published": "2026-11-17 14:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "五彩石",
+    "today": [
+      "11月17日 | 007.2.3球 | 1000 | 1875 | 五彩石"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007.2.3球",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "2.3球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1875.0,
+      "odds": null,
+      "printed": "五彩石",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "2b8675deefd71a3754b347840373aa54e90d423d3535bd221edc0272cc8a5636",
+    "plans": [
+      {
+        "group": "五彩石",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "007 2、3球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1875,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280089556_04",
+    "group": "牛牛",
+    "series": "5.0",
+    "path": "原图/2026-11-17/280089556_04.jpg",
+    "title": "超级前锋，牛牛",
+    "post_id": "280089556",
+    "received": null,
+    "published": "2026-11-17 17:37",
+    "sha256": "8c85c473d98b29650b9ce444d148d05676d6903c8bcda3b0bc52936a632ffad1",
+    "duplicate_of": null,
+    "header": "牛牛",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "牛牛",
+      "series": "5.0",
+      "sport": "足球",
+      "raw": "006 平 + 008 胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 62328,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280089556_04",
+      "images": [
+        "280089556_04"
+      ],
+      "received": null,
+      "published": "2026-11-17 17:37",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "牛牛",
+    "today": [
+      "11.17号 | 006平008胜 | 10000 | 62328 | 牛牛"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "8c85c473d98b29650b9ce444d148d05676d6903c8bcda3b0bc52936a632ffad1",
+    "plans": [
+      {
+        "group": "牛牛",
+        "series": "5.0",
+        "sport": "足球",
+        "raw": "006 平 + 008 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 62328,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

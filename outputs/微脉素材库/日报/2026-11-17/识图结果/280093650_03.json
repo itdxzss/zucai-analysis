@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280093650_03",
+    "group": "神兽姐",
+    "series": "高赔",
+    "path": "原图/2026-11-17/280093650_03.jpg",
+    "title": "神兽",
+    "post_id": "280093650",
+    "received": null,
+    "published": "2026-11-17 20:54",
+    "sha256": "eb0ef96eb48d63a8337efc66292e91134c5d908a2750774165a52ded5afdd386",
+    "duplicate_of": null,
+    "header": "12月28日 | 日 | 007平、010平 | 1000 | 9425 | 神兽姐",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "神兽姐",
+      "series": "高赔",
+      "sport": "足球",
+      "raw": "008 平 + 010 平",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 9115,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280093650_03",
+      "images": [
+        "280093650_03"
+      ],
+      "received": null,
+      "published": "2026-11-17 20:54",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "12月28日 | 日 | 007平、010平 | 1000 | 9425 | 神兽姐",
+    "today": [
+      "11月17日 | 008平、010平 | 1000 | 9115 | 盼红"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "008平、010平",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 9115.0,
+      "odds": null,
+      "printed": "盼红",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "eb0ef96eb48d63a8337efc66292e91134c5d908a2750774165a52ded5afdd386",
+    "plans": [
+      {
+        "group": "神兽姐",
+        "series": "高赔",
+        "sport": "足球",
+        "raw": "008 平 + 010 平",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 9115,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

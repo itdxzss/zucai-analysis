@@ -1,0 +1,193 @@
+{
+  "image": {
+    "id": "280171837_05",
+    "group": "大柒",
+    "series": "三场",
+    "path": "原图/2026-11-17/280171837_05.jpg",
+    "title": "大柒",
+    "post_id": "280171837",
+    "received": null,
+    "published": "2026-11-17 19:11",
+    "sha256": "e5e15395734035f725417bef169b2cd8a306f813c638a72b9ccfb8da34cbae6c",
+    "duplicate_of": null,
+    "header": "大森足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大柒",
+      "series": "三场",
+      "sport": "足球",
+      "raw": "005 让平 + 008 让平 + 009 平",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 400,
+      "shown_amount": 7157,
+      "odds": null,
+      "note": "表头两关及三关，至少两腿命中。",
+      "minimum_hits": 2,
+      "printed": null,
+      "unclear": [],
+      "id": "280171837_05",
+      "images": [
+        "280171837_05"
+      ],
+      "received": null,
+      "published": "2026-11-17 19:11",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大森足球",
+    "today": [
+      "11月17日 | 005让平008让平009平 | 400 | 7157 | 柒"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005让平008让平009平",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 400,
+      "shown_amount": 7157.0,
+      "odds": null,
+      "printed": "柒",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "e5e15395734035f725417bef169b2cd8a306f813c638a72b9ccfb8da34cbae6c",
+    "plans": [
+      {
+        "group": "大柒",
+        "series": "三场",
+        "sport": "足球",
+        "raw": "005 让平 + 008 让平 + 009 平",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 400,
+        "shown_amount": 7157,
+        "odds": null,
+        "note": "表头两关及三关，至少两腿命中。",
+        "minimum_hits": 2,
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

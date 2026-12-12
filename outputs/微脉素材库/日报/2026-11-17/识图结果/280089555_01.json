@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280089555_01",
+    "group": "一触即发",
+    "series": "进球数",
+    "path": "原图/2026-11-17/280089555_01.jpg",
+    "title": "一触即发，金蟾",
+    "post_id": "280089555",
+    "received": null,
+    "published": "2026-11-17 17:37",
+    "sha256": "5bb1329a0e1a5744338ec3ef105ba8d74e352615c2aa6b5822fb389ce81834be",
+    "duplicate_of": null,
+    "header": "一触即发 | 进球数",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "一触即发",
+      "series": "进球数",
+      "sport": "足球",
+      "raw": "008 2、3球",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1710,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280089555_01",
+      "images": [
+        "280089555_01"
+      ],
+      "received": null,
+      "published": "2026-11-17 17:37",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "一触即发 | 进球数",
+    "today": [
+      "11月17日 | 2008进2球3球 | 1000 | 1710"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "2008进2球3球",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "selection": "进2球3球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1710.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "5bb1329a0e1a5744338ec3ef105ba8d74e352615c2aa6b5822fb389ce81834be",
+    "plans": [
+      {
+        "group": "一触即发",
+        "series": "进球数",
+        "sport": "足球",
+        "raw": "008 2、3球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1710,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

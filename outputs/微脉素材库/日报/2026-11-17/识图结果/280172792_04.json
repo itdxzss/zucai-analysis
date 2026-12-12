@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280172792_04",
+    "group": "路哥",
+    "series": "说球2.0",
+    "path": "原图/2026-11-17/280172792_04.jpg",
+    "title": "路哥",
+    "post_id": "280172792",
+    "received": null,
+    "published": "2026-11-17 19:49",
+    "sha256": "a6fd0bbe7e6b0503da51bf4ed9653bc4d1f22e5b44707c2fda2322286e946ee7",
+    "duplicate_of": null,
+    "header": "路哥说球2.0推荐",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "路哥",
+      "series": "说球2.0",
+      "sport": "足球",
+      "raw": "007 负 + 008 胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2040,
+      "odds": null,
+      "note": "图上2007负2008胜，首位2为周二。",
+      "printed": null,
+      "unclear": [],
+      "id": "280172792_04",
+      "images": [
+        "280172792_04"
+      ],
+      "received": null,
+      "published": "2026-11-17 19:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "路哥说球2.0推荐",
+    "today": [
+      "11.17日 | 2007负2008胜 | 1000 | 2040 | 哥"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "2007负2008胜",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2040.0,
+      "odds": null,
+      "printed": "哥",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "a6fd0bbe7e6b0503da51bf4ed9653bc4d1f22e5b44707c2fda2322286e946ee7",
+    "plans": [
+      {
+        "group": "路哥",
+        "series": "说球2.0",
+        "sport": "足球",
+        "raw": "007 负 + 008 胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2040,
+        "odds": null,
+        "note": "图上2007负2008胜，首位2为周二。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

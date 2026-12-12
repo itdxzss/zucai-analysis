@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280213416_04",
+    "group": "稻草人",
+    "series": "总进球",
+    "path": "原图/2026-11-17/280213416_04.jpg",
+    "title": "稻草人，皇冠，人工智能，定海神针",
+    "post_id": "280213416",
+    "received": null,
+    "published": "2026-11-17 14:17",
+    "sha256": "807c634ad2b0e9ddf4e4dd2507552bb634a66f75df3b5839343fdcd8184d100c",
+    "duplicate_of": null,
+    "header": "总进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "稻草人",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "007 3、4球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1970,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280213416_04",
+      "images": [
+        "280213416_04"
+      ],
+      "received": null,
+      "published": "2026-11-17 14:17",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "总进球",
+    "today": [
+      "11月17日 | 007/3球4球 | 1000 | 1970 | 定海神针"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007/3球4球",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "3球4球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1970.0,
+      "odds": null,
+      "printed": "定海神针",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "807c634ad2b0e9ddf4e4dd2507552bb634a66f75df3b5839343fdcd8184d100c",
+    "plans": [
+      {
+        "group": "稻草人",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "007 3、4球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1970,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280222025_05",
+    "group": "豫西北",
+    "series": "胜平负及参考比分",
+    "path": "原图/2026-11-17/280222025_05.jpg",
+    "title": "阿里山，财鑫，豫西北",
+    "post_id": "280222025",
+    "received": null,
+    "published": "2026-11-17 17:22",
+    "sha256": "b420125637249c482d0bf91f79bc1cd8ae59261098d3f103aa1fe0a5241f29ca",
+    "duplicate_of": null,
+    "header": "YV伟哥体彩 | 豫西北稳",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "豫西北",
+      "series": "胜平负及参考比分",
+      "sport": "足球",
+      "raw": "007 负",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": null,
+      "note": "另列参考比分0比2、0比3、1比2。原栏128/255。",
+      "printed": null,
+      "unclear": [],
+      "id": "280222025_05",
+      "images": [
+        "280222025_05"
+      ],
+      "received": null,
+      "published": "2026-11-17 17:22",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "YV伟哥体彩 | 豫西北稳",
+    "today": [
+      "11月17日 | 2007或尔士 负 | 128 | 0:2/0:3/1:2 | 255 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b420125637249c482d0bf91f79bc1cd8ae59261098d3f103aa1fe0a5241f29ca",
+    "plans": [
+      {
+        "group": "豫西北",
+        "series": "胜平负及参考比分",
+        "sport": "足球",
+        "raw": "007 负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": null,
+        "note": "另列参考比分0比2、0比3、1比2。原栏128/255。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

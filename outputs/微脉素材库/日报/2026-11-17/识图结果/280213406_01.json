@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280213406_01",
+    "group": "特殊指数",
+    "series": "足球",
+    "path": "原图/2026-11-17/280213406_01.jpg",
+    "title": "龙吟，特殊指数，高速公路，糖果",
+    "post_id": "280213406",
+    "received": null,
+    "published": "2026-11-17 14:17",
+    "sha256": "b07967e5d56392d2b77427e5d1605fbb0fc148702aafc0495e7264069ed069e5",
+    "duplicate_of": null,
+    "header": "一 | IFA®",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "特殊指数",
+      "series": "足球",
+      "sport": "足球",
+      "raw": "006 负 + 007 负",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280213406_01",
+      "images": [
+        "280213406_01"
+      ],
+      "received": null,
+      "published": "2026-11-17 14:17",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "一 | IFA®",
+    "today": [
+      "11月17日 | 006负+007负 | 1000 | 3000 | 指数"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006负+007负",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3000.0,
+      "odds": null,
+      "printed": "指数",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "b07967e5d56392d2b77427e5d1605fbb0fc148702aafc0495e7264069ed069e5",
+    "plans": [
+      {
+        "group": "特殊指数",
+        "series": "足球",
+        "sport": "足球",
+        "raw": "006 负 + 007 负",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

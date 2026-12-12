@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280220204_05",
+    "group": "连润",
+    "series": "5.0",
+    "path": "原图/2026-11-17/280220204_05.jpg",
+    "title": "连润",
+    "post_id": "280220204",
+    "received": null,
+    "published": "2026-11-17 16:47",
+    "sha256": "81f0bb5f93055b598631955fa064fa574f6de3e7c217ce88bc50014aa457232e",
+    "duplicate_of": null,
+    "header": "连",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "连润",
+      "series": "5.0",
+      "sport": "足球",
+      "raw": "007 1球 + 010 2球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "1球",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 20588,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280220204_05",
+      "images": [
+        "280220204_05"
+      ],
+      "received": null,
+      "published": "2026-11-17 16:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "连",
+    "today": [
+      "11.17 | 007一球/010二球 | 1000 | 20588 | ？ | ？ | ？"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "81f0bb5f93055b598631955fa064fa574f6de3e7c217ce88bc50014aa457232e",
+    "plans": [
+      {
+        "group": "连润",
+        "series": "5.0",
+        "sport": "足球",
+        "raw": "007 1球 + 010 2球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "1球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 20588,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

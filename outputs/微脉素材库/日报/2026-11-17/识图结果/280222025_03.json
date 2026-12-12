@@ -1,0 +1,115 @@
+{
+  "image": {
+    "id": "280222025_03",
+    "group": "财鑫",
+    "series": "半场",
+    "path": "原图/2026-11-17/280222025_03.jpg",
+    "title": "阿里山，财鑫，豫西北",
+    "post_id": "280222025",
+    "received": null,
+    "published": "2026-11-17 17:22",
+    "sha256": "db7c34660b33fae806d52d3accf7df0771934ed84996f2034e73997ba70636f0",
+    "duplicate_of": null,
+    "header": "V保哥体彩 财鑫半场致胜",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "财鑫",
+      "series": "半场",
+      "sport": "足球",
+      "raw": "008 平平/平胜 防平负",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "平平/平胜 防平负",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "odds": null,
+          "cover_text": "平负"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1845,
+      "odds": null,
+      "note": "旁注平胜3850已含在主选，平负保本。",
+      "printed": null,
+      "unclear": [],
+      "id": "280222025_03",
+      "images": [
+        "280222025_03"
+      ],
+      "received": null,
+      "published": "2026-11-17 17:22",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "V保哥体彩 财鑫半场致胜",
+    "today": [
+      "11月17日 | 008 | 平平 平胜 防平负 | 1000 | 1845 | 平胜 | 3850 | 期符"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "db7c34660b33fae806d52d3accf7df0771934ed84996f2034e73997ba70636f0",
+    "plans": [
+      {
+        "group": "财鑫",
+        "series": "半场",
+        "sport": "足球",
+        "raw": "008 平平/平胜 防平负",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "平平/平胜 防平负",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "odds": null,
+            "cover_text": "平负"
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1845,
+        "odds": null,
+        "note": "旁注平胜3850已含在主选，平负保本。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

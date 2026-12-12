@@ -1,0 +1,68 @@
+{
+  "image": {
+    "id": "280089556_02",
+    "group": "超级前锋",
+    "series": "总进球",
+    "path": "原图/2026-11-17/280089556_02.jpg",
+    "title": "超级前锋，牛牛",
+    "post_id": "280089556",
+    "received": null,
+    "published": "2026-11-17 17:37",
+    "sha256": "0df3944251f2b945527a0bacc6389765eefb75f476db9ffdef7e10783812075f",
+    "duplicate_of": null,
+    "header": "超级前锋 | 总进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "超级前锋总进球，末行日期仅写11月1，无法确定为17日。"
+  ],
+  "status": "待人工",
+  "vision": {
+    "header": "超级前锋 | 总进球",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0df3944251f2b945527a0bacc6389765eefb75f476db9ffdef7e10783812075f",
+    "plans": [],
+    "pending": "超级前锋总进球，末行日期仅写11月1，无法确定为17日。",
+    "uncertain_choices": [
+      {
+        "group": "超级前锋",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "010 2、3球",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1800,
+        "odds": null,
+        "note": "超级前锋总进球，末行日期仅写11月1，无法确定为17日。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "reviewed_group": "超级前锋",
+    "reviewed_series": "总进球",
+    "prior_reason": "逐图核对"
+  }
+}

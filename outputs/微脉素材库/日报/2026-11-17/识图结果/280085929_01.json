@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280085929_01",
+    "group": "邢台金沙河",
+    "series": "2.0",
+    "path": "原图/2026-11-17/280085929_01.jpg",
+    "title": "金沙河，乐小星，",
+    "post_id": "280085929",
+    "received": null,
+    "published": "2026-11-17 14:17",
+    "sha256": "57d73f1de1e75e1b3650945666c3a7ea7c98fa4a8d3dbc468ea37a013379401f",
+    "duplicate_of": null,
+    "header": "邢台金沙河2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "邢台金沙河",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "002 胜 + 007 负",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2390,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280085929_01",
+      "images": [
+        "280085929_01"
+      ],
+      "received": null,
+      "published": "2026-11-17 14:17",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "邢台金沙河2.0",
+    "today": [
+      "11月17日 | 002胜 | 007负 | 1000 | 2390 | 待中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "002胜 | 007负",
+      "legs": [
+        {
+          "number": "002",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2390.0,
+      "odds": null,
+      "printed": "待中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "57d73f1de1e75e1b3650945666c3a7ea7c98fa4a8d3dbc468ea37a013379401f",
+    "plans": [
+      {
+        "group": "邢台金沙河",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "002 胜 + 007 负",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2390,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

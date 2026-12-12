@@ -1,0 +1,109 @@
+{
+  "image": {
+    "id": "280223738_05",
+    "group": "星巴克",
+    "series": "3.0",
+    "path": "原图/2026-11-17/280223738_05.jpg",
+    "title": "彤宝＋星巴克",
+    "post_id": "280223738",
+    "received": null,
+    "published": "2026-11-17 18:00",
+    "sha256": "0498cc13ea24284092ba228b1020a27d314236ab55aa57ec20752a24ebeb8f0f",
+    "duplicate_of": null,
+    "header": "星巴克3.0发码队",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "星巴克3.0发码队",
+    "today": [
+      "11月17 | 006负/007负 | 1000 | 2810 | 星巴克"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "006负/007负",
+      "legs": [
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2810.0,
+      "odds": null,
+      "printed": "星巴克",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "0498cc13ea24284092ba228b1020a27d314236ab55aa57ec20752a24ebeb8f0f",
+    "plans": [
+      {
+        "group": "星巴克",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "006 负 + 007 负",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2810,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280222608_05"
+}

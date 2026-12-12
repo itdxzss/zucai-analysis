@@ -1,0 +1,76 @@
+{
+  "image": {
+    "id": "280223728_04",
+    "group": "Miss张",
+    "series": "中档",
+    "path": "原图/2026-11-17/280223728_04.jpg",
+    "title": "Miss张",
+    "post_id": "280223728",
+    "received": null,
+    "published": "2026-11-17 18:00",
+    "sha256": "57fc30eeb3e4f7f88d2f291765a95ee24265c1be257e66215dcf84c75a68326b",
+    "duplicate_of": null,
+    "header": "MISS张 中档",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [
+    "Miss张中档末行日期写11月14日，不能认作17日。"
+  ],
+  "status": "待人工",
+  "vision": {
+    "header": "MISS张 中档",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "57fc30eeb3e4f7f88d2f291765a95ee24265c1be257e66215dcf84c75a68326b",
+    "plans": [],
+    "pending": "Miss张中档末行日期写11月14日，不能认作17日。",
+    "uncertain_choices": [
+      {
+        "group": "Miss张",
+        "series": "中档",
+        "sport": "足球",
+        "raw": "005 胜 + 008 让负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4158,
+        "odds": null,
+        "note": "Miss张中档末行日期写11月14日，不能认作17日。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "reviewed_group": "Miss张",
+    "reviewed_series": "中档",
+    "prior_reason": "逐图核对"
+  }
+}

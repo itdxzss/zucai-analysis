@@ -1,0 +1,98 @@
+{
+  "image": {
+    "id": "280222023_06",
+    "group": "老张",
+    "series": "篮球",
+    "path": "原图/2026-11-17/280222023_06.jpg",
+    "title": "幻影，新起点，老张篮球",
+    "post_id": "280222023",
+    "received": null,
+    "published": "2026-11-17 17:22",
+    "sha256": "429bf19146a4848094da090c1a4d0043e67b26879b54e9c7b3ac3d84271ac4f0",
+    "duplicate_of": null,
+    "header": "W伟哥体彩 | 老张篮球 单关",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "W伟哥体彩 | 老张篮球 单关",
+    "today": [
+      "11月17日 | 311大分（222.5）309胜 | 1000 | 1750 | 期待"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "429bf19146a4848094da090c1a4d0043e67b26879b54e9c7b3ac3d84271ac4f0",
+    "plans": [],
+    "basketball": {
+      "group": "老张",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "311 大222.5 + 309 主胜",
+      "legs": [
+        {
+          "number": "311",
+          "selection": "大222.5"
+        },
+        {
+          "number": "309",
+          "selection": "主胜"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1750,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "混合二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "老张",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "311 大222.5 + 309 主胜",
+    "legs": [
+      {
+        "number": "311",
+        "selection": "大222.5",
+        "mid": 2042856,
+        "score": "114:118",
+        "checked_lines": [
+          222.5
+        ],
+        "verdict": "命中"
+      },
+      {
+        "number": "309",
+        "selection": "主胜",
+        "mid": 2042854,
+        "score": "105:93",
+        "checked_lines": [],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 1750,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "混合二串一",
+    "id": "basket-280222023_06",
+    "image_id": "280222023_06",
+    "images": [
+      "280222023_06"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-17",
+    "published": "2026-11-17 17:22",
+    "first_kickoff": "2026-11-18 09:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280086968_02",
+    "group": "少林足球",
+    "series": "3.0",
+    "path": "原图/2026-11-17/280086968_02.jpg",
+    "title": "少林足球",
+    "post_id": "280086968",
+    "received": null,
+    "published": "2026-11-17 15:10",
+    "sha256": "e646f95ffb9fe17c814ffa2ae0cd01aa5e63698dbea6c75282d69297bc2d23c2",
+    "duplicate_of": null,
+    "header": "买彩票",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "少林足球",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "004 3、4球 + 010 让胜",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3400,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280086968_02",
+      "images": [
+        "280086968_02"
+      ],
+      "received": null,
+      "published": "2026-11-17 15:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "买彩票",
+    "today": [
+      "11月17日 | 004（3.4球）VS 010让胜 | 1000 | 中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e646f95ffb9fe17c814ffa2ae0cd01aa5e63698dbea6c75282d69297bc2d23c2",
+    "plans": [
+      {
+        "group": "少林足球",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "004 3、4球 + 010 让胜",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3400,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

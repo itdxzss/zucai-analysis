@@ -1,0 +1,65 @@
+{
+  "image": {
+    "id": "280092470_06",
+    "group": "聚宝盆",
+    "series": "半全场",
+    "path": "原图/2026-11-17/280092470_06.jpg",
+    "title": "聚宝盆系列更新",
+    "post_id": "280092470",
+    "received": null,
+    "published": "2026-11-17 19:49",
+    "sha256": "015a9078037f0c1d6fce188a32a4515305faa1959271f0841da9ab3a4d10532a",
+    "duplicate_of": null,
+    "header": "聚宝盆 | 聚富盆",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "聚宝盆 | 聚富盆",
+    "today": [
+      "2026.11.17 | 005胜平+负平 | 1000 | 6500 | 22:00截止"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "015a9078037f0c1d6fce188a32a4515305faa1959271f0841da9ab3a4d10532a",
+    "plans": [
+      {
+        "group": "聚宝盆",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "005 胜平/负平",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "胜平/负平",
+            "main": [
+              [
+                "HAFU",
+                "胜平"
+              ],
+              [
+                "HAFU",
+                "负平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 6500,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280170085_06"
+}

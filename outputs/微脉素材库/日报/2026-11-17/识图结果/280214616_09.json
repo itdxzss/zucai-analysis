@@ -1,0 +1,73 @@
+{
+  "image": {
+    "id": "280214616_09",
+    "group": "大象",
+    "series": "2.0",
+    "path": "原图/2026-11-17/280214616_09.jpg",
+    "title": "五彩石，旺旺，好运来",
+    "post_id": "280214616",
+    "received": null,
+    "published": "2026-11-17 14:49",
+    "sha256": "52d9100fbe87b9cd73c48ad03711f3f497aba9ed5fe9d2d595ebcaec4fec23e6",
+    "duplicate_of": null,
+    "header": "体彩",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "体彩",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "52d9100fbe87b9cd73c48ad03711f3f497aba9ed5fe9d2d595ebcaec4fec23e6",
+    "plans": [
+      {
+        "group": "大象",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "005 让负 + 007 负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 185.5,
+        "odds": null,
+        "note": "同场同选，票面100元奖185.5元。",
+        "ticket_of": "280214618_04",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "280214618_04",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "280214618_04"
+}

@@ -1,0 +1,55 @@
+{
+  "image": {
+    "id": "280172790_06",
+    "group": "传奇",
+    "series": "篮球",
+    "path": "原图/2026-11-17/280172790_06.jpg",
+    "title": "颖宝，浩哥，传奇篮球",
+    "post_id": "280172790",
+    "received": null,
+    "published": "2026-11-17 19:49",
+    "sha256": "9a291e2ccaf6774dd05fb3c3258ed308a6a0137a9abea6feab29cc060f72b0ba",
+    "duplicate_of": null,
+    "header": "三工",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球重复",
+  "vision": {
+    "header": "三工",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "9a291e2ccaf6774dd05fb3c3258ed308a6a0137a9abea6feab29cc060f72b0ba",
+    "plans": [],
+    "ticket_of": "280172790_05",
+    "basketball": {
+      "group": "传奇",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "301 大176.5 + 306 让负+8.5",
+      "legs": [
+        {
+          "number": "301",
+          "selection": "大176.5"
+        },
+        {
+          "number": "306",
+          "selection": "让负+8.5"
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 289,
+      "odds": null,
+      "note": "实票周二301与306。",
+      "ticket_of": "280172790_05",
+      "subseries": "3.0"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "reference": "280172790_05"
+}

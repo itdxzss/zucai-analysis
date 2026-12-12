@@ -1,0 +1,157 @@
+{
+  "image": {
+    "id": "280086658_01",
+    "group": "柠檬",
+    "series": "3.0",
+    "path": "原图/2026-11-17/280086658_01.jpg",
+    "title": "柠檬以此为准",
+    "post_id": "280086658",
+    "received": null,
+    "published": "2026-11-17 14:49",
+    "sha256": "084b591b15deb544672607641ad1eff14158e0e6ce6ffbcfb5a90425819bff3e",
+    "duplicate_of": null,
+    "header": "社会主义核心价值观",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "柠檬",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "008 胜 + 010 负",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3564,
+      "odds": null,
+      "note": "14:49更正第二腿009负为010负。",
+      "printed": null,
+      "unclear": [],
+      "id": "280086658_01",
+      "images": [
+        "280086658_01"
+      ],
+      "received": null,
+      "published": "2026-11-17 14:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "replaces": "280213411_05"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "社会主义核心价值观",
+    "today": [
+      "11.17 | 008胜010负 | 1000 | 3564"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "008胜010负",
+      "legs": [
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3564.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "084b591b15deb544672607641ad1eff14158e0e6ce6ffbcfb5a90425819bff3e",
+    "plans": [
+      {
+        "group": "柠檬",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "008 胜 + 010 负",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3564,
+        "odds": null,
+        "note": "14:49更正第二腿009负为010负。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "replaces": "280213411_05",
+    "prior_reason": "逐图核对"
+  }
+}

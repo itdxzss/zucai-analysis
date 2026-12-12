@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280227338_01",
+    "group": "CC",
+    "series": "5.0",
+    "path": "原图/2026-11-17/280227338_01.jpg",
+    "title": "cc",
+    "post_id": "280227338",
+    "received": null,
+    "published": "2026-11-17 20:30",
+    "sha256": "4ff75e60e9d40e6053e0f224a7a8d8fa1aa15fb561730477eb7fd6bed02ad9e3",
+    "duplicate_of": null,
+    "header": "5.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "CC",
+      "series": "5.0",
+      "sport": "足球",
+      "raw": "009 双平 + 010 让平",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 51400,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280227338_01",
+      "images": [
+        "280227338_01"
+      ],
+      "received": null,
+      "published": "2026-11-17 20:30",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "5.0",
+    "today": [
+      "11月17日 | 009双平010让平 | 10000 | 51400"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "009双平010让平",
+      "legs": [
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "让平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 51400.0,
+      "odds": null,
+      "printed": null,
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "4ff75e60e9d40e6053e0f224a7a8d8fa1aa15fb561730477eb7fd6bed02ad9e3",
+    "plans": [
+      {
+        "group": "CC",
+        "series": "5.0",
+        "sport": "足球",
+        "raw": "009 双平 + 010 让平",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 51400,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

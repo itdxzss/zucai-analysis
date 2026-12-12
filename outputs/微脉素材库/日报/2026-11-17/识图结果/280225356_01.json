@@ -1,0 +1,129 @@
+{
+  "image": {
+    "id": "280225356_01",
+    "group": "红日",
+    "series": "高",
+    "path": "原图/2026-11-17/280225356_01.jpg",
+    "title": "红日以此为准",
+    "post_id": "280225356",
+    "received": null,
+    "published": "2026-11-17 18:52",
+    "sha256": "34ee78c5ac25d0c3ca82cf51ca038173e530a496516b5dd086ae1665c6deec3b",
+    "duplicate_of": null,
+    "header": "社会主义核心价值观",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红日",
+      "series": "高",
+      "sport": "足球",
+      "raw": "008 平胜 + 010 平平/平负",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "平胜",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "平平/平负",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 8500,
+      "odds": null,
+      "note": "18:52明示更正0011为010，008平胜不变。",
+      "printed": null,
+      "unclear": [],
+      "id": "280225356_01",
+      "images": [
+        "280225356_01"
+      ],
+      "received": null,
+      "published": "2026-11-17 18:52",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "replaces": "280223744_02"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "社会主义核心价值观",
+    "today": [
+      "11月17日 | 008平胜010平平平负 | 1000 | 8500 | 红日"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "34ee78c5ac25d0c3ca82cf51ca038173e530a496516b5dd086ae1665c6deec3b",
+    "plans": [
+      {
+        "group": "红日",
+        "series": "高",
+        "sport": "足球",
+        "raw": "008 平胜 + 010 平平/平负",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "平平/平负",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 8500,
+        "odds": null,
+        "note": "18:52明示更正0011为010，008平胜不变。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "replaces": "280223744_02",
+    "prior_reason": "逐图核对"
+  }
+}

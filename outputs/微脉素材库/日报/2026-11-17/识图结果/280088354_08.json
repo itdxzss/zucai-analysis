@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280088354_08",
+    "group": "十倍幸运",
+    "series": "十倍幸运",
+    "path": "原图/2026-11-17/280088354_08.jpg",
+    "title": "米兰",
+    "post_id": "280088354",
+    "received": null,
+    "published": "2026-11-17 16:47",
+    "sha256": "fd65caa4c552fa0893353b1e3eea76f6c869fe1b97613508d6c83a3ceb3ee330",
+    "duplicate_of": null,
+    "header": "十倍幸运",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "十倍幸运",
+      "series": "十倍幸运",
+      "sport": "足球",
+      "raw": "007 让负 + 010 负",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3420,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280088354_08",
+      "images": [
+        "280088354_08"
+      ],
+      "received": null,
+      "published": "2026-11-17 16:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "十倍幸运",
+    "today": [
+      "11月17日 | 007让负010负 | 1000 | 3420 | 要中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007让负010负",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3420.0,
+      "odds": null,
+      "printed": "要中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "fd65caa4c552fa0893353b1e3eea76f6c869fe1b97613508d6c83a3ceb3ee330",
+    "plans": [
+      {
+        "group": "十倍幸运",
+        "series": "十倍幸运",
+        "sport": "足球",
+        "raw": "007 让负 + 010 负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3420,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

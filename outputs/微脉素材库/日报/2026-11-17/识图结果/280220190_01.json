@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280220190_01",
+    "group": "拾利",
+    "series": "2.0",
+    "path": "原图/2026-11-17/280220190_01.jpg",
+    "title": "拾利",
+    "post_id": "280220190",
+    "received": null,
+    "published": "2026-11-17 16:47",
+    "sha256": "d1ab8c7e440d7b2d9d6f426b3bebf9af160ba60369f7e0cb411d8725f9d0b565",
+    "duplicate_of": null,
+    "header": "谷利",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "拾利",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "009 胜 + 010 平/负",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "平/负",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1950,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280220190_01",
+      "images": [
+        "280220190_01"
+      ],
+      "received": null,
+      "published": "2026-11-17 16:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "谷利",
+    "today": [
+      "11月17 | 009胜 | 010平＋负 | 1000 | 1950 | 拾利"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "d1ab8c7e440d7b2d9d6f426b3bebf9af160ba60369f7e0cb411d8725f9d0b565",
+    "plans": [
+      {
+        "group": "拾利",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "009 胜 + 010 平/负",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "平/负",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1950,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

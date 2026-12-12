@@ -1,0 +1,161 @@
+{
+  "image": {
+    "id": "280088338_02",
+    "group": "金淼",
+    "series": "足球2.0",
+    "path": "原图/2026-11-17/280088338_02.jpg",
+    "title": "金淼",
+    "post_id": "280088338",
+    "received": null,
+    "published": "2026-11-17 16:47",
+    "sha256": "d3b2cfd0b2da0aa55ab7bd7ac6b8bbd179974094cc60ab105d3fa3842e72f306",
+    "duplicate_of": null,
+    "header": "金淼足球 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "金淼",
+      "series": "足球2.0",
+      "sport": "足球",
+      "raw": "004 胜 + 007 负",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 2060,
+      "odds": null,
+      "note": "图示本金10000，返还2060，不推算。",
+      "printed": null,
+      "unclear": [],
+      "id": "280088338_02",
+      "images": [
+        "280088338_02"
+      ],
+      "received": null,
+      "published": "2026-11-17 16:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "赔率超出复核范围 (1,1000]"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "金淼足球 2.0",
+    "today": [
+      "11月17日 | 004胜007负 | 10000 | 2060 | 要中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004胜007负",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 10000,
+      "shown_amount": 2060.0,
+      "odds": null,
+      "printed": "要中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "d3b2cfd0b2da0aa55ab7bd7ac6b8bbd179974094cc60ab105d3fa3842e72f306",
+    "plans": [
+      {
+        "group": "金淼",
+        "series": "足球2.0",
+        "sport": "足球",
+        "raw": "004 胜 + 007 负",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 10000,
+        "shown_amount": 2060,
+        "odds": null,
+        "note": "图示本金10000，返还2060，不推算。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "赔率超出复核范围 (1,1000]"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280086968_03",
+    "group": "少林足球",
+    "series": "少林足球",
+    "path": "原图/2026-11-17/280086968_03.jpg",
+    "title": "少林足球",
+    "post_id": "280086968",
+    "received": null,
+    "published": "2026-11-17 15:10",
+    "sha256": "6639395143cfeecdc9d97d536319428ac0b692d83f4fa2b17991379f700abf03",
+    "duplicate_of": null,
+    "header": "买彩票",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "少林足球",
+      "series": "少林足球",
+      "sport": "足球",
+      "raw": "004 3、4球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280086968_03",
+      "images": [
+        "280086968_03"
+      ],
+      "received": null,
+      "published": "2026-11-17 15:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "买彩票",
+    "today": [
+      "11月17日 | 004波黑VS罗马尼亚 | 3球4球 | 1000 | 2000 | 中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "6639395143cfeecdc9d97d536319428ac0b692d83f4fa2b17991379f700abf03",
+    "plans": [
+      {
+        "group": "少林足球",
+        "series": "少林足球",
+        "sport": "足球",
+        "raw": "004 3、4球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

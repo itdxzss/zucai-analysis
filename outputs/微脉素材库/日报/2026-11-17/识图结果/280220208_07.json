@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280220208_07",
+    "group": "光明",
+    "series": "比分4.0",
+    "path": "原图/2026-11-17/280220208_07.jpg",
+    "title": "光明系列",
+    "post_id": "280220208",
+    "received": null,
+    "published": "2026-11-17 16:47",
+    "sha256": "bb31fc4c99148d65c3381a9e702dda9e44b1fb29982fe8c6ed5a58120ffe2c02",
+    "duplicate_of": null,
+    "header": "北分 | 4.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "光明",
+      "series": "比分4.0",
+      "sport": "足球",
+      "raw": "010 1:1/2:2",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "1:1/2:2",
+          "main": [
+            [
+              "CRS",
+              "1:1"
+            ],
+            [
+              "CRS",
+              "2:2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4200,
+      "odds": null,
+      "note": "上行补列16日002比分，不倒填。",
+      "printed": null,
+      "unclear": [],
+      "id": "280220208_07",
+      "images": [
+        "280220208_07"
+      ],
+      "received": null,
+      "published": "2026-11-17 16:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "北分 | 4.0",
+    "today": [
+      "11.17 | 010 | 1.1...2.2 | 1000 | 4200 | 要中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "bb31fc4c99148d65c3381a9e702dda9e44b1fb29982fe8c6ed5a58120ffe2c02",
+    "plans": [
+      {
+        "group": "光明",
+        "series": "比分4.0",
+        "sport": "足球",
+        "raw": "010 1:1/2:2",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "1:1/2:2",
+            "main": [
+              [
+                "CRS",
+                "1:1"
+              ],
+              [
+                "CRS",
+                "2:2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4200,
+        "odds": null,
+        "note": "上行补列16日002比分，不倒填。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

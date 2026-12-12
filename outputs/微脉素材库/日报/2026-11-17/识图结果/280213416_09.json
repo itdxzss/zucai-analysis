@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280213416_09",
+    "group": "人工智能",
+    "series": "总进球",
+    "path": "原图/2026-11-17/280213416_09.jpg",
+    "title": "稻草人，皇冠，人工智能，定海神针",
+    "post_id": "280213416",
+    "received": null,
+    "published": "2026-11-17 14:17",
+    "sha256": "b97483bc96e42752d028c9881a2265119a0c03ae20f43e9e811a96942c6fd345",
+    "duplicate_of": null,
+    "header": "社会主义核心价值观",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "人工智能",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "009 1、3球",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "1、3球",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1930,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280213416_09",
+      "images": [
+        "280213416_09"
+      ],
+      "received": null,
+      "published": "2026-11-17 14:17",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "社会主义核心价值观",
+    "today": [
+      "11月17日 | 009（1球3球） | 平均优化 | 1000 | 1930 | 要收"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b97483bc96e42752d028c9881a2265119a0c03ae20f43e9e811a96942c6fd345",
+    "plans": [
+      {
+        "group": "人工智能",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "009 1、3球",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "1、3球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1930,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

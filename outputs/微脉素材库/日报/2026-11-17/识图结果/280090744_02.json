@@ -1,0 +1,98 @@
+{
+  "image": {
+    "id": "280090744_02",
+    "group": "亮剑",
+    "series": "篮球",
+    "path": "原图/2026-11-17/280090744_02.jpg",
+    "title": "亮剑",
+    "post_id": "280090744",
+    "received": null,
+    "published": "2026-11-17 18:52",
+    "sha256": "b6b4faddd188265e4343697738a5fd62e65c9975b93c4b613fb06c803344face",
+    "duplicate_of": null,
+    "header": "10月18日 | 301让负-1.5 | 1000 | 1750 | 完剑",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "10月18日 | 301让负-1.5 | 1000 | 1750 | 完剑",
+    "today": [
+      "11月17日 | 301主胜 | 310小分225.5 | 1000 | 2000 | 亮剑"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "b6b4faddd188265e4343697738a5fd62e65c9975b93c4b613fb06c803344face",
+    "plans": [],
+    "basketball": {
+      "group": "亮剑",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "301 主胜 + 310 小225.5",
+      "legs": [
+        {
+          "number": "301",
+          "selection": "主胜"
+        },
+        {
+          "number": "310",
+          "selection": "小225.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "二串一"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "亮剑",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "301 主胜 + 310 小225.5",
+    "legs": [
+      {
+        "number": "301",
+        "selection": "主胜",
+        "mid": 2042846,
+        "score": "75:80",
+        "checked_lines": [],
+        "verdict": "命中"
+      },
+      {
+        "number": "310",
+        "selection": "小225.5",
+        "mid": 2042855,
+        "score": "132:107",
+        "checked_lines": [
+          225.5
+        ],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2000,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "二串一",
+    "id": "basket-280090744_02",
+    "image_id": "280090744_02",
+    "images": [
+      "280090744_02"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-17",
+    "published": "2026-11-17 18:52",
+    "first_kickoff": "2026-11-18 00:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

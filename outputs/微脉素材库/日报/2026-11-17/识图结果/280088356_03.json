@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280088356_03",
+    "group": "好运鸿鲤",
+    "series": "低赔",
+    "path": "原图/2026-11-17/280088356_03.jpg",
+    "title": "好运鸿鲤",
+    "post_id": "280088356",
+    "received": null,
+    "published": "2026-11-17 16:47",
+    "sha256": "0f63d3347a4b46383b122200549ff6a2f15ed9e445787c170269e4aaa0f413c7",
+    "duplicate_of": null,
+    "header": "好运鸿鲤 | 低赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "好运鸿鲤",
+      "series": "低赔",
+      "sport": "足球",
+      "raw": "007 负 + 009 双平",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280088356_03",
+      "images": [
+        "280088356_03"
+      ],
+      "received": null,
+      "published": "2026-11-17 16:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "好运鸿鲤 | 低赔",
+    "today": [
+      "11月17日 | 007负009双平 | 1000 | 2000 | 好运鸿鲤"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007负009双平",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "009",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000.0,
+      "odds": null,
+      "printed": "好运鸿鲤",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "0f63d3347a4b46383b122200549ff6a2f15ed9e445787c170269e4aaa0f413c7",
+    "plans": [
+      {
+        "group": "好运鸿鲤",
+        "series": "低赔",
+        "sport": "足球",
+        "raw": "007 负 + 009 双平",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

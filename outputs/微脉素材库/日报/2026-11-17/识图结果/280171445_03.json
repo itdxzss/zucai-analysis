@@ -1,0 +1,115 @@
+{
+  "image": {
+    "id": "280171445_03",
+    "group": "解语花",
+    "series": null,
+    "path": "原图/2026-11-17/280171445_03.jpg",
+    "title": "半只狐狸，解语花",
+    "post_id": "280171445",
+    "received": null,
+    "published": "2026-11-17 18:52",
+    "sha256": "ebb7292065cd76155d9235021ee5667a80ec28a2d930a3f3682cfe8b44d5fc9e",
+    "duplicate_of": null,
+    "header": "解语花足球吧",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "解语花足球吧",
+    "today": [
+      "11.17 | 002双平+005胜 | 3575 | 002平+005胜 | 7150 | 待开花"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ebb7292065cd76155d9235021ee5667a80ec28a2d930a3f3682cfe8b44d5fc9e",
+    "plans": [
+      {
+        "group": "解语花",
+        "series": "足球3.0",
+        "sport": "足球",
+        "raw": "002 双平 + 005 胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3575,
+        "odds": null,
+        "note": "左右各一单，与前帖重合。",
+        "printed": null,
+        "unclear": []
+      },
+      {
+        "group": "解语花",
+        "series": "足球10.0",
+        "sport": "足球",
+        "raw": "002 平 + 005 胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 7150,
+        "odds": null,
+        "note": "左右各一单，与前帖重合。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280089554_01"
+}

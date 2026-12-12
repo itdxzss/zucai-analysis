@@ -1,0 +1,131 @@
+{
+  "image": {
+    "id": "280213416_06",
+    "group": "人工智能",
+    "series": "比分攻防",
+    "path": "原图/2026-11-17/280213416_06.jpg",
+    "title": "稻草人，皇冠，人工智能，定海神针",
+    "post_id": "280213416",
+    "received": null,
+    "published": "2026-11-17 14:17",
+    "sha256": "e88bddd7d696d0e4a9328dd290b2b46a5f1c66a4cafc4c4b1cf26ebf5417c29d",
+    "duplicate_of": null,
+    "header": "社会主义核心价值观",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "人工智能",
+      "series": "比分攻防",
+      "sport": "足球",
+      "raw": "009 1:0/1:1/2:1 防0:0",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "1:0/1:1/2:1 防0:0",
+          "main": [
+            [
+              "CRS",
+              "1:0"
+            ],
+            [
+              "CRS",
+              "1:1"
+            ],
+            [
+              "CRS",
+              "2:1"
+            ]
+          ],
+          "cover": [
+            [
+              "CRS",
+              "0:0"
+            ]
+          ],
+          "odds": null,
+          "cover_text": "0:0"
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 1810,
+      "odds": null,
+      "note": "原图主选1比0、1比1、2比1，防0比0。",
+      "printed": null,
+      "unclear": [],
+      "id": "280213416_06",
+      "images": [
+        "280213416_06"
+      ],
+      "received": null,
+      "published": "2026-11-17 14:17",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "社会主义核心价值观",
+    "today": [
+      "11月17日 | 009爱尔兰 | 1:01:1 2:1防0:0 | 1810 | 要收"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e88bddd7d696d0e4a9328dd290b2b46a5f1c66a4cafc4c4b1cf26ebf5417c29d",
+    "plans": [
+      {
+        "group": "人工智能",
+        "series": "比分攻防",
+        "sport": "足球",
+        "raw": "009 1:0/1:1/2:1 防0:0",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "1:0/1:1/2:1 防0:0",
+            "main": [
+              [
+                "CRS",
+                "1:0"
+              ],
+              [
+                "CRS",
+                "1:1"
+              ],
+              [
+                "CRS",
+                "2:1"
+              ]
+            ],
+            "cover": [
+              [
+                "CRS",
+                "0:0"
+              ]
+            ],
+            "odds": null,
+            "cover_text": "0:0"
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 1810,
+        "odds": null,
+        "note": "原图主选1比0、1比1、2比1，防0比0。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

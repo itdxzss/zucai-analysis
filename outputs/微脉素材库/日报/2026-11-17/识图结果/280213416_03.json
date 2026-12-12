@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280213416_03",
+    "group": "稻草人",
+    "series": "半全场",
+    "path": "原图/2026-11-17/280213416_03.jpg",
+    "title": "稻草人，皇冠，人工智能，定海神针",
+    "post_id": "280213416",
+    "received": null,
+    "published": "2026-11-17 14:17",
+    "sha256": "63f05ebd0bf8c7e8ac48fe3c7eff166ce45c8f22c70b3c3147d0ec440f4b39b4",
+    "duplicate_of": null,
+    "header": "草",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "稻草人",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "006 胜胜/负负",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "胜胜/负负",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ],
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1900,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280213416_03",
+      "images": [
+        "280213416_03"
+      ],
+      "received": null,
+      "published": "2026-11-17 14:17",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "草",
+    "today": [
+      "11月17日 | 006胜胜负负 | 1000 | 1900 | 定海神针"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "63f05ebd0bf8c7e8ac48fe3c7eff166ce45c8f22c70b3c3147d0ec440f4b39b4",
+    "plans": [
+      {
+        "group": "稻草人",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "006 胜胜/负负",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "胜胜/负负",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ],
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1900,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

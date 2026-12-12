@@ -1,0 +1,100 @@
+{
+  "image": {
+    "id": "280086967_06",
+    "group": "水花儿",
+    "series": "篮球",
+    "path": "原图/2026-11-17/280086967_06.jpg",
+    "title": "水花",
+    "post_id": "280086967",
+    "received": null,
+    "published": "2026-11-17 15:10",
+    "sha256": "eb89685bf0f77fa3d38ff33c6fe309ec99ef1478dfe6df1d6b9270415ffa6e97",
+    "duplicate_of": null,
+    "header": "水花儿篮球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "水花儿篮球",
+    "today": [
+      "11月17号 | 308大227.5 | 311大221.5 | 1000 | 2750 | 要收"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "eb89685bf0f77fa3d38ff33c6fe309ec99ef1478dfe6df1d6b9270415ffa6e97",
+    "plans": [],
+    "basketball": {
+      "group": "水花儿",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "308 大227.5 + 311 大221.5",
+      "legs": [
+        {
+          "number": "308",
+          "selection": "大227.5"
+        },
+        {
+          "number": "311",
+          "selection": "大221.5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2750,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "3.0"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "水花儿",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "308 大227.5 + 311 大221.5",
+    "legs": [
+      {
+        "number": "308",
+        "selection": "大227.5",
+        "mid": 2042853,
+        "score": "105:106",
+        "checked_lines": [
+          227.5
+        ],
+        "verdict": "未中"
+      },
+      {
+        "number": "311",
+        "selection": "大221.5",
+        "mid": 2042856,
+        "score": "114:118",
+        "checked_lines": [
+          221.5
+        ],
+        "verdict": "命中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2750,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "3.0",
+    "id": "basket-280086967_06",
+    "image_id": "280086967_06",
+    "images": [
+      "280086967_06"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-17",
+    "published": "2026-11-17 15:10",
+    "first_kickoff": "2026-11-18 09:00",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

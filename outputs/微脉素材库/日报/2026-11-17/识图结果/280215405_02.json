@@ -1,0 +1,136 @@
+{
+  "image": {
+    "id": "280215405_02",
+    "group": "专业抄底",
+    "series": "3.0",
+    "path": "原图/2026-11-17/280215405_02.jpg",
+    "title": "专业抄底",
+    "post_id": "280215405",
+    "received": null,
+    "published": "2026-11-17 15:10",
+    "sha256": "9536f0d16ba809c81a8dcb290449b1436fff022b3419b5caa90ab1263bb011a8",
+    "duplicate_of": null,
+    "header": "专业抄底 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "专业抄底",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "002 胜 + 004 胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2920,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280215405_02",
+      "images": [
+        "280215405_02",
+        "280223742_04"
+      ],
+      "received": null,
+      "published": "2026-11-17 15:10",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280215405_02",
+          "published": "2026-11-17 15:10",
+          "shown_stake": 1000,
+          "shown_amount": 2920,
+          "odds": null
+        },
+        {
+          "id": "280223742_04",
+          "published": "2026-11-17 18:00",
+          "shown_stake": 1000,
+          "shown_amount": 2920,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "专业抄底 | 3.0",
+    "today": [
+      "11月17号 | 002胜 | 004胜 | 1000 | 2920 | 抄底 | 第11期"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "9536f0d16ba809c81a8dcb290449b1436fff022b3419b5caa90ab1263bb011a8",
+    "plans": [
+      {
+        "group": "专业抄底",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "002 胜 + 004 胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2920,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

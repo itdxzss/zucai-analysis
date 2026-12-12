@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280090740_03",
+    "group": "红中",
+    "series": "半全场",
+    "path": "原图/2026-11-17/280090740_03.jpg",
+    "title": "红中",
+    "post_id": "280090740",
+    "received": null,
+    "published": "2026-11-17 18:52",
+    "sha256": "4e4263f600959264af73a57e254371af721b963420bd02cc89522e5513b49ec3",
+    "duplicate_of": null,
+    "header": "9月20日 | 009胜胜/负负 | 1000 | 1900.00 | 4",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "红中",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "007 负负",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "负负",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280090740_03",
+      "images": [
+        "280090740_03"
+      ],
+      "received": null,
+      "published": "2026-11-17 18:52",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "9月20日 | 009胜胜/负负 | 1000 | 1900.00 | 4",
+    "today": [
+      "11月17日 | 007负负 | 1000 | 2000.00 | 中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007负负",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAFU",
+              "负负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2000.0,
+      "odds": null,
+      "printed": "中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "4e4263f600959264af73a57e254371af721b963420bd02cc89522e5513b49ec3",
+    "plans": [
+      {
+        "group": "红中",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "007 负负",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "负负",
+            "main": [
+              [
+                "HAFU",
+                "负负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2000,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

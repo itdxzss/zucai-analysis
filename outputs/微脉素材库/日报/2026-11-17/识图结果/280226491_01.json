@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280226491_01",
+    "group": "女主角",
+    "series": "让球二串",
+    "path": "原图/2026-11-17/280226491_01.jpg",
+    "title": "女主角，非你莫属",
+    "post_id": "280226491",
+    "received": null,
+    "published": "2026-11-17 19:49",
+    "sha256": "404315b9ad49f487b983d1108679142d3176b2b641f7c675c9ba9133cd3c1422",
+    "duplicate_of": null,
+    "header": "7.7 | 095让平201胜 | 1000 | 4200 | 女主角",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "女主角",
+      "series": "让球二串",
+      "sport": "足球",
+      "raw": "005 负 + 010 负",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "010",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4400,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280226491_01",
+      "images": [
+        "280226491_01"
+      ],
+      "received": null,
+      "published": "2026-11-17 19:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "7.7 | 095让平201胜 | 1000 | 4200 | 女主角",
+    "today": [
+      "11.17 | 005负010负 | 1000 | 4400 | 女主角"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005负010负",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "010",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4400.0,
+      "odds": null,
+      "printed": "女主角",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "404315b9ad49f487b983d1108679142d3176b2b641f7c675c9ba9133cd3c1422",
+    "plans": [
+      {
+        "group": "女主角",
+        "series": "让球二串",
+        "sport": "足球",
+        "raw": "005 负 + 010 负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "010",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4400,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

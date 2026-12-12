@@ -1,0 +1,173 @@
+{
+  "image": {
+    "id": "280223733_06",
+    "group": "福星",
+    "series": "3.0",
+    "path": "原图/2026-11-17/280223733_06.jpg",
+    "title": "队长，福星，星光系列",
+    "post_id": "280223733",
+    "received": null,
+    "published": "2026-11-17 18:00",
+    "sha256": "165efab95138d0b21805cc7a45acc2c77ed3d39d91e91c9391e734cc3886d695",
+    "duplicate_of": null,
+    "header": "福星 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "福星",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "004 让负 + 008 双平",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": null,
+      "odds": null,
+      "note": "金额被遮挡。",
+      "printed": null,
+      "unclear": [],
+      "id": "280223733_06",
+      "images": [
+        "280223733_06"
+      ],
+      "received": null,
+      "published": "2026-11-17 18:00",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "福星 | 3.0",
+    "today": [
+      "11月17日 | 004让负008双平 | 1000 | 2010 | 西市"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004让负008双平",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2010.0,
+      "odds": null,
+      "printed": "西市",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "165efab95138d0b21805cc7a45acc2c77ed3d39d91e91c9391e734cc3886d695",
+    "plans": [
+      {
+        "group": "福星",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "004 让负 + 008 双平",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": null,
+        "odds": null,
+        "note": "金额被遮挡。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "缺少有效赔率或返还金额"
+  ]
+}

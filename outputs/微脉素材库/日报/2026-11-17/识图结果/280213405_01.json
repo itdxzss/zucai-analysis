@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280213405_01",
+    "group": "毒液",
+    "series": "二串一",
+    "path": "原图/2026-11-17/280213405_01.jpg",
+    "title": "毒液",
+    "post_id": "280213405",
+    "received": null,
+    "published": "2026-11-17 14:17",
+    "sha256": "0c0bb9f52417f8e11d9a7b7d66570cb296d39b29ae844114af51512c5da96f14",
+    "duplicate_of": null,
+    "header": "毒液论球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "毒液",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "004 胜/让负 + 005 平",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜/让负",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ],
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3061,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280213405_01",
+      "images": [
+        "280213405_01"
+      ],
+      "received": null,
+      "published": "2026-11-17 14:17",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "毒液论球",
+    "today": [
+      "11月17日 | 004胜＋让负005平 | 1000 | 3061 | 毒液"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0c0bb9f52417f8e11d9a7b7d66570cb296d39b29ae844114af51512c5da96f14",
+    "plans": [
+      {
+        "group": "毒液",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "004 胜/让负 + 005 平",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜/让负",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ],
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3061,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

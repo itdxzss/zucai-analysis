@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280170084_09",
+    "group": "财神",
+    "series": "3.0",
+    "path": "原图/2026-11-17/280170084_09.jpg",
+    "title": "财神",
+    "post_id": "280170084",
+    "received": null,
+    "published": "2026-11-17 17:20",
+    "sha256": "3c0165a14744d16a66a583b13f0cc693a9a752749410f338027b7c4db72ffdea",
+    "duplicate_of": null,
+    "header": "财神 | 3.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "财神",
+      "series": "3.0",
+      "sport": "足球",
+      "raw": "007 让负 + 008 胜",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3175,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280170084_09",
+      "images": [
+        "280170084_09"
+      ],
+      "received": null,
+      "published": "2026-11-17 17:20",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "财神 | 3.0",
+    "today": [
+      "11.17 | 007让负+008胜 | 1000 | 3175 | 财神"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007让负+008胜",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "让负",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3175.0,
+      "odds": null,
+      "printed": "财神",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "3c0165a14744d16a66a583b13f0cc693a9a752749410f338027b7c4db72ffdea",
+    "plans": [
+      {
+        "group": "财神",
+        "series": "3.0",
+        "sport": "足球",
+        "raw": "007 让负 + 008 胜",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3175,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

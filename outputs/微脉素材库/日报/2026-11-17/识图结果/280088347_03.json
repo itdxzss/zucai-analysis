@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280088347_03",
+    "group": "智慧",
+    "series": "半全场",
+    "path": "原图/2026-11-17/280088347_03.jpg",
+    "title": "智慧",
+    "post_id": "280088347",
+    "received": null,
+    "published": "2026-11-17 16:47",
+    "sha256": "d780e679884f777ec1105667909340bfbf9db4afc71bc38332ecf90bcdac8fde",
+    "duplicate_of": null,
+    "header": "智慧",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "智慧",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "003 胜胜",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "胜胜",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2350,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280088347_03",
+      "images": [
+        "280088347_03"
+      ],
+      "received": null,
+      "published": "2026-11-17 16:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "智慧",
+    "today": [
+      "11.17 | 003 胜胜 | 1000 | 2350 | 智慧"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "003胜胜",
+      "legs": [
+        {
+          "number": "003",
+          "main": [
+            [
+              "HAFU",
+              "胜胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2350.0,
+      "odds": null,
+      "printed": "智慧",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "d780e679884f777ec1105667909340bfbf9db4afc71bc38332ecf90bcdac8fde",
+    "plans": [
+      {
+        "group": "智慧",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "003 胜胜",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "胜胜",
+            "main": [
+              [
+                "HAFU",
+                "胜胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2350,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

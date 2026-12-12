@@ -1,0 +1,73 @@
+{
+  "image": {
+    "id": "280170084_08",
+    "group": "财神",
+    "series": "10.0",
+    "path": "原图/2026-11-17/280170084_08.jpg",
+    "title": "财神",
+    "post_id": "280170084",
+    "received": null,
+    "published": "2026-11-17 17:20",
+    "sha256": "ac7c2cb1ae66766579546c25e9bd378313b2e5aedaf267d423bd277fc1cb67fc",
+    "duplicate_of": null,
+    "header": "4:17c•",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "4:17c•",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "ac7c2cb1ae66766579546c25e9bd378313b2e5aedaf267d423bd277fc1cb67fc",
+    "plans": [
+      {
+        "group": "财神",
+        "series": "10.0",
+        "sport": "足球",
+        "raw": "004 让平 + 005 平",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 12780,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "ticket_of": "280170084_07",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "280170084_07",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "280170084_07"
+}

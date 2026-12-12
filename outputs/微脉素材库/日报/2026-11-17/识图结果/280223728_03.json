@@ -1,0 +1,155 @@
+{
+  "image": {
+    "id": "280223728_03",
+    "group": "Miss张",
+    "series": "高赔",
+    "path": "原图/2026-11-17/280223728_03.jpg",
+    "title": "Miss张",
+    "post_id": "280223728",
+    "received": null,
+    "published": "2026-11-17 18:00",
+    "sha256": "a9b4b150aa5ff781aaee7380be9dfd51d98d7573c934de6e093c3ebfcab21675",
+    "duplicate_of": null,
+    "header": "MISS张高赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "Miss张",
+      "series": "高赔",
+      "sport": "足球",
+      "raw": "005 平胜 + 006 胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "平胜",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 1297,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280223728_03",
+      "images": [
+        "280223728_03"
+      ],
+      "received": null,
+      "published": "2026-11-17 18:00",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "MISS张高赔",
+    "today": [
+      "11月17日 | 005平胜＋006胜 | 100 | 1297 | 要中"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "005平胜+006胜",
+      "legs": [
+        {
+          "number": "005",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "平胜",
+          "odds": null
+        },
+        {
+          "number": "006",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 1297.0,
+      "odds": null,
+      "printed": "要中",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "a9b4b150aa5ff781aaee7380be9dfd51d98d7573c934de6e093c3ebfcab21675",
+    "plans": [
+      {
+        "group": "Miss张",
+        "series": "高赔",
+        "sport": "足球",
+        "raw": "005 平胜 + 006 胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 1297,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

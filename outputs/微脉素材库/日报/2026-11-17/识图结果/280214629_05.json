@@ -1,0 +1,55 @@
+{
+  "image": {
+    "id": "280214629_05",
+    "group": "竞胜",
+    "series": "篮球",
+    "path": "原图/2026-11-17/280214629_05.jpg",
+    "title": "竞胜系列更新",
+    "post_id": "280214629",
+    "received": null,
+    "published": "2026-11-17 14:49",
+    "sha256": "f97d53ff40c34f78eac112551a43225a8f6d93f85a7267587f6d393030e459df",
+    "duplicate_of": null,
+    "header": "1. 周二302 阿斯维尔VS费内巴切",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球重复",
+  "vision": {
+    "header": "1. 周二302 阿斯维尔VS费内巴切",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f97d53ff40c34f78eac112551a43225a8f6d93f85a7267587f6d393030e459df",
+    "plans": [],
+    "ticket_of": "280214629_04",
+    "basketball": {
+      "group": "竞胜",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "302 让胜-12.5 + 304 大186.5",
+      "legs": [
+        {
+          "number": "302",
+          "selection": "让胜-12.5"
+        },
+        {
+          "number": "304",
+          "selection": "大186.5"
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 290.5,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "ticket_of": "280214629_04",
+      "subseries": "3.0"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "reference": "280214629_04"
+}

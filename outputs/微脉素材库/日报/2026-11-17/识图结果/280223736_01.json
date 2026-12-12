@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280223736_01",
+    "group": "高总爱足球",
+    "series": "二串一",
+    "path": "原图/2026-11-17/280223736_01.jpg",
+    "title": "高总，小财神",
+    "post_id": "280223736",
+    "received": null,
+    "published": "2026-11-17 18:00",
+    "sha256": "6d6ed73b2de266cda562e67bcaad8cc598e16fe7735bb25f792b9e45399af406",
+    "duplicate_of": null,
+    "header": "高总爱足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "高总爱足球",
+      "series": "二串一",
+      "sport": "足球",
+      "raw": "006 3、4球 + 009 胜",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 3120,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280223736_01",
+      "images": [
+        "280223736_01"
+      ],
+      "received": null,
+      "published": "2026-11-17 18:00",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "高总爱足球",
+    "today": [
+      "11月17日 | 006 3/4球 | 009胜 | 1000 | 3120 | 高总爱足球"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "6d6ed73b2de266cda562e67bcaad8cc598e16fe7735bb25f792b9e45399af406",
+    "plans": [
+      {
+        "group": "高总爱足球",
+        "series": "二串一",
+        "sport": "足球",
+        "raw": "006 3、4球 + 009 胜",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 3120,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

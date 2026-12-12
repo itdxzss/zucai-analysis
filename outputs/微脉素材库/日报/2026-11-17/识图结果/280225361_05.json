@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280225361_05",
+    "group": "课代表",
+    "series": "VIP5.0",
+    "path": "原图/2026-11-17/280225361_05.jpg",
+    "title": "课代表",
+    "post_id": "280225361",
+    "received": null,
+    "published": "2026-11-17 18:52",
+    "sha256": "cbc3d58c75ddbdd3cfba697574939856f5fb8a7a9895d1990d62ede7c6c9bff6",
+    "duplicate_of": null,
+    "header": "课代表VIP5.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "课代表",
+      "series": "VIP5.0",
+      "sport": "足球",
+      "raw": "007 让负 + 008 让平",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 5402,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280225361_05",
+      "images": [
+        "280225361_05"
+      ],
+      "received": null,
+      "published": "2026-11-17 18:52",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "课代表VIP5.0",
+    "today": [
+      "11月17日 | 007让负 | 008让平 | 5402 | 课代表红单"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "cbc3d58c75ddbdd3cfba697574939856f5fb8a7a9895d1990d62ede7c6c9bff6",
+    "plans": [
+      {
+        "group": "课代表",
+        "series": "VIP5.0",
+        "sport": "足球",
+        "raw": "007 让负 + 008 让平",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 5402,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

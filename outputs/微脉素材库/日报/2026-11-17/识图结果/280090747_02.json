@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280090747_02",
+    "group": "胖哥竞彩",
+    "series": "5.0中赔",
+    "path": "原图/2026-11-17/280090747_02.jpg",
+    "title": "胖哥，禧悦",
+    "post_id": "280090747",
+    "received": null,
+    "published": "2026-11-17 18:52",
+    "sha256": "e1cbafb9e3135fe7f57b686856a37bd2bce6e0cfd75f1885858b59458592cda6",
+    "duplicate_of": null,
+    "header": "胖哥竞彩5.0中赔",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "胖哥竞彩",
+      "series": "5.0中赔",
+      "sport": "足球",
+      "raw": "004 胜 + 009 让平",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5310,
+      "odds": null,
+      "note": "表列赔率10.62，图示1000、5310，不改金额。",
+      "printed": null,
+      "unclear": [],
+      "id": "280090747_02",
+      "images": [
+        "280090747_02"
+      ],
+      "received": null,
+      "published": "2026-11-17 18:52",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "胖哥竞彩5.0中赔",
+    "today": [
+      "11月17日 | 004胜 | 009让平 | 10.62 | 1000 | 5310 | 21"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e1cbafb9e3135fe7f57b686856a37bd2bce6e0cfd75f1885858b59458592cda6",
+    "plans": [
+      {
+        "group": "胖哥竞彩",
+        "series": "5.0中赔",
+        "sport": "足球",
+        "raw": "004 胜 + 009 让平",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5310,
+        "odds": null,
+        "note": "表列赔率10.62，图示1000、5310，不改金额。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

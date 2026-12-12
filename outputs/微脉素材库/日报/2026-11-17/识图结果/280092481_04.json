@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280092481_04",
+    "group": "巴萨俱乐部团队",
+    "series": "2.0",
+    "path": "原图/2026-11-17/280092481_04.jpg",
+    "title": "巴萨",
+    "post_id": "280092481",
+    "received": null,
+    "published": "2026-11-17 19:49",
+    "sha256": "5de96ca41c3134c4948680df47008c665dc028b074c2ec23ca469dbf41d070f8",
+    "duplicate_of": null,
+    "header": "巴萨具乐部团队 | 2.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "巴萨俱乐部团队",
+      "series": "2.0",
+      "sport": "足球",
+      "raw": "005 让负 + 006 让胜",
+      "legs": [
+        {
+          "number": "005",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "006",
+          "selection": "让胜",
+          "main": [
+            [
+              "HHAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 2090,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280092481_04",
+      "images": [
+        "280092481_04"
+      ],
+      "received": null,
+      "published": "2026-11-17 19:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "巴萨具乐部团队 | 2.0",
+    "today": [
+      "11月17日 | 005让负 | 006让胜 | 2090元 | 巴萨具乐部"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "5de96ca41c3134c4948680df47008c665dc028b074c2ec23ca469dbf41d070f8",
+    "plans": [
+      {
+        "group": "巴萨俱乐部团队",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "005 让负 + 006 让胜",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "006",
+            "selection": "让胜",
+            "main": [
+              [
+                "HHAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 2090,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

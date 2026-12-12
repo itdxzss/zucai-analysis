@@ -1,0 +1,125 @@
+{
+  "image": {
+    "id": "280222031_02",
+    "group": "十三朝",
+    "series": "高赔梦想版10.0+",
+    "path": "原图/2026-11-17/280222031_02.jpg",
+    "title": "十三朝，大四喜",
+    "post_id": "280222031",
+    "received": null,
+    "published": "2026-11-17 17:22",
+    "sha256": "9f3ac20ed6dce51dcd6b57e26d350112f24002542f4f6a6a1ea0a31c4ca40750",
+    "duplicate_of": null,
+    "header": "十三朝",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "十三朝",
+      "series": "高赔梦想版10.0+",
+      "sport": "足球",
+      "raw": "002 2球 + 003 平胜",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "2球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "平胜",
+          "main": [
+            [
+              "HAFU",
+              "平胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": 12.55,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280222031_02",
+      "images": [
+        "280222031_02"
+      ],
+      "received": null,
+      "published": "2026-11-17 17:22",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "十三朝",
+    "today": [
+      "11月17日 | 002中国总进球2 | 003日本半全场平胜 | 12.55 | 加油"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "9f3ac20ed6dce51dcd6b57e26d350112f24002542f4f6a6a1ea0a31c4ca40750",
+    "plans": [
+      {
+        "group": "十三朝",
+        "series": "高赔梦想版10.0+",
+        "sport": "足球",
+        "raw": "002 2球 + 003 平胜",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "2球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "平胜",
+            "main": [
+              [
+                "HAFU",
+                "平胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": 12.55,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常"
+  ]
+}

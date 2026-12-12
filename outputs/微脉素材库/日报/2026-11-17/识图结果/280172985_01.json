@@ -1,0 +1,119 @@
+{
+  "image": {
+    "id": "280172985_01",
+    "group": "小牛",
+    "series": "让平二串",
+    "path": "原图/2026-11-17/280172985_01.jpg",
+    "title": "小牛",
+    "post_id": "280172985",
+    "received": null,
+    "published": "2026-11-17 20:01",
+    "sha256": "49ed1f740b1b81294bb1192757edf35fc67720963f273e698740afb0e9677d73",
+    "duplicate_of": null,
+    "header": "6月22日 | 0421上半 | 0431半 | 1000 | 16250 | 平",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "小牛",
+      "series": "让平二串",
+      "sport": "足球",
+      "raw": "008 平 + 005 3球",
+      "legs": [
+        {
+          "number": "008",
+          "selection": "平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "3球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 9920,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280172985_01",
+      "images": [
+        "280172985_01"
+      ],
+      "received": null,
+      "published": "2026-11-17 20:01",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "6月22日 | 0421上半 | 0431半 | 1000 | 16250 | 平",
+    "today": [
+      "11月17日 | 008平 | 005｛3球｝ | 1000 | 9920"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "49ed1f740b1b81294bb1192757edf35fc67720963f273e698740afb0e9677d73",
+    "plans": [
+      {
+        "group": "小牛",
+        "series": "让平二串",
+        "sport": "足球",
+        "raw": "008 平 + 005 3球",
+        "legs": [
+          {
+            "number": "008",
+            "selection": "平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "3球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 9920,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280213408_02",
+    "group": "胡子哥",
+    "series": "单场",
+    "path": "原图/2026-11-17/280213408_02.jpg",
+    "title": "胡子哥",
+    "post_id": "280213408",
+    "received": null,
+    "published": "2026-11-17 14:17",
+    "sha256": "92bd645aab8c01a076553886045a8aaf97d6a2c6139558f376d8e6eaaf366fb1",
+    "duplicate_of": null,
+    "header": "稳胆 胡子哥足球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "胡子哥",
+      "series": "单场",
+      "sport": "足球",
+      "raw": "009 双平",
+      "legs": [
+        {
+          "number": "009",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280213408_02",
+      "images": [
+        "280213408_02"
+      ],
+      "received": null,
+      "published": "2026-11-17 14:17",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "稳胆 胡子哥足球",
+    "today": [
+      "2026-11-17 | 2009爱尔兰双平"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "92bd645aab8c01a076553886045a8aaf97d6a2c6139558f376d8e6eaaf366fb1",
+    "plans": [
+      {
+        "group": "胡子哥",
+        "series": "单场",
+        "sport": "足球",
+        "raw": "009 双平",
+        "legs": [
+          {
+            "number": "009",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

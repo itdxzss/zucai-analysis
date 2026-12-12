@@ -1,0 +1,84 @@
+{
+  "image": {
+    "id": "280214626_01",
+    "group": "雷神",
+    "series": "篮球",
+    "path": "原图/2026-11-17/280214626_01.jpg",
+    "title": "雷神，小目标",
+    "post_id": "280214626",
+    "received": null,
+    "published": "2026-11-17 14:49",
+    "sha256": "e597c8f3d92a3fa1f217fb8938ead3f2440fe2b011e796670b198fba32de4355",
+    "duplicate_of": null,
+    "header": "雷神篮球单主",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "篮球已录",
+  "vision": {
+    "header": "雷神篮球单主",
+    "today": [
+      "11月17日 | 2305主胜1-5 | 客胜1-5 | 1000 | 2149"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "e597c8f3d92a3fa1f217fb8938ead3f2440fe2b011e796670b198fba32de4355",
+    "plans": [],
+    "basketball": {
+      "group": "雷神",
+      "series": "篮球",
+      "sport": "篮球",
+      "raw": "305 主胜1-5或客胜1-5",
+      "legs": [
+        {
+          "number": "305",
+          "selection": "主胜1-5或客胜1-5"
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2149,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "subseries": "单关胜分差"
+    },
+    "prior_reason": "篮球另核"
+  },
+  "basketball": {
+    "group": "雷神",
+    "series": "篮球",
+    "sport": "篮球",
+    "raw": "305 主胜1-5或客胜1-5",
+    "legs": [
+      {
+        "number": "305",
+        "selection": "主胜1-5或客胜1-5",
+        "mid": 2042850,
+        "score": "76:64",
+        "checked_lines": [],
+        "verdict": "未中"
+      }
+    ],
+    "shown_stake": 1000,
+    "shown_amount": 2149,
+    "odds": null,
+    "note": "依据原图当期行录入，场号补齐为三位。",
+    "subseries": "单关胜分差",
+    "id": "basket-280214626_01",
+    "image_id": "280214626_01",
+    "images": [
+      "280214626_01"
+    ],
+    "kind": "历史原帖",
+    "date": "2026-11-17",
+    "published": "2026-11-17 14:49",
+    "first_kickoff": "2026-11-18 03:45",
+    "received": null,
+    "elig": "历史原帖",
+    "post_elig": "赛前",
+    "verdict": "未中"
+  }
+}

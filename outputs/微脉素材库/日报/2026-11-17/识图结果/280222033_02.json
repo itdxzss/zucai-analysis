@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280222033_02",
+    "group": "拾光",
+    "series": "总进球",
+    "path": "原图/2026-11-17/280222033_02.jpg",
+    "title": "拾光",
+    "post_id": "280222033",
+    "received": null,
+    "published": "2026-11-17 17:22",
+    "sha256": "8a180bf3c671af2cfefdd62fb2b9d2fe81baffcac5d09b2eb0e2ef89504d81cd",
+    "duplicate_of": null,
+    "header": "9月9日 | 0123.4球 | 1,000 | 1,890",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "拾光",
+      "series": "总进球",
+      "sport": "足球",
+      "raw": "006 3、4球",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1880,
+      "odds": null,
+      "note": "16日休息。17日赛前图末栏已写中，不能用来判奖。",
+      "printed": null,
+      "unclear": [],
+      "id": "280222033_02",
+      "images": [
+        "280222033_02"
+      ],
+      "received": null,
+      "published": "2026-11-17 17:22",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "9月9日 | 0123.4球 | 1,000 | 1,890",
+    "today": [
+      "11月17日 | 0063.4球 | 1,000 | 1,880 | 中"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "8a180bf3c671af2cfefdd62fb2b9d2fe81baffcac5d09b2eb0e2ef89504d81cd",
+    "plans": [
+      {
+        "group": "拾光",
+        "series": "总进球",
+        "sport": "足球",
+        "raw": "006 3、4球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1880,
+        "odds": null,
+        "note": "16日休息。17日赛前图末栏已写中，不能用来判奖。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "image": {
+    "id": "280094097_02",
+    "group": "神之一手",
+    "series": "中赔",
+    "path": "原图/2026-11-17/280094097_02.jpg",
+    "title": "神之一手",
+    "post_id": "280094097",
+    "received": null,
+    "published": "2026-11-17 21:22",
+    "sha256": "fce0ea6f6434a1082551cf67c71ecbd424d84ec32d157626c74b440811edc5c4",
+    "duplicate_of": null,
+    "header": "6月29日 | 074让平076让负 | 1000 | 5135 | 中奖",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "神之一手",
+      "series": "中赔",
+      "sport": "足球",
+      "raw": "004 让负 + 009 让平",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 5890,
+      "odds": null,
+      "note": "晚单004让负，早单仅见于开球同分钟。",
+      "printed": null,
+      "unclear": [],
+      "id": "280094097_02",
+      "images": [
+        "280094097_02"
+      ],
+      "received": null,
+      "published": "2026-11-17 21:22",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "6月29日 | 074让平076让负 | 1000 | 5135 | 中奖",
+    "today": [
+      "11月17日 | 001让胜003胜 | 1000 | 4725 | 47",
+      "11月17日 | 004让负009让平 | 1000. | 5890"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "fce0ea6f6434a1082551cf67c71ecbd424d84ec32d157626c74b440811edc5c4",
+    "plans": [
+      {
+        "group": "神之一手",
+        "series": "中赔",
+        "sport": "足球",
+        "raw": "004 让负 + 009 让平",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 5890,
+        "odds": null,
+        "note": "晚单004让负，早单仅见于开球同分钟。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "also_shown": [
+      "280090102_02"
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

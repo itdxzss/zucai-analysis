@@ -1,0 +1,103 @@
+{
+  "image": {
+    "id": "280088376_05",
+    "group": "木易",
+    "series": "半全场",
+    "path": "原图/2026-11-17/280088376_05.jpg",
+    "title": "木易",
+    "post_id": "280088376",
+    "received": null,
+    "published": "2026-11-17 16:47",
+    "sha256": "654fe94098d6b0f953dfda969214cec36aa4aa8fa0561e936976c42a15f02814",
+    "duplicate_of": null,
+    "header": "木易心水",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "木易",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "010 平平/平负",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "平平/平负",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ],
+            [
+              "HAFU",
+              "平负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 2250,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280088376_05",
+      "images": [
+        "280088376_05"
+      ],
+      "received": null,
+      "published": "2026-11-17 16:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "木易心水",
+    "today": [
+      "11月17日 | 010智利 | 平平/平负 | 1000 | 2250 | 吃肉"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "654fe94098d6b0f953dfda969214cec36aa4aa8fa0561e936976c42a15f02814",
+    "plans": [
+      {
+        "group": "木易",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "010 平平/平负",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "平平/平负",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ],
+              [
+                "HAFU",
+                "平负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 2250,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

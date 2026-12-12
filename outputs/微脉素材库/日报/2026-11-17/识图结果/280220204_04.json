@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280220204_04",
+    "group": "连润",
+    "series": "单双球",
+    "path": "原图/2026-11-17/280220204_04.jpg",
+    "title": "连润",
+    "post_id": "280220204",
+    "received": null,
+    "published": "2026-11-17 16:47",
+    "sha256": "25d6d72c46bf43c99cde227085479e4dbcd7d222d1f74a13893affb0526db49e",
+    "duplicate_of": null,
+    "header": "牙润单双球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "连润",
+      "series": "单双球",
+      "sport": "足球",
+      "raw": "007 1、3、5球",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "1、3、5球",
+          "main": [
+            [
+              "TTG",
+              "1"
+            ],
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "5"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 30000,
+      "shown_amount": null,
+      "odds": 1.742,
+      "note": "图示本金30000，赔率1.742。",
+      "printed": null,
+      "unclear": [],
+      "id": "280220204_04",
+      "images": [
+        "280220204_04"
+      ],
+      "received": null,
+      "published": "2026-11-17 16:47",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "牙润单双球",
+    "today": [
+      "11.17 | 007一三五球 | 30000 | 1.742 | ？2？"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "25d6d72c46bf43c99cde227085479e4dbcd7d222d1f74a13893affb0526db49e",
+    "plans": [
+      {
+        "group": "连润",
+        "series": "单双球",
+        "sport": "足球",
+        "raw": "007 1、3、5球",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "1、3、5球",
+            "main": [
+              [
+                "TTG",
+                "1"
+              ],
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "5"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 30000,
+        "shown_amount": null,
+        "odds": 1.742,
+        "note": "图示本金30000，赔率1.742。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

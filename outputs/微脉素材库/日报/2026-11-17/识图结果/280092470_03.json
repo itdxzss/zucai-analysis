@@ -1,0 +1,71 @@
+{
+  "image": {
+    "id": "280092470_03",
+    "group": "聚宝盆",
+    "series": "3.0+",
+    "path": "原图/2026-11-17/280092470_03.jpg",
+    "title": "聚宝盆系列更新",
+    "post_id": "280092470",
+    "received": null,
+    "published": "2026-11-17 19:49",
+    "sha256": "a28443db696d677162f3eaf8e0d66e7715130b918d7e316c652e4634828ca24c",
+    "duplicate_of": null,
+    "header": "聚宝盆 | 聚宝盆",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "聚宝盆 | 聚宝盆",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "a28443db696d677162f3eaf8e0d66e7715130b918d7e316c652e4634828ca24c",
+    "plans": [
+      {
+        "group": "聚宝盆",
+        "series": "3.0+",
+        "sport": "足球",
+        "raw": "005 让负 + 008 让平",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4321,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "reference": "280170085_03"
+}

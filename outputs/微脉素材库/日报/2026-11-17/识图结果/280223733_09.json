@@ -1,0 +1,127 @@
+{
+  "image": {
+    "id": "280223733_09",
+    "group": "星光足球",
+    "series": "10.0",
+    "path": "原图/2026-11-17/280223733_09.jpg",
+    "title": "队长，福星，星光系列",
+    "post_id": "280223733",
+    "received": null,
+    "published": "2026-11-17 18:00",
+    "sha256": "553948eabd5aa1d58d145baf5ea3be5a3ae884822b2cf83575b94287feb4e4a2",
+    "duplicate_of": null,
+    "header": "星光足10.0",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "星光足球",
+      "series": "10.0",
+      "sport": "足球",
+      "raw": "002 让平 + 003 让平",
+      "legs": [
+        {
+          "number": "002",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "003",
+          "selection": "让平",
+          "main": [
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": null,
+      "odds": null,
+      "note": "金额被遮挡。",
+      "printed": null,
+      "unclear": [],
+      "id": "280223733_09",
+      "images": [
+        "280223733_09"
+      ],
+      "received": null,
+      "published": "2026-11-17 18:00",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "星光足10.0",
+    "today": [
+      "11月17日 | 002让平003让平 | 10"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "553948eabd5aa1d58d145baf5ea3be5a3ae884822b2cf83575b94287feb4e4a2",
+    "plans": [
+      {
+        "group": "星光足球",
+        "series": "10.0",
+        "sport": "足球",
+        "raw": "002 让平 + 003 让平",
+        "legs": [
+          {
+            "number": "002",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "003",
+            "selection": "让平",
+            "main": [
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": null,
+        "odds": null,
+        "note": "金额被遮挡。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

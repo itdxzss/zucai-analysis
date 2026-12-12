@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280223721_06",
+    "group": "大白鲨",
+    "series": "金枪鱼",
+    "path": "原图/2026-11-17/280223721_06.jpg",
+    "title": "大白鲨，蓝天",
+    "post_id": "280223721",
+    "received": null,
+    "published": "2026-11-17 18:00",
+    "sha256": "b65d5656435a79ac5467325f76b71837bd5a2c920e0524b57a71f4d0ab40554a",
+    "duplicate_of": null,
+    "header": "大白鲨",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大白鲨",
+      "series": "金枪鱼",
+      "sport": "足球",
+      "raw": "007 负 + 008 双平",
+      "legs": [
+        {
+          "number": "007",
+          "selection": "负",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "008",
+          "selection": "双平",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1937,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280223721_06",
+      "images": [
+        "280223721_06"
+      ],
+      "received": null,
+      "published": "2026-11-17 18:00",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大白鲨",
+    "today": [
+      "11.17 | 007负008双平 | 1000 | 1937 | 冲3连紅"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "007负008双平",
+      "legs": [
+        {
+          "number": "007",
+          "main": [
+            [
+              "HAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "selection": "负",
+          "odds": null
+        },
+        {
+          "number": "008",
+          "main": [
+            [
+              "HAD",
+              "平"
+            ],
+            [
+              "HHAD",
+              "平"
+            ]
+          ],
+          "cover": [],
+          "selection": "双平",
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 1937.0,
+      "odds": null,
+      "printed": "冲3连紅",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "b65d5656435a79ac5467325f76b71837bd5a2c920e0524b57a71f4d0ab40554a",
+    "plans": [
+      {
+        "group": "大白鲨",
+        "series": "金枪鱼",
+        "sport": "足球",
+        "raw": "007 负 + 008 双平",
+        "legs": [
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "008",
+            "selection": "双平",
+            "main": [
+              [
+                "HAD",
+                "平"
+              ],
+              [
+                "HHAD",
+                "平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 1937,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

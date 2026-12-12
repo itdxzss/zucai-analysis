@@ -1,0 +1,128 @@
+{
+  "image": {
+    "id": "280222608_02",
+    "group": "彤宝",
+    "series": "足球总进球",
+    "path": "原图/2026-11-17/280222608_02.jpg",
+    "title": "彤宝，星巴克",
+    "post_id": "280222608",
+    "received": null,
+    "published": "2026-11-17 17:37",
+    "sha256": "bdba3ba74cf00d2b647f3b1224af33fe84c40a59cebf1a623c0b44f3feb811ac",
+    "duplicate_of": null,
+    "header": "彤宝",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "彤宝",
+      "series": "足球总进球",
+      "sport": "足球",
+      "raw": "006 2、3球",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "2、3球",
+          "main": [
+            [
+              "TTG",
+              "2"
+            ],
+            [
+              "TTG",
+              "3"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 2060,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280222608_02",
+      "images": [
+        "280222608_02",
+        "280223738_02"
+      ],
+      "received": null,
+      "published": "2026-11-17 17:37",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ],
+      "quotes": [
+        {
+          "id": "280222608_02",
+          "published": "2026-11-17 17:37",
+          "shown_stake": null,
+          "shown_amount": 2060,
+          "odds": null
+        },
+        {
+          "id": "280223738_02",
+          "published": "2026-11-17 18:00",
+          "shown_stake": null,
+          "shown_amount": 2060,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "彤宝",
+    "today": [
+      "11月17日 | 006丹麦vs挪威 | 2/3球 | 2060 | 彤宝"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "bdba3ba74cf00d2b647f3b1224af33fe84c40a59cebf1a623c0b44f3feb811ac",
+    "plans": [
+      {
+        "group": "彤宝",
+        "series": "足球总进球",
+        "sport": "足球",
+        "raw": "006 2、3球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 2060,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

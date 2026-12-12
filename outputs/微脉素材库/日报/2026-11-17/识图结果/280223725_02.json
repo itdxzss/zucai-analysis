@@ -1,0 +1,76 @@
+{
+  "image": {
+    "id": "280223725_02",
+    "group": "大象",
+    "series": "2.0",
+    "path": "原图/2026-11-17/280223725_02.jpg",
+    "title": "大象",
+    "post_id": "280223725",
+    "received": null,
+    "published": "2026-11-17 18:00",
+    "sha256": "2e64cd0dc079b2e5fd7c53d2ed6227f8f4ce48a885e41911952113367b2ea232",
+    "duplicate_of": null,
+    "header": "体彩",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "体彩",
+    "today": [],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2e64cd0dc079b2e5fd7c53d2ed6227f8f4ce48a885e41911952113367b2ea232",
+    "plans": [
+      {
+        "group": "大象",
+        "series": "2.0",
+        "sport": "足球",
+        "raw": "005 让负 + 007 负",
+        "legs": [
+          {
+            "number": "005",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "007",
+            "selection": "负",
+            "main": [
+              [
+                "HAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 185.5,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "ticket_of": "280223725_01",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "ticket_of": "280223725_01",
+    "prior_reason": "票面与原表查重"
+  },
+  "reference": "280214618_04",
+  "check_against": [
+    "280214616_09"
+  ]
+}

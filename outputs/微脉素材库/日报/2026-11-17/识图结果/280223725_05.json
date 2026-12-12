@@ -1,0 +1,112 @@
+{
+  "image": {
+    "id": "280223725_05",
+    "group": "大象",
+    "series": "半全场",
+    "path": "原图/2026-11-17/280223725_05.jpg",
+    "title": "大象",
+    "post_id": "280223725",
+    "received": null,
+    "published": "2026-11-17 18:00",
+    "sha256": "f12fdf447247aa859ae5d7d8ad75ee295c03383eda68dc7b02751d2f19561f54",
+    "duplicate_of": null,
+    "header": "大象",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "大象",
+      "series": "半全场",
+      "sport": "足球",
+      "raw": "010 平平",
+      "legs": [
+        {
+          "number": "010",
+          "selection": "平平",
+          "main": [
+            [
+              "HAFU",
+              "平平"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 1000,
+      "shown_amount": 4500,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280223725_05",
+      "images": [
+        "280223725_05",
+        "280223725_06"
+      ],
+      "received": null,
+      "published": "2026-11-17 18:00",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280223725_05",
+          "published": "2026-11-17 18:00",
+          "shown_stake": 1000,
+          "shown_amount": 4500,
+          "odds": null
+        },
+        {
+          "id": "280223725_06",
+          "published": "2026-11-17 18:00",
+          "shown_stake": 1000,
+          "shown_amount": 4500,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "大象",
+    "today": [
+      "11月17日 | 010场 智利 | 平平 | 4500 | 大象要收米"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "f12fdf447247aa859ae5d7d8ad75ee295c03383eda68dc7b02751d2f19561f54",
+    "plans": [
+      {
+        "group": "大象",
+        "series": "半全场",
+        "sport": "足球",
+        "raw": "010 平平",
+        "legs": [
+          {
+            "number": "010",
+            "selection": "平平",
+            "main": [
+              [
+                "HAFU",
+                "平平"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 1000,
+        "shown_amount": 4500,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

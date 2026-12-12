@@ -1,0 +1,69 @@
+{
+  "image": {
+    "id": "280223738_02",
+    "group": "彤宝",
+    "series": "足球总进球",
+    "path": "原图/2026-11-17/280223738_02.jpg",
+    "title": "彤宝＋星巴克",
+    "post_id": "280223738",
+    "received": null,
+    "published": "2026-11-17 18:00",
+    "sha256": "140912c276ec984e85f72a6a8aa07addb6e7c6a0f43ef7c671e1c15ead1e9e28",
+    "duplicate_of": null,
+    "header": "彤宝",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [],
+  "issues": [],
+  "status": "方案重复",
+  "vision": {
+    "header": "彤宝",
+    "today": [
+      "11月17日 | 006丹麦vs挪威 | 2/3球 | 2060 | 彤宝"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "140912c276ec984e85f72a6a8aa07addb6e7c6a0f43ef7c671e1c15ead1e9e28",
+    "plans": [
+      {
+        "group": "彤宝",
+        "series": "足球总进球",
+        "sport": "足球",
+        "raw": "006 2、3球",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "2、3球",
+            "main": [
+              [
+                "TTG",
+                "2"
+              ],
+              [
+                "TTG",
+                "3"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 2060,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ],
+  "reference": "280222608_02"
+}

@@ -1,0 +1,136 @@
+{
+  "image": {
+    "id": "280214629_02",
+    "group": "竞胜",
+    "series": "体育3.0分析",
+    "path": "原图/2026-11-17/280214629_02.jpg",
+    "title": "竞胜系列更新",
+    "post_id": "280214629",
+    "received": null,
+    "published": "2026-11-17 14:49",
+    "sha256": "0c119bd78f572c02e7cce9527cbc2ed6d2c5f18b47590c14a19f68d73c0211e3",
+    "duplicate_of": null,
+    "header": "竟胜体育3.0分析 | 北賦",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "竞胜",
+      "series": "体育3.0分析",
+      "sport": "足球",
+      "raw": "006 胜 + 009 让负",
+      "legs": [
+        {
+          "number": "006",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "009",
+          "selection": "让负",
+          "main": [
+            [
+              "HHAD",
+              "负"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 432,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280214629_02",
+      "images": [
+        "280214629_02",
+        "280214629_03"
+      ],
+      "received": null,
+      "published": "2026-11-17 14:49",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "quotes": [
+        {
+          "id": "280214629_02",
+          "published": "2026-11-17 14:49",
+          "shown_stake": 100,
+          "shown_amount": 432,
+          "odds": null
+        },
+        {
+          "id": "280214629_03",
+          "published": "2026-11-17 14:49",
+          "shown_stake": 100,
+          "shown_amount": 432,
+          "odds": null
+        }
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "竟胜体育3.0分析 | 北賦",
+    "today": [
+      "11月17日 | 周二006胜，009让负 | 432 | 22:00截止"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "0c119bd78f572c02e7cce9527cbc2ed6d2c5f18b47590c14a19f68d73c0211e3",
+    "plans": [
+      {
+        "group": "竞胜",
+        "series": "体育3.0分析",
+        "sport": "足球",
+        "raw": "006 胜 + 009 让负",
+        "legs": [
+          {
+            "number": "006",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "009",
+            "selection": "让负",
+            "main": [
+              [
+                "HHAD",
+                "负"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 432,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}

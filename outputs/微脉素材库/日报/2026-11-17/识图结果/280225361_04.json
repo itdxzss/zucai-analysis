@@ -1,0 +1,111 @@
+{
+  "image": {
+    "id": "280225361_04",
+    "group": "课代表",
+    "series": "进球",
+    "path": "原图/2026-11-17/280225361_04.jpg",
+    "title": "课代表",
+    "post_id": "280225361",
+    "received": null,
+    "published": "2026-11-17 18:52",
+    "sha256": "2e9b3df3cc0aecbefb2efc4eab76974bf91c7eb9925de7d1bcc1f7dc0d677a80",
+    "duplicate_of": null,
+    "header": "课代表进球",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "课代表",
+      "series": "进球",
+      "sport": "足球",
+      "raw": "003 3、4球",
+      "legs": [
+        {
+          "number": "003",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": null,
+      "shown_amount": 210,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280225361_04",
+      "images": [
+        "280225361_04"
+      ],
+      "received": null,
+      "published": "2026-11-17 18:52",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖",
+      "amount_notes": [
+        "投入缺失或异常",
+        "缺少有效赔率或返还金额"
+      ]
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "课代表进球",
+    "today": [
+      "11月17日 | 0033.4球 | 210 | 课代表红单"
+    ],
+    "plan": null
+  },
+  "review": {
+    "sha256": "2e9b3df3cc0aecbefb2efc4eab76974bf91c7eb9925de7d1bcc1f7dc0d677a80",
+    "plans": [
+      {
+        "group": "课代表",
+        "series": "进球",
+        "sport": "足球",
+        "raw": "003 3、4球",
+        "legs": [
+          {
+            "number": "003",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": null,
+        "shown_amount": 210,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  },
+  "amount_notes": [
+    "投入缺失或异常",
+    "缺少有效赔率或返还金额"
+  ]
+}

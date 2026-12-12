@@ -222,7 +222,11 @@ def crosscheck(con, source=None):
         ORDER BY r.report_date, r.image_seq, r.id""", (source, source)):
         r = dict(ref)
         r["kind"] = "方案"
-        r["verdict"], r["n"] = verdict_of(r)
+        # 原帖明确列出主防、回顾写保本时，只对照防守，不把它算作主选命中。
+        if r["sweep_grade"] == "仅防守":
+            r["verdict"], r["n"] = "仅防守", 1
+        else:
+            r["verdict"], r["n"] = verdict_of(r)
         direct[r["plan_id"]] = r
     out = []
     for p in plans:
@@ -263,6 +267,8 @@ def crosscheck(con, source=None):
                     status = "方案对不上"
                 elif theirs == "待判":
                     status = "末栏待判"
+                elif theirs == "仅防守" and ours != "仅防守":
+                    status = "选号待核"
                 elif theirs == "命中" and ours == "未中":
                     status = "报中实挂"
                 elif theirs == "命中" and ours == "仅防守":

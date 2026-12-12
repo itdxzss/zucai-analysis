@@ -1,0 +1,167 @@
+{
+  "image": {
+    "id": "280215982_02",
+    "group": "鸿运当头",
+    "series": "混合二串",
+    "path": "原图/2026-11-17/280215982_02.jpg",
+    "title": "鸿运当头",
+    "post_id": "280215982",
+    "received": null,
+    "published": "2026-11-17 15:24",
+    "sha256": "10e35363f6bae06c96e114140227847ff1ec02b204d809a720cdfde64b966094",
+    "duplicate_of": null,
+    "header": "請當運湯",
+    "confirmed": true
+  },
+  "engine": "macOS Vision",
+  "version": "3dca552241d91704ad5ce0fa60b0e492b5b472d1fa3a3db20c0e76f7c4bf4026",
+  "accepted": [
+    {
+      "group": "鸿运当头",
+      "series": "混合二串",
+      "sport": "足球",
+      "raw": "004 胜 + 005 3、4球",
+      "legs": [
+        {
+          "number": "004",
+          "selection": "胜",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        },
+        {
+          "number": "005",
+          "selection": "3、4球",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 358,
+      "odds": null,
+      "note": "依据原图当期行录入，场号补齐为三位。",
+      "printed": null,
+      "unclear": [],
+      "id": "280215982_02",
+      "images": [
+        "280215982_02"
+      ],
+      "received": null,
+      "published": "2026-11-17 15:24",
+      "received_evidence": "微脉原帖时间，历史补采",
+      "collection": "历史原帖"
+    }
+  ],
+  "issues": [],
+  "status": "已核入库",
+  "vision": {
+    "header": "請當運湯",
+    "today": [
+      "11.17 | 004胜005进3.4球 | 100 | 358 | 鸿运当头"
+    ],
+    "plan": {
+      "group": null,
+      "series": null,
+      "sport": "足球",
+      "raw": "004胜005进3.4球",
+      "legs": [
+        {
+          "number": "004",
+          "main": [
+            [
+              "HAD",
+              "胜"
+            ]
+          ],
+          "cover": [],
+          "selection": "胜",
+          "odds": null
+        },
+        {
+          "number": "005",
+          "main": [
+            [
+              "TTG",
+              "3"
+            ],
+            [
+              "TTG",
+              "4"
+            ]
+          ],
+          "cover": [],
+          "selection": "进3.4球",
+          "odds": null
+        }
+      ],
+      "shown_stake": 100,
+      "shown_amount": 358.0,
+      "odds": null,
+      "printed": "鸿运当头",
+      "unclear": []
+    }
+  },
+  "review": {
+    "sha256": "10e35363f6bae06c96e114140227847ff1ec02b204d809a720cdfde64b966094",
+    "plans": [
+      {
+        "group": "鸿运当头",
+        "series": "混合二串",
+        "sport": "足球",
+        "raw": "004 胜 + 005 3、4球",
+        "legs": [
+          {
+            "number": "004",
+            "selection": "胜",
+            "main": [
+              [
+                "HAD",
+                "胜"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          },
+          {
+            "number": "005",
+            "selection": "3、4球",
+            "main": [
+              [
+                "TTG",
+                "3"
+              ],
+              [
+                "TTG",
+                "4"
+              ]
+            ],
+            "cover": [],
+            "odds": null
+          }
+        ],
+        "shown_stake": 100,
+        "shown_amount": 358,
+        "odds": null,
+        "note": "依据原图当期行录入，场号补齐为三位。",
+        "printed": null,
+        "unclear": []
+      }
+    ],
+    "prior_reason": "逐图核对"
+  }
+}
