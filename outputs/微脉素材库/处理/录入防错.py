@@ -13,6 +13,8 @@ SHORT={'猴子':'猴子俱乐部','巴萨':'巴萨俱乐部团队','梅西':'传
 
 def identity_risks(title,header,group):
     title,header,group=map(flat,(title,header,group))
+    if group=='大风车' and '大风车' in title:
+        return ['帖名为简称，核对福建大风车水印和历史系列']
     brands=[s for s in re.split(r'[,，、/。+]+',title) if len(s)>=2 and s in header]
     if not group or not brands or group in header:return []
     if any(s==group or SHORT.get(s)==group for s in brands):return []
@@ -22,6 +24,11 @@ def risks(plan):
     flags=[]
     legs=plan['legs']
     series=plan['series']
+    # 只提示已核实的易混写法。新表确实不同的，核图说明后仍可独立登记。
+    prior={('狼图腾','总进球'):'总进0',('北哥','2.0'):'2.0赔率',
+           ('福建大风车','2.0'):'二串一',('福建大风车','总进球'):'进球'}
+    old=prior.get((plan['group'],series))
+    if old:flags.append('核对是否为原有系列 '+old)
     if '半全' in series and not any(k=='HAFU' for l in legs for k,v in l['main']):
         flags.append('系列与玩法不符')
     if '单关' in series and len(legs)>1:flags.append('单关系列有多场')
@@ -37,20 +44,34 @@ def auto_risks(plan):
     return flags
 
 def fields(p):
+    if p.get('sport')=='篮球':
+        return dict(家=p['group'],系列=p['subseries'],场次选择=[
+            [l['number'],l['selection']] for l in p['legs']])
     return dict(家=p['group'],系列=p['series'],场次主防=sig(p),投入=p.get('shown_stake'),
                 返还=p.get('shown_amount'),最低命中=p.get('minimum_hits'))
+
+def basketball_risks(header,p):
+    flags=[]
+    if re.match('火狼女[蓝篮]球',flat(header)) and (p['group'],p['subseries'])!=('火狼女','让分'):
+        flags.append('火狼女篮球表核对原家和让分系列')
+    numbers=[l['number'] for l in p['legs']]
+    if len(set(numbers))!=len(numbers):
+        flags.append('篮球同场重复，核对场次，无法区分则待核')
+    return flags
 
 def inspect_image(day,im,lines,plans):
     """已拆单的多单图沿用逐图核图流程，单行解析不能直接取代多单。"""
     if len(plans)!=1:return
     p=plans[0]
-    if p.get('sport')!='足球':return
-    q=row(lines,date.fromisoformat(day))
-    title=flat(im['title'])
     header=flat(lines[0]['text']) if lines else ''
-    faults=risks(p)
-    # 只在图头和帖名共同支持另一家时判定冲突，避免仅凭合帖标题指定一家。
-    faults.extend(identity_risks(title,header,p['group']))
+    if p.get('sport')=='篮球':
+        q=dict(rows=lines,plan=None)
+        faults=basketball_risks(header,p)
+    elif p.get('sport')=='足球':
+        q=row(lines,date.fromisoformat(day))
+        faults=risks(p)
+        faults.extend(identity_risks(im['title'],header,p['group']))
+    else:return
     if q['plan']:
         a=q['plan']
         if sig(a)!=sig(p):faults.append('场次、玩法、选项或主防不一致')
@@ -73,7 +94,7 @@ def check(day,records,folder=None):
     unresolved=[]
     for k,r in records.items():
         review=r.get('review',{})
-        plans=review.get('plans',r.get('accepted',[]))
+        plans=[review['basketball']] if review.get('basketball') else review.get('plans',r.get('accepted',[]))
         if not plans:continue
         im=r['image']
         vision=r.get('vision',{})
@@ -100,7 +121,8 @@ def check(day,records,folder=None):
             v=r.get('review',{})
             notes=v.get('核差说明',{})
             if isinstance(notes,dict) and notes.get(code):old['原因']=notes[code]
-            old['本轮拟录']=[fields(p) for p in v.get('plans',r.get('accepted',[]))]
+            old['本轮拟录']=([fields(v['basketball'])] if v.get('basketball') else
+                            [fields(p) for p in v.get('plans',r.get('accepted',[]))])
         action={k:old[k] for k in ('状态','原因','本轮拟录') if k in old}
         log=old.setdefault('处理记录',[])
         if not log or log[-1]!=action:log.append(action)

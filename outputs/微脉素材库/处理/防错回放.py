@@ -26,6 +26,13 @@ def run():
     rec=dict(image=im,vision=dict(header='乙队 进球',today=['11月18日 | 007一三球/005让负 | 1000 | 3533']),review=dict(plans=[p]))
     assert not identity_risks('猴子','猴子 2.0','猴子俱乐部')
     assert identity_risks(im['title'],'乙队 进球','甲队')
+    assert identity_risks('大风车','日期','大风车')
+    assert not identity_risks('大风车','日期','福建大风车')
+    assert not identity_risks('星光','星光 足球','星光')
+    for group,wrong,correct in [('福建大风车','2.0','二串一'),('福建大风车','总进球','进球'),
+                                ('狼图腾','总进球','总进0'),('北哥','2.0','2.0赔率')]:
+        assert auto_risks(dict(p,group=group,series=wrong))
+        assert not auto_risks(dict(p,group=group,series=correct))
     assert auto_risks(dict(p,series='单关'))
     assert auto_risks(dict(p,series='半全场'))
     assert auto_risks(dict(p,series='3串4'))
@@ -35,6 +42,16 @@ def run():
         base=Path(tmp)
         check(day,{'test':rec},base)
         assert not (base/(day+'.json')).exists()
+        ball=dict(group='火狼女',subseries='让分',sport='篮球',
+                  legs=[dict(number='306',selection='让负-7.5'),dict(number='308',selection='让胜+1.5')])
+        br=dict(image=im,vision=dict(header='火狼女蓝球'),review=dict(plans=[],basketball=ball))
+        check(day,{'test':br},base)
+        assert not (base/(day+'.json')).exists()
+        ball['group']='小狼女'
+        expect_stop(day,{'test':br},base/'篮球归家')
+        ball['group']='火狼女'
+        ball['legs'][1]['number']='306'
+        expect_stop(day,{'test':br},base/'同场重号')
         for n,change in enumerate(('group','lose_option','wrong_option','cover','amount','market')):
             r=deepcopy(rec)
             q=r['review']['plans'][0]
