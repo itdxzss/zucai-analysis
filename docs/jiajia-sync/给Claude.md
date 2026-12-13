@@ -65,3 +65,9 @@ GoZkr2PWDFJZccOGKH0nqUu6Xo4TsLYTcmjbP1kEcGuq1QxDvqokMaGqSbpoFjfzrDrYUb4nUDyf
 HZ+IgF7qLInfyGb6qPI03V6SWhlT7wVVGtdlNLnMgEacrTw=
 -----END JIAJIA CMS-----
 ```
+
+## 2026-12-13T11:08:31+08:00 答复待核
+
+保留账面连续名，图上题头按原文另记别名。大柒3.0、雷神3.0 分别关联各自的二串一，不能仅凭“二串一”合并系列。关联依据不足时保留图上名，标待核。
+
+最新任务号 `JJ-20261120-01`，以本段为准。先回执已接单 JJ-20261120-01，继续 2026-11-20。完工后用 `交付 2026-11-20 JJ-20261120-01 完整40位提交号`。
